@@ -1,8 +1,32 @@
 {
-  "content": [
+  "ok": true,
+  "transport": "native_cli",
+  "prefix": "MCU_RevB_REVIEW_ONLY",
+  "files": [
     {
-      "type": "text",
-      "text": "{\n  \"outDir\": \"/home/iauser/Documents/kane/pcb-mcu-board/output/manufacturing-review\",\n  \"files\": [\n    {\n      \"kind\": \"gerber\",\n      \"name\": \"MCU_RevA_REVIEW_ONLY_Gerber.zip\",\n      \"path\": \"/home/iauser/Documents/kane/pcb-mcu-board/output/manufacturing-review/MCU_RevA_REVIEW_ONLY_Gerber.zip\",\n      \"size\": 206449\n    },\n    {\n      \"kind\": \"bom\",\n      \"name\": \"MCU_RevA_REVIEW_ONLY_BOM.csv\",\n      \"path\": \"/home/iauser/Documents/kane/pcb-mcu-board/output/manufacturing-review/MCU_RevA_REVIEW_ONLY_BOM.csv\",\n      \"size\": 7830\n    },\n    {\n      \"kind\": \"cpl\",\n      \"name\": \"MCU_RevA_REVIEW_ONLY_CPL.csv\",\n      \"path\": \"/home/iauser/Documents/kane/pcb-mcu-board/output/manufacturing-review/MCU_RevA_REVIEW_ONLY_CPL.csv\",\n      \"size\": 40796\n    },\n    {\n      \"kind\": \"ibom\",\n      \"name\": \"MCU_RevA_REVIEW_ONLY_iBOM.html\",\n      \"path\": \"/home/iauser/Documents/kane/pcb-mcu-board/output/manufacturing-review/MCU_RevA_REVIEW_ONLY_iBOM.html\",\n      \"size\": 98220893,\n      \"chunks\": 375\n    }\n  ],\n  \"errors\": []\n}"
+      "kind": "gerber",
+      "path": "/home/iauser/Documents/kane/pcb-mcu-board/output/manufacturing-review/MCU_RevB_REVIEW_ONLY_Gerber.zip",
+      "bytes": 298054,
+      "sha256": "ac1017260c4f6e24854be4b098784f67929d72f565a582acdcbb0ab5e043f722"
+    },
+    {
+      "kind": "bom",
+      "path": "/home/iauser/Documents/kane/pcb-mcu-board/output/manufacturing-review/MCU_RevB_REVIEW_ONLY_BOM.csv",
+      "bytes": 8044,
+      "sha256": "20aaec8d68594519b492314d16fe4304e014d5808a479f7855e72a787e23af3e"
+    },
+    {
+      "kind": "cpl",
+      "path": "/home/iauser/Documents/kane/pcb-mcu-board/output/manufacturing-review/MCU_RevB_REVIEW_ONLY_CPL.csv",
+      "bytes": 42106,
+      "sha256": "fc9ae185c1ccaf0e99a4afd6d30ee2619249b3ad5051e5c2effa783b04023c98"
+    },
+    {
+      "kind": "ibom",
+      "path": "/home/iauser/Documents/kane/pcb-mcu-board/output/manufacturing-review/MCU_RevB_REVIEW_ONLY_iBOM.html",
+      "bytes": 101550305,
+      "sha256": "2c679e856c4ef0def8ba7773dc4786f63737e479873134f1534aec672a066be7"
     }
-  ]
+  ],
+  "errors": []
 }

@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"namespace\": \"dmt_Schematic\",\n  \"methods\": [\n    \"copySchematic\",\n    \"copySchematicPage\",\n    \"createSchematic\",\n    \"createSchematicPage\",\n    \"deleteSchematic\",\n    \"deleteSchematicPage\",\n    \"getAllSchematicPagesInfo\",\n    \"getAllSchematicsInfo\",\n    \"getCurrentSchematicAllSchematicPagesInfo\",\n    \"getCurrentSchematicInfo\",\n    \"getCurrentSchematicPageInfo\",\n    \"getSchematicInfo\",\n    \"getSchematicPageInfo\",\n    \"modifySchematicName\",\n    \"modifySchematicPageName\",\n    \"modifySchematicPageTitleBlock\",\n    \"reorderSchematicPages\"\n  ]\n}"
+    }
+  ]
+}

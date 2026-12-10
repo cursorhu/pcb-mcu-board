@@ -3,8 +3,8 @@
 ## 审查对象
 
 - EasyEDA Pro 工程：`output/easyeda-pro/mcu-peripheral-test-board/MCU Peripheral Test Board.eprj3`。
-- 五页原理图渲染：`output/review/schematics/`。图像已导出，当前视觉复核未执行。
-- Gerber/钻孔、BOM、CPL、iBOM：`output/manufacturing-review/MCU_RevA_REVIEW_ONLY_*`。
+- 六页原理图渲染：`output/review/schematics/`。RevB GPIO 扩展图已导出，当前视觉复核未执行。
+- RevB Gerber/钻孔、BOM、CPL、iBOM：`output/manufacturing-review/MCU_RevB_REVIEW_ONLY_*`，当前候选保持审查状态。
 - 程序化报告：`reports/release-status.json`、`reports/pcb-programmatic-audit.json`、`reports/manufacturing-programmatic-audit.json`。
 - 待审版本散列：`output/review/candidate-manifest.json` 的 `candidateSha256`。
 
@@ -12,12 +12,12 @@
 
 | 对象 | 核对内容 | 签署记录 |
 | --- | --- | --- |
-| 原理图五页 | 电源/地与特殊脚、启动状态、USB CC/供电、收发器保护、跳线默认状态与接口标识 | 待完成 |
-| 全板与机械 | 100×80mm 板框、四个安装孔、螺钉净空、连接器插拔、本体碰撞、USB 壳体孔槽 | 待完成 |
+| 原理图六页 | 电源/地与特殊脚、启动状态、USB CC/供电、收发器保护、跳线默认状态、50路新增GPIO与接口标识 | 待完成 |
+| 全板与机械 | RevB 最终板框、四个安装孔、螺钉净空、连接器插拔、本体碰撞、USB 壳体孔槽及 J11–J13 板内位置 | 待完成 |
 | 顶层与底层铜 | 去耦电流回路、降压热回路与 VOS、USB 逃线、ESD 泄放、供电瓶颈 | 待完成 |
-| 双内层 GND | 地平面连续性、孤岛、跨缝回流、换层过孔附近回流连接 | 待完成 |
+| 双内层 GND | 平面连续性、孤岛、跨缝、4个新增回流孔；SPI_SCK_MCU回流孔距108.23mil与CAN分层走线专项核对 | 待完成 |
 | 阻焊与锡膏 | U2 四窗/60µm 名义 NSMD、U6 双窗、细间距阻焊桥、焊盘及插座壳体开窗 | 待完成 |
-| 丝印与装配 | 位号可读、极性和1脚、排针顺序、接口电压、跳线功能、丝印压焊盘 | 待完成 |
+| 丝印与装配 | 位号、极性和1脚、排针顺序、电压、跳线、作者文字字高1.0mm与丝印压焊盘 | 待完成 |
 | 制造预览 | 四铜层顺序、合并 PTH 与 NPTH、板框闭合、孔槽、BOM/CPL 的原点与方向 | 待完成 |
 
 复核记录包含复核人、日期、候选散列、截图或标注、问题清单及修订复测结果。按 `release-checklist.md` 和 `release-status.md` 完成电气、制造、采购与工艺终审。

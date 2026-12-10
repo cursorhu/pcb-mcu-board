@@ -1,0 +1,28 @@
+{
+  "routes": [
+    {
+      "name": "VDD75-local",
+      "net": "+3V3",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "U1.75",
+        "C2.1"
+      ]
+    },
+    {
+      "name": "buck-PG-pullup",
+      "net": "BUCK_PG",
+      "layer": 1,
+      "widthMil": 6,
+      "path": [
+        "U6.8",
+        [
+          -18.049,
+          31.5974
+        ],
+        "R19.1"
+      ]
+    }
+  ]
+}

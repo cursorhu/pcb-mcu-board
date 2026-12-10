@@ -1,5 +1,5 @@
 {
-  "revision": "RevA",
+  "revision": "RevB",
   "projectUuid": "ad395ee9ae9d921754318377aadfd6fb2fd4b11ac6f386887febb6194c9d6bbe",
   "pages": [
     {
@@ -67,7 +67,57 @@
             "94": "I2C_SDA",
             "95": "BOOT0",
             "99": "GND",
-            "100": "+3V3"
+            "100": "+3V3",
+            "1": "GPIO_PE2",
+            "2": "GPIO_PE3",
+            "3": "GPIO_PE4",
+            "4": "GPIO_PE5",
+            "5": "GPIO_PE6",
+            "7": "GPIO_PC13",
+            "8": "GPIO_PC14",
+            "9": "GPIO_PC15",
+            "10": "GPIO_PF9",
+            "11": "GPIO_PF10",
+            "13": "GPIO_PF1",
+            "15": "GPIO_PC0",
+            "16": "GPIO_PC1",
+            "17": "GPIO_PC2",
+            "18": "GPIO_PC3",
+            "19": "GPIO_PF2",
+            "20": "GPIO_PA0",
+            "21": "GPIO_PA1",
+            "22": "GPIO_PA2",
+            "25": "GPIO_PA3",
+            "30": "GPIO_PC4",
+            "31": "GPIO_PC5",
+            "32": "GPIO_PB0",
+            "33": "GPIO_PB1",
+            "34": "GPIO_PB2",
+            "38": "GPIO_PE7",
+            "39": "GPIO_PE8",
+            "40": "GPIO_PE9",
+            "41": "GPIO_PE10",
+            "42": "GPIO_PE11",
+            "43": "GPIO_PE12",
+            "44": "GPIO_PE13",
+            "45": "GPIO_PE14",
+            "46": "GPIO_PE15",
+            "47": "GPIO_PB10",
+            "50": "GPIO_PB11",
+            "51": "GPIO_PB12",
+            "52": "GPIO_PB13",
+            "53": "GPIO_PB14",
+            "54": "GPIO_PB15",
+            "72": "GPIO_PA11",
+            "73": "GPIO_PA12",
+            "79": "GPIO_PC10",
+            "80": "GPIO_PC11",
+            "81": "GPIO_PC12",
+            "84": "GPIO_PD2",
+            "89": "GPIO_PD7",
+            "96": "GPIO_PB9",
+            "97": "GPIO_PE0",
+            "98": "GPIO_PE1"
           },
           "role": "MCU LQFP100"
         },
@@ -1242,7 +1292,8 @@
       "notes": [
         "All digital ports: 3.3V logic | SPI series termination 33R | I2C pullups 2.2k",
         "DUT supply is available at J4 only; external devices share board ground",
-        "SPI master pins: SCK/MOSI/CS outputs, MISO input; UART TX/RTS outputs"
+        "SPI master pins: SCK/MOSI/CS outputs, MISO input; UART TX/RTS outputs",
+        "PC6-PC9 moved to J13; J11-J13 expose all 50 formerly unused GPIO"
       ],
       "components": [
         {
@@ -1424,22 +1475,107 @@
             "2": "I2C_SDA"
           },
           "role": "I2C SDA 2.2k"
-        },
+        }
+      ]
+    },
+    {
+      "uuid": "a62a886564f8dda5",
+      "title": "MCU GPIO EXPANSION / 3.3V",
+      "notes": [
+        "J11-J13: 2x10 2.54mm through-hole headers; 3.3V logic; no 5V connection",
+        "50 additional GPIO plus PC6-PC9; PF1 available with HSE bypass; PC14/PC15 available without LSE",
+        "+3V3 header pins are powered outputs; total USB and 3.3V rail budgets apply"
+      ],
+      "components": [
         {
           "ref": "J11",
-          "lcsc": "C2908604",
-          "x": 1160,
-          "y": 360,
+          "lcsc": "C193453",
+          "x": 350,
+          "y": 650,
           "rotation": 0,
           "nets": {
             "1": "GND",
-            "2": "GPIO_PC6",
-            "3": "GPIO_PC7",
-            "4": "GPIO_PC8",
-            "5": "GPIO_PC9",
-            "6": "GND"
+            "2": "+3V3",
+            "3": "GPIO_PC4",
+            "4": "GPIO_PC5",
+            "5": "GPIO_PB0",
+            "6": "GPIO_PB1",
+            "7": "GPIO_PB2",
+            "8": "GPIO_PE7",
+            "9": "GPIO_PE8",
+            "10": "GPIO_PE9",
+            "11": "GPIO_PE10",
+            "12": "GPIO_PE11",
+            "13": "GPIO_PE12",
+            "14": "GPIO_PE13",
+            "15": "GPIO_PE14",
+            "16": "GPIO_PE15",
+            "17": "GPIO_PB10",
+            "18": "GPIO_PB11",
+            "19": "GPIO_PB14",
+            "20": "GPIO_PB15"
           },
-          "role": "Auxiliary GPIO 3.3V"
+          "role": "GPIO expansion 2x10 2.54mm 3.3V"
+        },
+        {
+          "ref": "J12",
+          "lcsc": "C193453",
+          "x": 850,
+          "y": 650,
+          "rotation": 0,
+          "nets": {
+            "1": "GND",
+            "2": "+3V3",
+            "3": "GPIO_PE2",
+            "4": "GPIO_PE3",
+            "5": "GPIO_PE4",
+            "6": "GPIO_PE5",
+            "7": "GPIO_PE6",
+            "8": "GPIO_PC13",
+            "9": "GPIO_PC14",
+            "10": "GPIO_PC15",
+            "11": "GPIO_PF9",
+            "12": "GPIO_PF10",
+            "13": "GPIO_PC10",
+            "14": "GPIO_PC11",
+            "15": "GPIO_PC12",
+            "16": "GPIO_PD2",
+            "17": "GPIO_PD7",
+            "18": "GPIO_PB9",
+            "19": "GPIO_PE0",
+            "20": "GPIO_PE1"
+          },
+          "role": "GPIO expansion 2x10 2.54mm 3.3V"
+        },
+        {
+          "ref": "J13",
+          "lcsc": "C193453",
+          "x": 1350,
+          "y": 650,
+          "rotation": 0,
+          "nets": {
+            "1": "GND",
+            "2": "+3V3",
+            "3": "GPIO_PF1",
+            "4": "GPIO_PC0",
+            "5": "GPIO_PC1",
+            "6": "GPIO_PC2",
+            "7": "GPIO_PC3",
+            "8": "GPIO_PF2",
+            "9": "GPIO_PA0",
+            "10": "GPIO_PA1",
+            "11": "GPIO_PA2",
+            "12": "GPIO_PA3",
+            "13": "GPIO_PB12",
+            "14": "GPIO_PB13",
+            "15": "GPIO_PA11",
+            "16": "GPIO_PA12",
+            "17": "GPIO_PC6",
+            "18": "GPIO_PC7",
+            "19": "GPIO_PC8",
+            "20": "GPIO_PC9"
+          },
+          "role": "GPIO expansion 2x10 2.54mm 3.3V"
         }
       ]
     }

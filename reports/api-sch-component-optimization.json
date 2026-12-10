@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"namespace\": \"sch_PrimitiveComponent\",\n  \"methods\": [\n    \"checkComponentType\",\n    \"create\",\n    \"createCbbSymbol\",\n    \"createNetFlag\",\n    \"createNetPort\",\n    \"createShortCircuitFlag\",\n    \"delete\",\n    \"get\",\n    \"getAll\",\n    \"getAllPinsByPrimitiveId\",\n    \"getAllPrimitiveId\",\n    \"getAllPropertyNames\",\n    \"getComponentDetail\",\n    \"initUuid\",\n    \"modify\",\n    \"placeCbbSchematicPage\",\n    \"placeComponentWithMouse\",\n    \"placeSymbolWithMouse\",\n    \"setNetFlagComponentUuid_AnalogGround\",\n    \"setNetFlagComponentUuid_Ground\",\n    \"setNetFlagComponentUuid_Power\",\n    \"setNetFlagComponentUuid_ProtectGround\",\n    \"setNetPortComponentUuid_BI\",\n    \"setNetPortComponentUuid_IN\",\n    \"setNetPortComponentUuid_OUT\"\n  ]\n}"
+    }
+  ]
+}

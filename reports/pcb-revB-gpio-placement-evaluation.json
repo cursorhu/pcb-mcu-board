@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-10",
+  "status": "applied_native_drc_clean_review_pending",
+  "sourceBoard": "output/pcb-work/work/board.json",
+  "candidateMoves": "design/gpio-header-placement-candidate.json",
+  "boardEdgeAudit": "reports/board-edge-pad-audit-gpio-candidate.json",
+  "analysis": {
+    "baseline": {
+      "components": 104,
+      "pads": 470,
+      "nets": 127,
+      "airwireCrossings": 1165,
+      "mstMm": 4328.2,
+      "globalEstimatedWireMm": 5118.1,
+      "signalVias": 83,
+      "globalRouteOverflow": 0,
+      "outsideHeaderPadCenters": 60
+    },
+    "candidate": {
+      "components": 104,
+      "pads": 470,
+      "nets": 127,
+      "airwireCrossings": 623,
+      "mstMm": 2830.6,
+      "globalEstimatedWireMm": 3699.5,
+      "signalVias": 37,
+      "globalRouteOverflow": 0,
+      "globalRouteFailedNets": 0,
+      "remainingAnalysisIssues": 21,
+      "outsidePadCenters": 0,
+      "minimumPadCenterEdgeMarginMil": 64.0039,
+      "headerPadCenterEdgeMarginMil": {
+        "J11": 530.5455,
+        "J12": 680.5473,
+        "J13": 779.7635
+      }
+    }
+  },
+  "freerouting": {
+    "version": "2.6.0",
+    "candidateOnlyDsn": "output/pcb-work/work/verify/gpio-packed-candidate/candidate-only/route.dsn",
+    "session": "output/pcb-work/work/verify/gpio-packed-candidate/candidate-only/route.ses",
+    "log": "output/pcb-work/work/verify/gpio-packed-candidate/candidate-only/router.log",
+    "initialUnroutedItems": 300,
+    "finalUnroutedItems": 17,
+    "violations": 0,
+    "elapsedSeconds": 295.54,
+    "terminalState": "TIMED_OUT",
+    "acceptedForImport": false,
+    "score": {
+      "gate": false,
+      "issues": 56,
+      "viasSignal": 165,
+      "totalMm": 3731.6,
+      "siReturnChecked": 6,
+      "siReturnMissing": 4,
+      "siDiffUnpairedVias": 3
+    },
+    "additionalSeed": {
+      "seed": 2,
+      "session": "output/pcb-work/work/verify/gpio-packed-candidate/candidate-only/route-seed2.ses",
+      "log": "output/pcb-work/work/verify/gpio-packed-candidate/candidate-only/router-seed2.log",
+      "initialUnroutedItems": 300,
+      "finalUnroutedItems": 16,
+      "violations": 0,
+      "elapsedSeconds": 476.11,
+      "terminalState": "TIMED_OUT",
+      "dsnContainsExistingWiring": false,
+      "remainingUnroutedExamples": [
+        "12 +3V3 connections",
+        "2 VBUS_USB connections",
+        "1 BUCK_SW connection",
+        "1 GPIO_PE10 connection"
+      ],
+      "scoreGate": false,
+      "score": 3624.9,
+      "signalVias": 186,
+      "totalMm": 3929.1,
+      "siReturnChecked": 8,
+      "siReturnMissing": 4,
+      "siDiffUnpairedVias": 5
+    },
+    "preserveExistingHistorical": {
+      "session": "output/pcb-work/work/verify/gpio-packed-candidate/candidate-preserve-existing/route.ses",
+      "log": "output/pcb-work/work/verify/gpio-packed-candidate/candidate-preserve-existing/router.log",
+      "unrouted": 0,
+      "preexistingClearanceViolations": 39,
+      "acceptedForImport": false,
+      "reason": "39 clearance violations; inner ground planes were used for signal routing"
+    }
+  },
+  "limitations": [
+    "Human visual and mechanical review remains mandatory before fabrication.",
+    "The SPI_SCK_MCU return via is 108.23 mil away, above the default 100 mil analysis threshold.",
+    "Manufacturer stackup/impedance, CAM/DFM, assembly and source-format compatibility gates remain pending."
+  ],
+  "nativePlacementReceipt": "reports/pcb-gpio-placement-applied.json",
+  "nativeClearanceBefore": "reports/pcb-state-gpio-conflicts.json",
+  "nativeClearanceAfter": "reports/pcb-state-gpio-clearance-fixed.json",
+  "nativeFinalState": "reports/pcb-state-routed.json",
+  "nativeAudit": "reports/pcb-programmatic-audit.json",
+  "currentCounts": {
+    "components": 104,
+    "componentPads": 470,
+    "nets": 127,
+    "tracks": 1800,
+    "vias": 304,
+    "pours": 4
+  },
+  "finalRouting": {
+    "session": "output/pcb-work/revB-finalize/route.ses",
+    "log": "output/pcb-work/revB-finalize/router.log",
+    "unrouted": 0,
+    "violations": 0,
+    "planeLayerSignalMm": 0,
+    "importedAndRepaired": true
+  }
+}

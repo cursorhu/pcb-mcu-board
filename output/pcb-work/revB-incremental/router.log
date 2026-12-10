@@ -1,0 +1,48 @@
+2026-12-10 17:15:33.616 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-10 17:15:33.617 INFO   Hardware: 24 CPU cores, 32742 MB RAM
+2026-12-10 17:15:33.907 INFO   [828496\846DF5] Loading board file 'route.dsn'...
+2026-12-10 17:15:34.393 INFO   The board's own vias decide: router.autorouter.via_in_pad = true.
+2026-12-10 17:15:34.409 INFO   1 multi-pin net-tie cluster(s) identified and indexed.
+2026-12-10 17:15:34.409 INFO   Auto-detected differential pair: USB (USB_DP, USB_DM)
+2026-12-10 17:15:34.409 INFO   [828496\846DF5] Job '828496\846DF5' started at 2026-12-10T09:15:34.409718687Z.
+2026-12-10 17:15:34.476 WARN   Design Warning: Board has 9 pre-existing clearance violation(s) in the loaded design (before routing):
+  - 9 unfixable violation(s) (cannot be resolved by Freerouting):
+      * 9 fixed trace/via clearance violations (first 5 shown):
+          - FixedVia#1788 [net LIN_BUS] <-> FixedTrace#1260 [net LIN_VSUP]
+          - FixedVia#1788 [net LIN_BUS] <-> FixedTrace#1259 [net LIN_VSUP]
+          - FixedTrace#1260 [net LIN_VSUP] <-> FixedTrace#1190 [net LIN_BUS]
+          - FixedTrace#1260 [net LIN_VSUP] <-> FixedTrace#1189 [net LIN_BUS]
+          - FixedTrace#1259 [net LIN_VSUP] <-> FixedTrace#1190 [net LIN_BUS]
+          ... and 4 more
+  - 0 potentially fixable violations
+Notice: Freerouting does not modify component placement, board outlines, or fixed items.
+Resolving these 9 unfixable violation(s) is the responsibility of the board author in their EDA tool (e.g. KiCad).
+2026-12-10 17:15:34.493 INFO   [828496\846DF5] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-10 17:15:34.637 INFO   [828496\846DF5] Auto-routing stage started on board '0c18fe5dc6153d0d6a99bf702e7a672d' with baseline score 692.63 for 74 unrouted items.
+2026-12-10 17:15:50.752 INFO   [828496\846DF5] Auto-routing pass #1 on board '0c18fe5dc6153d0d6a99bf702e7a672d' was completed in 16.06 seconds with score 813.08 (45 unrouted and 9 violations).
+2026-12-10 17:16:01.117 INFO   [828496\846DF5] Auto-routing pass #2 on board '2e43e2eae07475e4a7854a4e8dd4c6da' was completed in 10.26 seconds with score 838.01 (39 unrouted and 9 violations).
+2026-12-10 17:16:11.984 INFO   [828496\846DF5] Auto-routing pass #3 on board '3b5494fdfeb697fa03b64c7c4c14b075' was completed in 10.77 seconds with score 842.16 (38 unrouted and 9 violations).
+2026-12-10 17:16:24.188 INFO   [828496\846DF5] Auto-routing pass #4 on board '825fe9dc2263d126963a1e718e99d6ff' was completed in 12.11 seconds with score 883.70 (28 unrouted and 9 violations).
+2026-12-10 17:16:36.151 INFO   [828496\846DF5] Auto-routing pass #5 on board 'f921b8274e813e0e8578013e7ba446df' was completed in 11.86 seconds with score 867.08 (32 unrouted and 9 violations).
+2026-12-10 17:16:54.174 INFO   [828496\846DF5] Auto-routing pass #6 on board '025de2a45645a6c654924a307c560687' was completed in 17.93 seconds with score 883.70 (28 unrouted and 9 violations).
+2026-12-10 17:17:07.852 INFO   [828496\846DF5] Auto-routing pass #7 on board '2c847419d2131fff890fa815f1582eb0' was completed in 13.58 seconds with score 883.70 (28 unrouted and 9 violations).
+2026-12-10 17:17:21.440 INFO   [828496\846DF5] Auto-routing pass #8 on board '55117c202e3aa2757b7a55ca5a604a54' was completed in 13.51 seconds with score 900.31 (24 unrouted and 9 violations).
+2026-12-10 17:17:35.517 INFO   [828496\846DF5] Auto-routing pass #9 on board '0eed4ffc2446d61c04ed23d0aa51b728' was completed in 13.99 seconds with score 904.47 (23 unrouted and 9 violations).
+2026-12-10 17:17:50.993 INFO   [828496\846DF5] Auto-routing pass #10 on board '9ed0b59d5fc1d7bfd2f18e3972ab6e30' was completed in 15.39 seconds with score 912.77 (21 unrouted and 9 violations).
+2026-12-10 17:18:04.102 INFO   [828496\846DF5] Auto-routing pass #11 on board 'dc66de853bf13c30d0528cd1424694d5' was completed in 13.00 seconds with score 896.16 (25 unrouted and 9 violations).
+2026-12-10 17:18:20.274 INFO   [828496\846DF5] Auto-routing pass #12 on board 'dc66de853bf13c30d0528cd1424694d5' was completed in 16.09 seconds with score 912.77 (21 unrouted and 9 violations).
+2026-12-10 17:18:30.555 INFO   [828496\846DF5] Auto-routing pass #13 on board 'dc66de853bf13c30d0528cd1424694d5' was completed in 10.26 seconds with score 908.62 (22 unrouted and 9 violations).
+2026-12-10 17:18:45.070 INFO   [828496\846DF5] Auto-routing pass #14 on board '6001746ad9b5f5f1c62ba5331c93d5e2' was completed in 14.42 seconds with score 921.08 (19 unrouted and 9 violations).
+2026-12-10 17:18:58.235 INFO   [828496\846DF5] Auto-routing pass #15 on board 'e45d0354023fe95837a1c499f4073b65' was completed in 13.08 seconds with score 908.62 (22 unrouted and 9 violations).
+2026-12-10 17:19:15.816 INFO   [828496\846DF5] Auto-routing pass #16 on board 'e45d0354023fe95837a1c499f4073b65' was completed in 17.50 seconds with score 921.08 (19 unrouted and 9 violations).
+2026-12-10 17:19:27.547 INFO   [828496\846DF5] Auto-routing pass #17 on board 'e45d0354023fe95837a1c499f4073b65' was completed in 11.71 seconds with score 925.23 (18 unrouted and 9 violations).
+2026-12-10 17:19:39.735 INFO   [828496\846DF5] Auto-routing pass #18 on board '0ccdfeec075d390904f7bf8609f97f61' was completed in 12.11 seconds with score 925.23 (18 unrouted and 9 violations).
+2026-12-10 17:19:51.352 INFO   [828496\846DF5] Auto-routing pass #19 on board '5c4673f09ac450c39fbbb8aed95d72ae' was completed in 11.55 seconds with score 925.23 (18 unrouted and 9 violations).
+2026-12-10 17:20:05.184 INFO   [828496\846DF5] Auto-routing pass #20 on board '6fe3e133c3ca40f1b10aa7036d1288c1' was completed in 13.76 seconds with score 925.23 (18 unrouted and 9 violations).
+2026-12-10 17:20:20.213 INFO   [828496\846DF5] Auto-routing pass #21 on board 'acbac66359c104f4a11d858b4f3d5466' was completed in 14.95 seconds with score 912.77 (21 unrouted and 9 violations).
+2026-12-10 17:20:34.675 INFO   [828496\846DF5] Auto-routing pass #22 on board '5b27f8c49c80b84eca82390d0e2fbc05' was completed in 14.39 seconds with score 925.23 (18 unrouted and 9 violations).
+2026-12-10 17:20:34.860 INFO   [828496\846DF5] Routing fallback skipped: the pass loop stopped at its cancelled with 18 unrouted, 0 new violations (9 total), score 925.23.
+2026-12-10 17:20:34.906 INFO   [828496\846DF5] Auto-routing stage completed with timeout: started with 74 unrouted nets, completed in 300.37 seconds, final score: 925.23 (18 unrouted and 9 violations), using 0.00 total CPU seconds, 0.00 GB total allocated, and 646.6 MB peak heap usage.
+2026-12-10 17:20:34.919 INFO   [828496\846DF5] Job '828496\846DF5' finished with state: TIMED_OUT (elapsed: 5 minutes 0.51 seconds, finished at UTC: 2026-12-10T09:20:34.919654062Z).
+2026-12-10 17:20:34.923 INFO   Saving output file '/home/iauser/Documents/kane/pcb-mcu-board/output/pcb-work/revB-incremental/route.ses' (SES)...
+2026-12-10 17:20:34.924 INFO   Successfully saved output file '/home/iauser/Documents/kane/pcb-mcu-board/output/pcb-work/revB-incremental/route.ses' (269569 bytes).

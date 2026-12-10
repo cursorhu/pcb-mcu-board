@@ -25,6 +25,8 @@ compatibility = load('reports/pcb-source-compat-validation.json')
 strict = load('reports/pcb-source-validation.json')
 export = load('reports/manufacturing-export.json')
 export_details = [json.loads(item['text']) for item in export.get('content', []) if item.get('type') == 'text']
+if export.get('transport') == 'native_cli' and export.get('ok'):
+    export_details = [export]
 project = Path('output/easyeda-pro/mcu-peripheral-test-board')
 board = project / 'pcb/MCU Peripheral Board RevA.epcb2'
 input_mismatches = [path for path, digest in pcb_report['inputs'].items() if sha(path) != digest]
@@ -39,6 +41,7 @@ for filename, details in manufacturing['files'].items():
     if sha(path) != details['sha256']:
         input_mismatches.append(str(path))
 checks = {
+    'current_native_pad_centers_in_board': load('reports/board-edge-pad-audit.json')['passed'] and load('reports/board-edge-pad-audit.json').get('sourceSha256') == sha('reports/pcb-pad-audit.json'),
     'saved_native_erc': erc['ok'] and erc['value']['passed'] and not erc['value']['violations'],
     'exact_netlist_audit': load('reports/netlist-audit.json')['passed'],
     'saved_native_drc_and_pcb_geometry': pcb_report['programmaticChecksPassed'],

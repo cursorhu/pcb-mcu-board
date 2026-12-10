@@ -1,0 +1,1447 @@
+{
+  "revision": "RevA",
+  "projectUuid": "ad395ee9ae9d921754318377aadfd6fb2fd4b11ac6f386887febb6194c9d6bbe",
+  "pages": [
+    {
+      "uuid": "88852289654435b6",
+      "title": "MCU / CLOCK / DEBUG",
+      "notes": [
+        "STM32G474VET6 | 3.3V logic | 8MHz HSE bypass",
+        "USART1 console; USART2 external; USART3 LIN; SPI1; I2C1; FDCAN1",
+        "Cortex-10: SWD or JTAG; PB4/nTRST exposed separately"
+      ],
+      "components": [
+        {
+          "ref": "U1",
+          "lcsc": "C431632",
+          "x": 550,
+          "y": 720,
+          "rotation": 0,
+          "nets": {
+            "6": "+3V3",
+            "12": "HSE_CLK",
+            "14": "NRST",
+            "23": "GND",
+            "24": "+3V3",
+            "26": "SPI_CS0_MCU",
+            "27": "SPI_SCK_MCU",
+            "28": "SPI_MISO_MCU",
+            "29": "SPI_MOSI_MCU",
+            "35": "GND",
+            "36": "VREF_3V3",
+            "37": "VDDA_3V3",
+            "48": "GND",
+            "49": "+3V3",
+            "55": "LIN_TX",
+            "56": "LIN_RX",
+            "57": "LIN_EN",
+            "58": "CAN_STB",
+            "59": "DUT_EN",
+            "60": "DUT_FAULT_N",
+            "61": "SYS_FAULT_N",
+            "62": "STATUS_LED",
+            "63": "GND",
+            "64": "+3V3",
+            "65": "GPIO_PC6",
+            "66": "GPIO_PC7",
+            "67": "GPIO_PC8",
+            "68": "GPIO_PC9",
+            "69": "USER_BTN",
+            "70": "MCU_CON_TX",
+            "71": "MCU_CON_RX",
+            "74": "GND",
+            "75": "+3V3",
+            "76": "SWDIO_TMS",
+            "77": "SWCLK_TCK",
+            "78": "JTDI",
+            "82": "CAN_RX",
+            "83": "CAN_TX",
+            "85": "UART_CTS_MCU",
+            "86": "UART_RTS_MCU",
+            "87": "UART_TX_MCU",
+            "88": "UART_RX_MCU",
+            "90": "SWO_JTDO",
+            "91": "JNTRST",
+            "92": "SPI_CS1_MCU",
+            "93": "I2C_SCL",
+            "94": "I2C_SDA",
+            "95": "BOOT0",
+            "99": "GND",
+            "100": "+3V3"
+          },
+          "role": "MCU LQFP100"
+        },
+        {
+          "ref": "C1",
+          "lcsc": "C14663",
+          "x": 175,
+          "y": 340,
+          "rotation": 90,
+          "nets": {
+            "1": "+3V3",
+            "2": "GND"
+          },
+          "role": "VDD local 100nF"
+        },
+        {
+          "ref": "C2",
+          "lcsc": "C14663",
+          "x": 285,
+          "y": 340,
+          "rotation": 90,
+          "nets": {
+            "1": "+3V3",
+            "2": "GND"
+          },
+          "role": "VDD local 100nF"
+        },
+        {
+          "ref": "C3",
+          "lcsc": "C14663",
+          "x": 395,
+          "y": 340,
+          "rotation": 90,
+          "nets": {
+            "1": "+3V3",
+            "2": "GND"
+          },
+          "role": "VDD local 100nF"
+        },
+        {
+          "ref": "C4",
+          "lcsc": "C14663",
+          "x": 505,
+          "y": 340,
+          "rotation": 90,
+          "nets": {
+            "1": "+3V3",
+            "2": "GND"
+          },
+          "role": "VDD local 100nF"
+        },
+        {
+          "ref": "C5",
+          "lcsc": "C14663",
+          "x": 615,
+          "y": 340,
+          "rotation": 90,
+          "nets": {
+            "1": "+3V3",
+            "2": "GND"
+          },
+          "role": "VDD local 100nF"
+        },
+        {
+          "ref": "C6",
+          "lcsc": "C19666",
+          "x": 725,
+          "y": 340,
+          "rotation": 90,
+          "nets": {
+            "1": "+3V3",
+            "2": "GND"
+          },
+          "role": "VDD bulk 4.7uF"
+        },
+        {
+          "ref": "R1",
+          "lcsc": "C22859",
+          "x": 1030,
+          "y": 940,
+          "rotation": 0,
+          "nets": {
+            "1": "+3V3",
+            "2": "VDDA_3V3"
+          },
+          "role": "Analog supply RC 10R"
+        },
+        {
+          "ref": "C7",
+          "lcsc": "C15849",
+          "x": 1125,
+          "y": 870,
+          "rotation": 90,
+          "nets": {
+            "1": "VDDA_3V3",
+            "2": "GND"
+          },
+          "role": "VDDA 1uF"
+        },
+        {
+          "ref": "C8",
+          "lcsc": "C1589",
+          "x": 1250,
+          "y": 870,
+          "rotation": 90,
+          "nets": {
+            "1": "VDDA_3V3",
+            "2": "GND"
+          },
+          "role": "VDDA 10nF"
+        },
+        {
+          "ref": "R2",
+          "lcsc": "C21189",
+          "x": 1030,
+          "y": 750,
+          "rotation": 0,
+          "nets": {
+            "1": "VDDA_3V3",
+            "2": "VREF_3V3"
+          },
+          "role": "VREF link 0R"
+        },
+        {
+          "ref": "C9",
+          "lcsc": "C15849",
+          "x": 1125,
+          "y": 680,
+          "rotation": 90,
+          "nets": {
+            "1": "VREF_3V3",
+            "2": "GND"
+          },
+          "role": "VREF 1uF"
+        },
+        {
+          "ref": "C10",
+          "lcsc": "C14663",
+          "x": 1250,
+          "y": 680,
+          "rotation": 90,
+          "nets": {
+            "1": "VREF_3V3",
+            "2": "GND"
+          },
+          "role": "VREF 100nF"
+        },
+        {
+          "ref": "Y1",
+          "lcsc": "C6277872",
+          "x": 1120,
+          "y": 500,
+          "rotation": 0,
+          "nets": {
+            "1": "+3V3",
+            "2": "GND",
+            "3": "HSE_SRC",
+            "4": "+3V3"
+          },
+          "role": "8MHz oscillator"
+        },
+        {
+          "ref": "R3",
+          "lcsc": "C23140",
+          "x": 1370,
+          "y": 505,
+          "rotation": 0,
+          "nets": {
+            "1": "HSE_SRC",
+            "2": "HSE_CLK"
+          },
+          "role": "Clock source 33R"
+        },
+        {
+          "ref": "C11",
+          "lcsc": "C1589",
+          "x": 1120,
+          "y": 350,
+          "rotation": 90,
+          "nets": {
+            "1": "+3V3",
+            "2": "GND"
+          },
+          "role": "Clock local 10nF"
+        },
+        {
+          "ref": "R4",
+          "lcsc": "C25804",
+          "x": 170,
+          "y": 1010,
+          "rotation": 90,
+          "nets": {
+            "1": "+3V3",
+            "2": "NRST"
+          },
+          "role": "Reset pullup 10k"
+        },
+        {
+          "ref": "C12",
+          "lcsc": "C14663",
+          "x": 170,
+          "y": 890,
+          "rotation": 90,
+          "nets": {
+            "1": "NRST",
+            "2": "GND"
+          },
+          "role": "Reset 100nF"
+        },
+        {
+          "ref": "SW1",
+          "lcsc": "C318884",
+          "x": 170,
+          "y": 750,
+          "rotation": 0,
+          "nets": {
+            "1": "NRST",
+            "2": "NRST",
+            "3": "GND",
+            "4": "GND"
+          },
+          "role": "RESET"
+        },
+        {
+          "ref": "R5",
+          "lcsc": "C25804",
+          "x": 170,
+          "y": 600,
+          "rotation": 90,
+          "nets": {
+            "1": "BOOT0",
+            "2": "GND"
+          },
+          "role": "BOOT0 pulldown 10k"
+        },
+        {
+          "ref": "SW2",
+          "lcsc": "C318884",
+          "x": 170,
+          "y": 490,
+          "rotation": 0,
+          "nets": {
+            "1": "+3V3",
+            "2": "+3V3",
+            "3": "BOOT0",
+            "4": "BOOT0"
+          },
+          "role": "BOOT"
+        },
+        {
+          "ref": "J1",
+          "lcsc": "C5155080",
+          "x": 1420,
+          "y": 990,
+          "rotation": 0,
+          "nets": {
+            "1": "+3V3",
+            "2": "SWDIO_TMS",
+            "3": "GND",
+            "4": "SWCLK_TCK",
+            "5": "GND",
+            "6": "SWO_JTDO",
+            "7": null,
+            "8": "JTDI",
+            "9": "GND",
+            "10": "NRST"
+          },
+          "role": "Cortex debug SWD/JTAG"
+        },
+        {
+          "ref": "J2",
+          "lcsc": "C124375",
+          "x": 1420,
+          "y": 780,
+          "rotation": 0,
+          "nets": {
+            "1": "JNTRST",
+            "2": "GND"
+          },
+          "role": "Optional nTRST"
+        },
+        {
+          "ref": "R6",
+          "lcsc": "C25804",
+          "x": 930,
+          "y": 270,
+          "rotation": 90,
+          "nets": {
+            "1": "JNTRST",
+            "2": "+3V3"
+          },
+          "role": "JTAG reset pullup"
+        },
+        {
+          "ref": "R7",
+          "lcsc": "C4190",
+          "x": 1090,
+          "y": 270,
+          "rotation": 0,
+          "nets": {
+            "1": "STATUS_LED",
+            "2": "LED_A"
+          },
+          "role": "LED 2.2k"
+        },
+        {
+          "ref": "D1",
+          "lcsc": "C2286",
+          "x": 1270,
+          "y": 270,
+          "rotation": 0,
+          "nets": {
+            "1": "LED_A",
+            "2": "GND"
+          },
+          "role": "Status LED"
+        },
+        {
+          "ref": "R8",
+          "lcsc": "C25804",
+          "x": 1420,
+          "y": 560,
+          "rotation": 90,
+          "nets": {
+            "1": "+3V3",
+            "2": "USER_BTN"
+          },
+          "role": "User button pullup"
+        },
+        {
+          "ref": "SW3",
+          "lcsc": "C318884",
+          "x": 1420,
+          "y": 400,
+          "rotation": 0,
+          "nets": {
+            "1": "USER_BTN",
+            "2": "USER_BTN",
+            "3": "GND",
+            "4": "GND"
+          },
+          "role": "USER"
+        }
+      ]
+    },
+    {
+      "uuid": "0c4b45e51b94865e",
+      "title": "USB TYPE-C / CONSOLE",
+      "notes": [
+        "USB 2.0 device | CC1/CC2 independent 5.1k Rd | no USB-PD",
+        "CP2102N: program MaxPower=500mA before fitting JP1 RUN jumper",
+        "USB UART buffer powered by MCU rail; Ioff prevents unpowered-domain injection"
+      ],
+      "components": [
+        {
+          "ref": "J3",
+          "lcsc": "C165948",
+          "x": 220,
+          "y": 900,
+          "rotation": 0,
+          "nets": {
+            "A1B12": "GND",
+            "A4B9": "VBUS_USB",
+            "B8": null,
+            "A5": "USB_CC1",
+            "B7": "USB_DM",
+            "A6": "USB_DP",
+            "A7": "USB_DM",
+            "B6": "USB_DP",
+            "A8": null,
+            "B5": "USB_CC2",
+            "B4A9": "VBUS_USB",
+            "B1A12": "GND",
+            "1": "GND",
+            "2": "GND",
+            "3": "GND",
+            "4": "GND"
+          },
+          "role": "USB Type-C receptacle"
+        },
+        {
+          "ref": "R9",
+          "lcsc": "C23186",
+          "x": 160,
+          "y": 670,
+          "rotation": 90,
+          "nets": {
+            "1": "USB_CC1",
+            "2": "GND"
+          },
+          "role": "CC1 Rd 5.1k"
+        },
+        {
+          "ref": "R10",
+          "lcsc": "C23186",
+          "x": 310,
+          "y": 670,
+          "rotation": 90,
+          "nets": {
+            "1": "USB_CC2",
+            "2": "GND"
+          },
+          "role": "CC2 Rd 5.1k"
+        },
+        {
+          "ref": "U2",
+          "lcsc": "C1550553",
+          "x": 820,
+          "y": 860,
+          "rotation": 0,
+          "nets": {
+            "1": null,
+            "2": null,
+            "3": "GND",
+            "4": "USB_DP",
+            "5": "USB_DM",
+            "6": "USB_3V3",
+            "7": "VBUS_USB",
+            "8": "USB_VBUS_SENSE",
+            "9": "USB_RST_N",
+            "10": null,
+            "11": "USB_ACTIVE",
+            "12": null,
+            "13": null,
+            "14": null,
+            "15": null,
+            "16": null,
+            "17": null,
+            "18": null,
+            "19": null,
+            "20": null,
+            "21": null,
+            "22": null,
+            "23": null,
+            "24": null,
+            "25": "CP_RX",
+            "26": "CP_TX",
+            "27": null,
+            "28": null,
+            "29": "GND"
+          },
+          "role": "USB UART bridge"
+        },
+        {
+          "ref": "U3",
+          "lcsc": "C7519",
+          "x": 450,
+          "y": 890,
+          "rotation": 0,
+          "nets": {
+            "1": "USB_DM",
+            "2": "GND",
+            "3": "USB_DP",
+            "4": "USB_DP",
+            "5": "VBUS_USB",
+            "6": "USB_DM"
+          },
+          "role": "USB ESD flow-through"
+        },
+        {
+          "ref": "R11",
+          "lcsc": "C25961",
+          "x": 480,
+          "y": 620,
+          "rotation": 90,
+          "nets": {
+            "1": "VBUS_USB",
+            "2": "USB_VBUS_SENSE"
+          },
+          "role": "VBUS divider upper 22.1k"
+        },
+        {
+          "ref": "R12",
+          "lcsc": "C23061",
+          "x": 480,
+          "y": 480,
+          "rotation": 90,
+          "nets": {
+            "1": "USB_VBUS_SENSE",
+            "2": "GND"
+          },
+          "role": "VBUS divider lower 47.5k"
+        },
+        {
+          "ref": "R13",
+          "lcsc": "C21190",
+          "x": 1020,
+          "y": 590,
+          "rotation": 90,
+          "nets": {
+            "1": "USB_3V3",
+            "2": "USB_RST_N"
+          },
+          "role": "Bridge reset 1k"
+        },
+        {
+          "ref": "R14",
+          "lcsc": "C25804",
+          "x": 660,
+          "y": 460,
+          "rotation": 90,
+          "nets": {
+            "1": "USB_ACTIVE",
+            "2": "GND"
+          },
+          "role": "Suspend/reset gate pulldown"
+        },
+        {
+          "ref": "C13",
+          "lcsc": "C19666",
+          "x": 170,
+          "y": 290,
+          "rotation": 90,
+          "nets": {
+            "1": "VBUS_USB",
+            "2": "GND"
+          },
+          "role": "USB input 4.7uF"
+        },
+        {
+          "ref": "C14",
+          "lcsc": "C14663",
+          "x": 300,
+          "y": 290,
+          "rotation": 90,
+          "nets": {
+            "1": "VBUS_USB",
+            "2": "GND"
+          },
+          "role": "USB input 100nF"
+        },
+        {
+          "ref": "C15",
+          "lcsc": "C19666",
+          "x": 810,
+          "y": 290,
+          "rotation": 90,
+          "nets": {
+            "1": "USB_3V3",
+            "2": "GND"
+          },
+          "role": "Bridge regulator 4.7uF"
+        },
+        {
+          "ref": "C16",
+          "lcsc": "C14663",
+          "x": 940,
+          "y": 290,
+          "rotation": 90,
+          "nets": {
+            "1": "USB_3V3",
+            "2": "GND"
+          },
+          "role": "Bridge regulator 100nF"
+        },
+        {
+          "ref": "U4",
+          "lcsc": "C206035",
+          "x": 1300,
+          "y": 860,
+          "rotation": 0,
+          "nets": {
+            "1": "GND",
+            "2": "CP_TX",
+            "3": "CP_RX",
+            "4": "GND",
+            "5": "MCU_CON_TX",
+            "6": "MCU_CON_RX",
+            "7": "GND",
+            "8": "+3V3"
+          },
+          "role": "UART power-domain buffer"
+        },
+        {
+          "ref": "C17",
+          "lcsc": "C14663",
+          "x": 1300,
+          "y": 590,
+          "rotation": 90,
+          "nets": {
+            "1": "+3V3",
+            "2": "GND"
+          },
+          "role": "Buffer local 100nF"
+        },
+        {
+          "ref": "R15",
+          "lcsc": "C25803",
+          "x": 1440,
+          "y": 400,
+          "rotation": 90,
+          "nets": {
+            "1": "MCU_CON_TX",
+            "2": "GND"
+          },
+          "role": "Unpowered TX pulldown"
+        }
+      ]
+    },
+    {
+      "uuid": "1c137eda970d2d24",
+      "title": "USB POWER / DUT POWER",
+      "notes": [
+        "JP1 open during CP2102N programming; close after descriptor verification",
+        "Main limiter 68k: calculate tolerance range; DUT limiter 220k; EN default off",
+        "TPS62162 fixed 3.3V | FB to GND | VOS Kelvin sense | keep SW loop compact"
+      ],
+      "components": [
+        {
+          "ref": "JP1",
+          "lcsc": "C124375",
+          "x": 200,
+          "y": 990,
+          "rotation": 0,
+          "nets": {
+            "1": "USB_ACTIVE",
+            "2": "SYS_EN"
+          },
+          "role": "USB RUN jumper"
+        },
+        {
+          "ref": "R16",
+          "lcsc": "C25804",
+          "x": 200,
+          "y": 840,
+          "rotation": 90,
+          "nets": {
+            "1": "SYS_EN",
+            "2": "GND"
+          },
+          "role": "Main enable pulldown"
+        },
+        {
+          "ref": "U5",
+          "lcsc": "C55266",
+          "x": 530,
+          "y": 940,
+          "rotation": 0,
+          "nets": {
+            "1": "VBUS_USB",
+            "2": "GND",
+            "3": "SYS_EN",
+            "4": "SYS_FAULT_N",
+            "5": "SYS_ILIM",
+            "6": "+5V_SYS"
+          },
+          "role": "Main USB current limiter"
+        },
+        {
+          "ref": "R17",
+          "lcsc": "C23231",
+          "x": 480,
+          "y": 740,
+          "rotation": 90,
+          "nets": {
+            "1": "SYS_ILIM",
+            "2": "GND"
+          },
+          "role": "Main limit 68k"
+        },
+        {
+          "ref": "R18",
+          "lcsc": "C25804",
+          "x": 680,
+          "y": 740,
+          "rotation": 90,
+          "nets": {
+            "1": "SYS_FAULT_N",
+            "2": "+3V3"
+          },
+          "role": "Main fault pullup"
+        },
+        {
+          "ref": "C18",
+          "lcsc": "C14663",
+          "x": 360,
+          "y": 570,
+          "rotation": 90,
+          "nets": {
+            "1": "VBUS_USB",
+            "2": "GND"
+          },
+          "role": "Main input bypass"
+        },
+        {
+          "ref": "C19",
+          "lcsc": "C15850",
+          "x": 560,
+          "y": 570,
+          "rotation": 90,
+          "nets": {
+            "1": "+5V_SYS",
+            "2": "GND"
+          },
+          "role": "Main output 10uF"
+        },
+        {
+          "ref": "U6",
+          "lcsc": "C40256",
+          "x": 1050,
+          "y": 920,
+          "rotation": 0,
+          "nets": {
+            "1": "GND",
+            "2": "+5V_SYS",
+            "3": "+5V_SYS",
+            "4": "GND",
+            "5": "GND",
+            "6": "+3V3",
+            "7": "BUCK_SW",
+            "8": "BUCK_PG",
+            "9": "GND"
+          },
+          "role": "3.3V buck regulator"
+        },
+        {
+          "ref": "L1",
+          "lcsc": "C913207",
+          "x": 1340,
+          "y": 960,
+          "rotation": 0,
+          "nets": {
+            "1": "BUCK_SW",
+            "2": "+3V3"
+          },
+          "role": "2.2uH shielded inductor"
+        },
+        {
+          "ref": "R19",
+          "lcsc": "C25803",
+          "x": 1350,
+          "y": 760,
+          "rotation": 90,
+          "nets": {
+            "1": "BUCK_PG",
+            "2": "+3V3"
+          },
+          "role": "PG pullup"
+        },
+        {
+          "ref": "C20",
+          "lcsc": "C15850",
+          "x": 910,
+          "y": 600,
+          "rotation": 90,
+          "nets": {
+            "1": "+5V_SYS",
+            "2": "GND"
+          },
+          "role": "Buck input 10uF"
+        },
+        {
+          "ref": "C21",
+          "lcsc": "C14663",
+          "x": 1060,
+          "y": 600,
+          "rotation": 90,
+          "nets": {
+            "1": "+5V_SYS",
+            "2": "GND"
+          },
+          "role": "Buck input 100nF"
+        },
+        {
+          "ref": "C22",
+          "lcsc": "C45783",
+          "x": 1230,
+          "y": 600,
+          "rotation": 90,
+          "nets": {
+            "1": "+3V3",
+            "2": "GND"
+          },
+          "role": "Buck output 22uF"
+        },
+        {
+          "ref": "C23",
+          "lcsc": "C45783",
+          "x": 1390,
+          "y": 600,
+          "rotation": 90,
+          "nets": {
+            "1": "+3V3",
+            "2": "GND"
+          },
+          "role": "Buck output 22uF"
+        },
+        {
+          "ref": "U7",
+          "lcsc": "C55266",
+          "x": 540,
+          "y": 330,
+          "rotation": 0,
+          "nets": {
+            "1": "+5V_SYS",
+            "2": "GND",
+            "3": "DUT_EN",
+            "4": "DUT_FAULT_N",
+            "5": "DUT_ILIM",
+            "6": "+5V_DUT"
+          },
+          "role": "DUT power current limiter"
+        },
+        {
+          "ref": "R20",
+          "lcsc": "C22961",
+          "x": 250,
+          "y": 260,
+          "rotation": 90,
+          "nets": {
+            "1": "DUT_ILIM",
+            "2": "GND"
+          },
+          "role": "DUT limit 220k"
+        },
+        {
+          "ref": "R21",
+          "lcsc": "C25803",
+          "x": 250,
+          "y": 410,
+          "rotation": 90,
+          "nets": {
+            "1": "DUT_EN",
+            "2": "GND"
+          },
+          "role": "DUT enable pulldown"
+        },
+        {
+          "ref": "R22",
+          "lcsc": "C25804",
+          "x": 790,
+          "y": 410,
+          "rotation": 90,
+          "nets": {
+            "1": "DUT_FAULT_N",
+            "2": "+3V3"
+          },
+          "role": "DUT fault pullup"
+        },
+        {
+          "ref": "C24",
+          "lcsc": "C14663",
+          "x": 790,
+          "y": 220,
+          "rotation": 90,
+          "nets": {
+            "1": "+5V_SYS",
+            "2": "GND"
+          },
+          "role": "DUT input bypass"
+        },
+        {
+          "ref": "C25",
+          "lcsc": "C15850",
+          "x": 850,
+          "y": 240,
+          "rotation": 90,
+          "nets": {
+            "1": "+5V_DUT",
+            "2": "GND"
+          },
+          "role": "DUT output 10uF"
+        },
+        {
+          "ref": "J4",
+          "lcsc": "C2908600",
+          "x": 1280,
+          "y": 330,
+          "rotation": 0,
+          "nets": {
+            "1": "+5V_DUT",
+            "2": "GND"
+          },
+          "role": "Switched DUT 5V"
+        }
+      ]
+    },
+    {
+      "uuid": "69a845838e77b41d",
+      "title": "CAN / LIN PHYSICAL INTERFACES",
+      "notes": [
+        "CAN: STB default HIGH; JP2 enables 120R end termination",
+        "LIN: external 9-16V supply; JP3 enables master diode + 1k pullup",
+        "LIN and CAN grounds common to USB ground; insulated bench supply recommended"
+      ],
+      "components": [
+        {
+          "ref": "U8",
+          "lcsc": "C124014",
+          "x": 340,
+          "y": 920,
+          "rotation": 0,
+          "nets": {
+            "1": "CAN_TX",
+            "2": "GND",
+            "3": "+5V_SYS",
+            "4": "CAN_RX",
+            "5": "+3V3",
+            "6": "CAN_L",
+            "7": "CAN_H",
+            "8": "CAN_STB"
+          },
+          "role": "CAN FD transceiver"
+        },
+        {
+          "ref": "R23",
+          "lcsc": "C25804",
+          "x": 150,
+          "y": 690,
+          "rotation": 90,
+          "nets": {
+            "1": "CAN_STB",
+            "2": "+3V3"
+          },
+          "role": "CAN standby pullup"
+        },
+        {
+          "ref": "C26",
+          "lcsc": "C14663",
+          "x": 340,
+          "y": 690,
+          "rotation": 90,
+          "nets": {
+            "1": "+5V_SYS",
+            "2": "GND"
+          },
+          "role": "CAN VCC bypass"
+        },
+        {
+          "ref": "C27",
+          "lcsc": "C14663",
+          "x": 510,
+          "y": 690,
+          "rotation": 90,
+          "nets": {
+            "1": "+3V3",
+            "2": "GND"
+          },
+          "role": "CAN VIO bypass"
+        },
+        {
+          "ref": "D2",
+          "lcsc": "C151237",
+          "x": 670,
+          "y": 940,
+          "rotation": 0,
+          "nets": {
+            "1": "CAN_H",
+            "2": "CAN_L",
+            "3": "GND"
+          },
+          "role": "CAN TVS array"
+        },
+        {
+          "ref": "J5",
+          "lcsc": "C2904944",
+          "x": 900,
+          "y": 940,
+          "rotation": 0,
+          "nets": {
+            "1": "CAN_H",
+            "2": "CAN_L",
+            "3": "GND",
+            "4": null
+          },
+          "role": "CAN cable"
+        },
+        {
+          "ref": "R24",
+          "lcsc": "C22787",
+          "x": 680,
+          "y": 690,
+          "rotation": 0,
+          "nets": {
+            "1": "CAN_H",
+            "2": "CAN_TERM"
+          },
+          "role": "CAN 120R termination"
+        },
+        {
+          "ref": "JP2",
+          "lcsc": "C124375",
+          "x": 900,
+          "y": 690,
+          "rotation": 0,
+          "nets": {
+            "1": "CAN_TERM",
+            "2": "CAN_L"
+          },
+          "role": "CAN terminator jumper"
+        },
+        {
+          "ref": "J6",
+          "lcsc": "C2908600",
+          "x": 1300,
+          "y": 980,
+          "rotation": 0,
+          "nets": {
+            "1": "LIN_12V_IN",
+            "2": "GND"
+          },
+          "role": "LIN 9-16V input"
+        },
+        {
+          "ref": "D3",
+          "lcsc": "C2480",
+          "x": 1300,
+          "y": 790,
+          "rotation": 0,
+          "nets": {
+            "1": "LIN_VSUP",
+            "2": "LIN_12V_IN"
+          },
+          "role": "LIN reverse polarity diode"
+        },
+        {
+          "ref": "D4",
+          "lcsc": "C330065",
+          "x": 1450,
+          "y": 630,
+          "rotation": 0,
+          "nets": {
+            "1": "LIN_VSUP",
+            "2": "GND"
+          },
+          "role": "LIN supply TVS 18V"
+        },
+        {
+          "ref": "U9",
+          "lcsc": "C3235076",
+          "x": 360,
+          "y": 380,
+          "rotation": 0,
+          "nets": {
+            "1": "LIN_RX",
+            "2": "LIN_EN",
+            "3": null,
+            "4": "LIN_TX",
+            "5": "GND",
+            "6": "LIN_BUS",
+            "7": "LIN_VSUP",
+            "8": null
+          },
+          "role": "LIN transceiver"
+        },
+        {
+          "ref": "R25",
+          "lcsc": "C25804",
+          "x": 160,
+          "y": 530,
+          "rotation": 90,
+          "nets": {
+            "1": "LIN_EN",
+            "2": "GND"
+          },
+          "role": "LIN enable pulldown"
+        },
+        {
+          "ref": "R26",
+          "lcsc": "C25804",
+          "x": 160,
+          "y": 190,
+          "rotation": 90,
+          "nets": {
+            "1": "LIN_TX",
+            "2": "+3V3"
+          },
+          "role": "LIN TX recessive pullup"
+        },
+        {
+          "ref": "C28",
+          "lcsc": "C14663",
+          "x": 570,
+          "y": 190,
+          "rotation": 90,
+          "nets": {
+            "1": "LIN_VSUP",
+            "2": "GND"
+          },
+          "role": "LIN supply 100nF"
+        },
+        {
+          "ref": "C29",
+          "lcsc": "C13585",
+          "x": 760,
+          "y": 190,
+          "rotation": 90,
+          "nets": {
+            "1": "LIN_VSUP",
+            "2": "GND"
+          },
+          "role": "LIN supply 10uF 50V"
+        },
+        {
+          "ref": "D5",
+          "lcsc": "C20345390",
+          "x": 700,
+          "y": 380,
+          "rotation": 0,
+          "nets": {
+            "1": "LIN_BUS",
+            "2": "GND"
+          },
+          "role": "LIN TVS ESD1LIN24DYFRQ1"
+        },
+        {
+          "ref": "J7",
+          "lcsc": "C2908601",
+          "x": 970,
+          "y": 380,
+          "rotation": 0,
+          "nets": {
+            "1": "LIN_BUS",
+            "2": "GND",
+            "3": "LIN_VSUP"
+          },
+          "role": "LIN cable"
+        },
+        {
+          "ref": "D6",
+          "lcsc": "C3024449",
+          "x": 1080,
+          "y": 550,
+          "rotation": 0,
+          "nets": {
+            "1": "LIN_PULLUP",
+            "2": "LIN_VSUP"
+          },
+          "role": "LIN master diode"
+        },
+        {
+          "ref": "R27",
+          "lcsc": "C175051",
+          "x": 1290,
+          "y": 450,
+          "rotation": 0,
+          "nets": {
+            "1": "LIN_PULLUP",
+            "2": "LIN_MASTER_JP"
+          },
+          "role": "Master pullup 1k 750mW"
+        },
+        {
+          "ref": "JP3",
+          "lcsc": "C124375",
+          "x": 1300,
+          "y": 260,
+          "rotation": 0,
+          "nets": {
+            "1": "LIN_MASTER_JP",
+            "2": "LIN_BUS"
+          },
+          "role": "LIN master jumper"
+        },
+        {
+          "ref": "R39",
+          "lcsc": "C23162",
+          "x": 550,
+          "y": 500,
+          "rotation": 90,
+          "nets": {
+            "1": "+3V3",
+            "2": "LIN_RX"
+          },
+          "role": "LIN open-drain RX pullup 4.7k"
+        }
+      ]
+    },
+    {
+      "uuid": "7fb9cbcac0222e84",
+      "title": "3.3V PERIPHERAL PORTS",
+      "notes": [
+        "All digital ports: 3.3V logic | SPI series termination 33R | I2C pullups 2.2k",
+        "DUT supply is available at J4 only; external devices share board ground",
+        "SPI master pins: SCK/MOSI/CS outputs, MISO input; UART TX/RTS outputs"
+      ],
+      "components": [
+        {
+          "ref": "J8",
+          "lcsc": "C2908606",
+          "x": 580,
+          "y": 890,
+          "rotation": 0,
+          "nets": {
+            "1": "GND",
+            "2": "SPI_SCK",
+            "3": "GND",
+            "4": "SPI_MOSI",
+            "5": "GND",
+            "6": "SPI_MISO",
+            "7": "SPI_CS0",
+            "8": "SPI_CS1"
+          },
+          "role": "SPI1 3.3V"
+        },
+        {
+          "ref": "R28",
+          "lcsc": "C23140",
+          "x": 250,
+          "y": 1020,
+          "rotation": 0,
+          "nets": {
+            "1": "SPI_SCK_MCU",
+            "2": "SPI_SCK"
+          },
+          "role": "SPI SCK 33R"
+        },
+        {
+          "ref": "R29",
+          "lcsc": "C23140",
+          "x": 200,
+          "y": 940,
+          "rotation": 0,
+          "nets": {
+            "1": "SPI_MOSI_MCU",
+            "2": "SPI_MOSI"
+          },
+          "role": "SPI MOSI 33R"
+        },
+        {
+          "ref": "R30",
+          "lcsc": "C23140",
+          "x": 250,
+          "y": 860,
+          "rotation": 0,
+          "nets": {
+            "1": "SPI_MISO_MCU",
+            "2": "SPI_MISO"
+          },
+          "role": "SPI MISO 33R"
+        },
+        {
+          "ref": "R31",
+          "lcsc": "C23140",
+          "x": 200,
+          "y": 780,
+          "rotation": 0,
+          "nets": {
+            "1": "SPI_CS0_MCU",
+            "2": "SPI_CS0"
+          },
+          "role": "SPI CS0 33R"
+        },
+        {
+          "ref": "R32",
+          "lcsc": "C23140",
+          "x": 250,
+          "y": 700,
+          "rotation": 0,
+          "nets": {
+            "1": "SPI_CS1_MCU",
+            "2": "SPI_CS1"
+          },
+          "role": "SPI CS1 33R"
+        },
+        {
+          "ref": "J9",
+          "lcsc": "C2908604",
+          "x": 1120,
+          "y": 900,
+          "rotation": 0,
+          "nets": {
+            "1": "GND",
+            "2": "UART_TX",
+            "3": "UART_RX",
+            "4": "UART_RTS",
+            "5": "UART_CTS",
+            "6": "GND"
+          },
+          "role": "UART2 3.3V"
+        },
+        {
+          "ref": "R33",
+          "lcsc": "C23140",
+          "x": 800,
+          "y": 1020,
+          "rotation": 0,
+          "nets": {
+            "1": "UART_TX_MCU",
+            "2": "UART_TX"
+          },
+          "role": "UART TX 33R"
+        },
+        {
+          "ref": "R34",
+          "lcsc": "C23140",
+          "x": 850,
+          "y": 940,
+          "rotation": 0,
+          "nets": {
+            "1": "UART_RX_MCU",
+            "2": "UART_RX"
+          },
+          "role": "UART RX 33R"
+        },
+        {
+          "ref": "R35",
+          "lcsc": "C23140",
+          "x": 800,
+          "y": 860,
+          "rotation": 0,
+          "nets": {
+            "1": "UART_RTS_MCU",
+            "2": "UART_RTS"
+          },
+          "role": "UART RTS 33R"
+        },
+        {
+          "ref": "R36",
+          "lcsc": "C23140",
+          "x": 850,
+          "y": 780,
+          "rotation": 0,
+          "nets": {
+            "1": "UART_CTS_MCU",
+            "2": "UART_CTS"
+          },
+          "role": "UART CTS 33R"
+        },
+        {
+          "ref": "J10",
+          "lcsc": "C2904944",
+          "x": 720,
+          "y": 410,
+          "rotation": 0,
+          "nets": {
+            "1": "GND",
+            "2": "I2C_SCL",
+            "3": "I2C_SDA",
+            "4": "GND"
+          },
+          "role": "I2C1 3.3V"
+        },
+        {
+          "ref": "R37",
+          "lcsc": "C4190",
+          "x": 500,
+          "y": 520,
+          "rotation": 90,
+          "nets": {
+            "1": "+3V3",
+            "2": "I2C_SCL"
+          },
+          "role": "I2C SCL 2.2k"
+        },
+        {
+          "ref": "R38",
+          "lcsc": "C4190",
+          "x": 600,
+          "y": 520,
+          "rotation": 90,
+          "nets": {
+            "1": "+3V3",
+            "2": "I2C_SDA"
+          },
+          "role": "I2C SDA 2.2k"
+        },
+        {
+          "ref": "J11",
+          "lcsc": "C2908604",
+          "x": 1160,
+          "y": 360,
+          "rotation": 0,
+          "nets": {
+            "1": "GND",
+            "2": "GPIO_PC6",
+            "3": "GPIO_PC7",
+            "4": "GPIO_PC8",
+            "5": "GPIO_PC9",
+            "6": "GND"
+          },
+          "role": "Auxiliary GPIO 3.3V"
+        }
+      ]
+    }
+  ]
+}

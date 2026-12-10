@@ -1,0 +1,33 @@
+2026-12-10 16:48:15.412 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-10 16:48:15.413 INFO   Hardware: 24 CPU cores, 32742 MB RAM
+2026-12-10 16:48:15.672 INFO   [ADE826\3558EC] Loading board file 'route_raw.dsn'...
+2026-12-10 16:48:15.803 INFO   The board's own vias decide: router.autorouter.via_in_pad = true.
+2026-12-10 16:48:15.819 INFO   1 multi-pin net-tie cluster(s) identified and indexed.
+2026-12-10 16:48:15.819 INFO   Auto-detected differential pair: USB (USB_DP, USB_DM)
+2026-12-10 16:48:15.819 INFO   [ADE826\3558EC] Job 'ADE826\3558EC' started at 2026-12-10T08:48:15.819513026Z.
+2026-12-10 16:48:15.862 WARN   Design Warning: Board has 39 pre-existing clearance violation(s) in the loaded design (before routing):
+  - 39 unfixable violation(s) (cannot be resolved by Freerouting):
+      * 39 fixed trace/via clearance violations (first 5 shown):
+          - FixedVia#1842 [net SPI_MISO] <-> u1.f0019cd1fc85d26139 [net GPIO_PA3]
+          - FixedVia#1842 [net SPI_MISO] <-> u1.f0019cd1fc85d26139 [net GPIO_PA3]
+          - FixedVia#1842 [net SPI_MISO] <-> u1.f0019cd1fc85d26139 [net GPIO_PA3]
+          - FixedVia#1842 [net SPI_MISO] <-> u1.f0019cd1fc85d26139 [net GPIO_PA3]
+          - FixedVia#1708 [net BOOT0] <-> u1.1b1bcc34630cc0f848 [net GPIO_PE2]
+          ... and 34 more
+  - 0 potentially fixable violations
+Notice: Freerouting does not modify component placement, board outlines, or fixed items.
+Resolving these 39 unfixable violation(s) is the responsibility of the board author in their EDA tool (e.g. KiCad).
+2026-12-10 16:48:15.880 INFO   [ADE826\3558EC] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-10 16:48:15.943 INFO   [ADE826\3558EC] Auto-routing stage started on board '472e89c72b5df5262aaafb020798b5f2' with baseline score 398.12 for 144 unrouted items.
+2026-12-10 16:48:24.328 INFO   [ADE826\3558EC] Auto-routing pass #1 on board '472e89c72b5df5262aaafb020798b5f2' was completed in 8.35 seconds with score 920.59 (19 unrouted and 39 violations).
+2026-12-10 16:48:26.842 INFO   [ADE826\3558EC] Auto-routing pass #2 on board '389c279ec866e87a84feb4194a68616a' was completed in 2.45 seconds with score 945.66 (13 unrouted and 39 violations).
+2026-12-10 16:48:30.046 INFO   [ADE826\3558EC] Auto-routing pass #3 on board '30f5c9ccf9c5c0ba7b2a793cb6f7dc71' was completed in 3.14 seconds with score 979.10 (5 unrouted and 39 violations).
+2026-12-10 16:48:31.309 INFO   [ADE826\3558EC] Auto-routing pass #4 on board '63b99f009872a682fe2792150daab3aa' was completed in 1.20 seconds with score 987.46 (3 unrouted and 39 violations).
+2026-12-10 16:48:32.324 INFO   [ADE826\3558EC] Auto-routing pass #5 on board 'd63237dbb964cde9e98b615fbbce64be' was completed in 0.95 seconds with score 987.46 (3 unrouted and 39 violations).
+2026-12-10 16:48:33.511 INFO   [ADE826\3558EC] Auto-routing pass #6 on board '0b40549096fdafac0e010240e67ef094' was completed in 1.12 seconds with score 995.82 (1 unrouted and 39 violations).
+2026-12-10 16:48:34.172 INFO   [ADE826\3558EC] Auto-routing pass #7 on board '027483f7c5b2d7246959438ab1977e0a' was completed in 0.60 seconds with score 1000.00 (0 unrouted and 39 violations).
+2026-12-10 16:48:34.267 INFO   [ADE826\3558EC] Auto-routing pass #8 on board 'bdfef3985afa815b6b1e618aeb79199d' was completed in 0.03 seconds with score 1000.00 (0 unrouted and 39 violations).
+2026-12-10 16:48:34.403 INFO   [ADE826\3558EC] Auto-routing stage completed: started with 144 unrouted nets, completed in 18.49 seconds, final score: 1000.00 (0 unrouted and 39 violations), using 0.00 total CPU seconds, 0.00 GB total allocated, and 239.7 MB peak heap usage.
+2026-12-10 16:48:34.414 INFO   [ADE826\3558EC] Job 'ADE826\3558EC' finished with state: COMPLETED (elapsed: 18.59 seconds, finished at UTC: 2026-12-10T08:48:34.414799885Z).
+2026-12-10 16:48:34.424 INFO   Saving output file '/home/iauser/Documents/kane/pcb-mcu-board/output/pcb-work/work/verify/gpio-packed-candidate/candidate-preserve-existing/route.ses' (SES)...
+2026-12-10 16:48:34.424 INFO   Successfully saved output file '/home/iauser/Documents/kane/pcb-mcu-board/output/pcb-work/work/verify/gpio-packed-candidate/candidate-preserve-existing/route.ses' (281673 bytes).

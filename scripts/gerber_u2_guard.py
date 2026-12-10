@@ -106,7 +106,7 @@ def qualify_u6_paste(paste_text):
 
 
 def self_test():
-    with zipfile.ZipFile('output/manufacturing-review/MCU_RevA_REVIEW_ONLY_Gerber.zip') as archive:
+    with zipfile.ZipFile('output/manufacturing-review/MCU_RevB_REVIEW_ONLY_Gerber.zip') as archive:
         paste = archive.read('Gerber_TopPasteMaskLayer.GTP').decode()
         mask = archive.read('Gerber_TopSolderMaskLayer.GTS').decode()
     baseline = qualify_u2_layers(paste, mask)

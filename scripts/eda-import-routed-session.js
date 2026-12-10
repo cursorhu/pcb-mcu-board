@@ -1,0 +1,12 @@
+const args = __CLI__.args;
+const tab = await eda.dmt_EditorControl.openDocument('d8438260eac7ffc6');
+if (!await eda.dmt_EditorControl.waitForDocumentReady(tab,30000)) throw new Error('PCB unavailable');
+const before = {lines:(await eda.pcb_PrimitiveLine.getAll()).length,vias:(await eda.pcb_PrimitiveVia.getAll()).length};
+const sessionFile = args.text ? new File([args.text],args.name,{type:'text/plain'}) : await eda.sys_FileSystem.readFileFromFileSystem(args.path);
+if (!sessionFile?.size) throw new Error('Empty SES input');
+const imported = await eda.pcb_Document.importAutoRouteSesFile(sessionFile);
+if (!imported) throw new Error('SES import failed');
+await eda.pcb_Document.save();
+const persist = await eda.sch_SourceDocument.waitForPersistReady({projectId:'ad395ee9ae9d921754318377aadfd6fb2fd4b11ac6f386887febb6194c9d6bbe',timeoutMs:60000});
+if (!persist.ok) throw new Error('SES import persistence failed');
+return {imported,before,after:{lines:(await eda.pcb_PrimitiveLine.getAll()).length,vias:(await eda.pcb_PrimitiveVia.getAll()).length},persist};

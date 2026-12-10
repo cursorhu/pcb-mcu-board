@@ -1,44 +1,56 @@
-# MCU 外设测试开发板
+# MCU外设测试开发板
 
-## 请求与后续约束
+## 请求与约束
 
-制作高质量四层 STM32/NXP S32K 外设测试开发板，覆盖 UART、SPI、I²C、LIN、CAN、USB-C 电源/USB-UART、SWD/JTAG，交付 EasyEDA Pro 工程并持续积累 docs 与 skills。2026-12-10 用户授权继续非视觉设计与程序化检查，人工视觉复核保留投板前必验项。当前图像审查未执行。工程文字保留具体决策、证据与待办。
+四层STM32/NXP S32K板，覆盖UART、SPI、I²C、LIN、CAN、USB-C供电/USB-UART、SWD/JTAG，交付EasyEDA Pro工程，持续积累docs与skills。2026-12-10用户授权非视觉设计及程序化检查，保留投板前人工视觉必验项。本轮任务为解决保留铜时39项冲突并推进投板。
 
 ## 当前工程
 
-- 原生工程 `output/easyeda-pro/mcu-peripheral-test-board/MCU Peripheral Test Board.eprj3`；目录无 Git 仓库。
+- 工程 `output/easyeda-pro/mcu-peripheral-test-board/MCU Peripheral Test Board.eprj3`，PCB文件沿用 `pcb/MCU Peripheral Board RevA.epcb2` 名称，内容为RevB。
 - STM32G474VET6、CP2102N-A02-GQFN28、TPS2553、TPS62162、TCAN1042HGVDR、TLIN1029ADRQ1。
-- 五页原理图，102 个器件、77 个网络；416 个器件焊盘。板框 100×80mm，四个3.2mm NPTH 和6.5mm禁布区。
-- L1/L4 布信号与电源，L2/L3 GND 铺铜；1190条铜走线、191个过孔、2个铺铜；内层信号线零。
-- 主电源68k限流343～439mA；DUT220k限流104～146mA，DUT限额100mA。JP1默认开路，CP2102N MaxPower编程/回读500mA后安装。JP2 CAN终端、JP3 LIN主节点默认开路。LIN外部9～16V、共地、3.3V逻辑。
+- 六页原理图，104器件、127网络；470器件焊盘、4个安装孔，100×80mm板框。
+- 最终1800条铜走线、304过孔、4处实际铺铜；层序1/15/16/2，内层GND且内层信号线零。
+- J11–J13引出54路GPIO，50路新增，原PC6–PC9迁移至J13，位置已写入原生工程和 `design/placement.json`。
+- `Designed by cursorhu` 已加入，字高1.0mm；旧GPIO边缘标签已移除。
 
-## 已处理问题与证据
+## 39项冲突根因与修复
 
-- 继续会话视觉探针失败，`reports/vision-gate-2026-12-09-resume.json`；用户非视觉授权见 `reports/nonvisual-authorization-2026-12-10.json`。早期视觉探针通过记录只适用于当时会话。
-- 原生路由层ID排序造成Worker外层判断错误。仅当前作业把层序改为1/15/16/2，工具安装目录保持原状。J3 POLYGON 原生形状已经使用世界坐标，修正收集器重复变换，并补充 comp 位号。入口 `scripts/eda-native-router.js`。
-- 关键走线写入后加入持久化/几何回读门禁；普通路由前要求跳过网络已有真实铜。
-- 自动路由把负载接入 VOS Kelvin 采样线，DRC仍通过。负载分支已移至C23正端，`design/kelvin-load-fix.json` 与专项守卫保留。再次自动布线必须保护Kelvin出口。
-- 真实 Track规则与14项网络绑定回读通过；最新 `reports/pcb-state-routed.json`。
-- U1/U2/U6外围焊盘按本地厂家资料校正。U2采用4个1.2mm方形EP窗、1.5mm中心距、60µm名义NSMD；U6采用2个0.9×0.7mm EP窗、0.9mm中心距，外围0.5×0.25mm；目标钢网0.125mm。U6 EP无相交过孔钻孔。
-- 仅修改PCB内嵌封装时，重开工程会从原理图旧副本恢复旧窗口，造成叠加。已同步全部副本并保留图元ID。U1/U2/U6各两份副本几何审计通过；最终GTP/GTS守卫通过，旧块/缺窗/重复窗/阻焊不足负向样例均通过。
-- `Drill_PTH_Through.DRL`含过孔，Via-only为重复子集；CAM使用合并PTH与NPTH，排除Via-only加工。
-- 严格源格式校验仍有4项schema错误，兼容模式为4项警告；原生工程回读及ERC/DRC通过。记录详见 `reports/pcb-source-validation.json`。
+旧FreeRouting保留铜实验有39项固定铜冲突，普通信号还使用内层，因此拒绝采用。原生应用候选位置后，完整DRC定位63条间距记录、38组图元对。删除27条普通走线及3个过孔后间距项归零，关键铜保留。
 
-## 当前验证
+原生增量引擎报 `Cannot read properties of undefined (reading minComps)`，未写入候选。改用FreeRouting 2.6.0，适配 `dsn_prep.py` 规则与平面注入后恢复wiring，关键网固定、普通信号可重布。首次固定铜求解留下18项未连；普通信号可移动求解达到0未连、4冲突。修整LIN_VSUP并恢复CAN_H重布后，最终会话 `output/pcb-work/revB-finalize/route.ses` 达到0未连、0冲突。
 
-- 严格原理图ERC、逐脚网表审计、原理图/PCB焊盘网络一致性、铺铜后原生DRC通过，违规0、未连线0、规则失败0。
-- USB按插入方向建图并计入1.5292mm过孔长度，A差值0.0861586mm、B差值0.0020071mm，限额0.254mm。线长模型只统计几何，阻抗待厂家确认。
-- Gerber/BOM/CPL/iBOM已导出审查版，BOM/CPL各102位号、MPN/采购编号/坐标/方向和191个过孔钻孔匹配。
-- `bash scripts/refresh-review.sh`刷新原生检查和审查导出；`bash scripts/check-review.sh`复跑离线审计。`native-checkpoint.json`绑定源文件与原生结果；`candidate-manifest.json`冻结候选文件散列。
-- `reports/release-status.json`记录程序化通过与制造待签。`audit-release.py --require-release`当前返回非零，八项门禁待完成。未生产下单。
-- 本轮完整原生刷新、离线复跑均通过；`reports/script-validation.json`记录21个Python文件、25个EDA异步函数体、4个Node模块和6个Shell脚本语法检查通过，无尾随空白。EDA脚本含顶层return，按编辑器实际异步函数体语境校验。待签门禁负向执行返回1，记录`reports/release-required-gate.log`。
+SES导入追加已有铜，叠加产生大量违规。保留完整工程备份后清空铜走线/过孔并导入完整会话，保留元件、平面和局部电源铜。原生出现4条净距项，经微调过孔与合并I²C同网冗余过孔消除。补回VDD75与BUCK_PG关键路径；关键铜覆盖守卫考虑同网矩形焊盘内部的真实铜，处理编辑器自动缩短到焊盘边缘的线段。
+
+## 验证与边界
+
+- 严格ERC零违规、逐脚网表一致；原生铺铜后DRC零违规、零未连、失败规则零。
+- `reports/pcb-programmatic-audit.json`通过：关键铜、USB两方向、Kelvin无负载分支、局部电源铜采样隔离、双内层GND、安装孔禁布及网表一致。
+- USB方向A失配0.08381mm、B失配0.00375mm，阈值0.254mm；阻抗由厂家确认。
+- 新增4个回流GND孔。SPI_SCK_MCU处距离108.23mil超过分析器100mil阈值；CAN_H/CAN_L分层差异和USB逃线保留人工复核。
+- U1/U2/U6各两份封装副本一致。当前31种封装、104位号；完整装配终审待签。
+- 原生序列化仍生成4项严格schema缺字段；兼容校验与原生回读独立保存。
+- 制造文件为 `MCU_RevB_REVIEW_ONLY_*`。实际制造审计、候选散列与放行门禁以 `reports/release-status.json`、`reports/manufacturing-programmatic-audit.json` 为准。
+
+## 代码与证据入口
+
+- `scripts/prepare-incremental-dsn.py`：恢复已有铜并声明内层GND，关键网固定，允许普通信号重布。
+- `scripts/resume-routing-session.py`：保留完成的信号，恢复原生LIN_VSUP并重布CAN_H。
+- `scripts/eda-import-routed-session.js`：SES原生导入；接口行为为追加。
+- `scripts/eda-invoke.mjs`：大参数嵌入临时代码文件，规避系统单参数长度限制，代码文件执行后删除。
+- `scripts/eda-power-pours.js`：创建局部电源铜并核对实际填充；修改API可能追加名称数字后缀。
+- `scripts/export-manufacturing.mjs`：原生CLI导出并分块读取文件，避开8MiB返回值限制。
+- `scripts/sync-pcb-model.py`：从原生焊盘清单同步布局源和分析模型。
+- `scripts/audit-board-edge-pads.py`：常规模式核对当前原生焊盘，候选模式核对离线移动，报告绑定输入散列。
+- 备份 `output/checkpoints/2026-12-10-before-copper-conflict-fix/` 与 `2026-12-10-before-revb-ses-import/`。
 
 ## 工具与会话
 
-工具只读复用 `/home/iauser/Documents/kane/pcb-fpga-motherboard/.tools`；持久LCEDA CDP9223、DISPLAY:1。`eda-invoke.mjs`按完整工程路径选择唯一alive会话；参数在`__CLI__.args`。重开后先等工程加载，再打开目标文档。空白用户窗口保持原状。
+工具只读复用 `/home/iauser/Documents/kane/pcb-fpga-motherboard/.tools`。使用 `bash scripts/eda-cli.sh` 和 `node scripts/eda-invoke.mjs`；当前项目绝对路径匹配唯一alive会话。CLI会话 `9a116a43-47a8-468e-a21c-f5e26764d4b9`，查询会话后使用。
 
-工程UUID `ad395ee9ae9d921754318377aadfd6fb2fd4b11ac6f386887febb6194c9d6bbe`；PCB `d8438260eac7ffc6`；原理图页 `88852289654435b6`、`0c4b45e51b94865e`、`1c137eda970d2d24`、`69a845838e77b41d`、`7fb9cbcac0222e84`。
+工程UUID `ad395ee9ae9d921754318377aadfd6fb2fd4b11ac6f386887febb6194c9d6bbe`，PCB `d8438260eac7ffc6`。几何选点使用本地 `output/tools/python-deps` 的Shapely 2.1.2；外部工具安装保持原状。
 
-## 下一步
+## 放行交接
 
-按 `docs/reviews/human-review-handoff.md` 完成人工图像签署；厂家确认JLC04161H-3313量产叠层与90ΩUSB几何；逐项关闭30种封装/装配、电气终审、实际钢网工艺、严格源兼容、工厂CAM/DFM、采购装配配置。U2当前5.5mil/6mil主干保留待厂家确认。所有签署匹配候选散列后才生成正式投板放行包。硬件上电/USB电流/降压电容和热性能按首板计划实测。
+刷新入口 `bash scripts/refresh-review.sh`；离线复核 `bash scripts/check-review.sh`；强制投板门禁 `python3 scripts/audit-release.py --require-release`。人工视觉、厂家90Ω叠层、封装装配、电气终审、钢网、源格式兼容、CAM/DFM、采购配置8项签署保留真实待签状态。签署必须匹配候选散列。当前无生产下单。
+
+本轮13项程序化放行检查全部通过，输入散列差异零。候选SHA-256为 `837dafcbdb6db02ec1df4a212235d80b3de6e0c983165f464b3cb0f2ab00bede`。审查归档 `output/fabrication-review/MCU_RevB_REVIEW_ONLY_Review.zip`，约24.8MB，包含原生工程、制造与装配文件及复核证据；CAM选定包已去除重复Via-only钻孔文件。包SHA-256见 `reports/fabrication-review-package.json`。冲突闭环汇总 `reports/copper-conflict-resolution.json`；29个Python文件与34个EDA异步函数体语法检查通过，`git diff --check`通过。强制投板门禁按预期返回1，8项真实待签。

@@ -26,8 +26,8 @@ def fetch_chunk(index):
     target = scratch / f'{index:04d}.part'
     if target.exists() and target.stat().st_size == end - start + 1:
         return index
-    for attempt in range(3):
-        result = subprocess.run(['curl', '-fsS', '--connect-timeout', '12', '--max-time', '45',
+    for attempt in range(6):
+        result = subprocess.run(['curl', '-fsS', '--connect-timeout', '12', '--max-time', '90',
                                  '-H', f'Range: bytes={start}-{end}', download_url, '-o', str(target)],
                                 capture_output=True, text=True)
         if result.returncode == 0 and target.stat().st_size == end - start + 1:
@@ -36,7 +36,7 @@ def fetch_chunk(index):
 
 
 count = (expected_size + chunk_size - 1) // chunk_size
-with concurrent.futures.ThreadPoolExecutor(max_workers=16) as executor:
+with concurrent.futures.ThreadPoolExecutor(max_workers=6) as executor:
     for index in executor.map(fetch_chunk, range(count)):
         print(f'chunk {index + 1}/{count}', flush=True)
 archive = scratch / 'freerouting-cli-2.6.0-linux-x64.tar.gz'

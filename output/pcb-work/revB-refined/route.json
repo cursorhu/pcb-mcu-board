@@ -1,0 +1,32 @@
+{
+  "sourceExport": "reports/pcb-dsn-revb-lin-refined.json",
+  "sourceSha256": "1ba865bb09d2db41eda8d7c2b47601e432e830be1a9c6155c68ddfceb92b747a",
+  "preparedSha256": "03c2150d7ee737feefc80022393649183a4f6fb227560ddced13867b75221e52",
+  "preservedWiringSha256": "d3f160b88e75c28e4a6f15c38f5297a94e9caabb61387851a7cdd35044286097",
+  "movableSignalPrimitiveCount": 728,
+  "protectedNets": [
+    "+3V3",
+    "+5V_DUT",
+    "+5V_SYS",
+    "BUCK_SW",
+    "GND",
+    "HSE_CLK",
+    "HSE_SRC",
+    "LIN_12V_IN",
+    "LIN_VSUP",
+    "USB_DM",
+    "USB_DP",
+    "VBUS_USB",
+    "VDDA_3V3",
+    "VREF_3V3"
+  ],
+  "signalLayers": [
+    "TopLayer",
+    "BottomLayer"
+  ],
+  "groundPlaneLayers": [
+    "Inner1",
+    "Inner2"
+  ],
+  "preparedDsn": "output/pcb-work/revB-refined/route.dsn"
+}

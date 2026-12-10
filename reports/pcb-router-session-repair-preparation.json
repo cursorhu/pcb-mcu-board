@@ -1,0 +1,12 @@
+{
+  "session": "output/pcb-work/revB-movable-signals/route.ses",
+  "replacedNets": [
+    "LIN_VSUP"
+  ],
+  "reroutedNets": [
+    "CAN_H"
+  ],
+  "fixedWires": 659,
+  "movableWires": 447,
+  "nativeReplacementPrimitives": 32
+}

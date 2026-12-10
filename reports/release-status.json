@@ -3,8 +3,9 @@
   "programmaticChecksPassed": true,
   "fabricationReleased": false,
   "fabricationRelease": "pending",
-  "candidateSha256": "2fd93afdf965c3d5f93738aac3e7b519ac98db083e36b63a7eda37f84310ec4c",
+  "candidateSha256": "837dafcbdb6db02ec1df4a212235d80b3de6e0c983165f464b3cb0f2ab00bede",
   "programmaticChecks": {
+    "current_native_pad_centers_in_board": true,
     "saved_native_erc": true,
     "exact_netlist_audit": true,
     "saved_native_drc_and_pcb_geometry": true,
@@ -103,17 +104,17 @@
     }
   },
   "reportHashes": {
-    "reports/pcb-programmatic-audit.json": "ed7d6ddeb7ed508a306a0a36293328edcce84c800abd2fafc9781de0f6829a51",
-    "reports/manufacturing-programmatic-audit.json": "423864f13d3e8eaf354c2c3c77c4c14b6aa5c28a6c1456a002a49a48ac02c6e1",
-    "reports/schematic-erc-raw.json": "573bf6a29da1ce654d5fcc216a319ac0411dbcef924f06782610b651009381cd",
-    "reports/netlist-audit.json": "2a37f3d70aa1ce6ed982c22a3b3bfef40eab03f2c5a9c6f8139ded10ee54bab6",
+    "reports/pcb-programmatic-audit.json": "a9bbabc78527344a88a82bdd92da4796e0fc1e1ff9c82a0fbdc96e9ab2489172",
+    "reports/manufacturing-programmatic-audit.json": "f1177cd6ad23cbcaa5d9e3455f726637c3dda007d3a94e15c8dae3867c41b03f",
+    "reports/schematic-erc-raw.json": "1d8a81a8a9e653f37a24a6c45114045619be9c8a5959b87832e6ac18a26056cc",
+    "reports/netlist-audit.json": "28def5001ccd41fe63163af367e600ecf0b7a42dfcdd546aeb9e55aa791bf511",
     "reports/embedded-footprint-audit.json": "b7fb9ae579b6a71b25345e1e0d08958ba5ae99694cb8e9d481f0d0f52e679742",
-    "reports/footprint-qualification-inventory.json": "7e4438d6d14fa383737a3063cda3c0c66df161e1cdb0ab34178b7c66404495a7",
+    "reports/footprint-qualification-inventory.json": "d613aee083689fd60ded6fc6b12619eb0e900db032d741e548ba58b84d430a59",
     "reports/u2-manufacturing-guard.json": "3f071651228c394fa7877e3a7d613ed72461e6ee6bdcdc264e03327b94f9b524",
-    "reports/electrical-limits.json": "7a91251e6b1adfb91d18ce222fd239545a5b6a1f140c6f9cd6e925fb4103ccbb",
-    "reports/pcb-source-validation.json": "d9fd00186d13f692645840527a268144b6f5855e9e73315667ab5c1a3296aecc",
-    "reports/pcb-source-compat-validation.json": "dadd85a4f8a684ff72d5f8dd8a5de000e9eca13e5805ea20fcc1737f5dbe670a",
-    "reports/native-checkpoint.json": "82ba0c2165c4556e7613b7146cb53c69e1980b98efdc88fcabeaed8fceb12063"
+    "reports/electrical-limits.json": "481c9139f58ddd451236ca1ffcf2b49078ffe8e23c56d626fd583940025a45f7",
+    "reports/pcb-source-validation.json": "3404daf746bcda6ea4c9d52e1e7a4933f82585e9fe10b12ff059bcfab4c18913",
+    "reports/pcb-source-compat-validation.json": "d6cb904f84a8f557ce8685a478738ba7505278ff3fc75f2c9bb49b11c98c2815",
+    "reports/native-checkpoint.json": "744e836201d551d9271561cf67976b2524cc5dc88faa5261a21bc7cf292e5eec"
   },
   "verificationScope": "Saved native checks and current offline audits; human/manufacturer evidence remains mandatory"
 }

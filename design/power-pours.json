@@ -1,0 +1,7 @@
+{
+  "unit": "mm",
+  "pours": [
+    {"name":"BUCK_INPUT_5V_LOCAL","net":"+5V_SYS","layer":1,"x0":-24.8,"y0":25.0,"x1":-20.2,"y1":27.5},
+    {"name":"BUCK_OUTPUT_3V3_LOCAL","net":"+3V3","layer":1,"x0":-11.8,"y0":25.8,"x1":-9.4,"y1":28.2}
+  ]
+}

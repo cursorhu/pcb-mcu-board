@@ -27,7 +27,9 @@
 - [ ] 封装焊盘编号、尺寸、方向、孔位与厂家机械图一致。
 - [ ] 四层层序、参考地、回流路径与制造叠层一致。
 - [ ] 去耦、晶振、USB 和收发器关键布局完成尺寸检查。
-- [x] 全部网络连通，铺铜重建后重新执行 DRC；`reports/pcb-state-routed.json` 零违规。
+- [x] RevB全部网络连通，4处铺铜重建后原生DRC零违规；`reports/pcb-state-routed.json` 与 `reports/pcb-programmatic-audit.json`。
+- [x] 470个器件焊盘中心位于板框内，当前原生清单散列绑定；`reports/board-edge-pad-audit.json`。
+- [ ] 焊盘铜边余量、J11–J13本体与插拔空间完成机械复核。
 - [ ] 电源铜宽、热设计、ESD 路径、板边距离与装配空间完成检查。
 - [ ] 铜层、阻焊、丝印、板框与钻孔完成图像核对。
 

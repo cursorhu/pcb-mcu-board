@@ -20,6 +20,10 @@ description: 在本项目中通过 EasyEDA Pro、EasyEDA All-in-One MCP 和 free
 
 读取 [references/tool-preflight.md](references/tool-preflight.md) 后建立独立编辑器连接。自动布线前固定板框、叠层、连接器、禁布区、关键元件与网络规则。布线后在 EasyEDA Pro 中重建铺铜并运行原生检查，再生成制造文件。
 
+原理图改版同步至 PCB 后，重新导出原生网表并审计逐脚网络；核对 PCB 器件数、焊盘数和新增未连网络。重新读取板框及 PCB 坐标，逐个检查焊盘中心位于板框内，再运行布局分析。新连接器未完成位置、插拔空间和边缘间距核验前，不得运行自动布线或生成制造数据。`scripts/audit-board-edge-pads.py` 的报告失败时，工程保持 `REVIEW_ONLY`。
+
+候选位置通过 `scripts/audit-board-edge-pads.py --moves <moves.json> --out <report.json>` 离线审计后，可在工程备份完成时应用摆位并执行原生 DRC。按完整图元清单修复与已有铜的冲突，再增量布线；原生 DRC通过、路由无越界告警且零未连后，更新放行证据。完整顺序与 RevB 实测边界见 [native-routing-verification.md](references/native-routing-verification.md)。
+
 ## 经验积累
 
 原理图替换、自动连线与 ERC 复核时，读取 [references/schematic-verification.md](references/schematic-verification.md)。

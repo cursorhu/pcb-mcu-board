@@ -1,0 +1,224 @@
+{"recordedHashesPassed": true, "pdfCount": 31, "unlinkedFiles": ["docs/evidence/stm32g474-ds12288.pdf", "docs/evidence/tlin1029a-q1.pdf"], "issues": []}
+{
+  "design_sha256": "d529c9f92cff30d2039682320171464867ec34f86a961d3d8f8a9187d49e2976",
+  "source_files": [
+    "docs/evidence/tps2553.pdf",
+    "docs/evidence/c175051.pdf",
+    "docs/evidence/esd1lin24-q1.pdf",
+    "docs/evidence/c330065.pdf"
+  ],
+  "main_current_limit": {
+    "minimum_mA": 343.3188739738179,
+    "maximum_mA": 439.43491799592994
+  },
+  "dut_current_limit": {
+    "minimum_mA": 104.1418506529273,
+    "maximum_mA": 145.7389450344681
+  },
+  "usb_direct_load_budget_mA": 60.565082004070064,
+  "lin_master_pullup": {
+    "input_max_V": 16,
+    "resistor_min_ohm": 990,
+    "power_upper_bound_W": 0.2585858585858586,
+    "rating_W_through_70C": 0.75,
+    "rating_utilization": 0.3447811447811448,
+    "legacy_250mW_utilization": 1.0343434343434343
+  },
+  "lin_supply_protection": {
+    "smbj18ca_clamp_V_at_20_6A": 29.2,
+    "C29_rating_V": 50,
+    "clamp_to_cap_rating_margin_V": 20.8
+  },
+  "qualification_open": [
+    "Measure direct USB loads across voltage, temperature and USB states; CP2102N current table provides typical values.",
+    "Measure total input current during concurrent CAN dominant, DUT load and MCU peripheral activity.",
+    "Verify USB 500mA descriptor by readback before fitting JP1.",
+    "Qualify LIN clamp at the board connector; ESD1LIN24 table provides typical clamping voltage.",
+    "Validate buck effective output capacitance, transient response and thermal performance on the final layout."
+  ],
+  "checks": {
+    "dut_100mA_below_minimum_limit": true,
+    "main_max_below_500mA": true,
+    "pullup_below_50percent_rating": true,
+    "lin_cap_above_supply_tvs_clamp": true
+  },
+  "calculated_checks_passed": true
+}
+{
+  "components": 104,
+  "expectedComponents": 104,
+  "issues": [],
+  "passed": true
+}
+{
+  "passed": true,
+  "counts": {
+    "components": 104,
+    "pads": 470,
+    "tracks": 1800,
+    "vias": 304,
+    "pours": 4
+  },
+  "issues": [],
+  "usb": [
+    {
+      "orientation": "A",
+      "positiveMm": 12.901307062388161,
+      "negativeMm": 12.817501444740847,
+      "mismatchMm": 0.08380561764731453
+    },
+    {
+      "orientation": "B",
+      "positiveMm": 14.055793840687324,
+      "negativeMm": 14.059539226667153,
+      "mismatchMm": 0.003745385979829763
+    }
+  ]
+}
+{
+  "source": "reports/pcb-pad-audit.json",
+  "sourceSha256": "b3b037b22fe7bca8ea82be7aa4a41f01333a13ac4ff43b9f54a02e822832586a",
+  "scope": "Pad centers against rectangular board bounds; native DRC checks copper clearances",
+  "boardHalfSizeMil": {
+    "x": 1968.5039370078741,
+    "y": 1574.8031496062993
+  },
+  "checkedPads": 470,
+  "moves": {},
+  "minimumPadCenterEdgeMarginMil": 64.0039,
+  "minimumPadCenterEdgeMarginByReferenceMil": {
+    "C1": 1220.5031,
+    "C10": 1291.3031,
+    "C11": 854.3031,
+    "C12": 917.3031,
+    "C13": 315.0039,
+    "C14": 480.3039,
+    "C15": 614.2039,
+    "C16": 496.1039,
+    "C17": 1023.6031,
+    "C18": 474.4031,
+    "C19": 354.3031,
+    "C2": 1267.7031,
+    "C20": 452.8031,
+    "C21": 464.6031,
+    "C22": 421.3031,
+    "C23": 531.5031,
+    "C24": 474.4031,
+    "C25": 433.1031,
+    "C26": 909.4031,
+    "C27": 590.5031,
+    "C28": 673.2039,
+    "C29": 649.6039,
+    "C3": 1267.7031,
+    "C4": 1476.4031,
+    "C5": 1003.9031,
+    "C6": 1007.9031,
+    "C7": 1460.6031,
+    "C8": 1460.6031,
+    "C9": 1291.3031,
+    "D1": 1141.7031,
+    "D2": 354.3031,
+    "D3": 395.1039,
+    "D4": 511.8039,
+    "D5": 377.8039,
+    "D6": 762.4039,
+    "J1": 1015.6039,
+    "J10": 196.8031,
+    "J11": 530.5039,
+    "J12": 680.5039,
+    "J13": 779.8031,
+    "J2": 1052.4039,
+    "J3": 64.0039,
+    "J4": 157.5031,
+    "J5": 157.5031,
+    "J6": 196.8039,
+    "J7": 196.8039,
+    "J8": 196.8031,
+    "J9": 196.8031,
+    "JP1": 236.2031,
+    "JP2": 304.3031,
+    "JP3": 531.5039,
+    "L1": 500.0031,
+    "R1": 1505.8031,
+    "R10": 285.3039,
+    "R11": 818.9039,
+    "R12": 925.2039,
+    "R13": 720.5039,
+    "R14": 887.7039,
+    "R15": 1126.0031,
+    "R16": 334.6031,
+    "R17": 619.9031,
+    "R18": 708.7031,
+    "R19": 265.6031,
+    "R2": 1379.8031,
+    "R20": 588.4031,
+    "R21": 324.7031,
+    "R22": 708.7031,
+    "R23": 482.1031,
+    "R24": 344.4031,
+    "R25": 1102.4039,
+    "R26": 1033.3039,
+    "R27": 708.7039,
+    "R28": 1133.9031,
+    "R29": 1216.5031,
+    "R3": 958.5031,
+    "R30": 1023.6031,
+    "R31": 1051.2031,
+    "R32": 1397.6031,
+    "R33": 1446.7039,
+    "R34": 442.8031,
+    "R35": 1446.7039,
+    "R36": 442.8031,
+    "R37": 1297.1031,
+    "R38": 1159.3031,
+    "R39": 1102.4039,
+    "R4": 777.4031,
+    "R5": 1315.0031,
+    "R6": 1151.4039,
+    "R7": 1141.7031,
+    "R8": 1003.9031,
+    "R9": 285.3039,
+    "SW1": 478.3031,
+    "SW2": 557.1031,
+    "SW3": 832.7031,
+    "U1": 1151.6031,
+    "U2": 614.2039,
+    "U3": 387.8039,
+    "U4": 1024.6031,
+    "U5": 474.4031,
+    "U6": 482.3031,
+    "U7": 474.4031,
+    "U8": 606.3031,
+    "U9": 799.0039,
+    "Y1": 816.9031
+  },
+  "outsideOutline": [],
+  "passed": true
+}
+{"passed": true, "issues": [], "copies": {"U1": 2, "U2": 2, "U6": 2}}
+{"components": 104, "footprints": 31, "openFindings": 3}
+{
+  "passed": true,
+  "fixtures": {
+    "current_export_passes": true,
+    "old_central_block_rejected": true,
+    "missing_window_rejected": true,
+    "duplicate_window_rejected": true,
+    "undersize_mask_rejected": true,
+    "u6_missing_windows_rejected": true
+  }
+}
+{
+  "passed": true,
+  "issues": [],
+  "bomComponents": 104,
+  "cplComponents": 104,
+  "viaDrills": 304
+}
+{
+  "programmaticChecksPassed": true,
+  "fabricationReleased": false,
+  "candidateSha256": "837dafcbdb6db02ec1df4a212235d80b3de6e0c983165f464b3cb0f2ab00bede",
+  "inputMismatches": []
+}
+Open mandatory gates: human_visual_review, manufacturer_stackup_impedance, complete_footprint_assembly_review, stencil_process, native_source_format_compatibility, factory_cam_dfm, purchasing_assembly_configuration, electrical_design_review

@@ -1,0 +1,15 @@
+{
+  "sourceExport": "reports/pcb-dsn-gpio-clearance-fixed.json",
+  "sourceSha256": "7fa2ea38b5b0d9d3eb0eda36dde3b111ff79de93bd673c2fff4e59137bd9a597",
+  "preparedSha256": "87392abae94a2a1a9dadb937bbf51240db6f5542f0f153a3e3ec3f284fbd350b",
+  "preservedWiringSha256": "17999e6a6f2ed10d45ec78e987221386384f0003ceca43d16bc9d318d092e36b",
+  "signalLayers": [
+    "TopLayer",
+    "BottomLayer"
+  ],
+  "groundPlaneLayers": [
+    "Inner1",
+    "Inner2"
+  ],
+  "preparedDsn": "output/pcb-work/revB-incremental/route.dsn"
+}

@@ -1,0 +1,10 @@
+[
+  {"id":"stm32g474-newer-catalog", "manufacturer":"STMicroelectronics", "mpn":"STM32G474VET6TR", "url":"https://item.szlcsc.com/datasheet/STM32G474VET6TR/1948251.html", "catalog_page":true},
+  {"id":"cp2102n", "manufacturer":"Silicon Labs", "mpn":"CP2102N-A02-GQFN28", "url":"https://item.szlcsc.com/datasheet/CP2102N-A02-GQFN28/1641359.html", "catalog_page":true},
+  {"id":"tcan1042hgv", "manufacturer":"Texas Instruments", "mpn":"TCAN1042HGVDR", "url":"https://www.ti.com/lit/ds/symlink/tcan1042hv.pdf"},
+  {"id":"tps62162", "manufacturer":"Texas Instruments", "mpn":"TPS62162DSGR", "url":"https://www.ti.com/lit/ds/symlink/tps62162.pdf"},
+  {"id":"usb-type-c-hro", "manufacturer":"HRO", "mpn":"TYPE-C-31-M-12", "url":"https://item.szlcsc.com/datasheet/TYPE-C-31-M-12/165789.html", "catalog_page":true},
+  {"id":"ase-8mhz", "manufacturer":"Abracon", "mpn":"ASE-8.000MHZ-LC-T", "url":"https://abracon.com/Oscillators/ASEseries.pdf"},
+  {"id":"tps2553", "manufacturer":"Texas Instruments", "mpn":"TPS2553DBVR", "url":"https://www.ti.com/lit/ds/symlink/tps2553.pdf"},
+  {"id":"pca9306", "manufacturer":"Texas Instruments", "mpn":"PCA9306DCUR", "url":"https://www.ti.com/lit/ds/symlink/pca9306.pdf"}
+]

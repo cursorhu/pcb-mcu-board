@@ -39,3 +39,33 @@ U6 原库的外围铜焊盘长度与模板存在差值，锡膏沿用整块 EP�
 `pcb_export_fab` 生成 Gerber、BOM、CPL 与 iBOM。BOM/CPL 实际 UTF-16/Tab，先检测编码与分隔符，再生成转换副本。导出后的坐标、旋转、MPN、采购编号、钻孔逐一与原生数据对照。
 
 合并 PTH 与 Via-only 文件含重复孔，CAM 只选一套。记录 Gerber 成员散列、原生板散列、审查状态与人工门禁。DFM API 返回不可用时保留返回值，并交由工厂 CAM/DFM 审核。
+
+## 候选布局与路由输入校验
+
+布局 what-if 与实际 PCB 变更分开保存。候选先通过器件包围盒间距筛选、逐焊盘板框中心审计、DSN 坐标/板框一致性检查，再进入独立 FreeRouting 会话。路由日志出现焊盘在板框外、组件映射异常或非零未布通时，禁止导入候选；估算布线长度、过孔与拥塞只用于排序，不作放行证据。
+
+RevB GPIO 排针候选的 2026-12-10 复测说明此顺序：当前板上新增排针 60 个焊盘中心位于板框外；离线候选让 470 个焊盘中心全部回到板框内，且 free-router 估算指标改善。但两种 Freerouting 种子都超时，最好结果仍有16个未布通项（+3V3 12项、VBUS_USB 2项、BUCK_SW 1项、GPIO_PE10 1项）；评分门禁失败，并有回流缺失4/8及差分对非配对过孔5个，因此候选未导入。预处理移除了 DSN 的原有 wiring 块，路由器从零恢复关键铜，结果不等价于保留原生关键走线后的增量布线。机器日志与数据见 `reports/pcb-revB-gpio-placement-evaluation.json`、`output/pcb-work/work/verify/gpio-packed-candidate/candidate-only/router-seed2.log`。
+
+`scripts/audit-board-edge-pads.py --moves <moves.json> --out <report.json>` 可对候选移动按原始焊盘坐标和旋转差计算板框内焊盘中心。该守卫检查焊盘中心；焊盘铜边净距、封装本体、插拔和装配空间继续由原生 DRC 与人工机械/视觉复核核验。
+
+## 保留铜时的冲突消除
+
+移动通孔排针会与已有走线、过孔相交。FreeRouting 的既有违规计数与原生 DRC 的焊盘、孔壁及跨层计数分别保存；以图元 ID 对去重定位根因。备份工程后应用摆位，运行原生 DRC，筛选发生冲突的普通走线及过孔；核对关键铜保护清单和 Kelvin 路径后局部拆线。先让间距与物理违规清零，再使用保留已有铜、外层信号和双内层 GND 的增量路由。
+
+2026-12-10，本工程摆位后原生检查得到63条间距项、38组图元对。局部移除27条走线和3个过孔后，原生检查间距项清零，剩余146条连接项。对应补丁为 `design/gpio-copper-conflict-patch.json`，前后原生证据为 `reports/pcb-state-gpio-conflicts.json` 与 `reports/pcb-state-gpio-clearance-fixed.json`。路由完成后继续验证连通性、关键铜几何、层约束和持久化结果。
+
+最终闭环补充：原生增量Worker在本次127网工程中报minComps异常，改用FreeRouting后完成零未连与零冲突。默认DSN把全部铜标为protect；普通信号改为normal后允许推挤，关键铜网保持protect。关键保护网应从实际关键铜清单生成，包含BUCK_PG。局部电源线的8mil颈缩符合当前原生规则，同时保留已有主干宽度。
+
+## SES导入与几何容差
+
+`importAutoRouteSesFile` 实测为追加，已有铜会与SES重叠。先保留完整工程备份，再以完整会话替换走线和过孔，元件、板框、禁布与铺铜保留。最终原生DRC作为验收；FreeRouting的零违规结果需要再经过导入量化、孔间距和原生规则检查。
+
+编辑器会缩短焊盘内走线。关键铜覆盖可计入同网、同层矩形焊盘内可容纳目标线宽的区间，同时继续拒绝板外缺口、错网、错层和欠宽。真实缺线由补回关键铜并复测解决。
+
+## 铺铜的实际填充核验
+
+新建局部铺铜后读取 `getCopperRegion().getState_PourFills()`。边框存在但填充为空时继续调整轮廓，直到实际铜非空并通过DRC。修改铺铜可能自动在名称后追加数字，重跑脚本按稳定名称前缀识别原对象，核对最终名称和几何。电源铜另核对VOS采样隔离，避免铺铜绕过Kelvin拓扑守卫。
+
+## CLI大文件传输
+
+大参数通过临时代码文件嵌入参数对象，避开系统单参数长度限制。CLI返回值上限8MiB，制造文件缓存于当前编辑器并分块base64取回，逐块校验偏移与字节数，再核验总长度和SHA-256。本次iBOM约101.6MB，需分块传输。Gerber、BOM、CPL、iBOM四项均导出成功后再生成制造检查点。

@@ -1,0 +1,57 @@
+{
+  "routes": [],
+  "vias": [
+    {
+      "name": "RETURN_SPI_SCK_1",
+      "net": "GND",
+      "xMm": 32.844739999999994,
+      "yMm": -14.5161,
+      "diameterMil": 24,
+      "drillMil": 12,
+      "signalViaMil": [
+        1309.1,
+        -601.5
+      ],
+      "distanceMil": 34.0
+    },
+    {
+      "name": "RETURN_SPI_SCK_MCU_2",
+      "net": "GND",
+      "xMm": 4.3942,
+      "yMm": -7.7978,
+      "diameterMil": 24,
+      "drillMil": 12,
+      "signalViaMil": [
+        240.0,
+        -392.0
+      ],
+      "distanceMil": 108.23123393919151
+    },
+    {
+      "name": "RETURN_CAN_L_3",
+      "net": "GND",
+      "xMm": 24.874219999999998,
+      "yMm": 26.215339999999998,
+      "diameterMil": 24,
+      "drillMil": 12,
+      "signalViaMil": [
+        1009.3,
+        1016.1
+      ],
+      "distanceMil": 33.99999999999994
+    },
+    {
+      "name": "RETURN_CAN_L_4",
+      "net": "GND",
+      "xMm": 28.168599999999998,
+      "yMm": 32.41294,
+      "diameterMil": 24,
+      "drillMil": 12,
+      "signalViaMil": [
+        1079.0,
+        1259.1
+      ],
+      "distanceMil": 34.48187929913333
+    }
+  ]
+}

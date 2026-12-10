@@ -1,7 +1,7 @@
 {
   "programmaticChecksPassed": true,
   "fabricationReleased": false,
-  "candidateSha256": "2fd93afdf965c3d5f93738aac3e7b519ac98db083e36b63a7eda37f84310ec4c",
+  "candidateSha256": "837dafcbdb6db02ec1df4a212235d80b3de6e0c983165f464b3cb0f2ab00bede",
   "inputMismatches": []
 }
 Open mandatory gates: human_visual_review, manufacturer_stackup_impedance, complete_footprint_assembly_review, stencil_process, native_source_format_compatibility, factory_cam_dfm, purchasing_assembly_configuration, electrical_design_review

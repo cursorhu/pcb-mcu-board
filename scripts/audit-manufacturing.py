@@ -12,7 +12,7 @@ from gerber_u2_guard import qualify_u2_layers, qualify_u6_paste
 
 
 root = Path('output/manufacturing-review')
-prefix = 'MCU_RevA_REVIEW_ONLY'
+prefix = 'MCU_RevB_REVIEW_ONLY'
 state = json.loads(Path('reports/pcb-state-routed.json').read_text())['value']
 placement = json.loads(Path('design/placement.json').read_text())['place']
 parts = json.loads(Path('output/review/native-netlist.json').read_text())['components']
@@ -139,7 +139,7 @@ with zipfile.ZipFile(archive) as source:
     check('combined_pth_contains_vias', duplicate_vias, {'viaOnlyCount': len(exported['holes']), 'combinedHoleCount': len(pth['holes']), 'slots': pth['slots'],
           'fabricationInstruction': 'Use Drill_PTH_Through.DRL plus Drill_NPTH_Through.DRL. Drill_PTH_Through_Via.DRL is a duplicate informational subset; exclude it from CAM drilling.'})
 
-files = [path for path in root.iterdir() if path.is_file() and path.suffix in ['.zip', '.csv', '.html']]
+files = [path for path in root.iterdir() if path.is_file() and path.name.startswith(prefix) and path.suffix in ['.zip', '.csv', '.html']]
 report = {
     'date': '2026-12-10', 'programmaticChecksPassed': not issues, 'fabricationRelease': 'pending',
     'visualReview': 'not_performed_human_required', 'issues': issues, 'checks': checks,

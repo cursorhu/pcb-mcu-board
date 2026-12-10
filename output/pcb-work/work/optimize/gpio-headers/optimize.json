@@ -1,0 +1,930 @@
+{
+ "meta": {
+  "locked": [
+   "C1",
+   "C10",
+   "C11",
+   "C12",
+   "C13",
+   "C14",
+   "C15",
+   "C16",
+   "C17",
+   "C18",
+   "C19",
+   "C2",
+   "C20",
+   "C21",
+   "C22",
+   "C23",
+   "C24",
+   "C25",
+   "C26",
+   "C27",
+   "C28",
+   "C29",
+   "C3",
+   "C4",
+   "C5",
+   "C6",
+   "C7",
+   "C8",
+   "C9",
+   "D1",
+   "D2",
+   "D3",
+   "D4",
+   "D5",
+   "D6",
+   "J1",
+   "J10",
+   "J2",
+   "J3",
+   "J4",
+   "J5",
+   "J6",
+   "J7",
+   "J8",
+   "J9",
+   "JP1",
+   "JP2",
+   "JP3",
+   "L1",
+   "R1",
+   "R10",
+   "R11",
+   "R12",
+   "R13",
+   "R14",
+   "R15",
+   "R16",
+   "R17",
+   "R18",
+   "R19",
+   "R2",
+   "R20",
+   "R21",
+   "R22",
+   "R23",
+   "R24",
+   "R25",
+   "R26",
+   "R27",
+   "R28",
+   "R29",
+   "R3",
+   "R30",
+   "R31",
+   "R32",
+   "R33",
+   "R34",
+   "R35",
+   "R36",
+   "R37",
+   "R38",
+   "R39",
+   "R4",
+   "R5",
+   "R6",
+   "R7",
+   "R8",
+   "R9",
+   "SW1",
+   "SW2",
+   "SW3",
+   "U1",
+   "U2",
+   "U3",
+   "U4",
+   "U5",
+   "U6",
+   "U7",
+   "U8",
+   "U9",
+   "Y1"
+  ],
+  "tool": "free-router optimize",
+  "created": "2026-12-10T15:57:28",
+  "inputs": {
+   "board": "output/pcb-work/work/board.json",
+   "tracks": "output/pcb-work/work/tracks.json",
+   "floorplan": "output/pcb-work/floorplan.json",
+   "dsn": "output/pcb-work/work/analyze.dsn",
+   "sch": null
+  },
+  "opts": {
+   "iters": 1000,
+   "chains": 4,
+   "t0": 1.0,
+   "t1": 0.02,
+   "w_mm": 0.05,
+   "w_cross": 0.3,
+   "w_constraint": 0.01,
+   "prune_eps": 0.3,
+   "finalists": 1,
+   "max_moves": 3,
+   "min_gain": 3.0,
+   "ovf_rel": 0.25,
+   "ovf_abs": 5.0,
+   "seeds": 1,
+   "tie": 5.0,
+   "jobs": 8,
+   "move_connectors": true,
+   "move_ui": false,
+   "with_bundle": true,
+   "history": null,
+   "lock": []
+  },
+  "params": {
+   "scoring.default_undesired_direction_trace_cost": "1.25"
+  },
+  "dsn_pins_unmatched": 4,
+  "guards": [
+   {
+    "a": [
+     "C1",
+     "1"
+    ],
+    "b": [
+     "U1",
+     "100"
+    ],
+    "max": 121.0,
+    "why": "decap C1 -> U1.100"
+   },
+   {
+    "a": [
+     "C2",
+     "1"
+    ],
+    "b": [
+     "U1",
+     "75"
+    ],
+    "max": 121.0,
+    "why": "decap C2 -> U1.75"
+   },
+   {
+    "a": [
+     "C3",
+     "1"
+    ],
+    "b": [
+     "U1",
+     "64"
+    ],
+    "max": 121.0,
+    "why": "decap C3 -> U1.64"
+   },
+   {
+    "a": [
+     "C4",
+     "1"
+    ],
+    "b": [
+     "U1",
+     "49"
+    ],
+    "max": 121.0,
+    "why": "decap C4 -> U1.49"
+   },
+   {
+    "a": [
+     "C5",
+     "1"
+    ],
+    "b": [
+     "U1",
+     "24"
+    ],
+    "max": 121.0,
+    "why": "decap C5 -> U1.24"
+   },
+   {
+    "a": [
+     "C6",
+     "1"
+    ],
+    "b": [
+     "U1",
+     "6"
+    ],
+    "max": 121.0,
+    "why": "decap C6 -> U1.6"
+   },
+   {
+    "a": [
+     "C11",
+     "1"
+    ],
+    "b": [
+     "U1",
+     "6"
+    ],
+    "max": 298.53408208136426,
+    "why": "decap C11 -> U1.6"
+   },
+   {
+    "a": [
+     "C7",
+     "1"
+    ],
+    "b": [
+     "U1",
+     "37"
+    ],
+    "max": 150.47481393197987,
+    "why": "decap C7 -> U1.37"
+   },
+   {
+    "a": [
+     "C8",
+     "1"
+    ],
+    "b": [
+     "U1",
+     "37"
+    ],
+    "max": 121.0,
+    "why": "decap C8 -> U1.37"
+   },
+   {
+    "a": [
+     "C9",
+     "1"
+    ],
+    "b": [
+     "U1",
+     "36"
+    ],
+    "max": 164.70216858673558,
+    "why": "decap C9 -> U1.36"
+   },
+   {
+    "a": [
+     "C10",
+     "1"
+    ],
+    "b": [
+     "U1",
+     "36"
+    ],
+    "max": 121.0,
+    "why": "decap C10 -> U1.36"
+   },
+   {
+    "a": [
+     "C13",
+     "1"
+    ],
+    "b": [
+     "U3",
+     "5"
+    ],
+    "max": 274.6608850383994,
+    "why": "decap C13 -> U3.5"
+   },
+   {
+    "a": [
+     "C14",
+     "1"
+    ],
+    "b": [
+     "U2",
+     "7"
+    ],
+    "max": 173.6337162897213,
+    "why": "decap C14 -> U2.7"
+   },
+   {
+    "a": [
+     "C15",
+     "1"
+    ],
+    "b": [
+     "U2",
+     "6"
+    ],
+    "max": 225.5,
+    "why": "decap C15 -> U2.6"
+   },
+   {
+    "a": [
+     "C16",
+     "1"
+    ],
+    "b": [
+     "U2",
+     "6"
+    ],
+    "max": 121.0,
+    "why": "decap C16 -> U2.6"
+   },
+   {
+    "a": [
+     "C17",
+     "1"
+    ],
+    "b": [
+     "U4",
+     "8"
+    ],
+    "max": 121.0,
+    "why": "decap C17 -> U4.8"
+   },
+   {
+    "a": [
+     "C18",
+     "1"
+    ],
+    "b": [
+     "U5",
+     "1"
+    ],
+    "max": 121.0,
+    "why": "decap C18 -> U5.1"
+   },
+   {
+    "a": [
+     "C19",
+     "1"
+    ],
+    "b": [
+     "U5",
+     "6"
+    ],
+    "max": 121.0,
+    "why": "decap C19 -> U5.6"
+   },
+   {
+    "a": [
+     "C20",
+     "1"
+    ],
+    "b": [
+     "U6",
+     "2"
+    ],
+    "max": 124.66996401713718,
+    "why": "decap C20 -> U6.2"
+   },
+   {
+    "a": [
+     "C21",
+     "1"
+    ],
+    "b": [
+     "U6",
+     "2"
+    ],
+    "max": 121.0,
+    "why": "decap C21 -> U6.2"
+   },
+   {
+    "a": [
+     "C22",
+     "1"
+    ],
+    "b": [
+     "U6",
+     "6"
+    ],
+    "max": 271.56357848017905,
+    "why": "decap C22 -> U6.6"
+   },
+   {
+    "a": [
+     "C23",
+     "1"
+    ],
+    "b": [
+     "U6",
+     "6"
+    ],
+    "max": 270.8816407242257,
+    "why": "decap C23 -> U6.6"
+   },
+   {
+    "a": [
+     "C24",
+     "1"
+    ],
+    "b": [
+     "U7",
+     "1"
+    ],
+    "max": 121.0,
+    "why": "decap C24 -> U7.1"
+   },
+   {
+    "a": [
+     "C25",
+     "1"
+    ],
+    "b": [
+     "U7",
+     "6"
+    ],
+    "max": 169.53857125299237,
+    "why": "decap C25 -> U7.6"
+   },
+   {
+    "a": [
+     "C26",
+     "1"
+    ],
+    "b": [
+     "U8",
+     "3"
+    ],
+    "max": 121.0,
+    "why": "decap C26 -> U8.3"
+   },
+   {
+    "a": [
+     "C27",
+     "1"
+    ],
+    "b": [
+     "U8",
+     "5"
+    ],
+    "max": 143.37938755311458,
+    "why": "decap C27 -> U8.5"
+   },
+   {
+    "a": [
+     "C28",
+     "1"
+    ],
+    "b": [
+     "U9",
+     "7"
+    ],
+    "max": 126.96781334928374,
+    "why": "decap C28 -> U9.7"
+   },
+   {
+    "a": [
+     "C29",
+     "1"
+    ],
+    "b": [
+     "U9",
+     "7"
+    ],
+    "max": 322.4304279311466,
+    "why": "decap C29 -> U9.7"
+   },
+   {
+    "a": [
+     "Y1",
+     "1"
+    ],
+    "b": [
+     "U1",
+     "6"
+    ],
+    "max": 341.5775829381611,
+    "why": "crystal Y1 -> U1.6"
+   },
+   {
+    "a": [
+     "Y1",
+     "1"
+    ],
+    "b": [
+     "C1",
+     null
+    ],
+    "max": 503.4673621241483,
+    "why": "load cap C1 -> Y1"
+   },
+   {
+    "a": [
+     "Y1",
+     "1"
+    ],
+    "b": [
+     "C2",
+     null
+    ],
+    "max": 1023.7317634648882,
+    "why": "load cap C2 -> Y1"
+   },
+   {
+    "a": [
+     "Y1",
+     "1"
+    ],
+    "b": [
+     "C3",
+     null
+    ],
+    "max": 1012.4020071168536,
+    "why": "load cap C3 -> Y1"
+   },
+   {
+    "a": [
+     "Y1",
+     "1"
+    ],
+    "b": [
+     "C4",
+     null
+    ],
+    "max": 967.7839107060067,
+    "why": "load cap C4 -> Y1"
+   },
+   {
+    "a": [
+     "Y1",
+     "1"
+    ],
+    "b": [
+     "C5",
+     null
+    ],
+    "max": 379.83575596820316,
+    "why": "load cap C5 -> Y1"
+   },
+   {
+    "a": [
+     "Y1",
+     "1"
+    ],
+    "b": [
+     "C6",
+     null
+    ],
+    "max": 267.5538782310248,
+    "why": "load cap C6 -> Y1"
+   },
+   {
+    "a": [
+     "Y1",
+     "1"
+    ],
+    "b": [
+     "C11",
+     null
+    ],
+    "max": 151.0,
+    "why": "load cap C11 -> Y1"
+   },
+   {
+    "a": [
+     "Y1",
+     "1"
+    ],
+    "b": [
+     "C17",
+     null
+    ],
+    "max": 1361.4105336257874,
+    "why": "load cap C17 -> Y1"
+   },
+   {
+    "a": [
+     "Y1",
+     "1"
+    ],
+    "b": [
+     "C22",
+     null
+    ],
+    "max": 1856.0978545618555,
+    "why": "load cap C22 -> Y1"
+   },
+   {
+    "a": [
+     "Y1",
+     "1"
+    ],
+    "b": [
+     "C23",
+     null
+    ],
+    "max": 1824.9847038832313,
+    "why": "load cap C23 -> Y1"
+   },
+   {
+    "a": [
+     "Y1",
+     "1"
+    ],
+    "b": [
+     "C27",
+     null
+    ],
+    "max": 2207.669284238125,
+    "why": "load cap C27 -> Y1"
+   },
+   {
+    "a": [
+     "R24",
+     null
+    ],
+    "b": [
+     "JP2",
+     null
+    ],
+    "max": 187.08352634599336,
+    "why": "series parts of CAN_H / CAN_L"
+   },
+   {
+    "a": [
+     "D2",
+     "2"
+    ],
+    "b": [
+     "J5",
+     "2"
+    ],
+    "max": 301.0,
+    "why": "protection D2 -> J5.2"
+   },
+   {
+    "a": [
+     "D3",
+     "2"
+    ],
+    "b": [
+     "J6",
+     "1"
+    ],
+    "max": 301.0,
+    "why": "protection D3 -> J6.1"
+   },
+   {
+    "a": [
+     "D4",
+     "1"
+    ],
+    "b": [
+     "J7",
+     "3"
+    ],
+    "max": 449.52813735595225,
+    "why": "protection D4 -> J7.3"
+   },
+   {
+    "a": [
+     "D5",
+     "1"
+    ],
+    "b": [
+     "JP3",
+     "2"
+    ],
+    "max": 301.0,
+    "why": "protection D5 -> JP3.2"
+   },
+   {
+    "a": [
+     "D6",
+     "2"
+    ],
+    "b": [
+     "J7",
+     "3"
+    ],
+    "max": 621.8376277256398,
+    "why": "protection D6 -> J7.3"
+   },
+   {
+    "a": [
+     "L1",
+     "2"
+    ],
+    "b": [
+     "U6",
+     "6"
+    ],
+    "max": 177.52648526495963,
+    "why": "inductor L1 -> U6.6"
+   },
+   {
+    "a": [
+     "L1",
+     "1"
+    ],
+    "b": [
+     "U6",
+     "7"
+    ],
+    "max": 151.0,
+    "why": "inductor L1 -> U6.7"
+   }
+  ]
+ },
+ "chains": [
+  {
+   "start": 565.91,
+   "best": 565.91,
+   "stats": {
+    "pull": [
+     295,
+     0
+    ],
+    "rotate": [
+     129,
+     0
+    ],
+    "swap": [
+     93,
+     0
+    ],
+    "shift": [
+     245,
+     0
+    ],
+    "group": [
+     123,
+     0
+    ],
+    "restore": [
+     115,
+     0
+    ]
+   },
+   "best_moved": 0,
+   "constraint_mil": 0.0,
+   "seed": 1000,
+   "max_moved": 3,
+   "cost": 565.91,
+   "seconds": 0.3,
+   "guards": 48,
+   "movable": 2,
+   "moves": []
+  },
+  {
+   "start": 565.91,
+   "best": 565.91,
+   "stats": {
+    "pull": [
+     322,
+     0
+    ],
+    "rotate": [
+     137,
+     0
+    ],
+    "swap": [
+     91,
+     0
+    ],
+    "shift": [
+     188,
+     0
+    ],
+    "group": [
+     142,
+     0
+    ],
+    "restore": [
+     120,
+     0
+    ]
+   },
+   "best_moved": 0,
+   "constraint_mil": 0.0,
+   "seed": 1001,
+   "max_moved": 3,
+   "cost": 565.91,
+   "seconds": 0.4,
+   "guards": 48,
+   "movable": 2,
+   "moves": []
+  },
+  {
+   "start": 565.91,
+   "best": 565.91,
+   "stats": {
+    "pull": [
+     367,
+     0
+    ],
+    "rotate": [
+     155,
+     0
+    ],
+    "swap": [
+     87,
+     0
+    ],
+    "shift": [
+     240,
+     0
+    ],
+    "group": [
+     151,
+     0
+    ]
+   },
+   "best_moved": 0,
+   "constraint_mil": 0.0,
+   "seed": 1002,
+   "max_moved": null,
+   "cost": 565.91,
+   "seconds": 0.4,
+   "guards": 48,
+   "movable": 2,
+   "moves": []
+  },
+  {
+   "start": 565.91,
+   "best": 565.91,
+   "stats": {
+    "pull": [
+     355,
+     0
+    ],
+    "rotate": [
+     163,
+     0
+    ],
+    "swap": [
+     82,
+     0
+    ],
+    "shift": [
+     250,
+     0
+    ],
+    "group": [
+     150,
+     0
+    ]
+   },
+   "best_moved": 0,
+   "constraint_mil": 0.0,
+   "seed": 1003,
+   "max_moved": null,
+   "cost": 565.91,
+   "seconds": 0.4,
+   "guards": 48,
+   "movable": 2,
+   "moves": []
+  }
+ ],
+ "base": {
+  "id": "base",
+  "source": "base",
+  "moves": [],
+  "dir": "output/pcb-work/work/optimize/gpio-headers/base",
+  "estimate": {
+   "gr_wire_mm": 5118.1,
+   "gr_vias_signal": 83,
+   "gr_vias_plane": 74,
+   "gr_overflow": 0.0,
+   "gr_overflow_fanout": 0.0,
+   "gr_overflow_first": 96.59,
+   "gr_failed": 0,
+   "mst_mm": 4328.2,
+   "crossings": 1165,
+   "rudy_overflow": 2.66,
+   "severity": 8.2,
+   "seconds": 1.19,
+   "est_score": 605.4,
+   "est_v0": 357.4
+  },
+  "routes": [
+   {
+    "seed": 1,
+    "score": 15668.1,
+    "gate": false,
+    "error": null,
+    "timed_out": true,
+    "score_route": 15668.1,
+    "vias_signal": 67,
+    "total_mm": 2045.1,
+    "unrouted": 77
+   }
+  ],
+  "actual": {
+   "score_route": 15668.1,
+   "score": 15668.1,
+   "vias_signal": 67.0,
+   "vias_plane_fanout": 67.0,
+   "total_mm": 2045.1,
+   "plane_net_trace_mm": 119.4,
+   "unrouted": 77.0,
+   "score_route_min": 15668.1,
+   "score_route_sd": 0.0,
+   "gate_rate": 0.0,
+   "errors": 0,
+   "pre_existing": 0
+  }
+ },
+ "candidates": [],
+ "decision": {
+  "winner": null,
+  "rows": [],
+  "tie": 5.0,
+  "winner_small": null,
+  "max_moves": 3
+ },
+ "seconds": 299.6,
+ "history_recorded": 0
+}

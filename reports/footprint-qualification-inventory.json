@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "components": 102,
-  "uniqueFootprints": 30,
+  "components": 104,
+  "uniqueFootprints": 31,
   "inventory": [
     {
       "footprintUuid": "8032a1bcfbeee997",
@@ -354,7 +354,6 @@
       "footprintUuid": "24aeb29cebdb97b3",
       "name": "CONN-TH_6P-P2.50_HCTL_XH-6A_C2908604",
       "references": [
-        "J11",
         "J9"
       ],
       "mpns": [
@@ -684,6 +683,28 @@
       "padCountPerComponent": 4,
       "padShapesMm": [
         "[\"RECT\", 1.3995, 1.1989]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "1338b523a3d73f10",
+      "name": "HDR-TH_20P-P2.54-V-M-R2-C10-S2.54",
+      "references": [
+        "J11",
+        "J12",
+        "J13"
+      ],
+      "mpns": [
+        "Z-21320110021001"
+      ],
+      "supplierParts": [
+        "C193453"
+      ],
+      "padCountPerComponent": 20,
+      "padShapesMm": [
+        "[\"ELLIPSE\", 1.6993, 1.6993]",
+        "[\"RECT\", 1.6993, 1.6993]"
       ],
       "datasheetMechanicalQualification": "pending",
       "pinOneOrientationReview": "pending_human"

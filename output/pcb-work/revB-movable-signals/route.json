@@ -1,0 +1,32 @@
+{
+  "sourceExport": "reports/pcb-dsn-gpio-clearance-fixed.json",
+  "sourceSha256": "7fa2ea38b5b0d9d3eb0eda36dde3b111ff79de93bd673c2fff4e59137bd9a597",
+  "preparedSha256": "ed7be488b628657675c3bac012198b9c03eb10344e0038255daf70330b2636e9",
+  "preservedWiringSha256": "2b6376ed2c36ddcbdb8e15efcb2fcd11050d234f1acb2af1312b7a685def3730",
+  "movableSignalPrimitiveCount": 728,
+  "protectedNets": [
+    "+3V3",
+    "+5V_DUT",
+    "+5V_SYS",
+    "BUCK_SW",
+    "GND",
+    "HSE_CLK",
+    "HSE_SRC",
+    "LIN_12V_IN",
+    "LIN_VSUP",
+    "USB_DM",
+    "USB_DP",
+    "VBUS_USB",
+    "VDDA_3V3",
+    "VREF_3V3"
+  ],
+  "signalLayers": [
+    "TopLayer",
+    "BottomLayer"
+  ],
+  "groundPlaneLayers": [
+    "Inner1",
+    "Inner2"
+  ],
+  "preparedDsn": "output/pcb-work/revB-movable-signals/route.dsn"
+}

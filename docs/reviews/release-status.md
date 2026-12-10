@@ -1,49 +1,50 @@
-# RevA 制造审查状态
+# 投板状态
 
-## 结论
+## 当前RevB工程
 
-2026-12-10：程序化电气与制造文件一致性检查通过，投板放行待完成。审查工程与制造文件位于 `output/easyeda-pro/`、`output/manufacturing-review/`。输出文件带 `REVIEW_ONLY` 前缀。
+2026-12-10，保留铜实验中的39项冲突已完成原生定位与修复。J11–J13已移入100×80mm板框。六页原理图包含104器件、127网络，严格ERC与逐脚网表审计通过。最终铺铜后原生DRC零违规、零未连线、失败规则零；1800条铜走线、304个过孔、4处铺铜，双内层GND且内层信号线零。当前保持 `REVIEW_ONLY`，人工与制造方必验项待签。
 
-## 已完成的检查
+## 修复与验证证据
 
-| 检查 | 证据 |
+| 项目 | 结果与证据 |
 | --- | --- |
-| 五页原理图，102 个器件，逐脚网表审计与严格 ERC 通过 | `reports/netlist-audit.json`、`reports/schematic-erc-raw.json` |
-| 416 个器件焊盘与原理图网络完全一致 | `reports/pcb-programmatic-audit.json` |
-| 四层实体叠层；双内层 GND 铺铜；内层信号线零 | `reports/pcb-state-routed.json` |
-| 铺铜后原生 DRC 零违规，失败规则零，未连线零 | `reports/pcb-state-routed.json` |
-| 关键铜几何、USB 两方向路径长度、VOS 无负载支路检查 | `reports/pcb-programmatic-audit.json` |
-| U1/U2/U6 外围焊盘尺寸与排距按厂家资料校正并回读；六份嵌入封装几何一致 | `reports/pcb-core-pad-qualification.json`、`reports/footprint-qualification-inventory.json`、`reports/embedded-footprint-audit.json` |
-| 最终 Gerber 中 U2 外围 1:1 与四窗、60µm 名义 NSMD；U6 外围 1:1 与双窗，EP 内过孔钻孔零 | `reports/manufacturing-programmatic-audit.json`、`reports/u2-manufacturing-guard.json` |
-| Gerber、BOM、CPL、iBOM 与文件散列 | `reports/manufacturing-programmatic-audit.json` |
-| BOM/CPL 各 102 个位号，MPN/采购编号/坐标/旋转一致；191 个过孔钻孔匹配 | `reports/manufacturing-programmatic-audit.json` |
-| 限流与 LIN 主上拉功耗计算 | `reports/electrical-limits.json` |
+| 原生冲突定位 | 63条间距记录、38组图元对；`reports/pcb-state-gpio-conflicts.json` |
+| 局部拆线 | 27条线、3个过孔；`design/gpio-copper-conflict-patch.json` |
+| 外层增量布线 | 最终0未连、0冲突；`output/pcb-work/revB-finalize/router.log` |
+| 原生导入修整 | 完整替换铜、恢复VDD75与BUCK_PG关键铜、微调过孔及合并同网冗余过孔 |
+| 最终原生检查 | `reports/pcb-state-routed.json`、`reports/pcb-programmatic-audit.json` |
+| 板内排针 | 470个器件焊盘中心均在板内；`reports/board-edge-pad-audit.json` |
+| 电源铺铜 | 输入5V与输出3V3两处顶层铜均有真实填充；Kelvin隔离守卫通过 |
+| 作者丝印 | `Designed by cursorhu`，字高1.0mm、线宽6mil；旧GPIO标签已移除 |
+| USB路径 | A方向差值0.08381mm，B方向0.00375mm；关键铜和VOS无负载分支守卫通过 |
 
-## 投板前待关闭
+## 制造审查文件
+
+RevB文件使用 `output/manufacturing-review/MCU_RevB_REVIEW_ONLY_*` 前缀，包含Gerber、钻孔、BOM、CPL与iBOM。逐位号MPN、坐标、方向、钻孔及源文件绑定结果见 `reports/manufacturing-programmatic-audit.json` 和 `reports/release-status.json`。RevA文件保留历史追溯。
+
+`output/review/candidate-manifest.json` 保存当前候选散列；`reports/native-checkpoint.json` 绑定源文件与原生结果。工程变化后执行 `bash scripts/refresh-review.sh` 刷新证据，再执行 `python3 scripts/audit-release.py --require-release` 核验投板门禁。
+
+## 投板前必验项
 
 | 门禁 | 所需证据 |
 | --- | --- |
-| 人工视觉复核 | 原理图、四层铜、回流、去耦、丝印、阻焊、装配、机械与制造预览逐项签署；2026-12-10 用户授权仅执行非视觉设计与程序化检查 |
-| USB 阻抗 | JLC04161H-3313 实际量产叠层、铜厚/阻焊与 90Ω 几何由制板厂确认；当前 5.5mil/6mil 主干几何保留为待确认 |
-| 全部封装与装配 | 30 种封装的焊盘、孔位、极性、本体、插拔空间、中心/旋转及采购完整型号逐项核对 |
-| 钢网与散热焊盘工艺 | U2 四窗与 U6 双窗的导出几何已检查；装配厂确认实际 0.125mm 钢网、加工公差、锡膏释放和回流工艺，保留实物检验记录 |
-| 源格式兼容项 | 原生生成记录的 `preferenceConfig` 与三个 `display` 必填字段触发严格格式检查；保留原生回读、兼容检查与工具问题记录 |
-| 工厂 CAM/DFM | 当前 DFM API 返回 `NOT_PRIVATE`；工厂核对铜到板边、钻孔、阻焊桥、钢网和孔槽 |
-| 采购与装配配置 | 下单时核对库存与替代料，固定 JP1/JP2/JP3 默认开路及贴装策略 |
-| 电气设计终审 | 完成全部电源/特殊引脚、接口保护、启动状态、电流预算、降压有效电容与功率热设计的资料级复核，样机实测按首板计划单独归档 |
+| 人工视觉复核 | 六页原理图、四铜层、回流、去耦、丝印、阻焊、装配、机械与制造预览逐项签署 |
+| USB阻抗 | 制板厂确认JLC04161H-3313实际叠层、铜厚、阻焊与90Ω几何；当前5.5mil/6mil主干待确认 |
+| 封装装配 | 31种封装的焊盘、孔位、极性、本体、插拔空间、中心与旋转逐项核对 |
+| 钢网散热工艺 | U2四窗、U6双窗导出守卫；厂家确认0.125mm钢网、公差、锡膏与回流工艺 |
+| 源格式兼容 | 原生序列化仍有4项严格schema缺字段；兼容检查与回读证据复核 |
+| 工厂CAM/DFM | DFM API返回 `NOT_PRIVATE`；工厂确认铜边、孔环、钻孔、阻焊桥与孔槽 |
+| 采购配置 | 完整型号、库存替代料、JP1/JP2/JP3默认开路与贴装策略 |
+| 电气终审 | 特殊引脚、保护、启动、电流、有效电容、瞬态与功率热设计资料复核 |
 
-## 版本与签署
+签署填写于 `docs/reviews/release-signoff.json`，并匹配当前候选散列。当前未执行生产下单。
 
-`output/review/candidate-manifest.json` 汇总原生工程、五页原理图、PCB、网表与制造文件散列；`reports/release-status.json` 记录程序化检查和八项待签门禁。`reports/native-checkpoint.json` 绑定原生检查结果与源文件版本。工程或输出变化后重新执行 `bash scripts/refresh-review.sh`，原有签署需匹配新的候选散列。
+## 回流专项复核
 
-`bash scripts/check-review.sh` 复跑离线守卫并校验已存原生结果的版本；它使用已存 ERC/DRC。`python3 scripts/audit-release.py --require-release` 要求八项门禁完成、复核人/日期/证据齐备且候选散列匹配。人工表单见 `human-review-handoff.md` 与 `release-signoff.json`，当前全部待签。
+新增4个24/12mil地过孔。SPI_SCK和两个CAN_L换层处新增回流孔距离约34mil；SPI_SCK_MCU受已有铜约束，新孔距108.23mil（2.749mm），超出free-router默认100mil分析阈值，保留人工复核。CAN_H/CAN_L存在层间分配差异；USB保持原关键铜。分析结果结合实际速率、走线和厂家叠层审查。
 
-## CAM 文件选择
+## 工厂交接与首板
 
-`Drill_PTH_Through.DRL` 已含全部过孔；`Drill_PTH_Through_Via.DRL` 是其过孔子集。提交钻孔时使用合并 PTH 文件和 NPTH 文件，将 Via 子集留作审查参考，避免重复加工。
+钻孔选择合并 `Drill_PTH_Through.DRL` 加 `Drill_NPTH_Through.DRL`，Via-only文件为重复子集。BOM/CPL原始编码UTF-16、制表分隔，附UTF-8逗号分隔副本；坐标原点为板中心。
 
-原生导出文件名扩展为 CSV，实际内容为 UTF-16/Tab。审查目录提供额外的 UTF-8/Comma 转换副本，保留原始导出。坐标原点位于板中心；CPL 坐标包含 mm 后缀，贴装厂导入时按实际格式核对。
-
-## 首板验证
-
-按 `bringup-test-plan.md` 执行。CP2102N MaxPower 编程并回读为 500mA 后安装 JP1；DUT 限额 100mA；LIN 外部输入 9～16V；接口逻辑 3.3V。USB 并发电流、挂起恢复、降压有效电容/瞬态/温升与 LIN 接口钳位保留实测记录。
+按 `bringup-test-plan.md` 限流上电。CP2102N MaxPower编程回读500mA后安装JP1，DUT限额100mA，LIN输入9～16V、逻辑3.3V。USB并发电流、降压瞬态、有效电容和温升实测独立归档。

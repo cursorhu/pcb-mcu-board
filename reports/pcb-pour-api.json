@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"namespace\": \"pcb_PrimitivePour\",\n  \"methods\": [\n    \"create\",\n    \"delete\",\n    \"get\",\n    \"getAll\",\n    \"getAllPrimitiveId\",\n    \"modify\",\n    \"rebuildAllCopperRegions\",\n    \"rebuildCopperRegionsByIds\",\n    \"rebuildCopperRegionsByLayer\",\n    \"rebuildPlaneCopperRegions\"\n  ]\n}"
+    }
+  ]
+}

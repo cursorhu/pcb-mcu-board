@@ -1,0 +1,121 @@
+[
+  {
+    "id": "c165948",
+    "manufacturer": "韩国韩荣",
+    "mpn": "TYPE-C-31-M-12",
+    "url": "https://item.szlcsc.com/datasheet/TYPE-C-31-M-12/177331.html",
+    "catalog_page": true
+  },
+  {
+    "id": "c7519",
+    "manufacturer": "ST(意法半导体)",
+    "mpn": "USBLC6-2SC6_C7519",
+    "url": "https://item.szlcsc.com/datasheet/USBLC6-2SC6/7996.html",
+    "catalog_page": true
+  },
+  {
+    "id": "c151237",
+    "manufacturer": "Littelfuse(美国力特)",
+    "mpn": "SM24CANB-02HTG",
+    "url": "https://item.szlcsc.com/datasheet/SM24CANB-02HTG/162577.html",
+    "catalog_page": true
+  },
+  {
+    "id": "c2759843",
+    "manufacturer": "Leiditech(雷卯电子)",
+    "mpn": "PESD1LIN",
+    "url": "https://item.szlcsc.com/datasheet/PESD1LIN/2879109.html",
+    "catalog_page": true
+  },
+  {
+    "id": "c5155080",
+    "manufacturer": "SAMTEC",
+    "mpn": "FTSH-105-01-L-DV-K",
+    "url": "https://item.szlcsc.com/datasheet/FTSH-105-01-L-DV-K/5783631.html",
+    "catalog_page": true
+  },
+  {
+    "id": "c2908604",
+    "manufacturer": "HCTL(华灿天禄)",
+    "mpn": "XH-6A",
+    "url": "https://item.szlcsc.com/datasheet/XH-6A/3184375.html",
+    "catalog_page": true
+  },
+  {
+    "id": "c2908606",
+    "manufacturer": "HCTL(华灿天禄)",
+    "mpn": "XH-8A",
+    "url": "https://item.szlcsc.com/datasheet/XH-8A/3184377.html",
+    "catalog_page": true
+  },
+  {
+    "id": "c2904944",
+    "manufacturer": "DEALON(德艺隆)",
+    "mpn": "XH-4A",
+    "url": "https://item.szlcsc.com/datasheet/XH-4A/3172229.html",
+    "catalog_page": true
+  },
+  {
+    "id": "c318884",
+    "manufacturer": "XKB Connection(中国星坤)",
+    "mpn": "TS-1187A-B-A-B",
+    "url": "https://item.szlcsc.com/datasheet/TS-1187A-B-A-B/299976.html",
+    "catalog_page": true
+  },
+  {
+    "id": "c206035",
+    "manufacturer": "TI(德州仪器)",
+    "mpn": "SN74LVC2G125DCTR",
+    "url": "https://www.ti.com/cn/lit/ds/symlink/sn74lvc2g125.pdf",
+    "catalog_page": false
+  },
+  {
+    "id": "c3024449",
+    "manufacturer": "ST(先科)",
+    "mpn": "BAV21W",
+    "url": "https://item.szlcsc.com/datasheet/BAV21W/3551222.html",
+    "catalog_page": true
+  },
+  {
+    "id": "c2480",
+    "manufacturer": "MDD(辰达半导体)",
+    "mpn": "SS14_C2480",
+    "url": "https://item.szlcsc.com/datasheet/SS14/2857.html",
+    "catalog_page": true
+  },
+  {
+    "id": "c2908601",
+    "manufacturer": "HCTL(华灿天禄)",
+    "mpn": "XH-3A",
+    "url": "https://item.szlcsc.com/datasheet/XH-3A/3184372.html",
+    "catalog_page": true
+  },
+  {
+    "id": "c2908600",
+    "manufacturer": "HCTL(华灿天禄)",
+    "mpn": "XH-2A",
+    "url": "https://item.szlcsc.com/datasheet/XH-2A/3184371.html",
+    "catalog_page": true
+  },
+  {
+    "id": "c330065",
+    "manufacturer": "JJW(捷捷微)",
+    "mpn": "SMBJ18CA",
+    "url": "https://item.szlcsc.com/datasheet/SMBJ18CA/309757.html",
+    "catalog_page": true
+  },
+  {
+    "id": "c17313",
+    "manufacturer": "BOURNS",
+    "mpn": "MF-MSMF050-2",
+    "url": "https://item.szlcsc.com/datasheet/MF-MSMF050-2/17998.html",
+    "catalog_page": true
+  },
+  {
+    "id": "c913207",
+    "manufacturer": "BOURNS",
+    "mpn": "SRN4018-2R2M",
+    "url": "https://item.szlcsc.com/datasheet/SRN4018-2R2M/983428.html",
+    "catalog_page": true
+  }
+]

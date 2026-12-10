@@ -1,0 +1,70 @@
+2026-12-10 16:17:50.870 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-10 16:17:50.871 INFO   Hardware: 24 CPU cores, 32742 MB RAM
+2026-12-10 16:17:51.162 INFO   [7B61A8\90AB61] Loading board file 'route.dsn'...
+2026-12-10 16:17:51.322 INFO   1 multi-pin net-tie cluster(s) identified and indexed.
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin 'f0019cd1fc85d26150' (ID 493) is outside board outline at (2070240,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin 'f0019cd1fc85d26149' (ID 492) is outside board outline at (2070240,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin 'f0019cd1fc85d26148' (ID 491) is outside board outline at (2170240,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin 'f0019cd1fc85d26147' (ID 490) is outside board outline at (2170240,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin 'f0019cd1fc85d26146' (ID 489) is outside board outline at (2270240,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin 'f0019cd1fc85d26145' (ID 488) is outside board outline at (2270240,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin 'f0019cd1fc85d26144' (ID 487) is outside board outline at (2370240,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin 'f0019cd1fc85d26143' (ID 486) is outside board outline at (2370240,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin 'f0019cd1fc85d26142' (ID 485) is outside board outline at (2470240,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin 'f0019cd1fc85d26141' (ID 484) is outside board outline at (2470240,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin 'f0019cd1fc85d26140' (ID 483) is outside board outline at (2570240,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin 'f0019cd1fc85d26139' (ID 482) is outside board outline at (2570240,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin 'f0019cd1fc85d26138' (ID 481) is outside board outline at (2670240,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin 'f0019cd1fc85d26137' (ID 480) is outside board outline at (2670240,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin 'f0019cd1fc85d26136' (ID 479) is outside board outline at (2770240,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin 'f0019cd1fc85d26135' (ID 478) is outside board outline at (2770240,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin 'f0019cd1fc85d26134' (ID 477) is outside board outline at (2870240,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin 'f0019cd1fc85d26133' (ID 476) is outside board outline at (2870240,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin 'f0019cd1fc85d26132' (ID 475) is outside board outline at (2970240,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin 'f0019cd1fc85d26131' (ID 474) is outside board outline at (2970240,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '1b1bcc34630cc0f850' (ID 473) is outside board outline at (1040550,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '1b1bcc34630cc0f849' (ID 472) is outside board outline at (1040550,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '1b1bcc34630cc0f848' (ID 471) is outside board outline at (1140550,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '1b1bcc34630cc0f847' (ID 470) is outside board outline at (1140550,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '1b1bcc34630cc0f846' (ID 469) is outside board outline at (1240550,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '1b1bcc34630cc0f845' (ID 468) is outside board outline at (1240550,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '1b1bcc34630cc0f844' (ID 467) is outside board outline at (1340550,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '1b1bcc34630cc0f843' (ID 466) is outside board outline at (1340550,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '1b1bcc34630cc0f842' (ID 465) is outside board outline at (1440550,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '1b1bcc34630cc0f841' (ID 464) is outside board outline at (1440550,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '1b1bcc34630cc0f840' (ID 463) is outside board outline at (1540550,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '1b1bcc34630cc0f839' (ID 462) is outside board outline at (1540550,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '1b1bcc34630cc0f838' (ID 461) is outside board outline at (1640550,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '1b1bcc34630cc0f837' (ID 460) is outside board outline at (1640550,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '1b1bcc34630cc0f836' (ID 459) is outside board outline at (1740550,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '1b1bcc34630cc0f835' (ID 458) is outside board outline at (1740550,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '1b1bcc34630cc0f834' (ID 457) is outside board outline at (1840550,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '1b1bcc34630cc0f833' (ID 456) is outside board outline at (1840550,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '1b1bcc34630cc0f832' (ID 455) is outside board outline at (1940550,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '1b1bcc34630cc0f831' (ID 454) is outside board outline at (1940550,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '5bcb6f4c2d5699d250' (ID 453) is outside board outline at (10870,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '5bcb6f4c2d5699d249' (ID 452) is outside board outline at (10870,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '5bcb6f4c2d5699d248' (ID 451) is outside board outline at (110870,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '5bcb6f4c2d5699d247' (ID 450) is outside board outline at (110870,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '5bcb6f4c2d5699d246' (ID 449) is outside board outline at (210870,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '5bcb6f4c2d5699d245' (ID 448) is outside board outline at (210870,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '5bcb6f4c2d5699d244' (ID 447) is outside board outline at (310870,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '5bcb6f4c2d5699d243' (ID 446) is outside board outline at (310870,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '5bcb6f4c2d5699d242' (ID 445) is outside board outline at (410870,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '5bcb6f4c2d5699d241' (ID 444) is outside board outline at (410870,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '5bcb6f4c2d5699d240' (ID 443) is outside board outline at (510870,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '5bcb6f4c2d5699d239' (ID 442) is outside board outline at (510870,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '5bcb6f4c2d5699d238' (ID 441) is outside board outline at (610870,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '5bcb6f4c2d5699d237' (ID 440) is outside board outline at (610870,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '5bcb6f4c2d5699d236' (ID 439) is outside board outline at (710870,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '5bcb6f4c2d5699d235' (ID 438) is outside board outline at (710870,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '5bcb6f4c2d5699d234' (ID 437) is outside board outline at (810870,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '5bcb6f4c2d5699d233' (ID 436) is outside board outline at (810870,-271950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '5bcb6f4c2d5699d232' (ID 435) is outside board outline at (910870,-371950).
+2026-12-10 16:17:51.322 WARN   Design Error: Component 'u1' pin '5bcb6f4c2d5699d231' (ID 434) is outside board outline at (910870,-271950).
+2026-12-10 16:17:51.322 INFO   Auto-detected differential pair: USB (USB_DP, USB_DM)
+2026-12-10 16:17:51.322 INFO   [7B61A8\90AB61] Job '7B61A8\90AB61' started at 2026-12-10T08:17:51.322421626Z.
+2026-12-10 16:17:51.366 INFO   [7B61A8\90AB61] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-10 16:17:51.428 INFO   [7B61A8\90AB61] Auto-routing stage started on board 'df17f56d5969f3e55971dd1034c7bd4b' with baseline score 37.38 for 303 unrouted items.
+2026-12-10 16:18:41.833 INFO   [7B61A8\90AB61] Auto-routing pass #1 on board 'df17f56d5969f3e55971dd1034c7bd4b' was completed in 50.38 seconds with score 617.86 (92 unrouted and 0 violations).
+2026-12-10 16:19:50.650 INFO   [7B61A8\90AB61] Auto-routing pass #2 on board '376861b39015199a50ca661a6ca8f106' was completed in 68.59 seconds with score 646.94 (85 unrouted and 0 violations).
