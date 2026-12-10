@@ -1,0 +1,28 @@
+[
+  {
+    "id": "c175051",
+    "mpn": "CR2010F1K00E04Z",
+    "manufacturer": "EVER OHMS(天二科技)",
+    "url": "https://item.szlcsc.com/datasheet/CR2010F1K00E04Z/186441.html",
+    "catalog_page": true,
+    "retrieved_at": "2026-12-09T11:03:52.800871+00:00",
+    "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20250725/88D6B0FBDD5EA0CBAC61CDC8208240BE.pdf",
+    "status": "downloaded-and-pdf-validated",
+    "path": "docs/evidence/c175051.pdf",
+    "sha256": "38f1969852daf97b6af2d90e4af6558ecad325869999c9d756672bf7c3664bbb",
+    "bytes": 919975
+  },
+  {
+    "id": "c58901",
+    "mpn": "PESD1LIN,115",
+    "manufacturer": "Nexperia(安世)",
+    "url": "https://item.szlcsc.com/datasheet/PESD1LIN%252C115/59946.html",
+    "catalog_page": true,
+    "retrieved_at": "2026-12-09T11:03:52.801317+00:00",
+    "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20150917/1457707389747.pdf",
+    "status": "downloaded-and-pdf-validated",
+    "path": "docs/evidence/c58901.pdf",
+    "sha256": "1a643aaecfa380dad65c6fb4b178082689f3dbcbabff571c6660503ef91abedd",
+    "bytes": 200620
+  }
+]

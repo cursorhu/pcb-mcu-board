@@ -1,0 +1,22 @@
+Title:           
+Subject:         
+Keywords:        
+Author:          
+Creator:         
+Producer:        Foxit Reader PDF Printer Version 7.1.0.112
+CreationDate:    Wed Apr 15 14:29:31 2015 CST
+ModDate:         Wed Apr 15 14:29:31 2015 CST
+Custom Metadata: no
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           3
+Encrypted:       no
+Page size:       595.276 x 841.89 pts (A4)
+Page rot:        0
+File size:       556578 bytes
+Optimized:       no
+PDF version:     1.7

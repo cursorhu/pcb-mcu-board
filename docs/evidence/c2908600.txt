@@ -1,0 +1,84 @@
+    1   2                          3                                        4                          5
+
+
+                                                                                     SPECIFICATIONS
+                                                                                     1、Current Rating: 3A AC, DC
+                                                                                     2、Voltage Rating: 250V AC, DC
+                                                                                     3、Temperatuer Range: -25℃~ +85℃
+                                                                                     4、Contact Resistance: 20mΩ Max
+                                                                                     5、Insulation Resistance：1000mΩ Min
+                                                                                     6、Withstanding Voltang：1000V AC/minute
+                                                                                     7、Material: Wafer Nylon66 UL94-VO
+                                                                                        PIN Brass Tin-plated
+A
+
+
+
+
+                                                                                                                                                   A
+                                                                                                                                   Dimensions mm
+                                                                                         Circuit        Part NO.
+                                                                                                                                     A       B
+                                                                                            2         HC-XH-2A-X                   2.50    7.50
+                                                                                            3         HC-XH-3A-X                   5.00    10.00
+                                                                                            4         HC-XH-4A-X                   7.50    12.50
+                                                                                            5         HC-XH-5A-X                   10.00 15.00
+                                                                                            6         HC-XH-6A-X                   12.50 17.50
+                                                                                            7         HC-XH-7A-X                   15.00 20.00
+                                                                                            8         HC-XH-8A-X                   17.50 22.50
+                                                                                            9         HC-XH-9A-X                   20.00 25.00
+                                                                                            10        HC-XH-10A-X                  22.50 27.50
+                                                                                            11        HC-XH-11A-X                  25.00 30.00
+B
+
+
+
+
+                                                                                                                                                   B
+                                                                                            12        HC-XH-12A-X                  27.50 32.50
+                                                                                            13        HC-XH-13A-X                  30.00 35.00
+                                                                                            14        HC-XH-14A-X                  32.50 37.50
+                                                                                            15        HC-XH-15A-X                  35.00 40.00
+                                                                                            16        HC-XH-16A-X                  37.50 42.50
+
+
+
+
+                                                                                                   HC-XH - N*** - *
+                                                                                                           Pin   Type     Colour
+                                                                                                                 A=直针     G=白色(加强)
+C
+
+
+
+
+                                                                                                                                                   C
+                                                                                                                 AW=弯针    M=米色
+                                                                                                                 ALT=立贴   R=红色
+                                                                                                                 AWT=卧贴   L=蓝色
+                                                                                                                          B=黑色
+                                                                                                                          Y=黄色
+                                                                                                                          P=紫色
+
+
+
+
+                                                     GENERL TOLERANCE     制 图
+                                                                         DRAWING            深圳市华灿天禄电子有限公司
+                                                                          审 核                ShenzhenhuacantianluELECTRONICS CO.,LTD
+                                                      DIM       TOL        CHECK
+                                                      X.X     ±0.30       批 准           产品名称                                         版 本     A
+                                                                         APPROVAL        TITLE
+                                                                                                      XH(TJC3) 直针                     REV.
+                                                      X.XX    ±0.20       比 例           产品料号                                         单 位
+            1        初版发行
+                                                                           SCALE        PART NO.     HC-XH-NA-X                      UNITS
+                                                                                                                                             mm
+                                                      X.XXX   ±0.10
+            序号      变更内容                 日 期                              投 影            材 料                                         页 次
+            No.   MODIFY CONTENT       MODIFY DATE
+                                                      Angle   ±3.0°
+                                                                        Projection      MATERIAL                                     SHEET
+                                                                                                                                             1/1
+    1   2                          3                                        4                          5
+

@@ -1,0 +1,21 @@
+{
+  "recordedAt": "2026-12-10T03:28:05.423187+00:00",
+  "scope": "Source and raw-result identity captured after refresh-review native execution and manufacture export",
+  "files": {
+    "output/easyeda-pro/mcu-peripheral-test-board/MCU Peripheral Test Board.eprj3": "ad4ad5a289ed08ece06d078c013afd75bdf53ea2439d3b87b1d4fd9a21899550",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P1.esch2": "0757dd758f42f9b036d794a04c1cf02f8a21ca2df03b44d6e3d5a5773cfff62c",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P2.esch2": "44c7c0a9a3db1d57490e290fc2ee11d671c0a234a653eb8a9aa722743801aa1e",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P3.esch2": "feb8e538017f5a7c5f5daec3ba9cb3f16d9a56341b6418841eedfc5f24ff3287",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P4.esch2": "afd84f979a211c3a54923fbfb4e36447a04febc7ee6ad304d357fe94497feec1",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P5.esch2": "4f8aa4faa1dfd78ad1dd815bae99279af8dc55ee627919b736791e22de45f588",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "78d54f0330be94d7d0f6e60fc5c593404061f291b19b126a5762e91f005c06cc",
+    "reports/schematic-erc-raw.json": "573bf6a29da1ce654d5fcc216a319ac0411dbcef924f06782610b651009381cd",
+    "reports/pcb-pad-audit.json": "05a969514d512da1d2c172e55f309913e00034cf6f5275203d06ae26a6cf2d45",
+    "reports/pcb-state-routed.json": "53362435e634d66edde0365fb217afd79b10eae98b349930e98b75b12aad938e",
+    "reports/pcb-assembly-inventory.json": "03a6d0e8362d348592e2630951fa8b093ecd7f4fa6218c5fb62126ffd97af7bf",
+    "output/review/native-netlist.json": "cc5a116c7a053605cd5f23733f2ef606e384b57596f43d33479d2578f38a8620",
+    "reports/pcb-source-validation.json": "d9fd00186d13f692645840527a268144b6f5855e9e73315667ab5c1a3296aecc",
+    "reports/pcb-source-compat-validation.json": "dadd85a4f8a684ff72d5f8dd8a5de000e9eca13e5805ea20fcc1737f5dbe670a",
+    "reports/manufacturing-export.json": "ae8808bc69b817726562bb128a2a3b8234f89b3ab8a28b7ced2cca35e1099843"
+  }
+}

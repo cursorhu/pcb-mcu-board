@@ -1,0 +1,19 @@
+Title:           模型
+Creator:         AutoCAD 2017 - 简体中文 (Simplified Chinese) 2017 (21.0s (LMS Tech))
+Producer:        pdfplot13.hdi 13.00.052.000
+CreationDate:    Sat Apr  8 07:18:39 2023 CST
+ModDate:         Mon Jul  3 16:30:07 2023 CST
+Custom Metadata: no
+Metadata Stream: yes
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           1
+Encrypted:       no
+Page size:       842 x 595 pts (A4)
+Page rot:        0
+File size:       187154 bytes
+Optimized:       no
+PDF version:     1.6

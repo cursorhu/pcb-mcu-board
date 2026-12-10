@@ -1,0 +1,18 @@
+Creator:         Adobe Acrobat 10.1
+Producer:        Adobe Acrobat 10.1 Image Conversion Plug-in
+CreationDate:    Thu Jan  9 21:46:28 2020 CST
+ModDate:         Thu Jan  9 21:47:18 2020 CST
+Custom Metadata: no
+Metadata Stream: yes
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           1
+Encrypted:       no
+Page size:       3048 x 2316 pts
+Page rot:        0
+File size:       805305 bytes
+Optimized:       yes
+PDF version:     1.6

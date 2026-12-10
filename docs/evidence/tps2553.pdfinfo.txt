@@ -1,0 +1,23 @@
+Title:           TPS255xx Precision Adjustable Current-Limited Power-Distribution Switches datasheet (Rev. G)
+Subject:         Data Sheet
+Keywords:        SLVS841G
+Author:          Texas Instruments, Incorporated [SLVS841,G
+]
+Creator:         Antenna House XSL Formatter V7.4 MR13 Windows : 7.4.14.68070 (2025-09-19T10:02+09)
+Producer:        iText 2.1.7 by 1T3XT
+CreationDate:    Fri Nov 20 14:30:36 2026 CST
+ModDate:         Fri Nov 20 14:30:36 2026 CST
+Custom Metadata: no
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           46
+Encrypted:       no
+Page size:       612 x 792 pts (letter)
+Page rot:        0
+File size:       2470936 bytes
+Optimized:       no
+PDF version:     1.6

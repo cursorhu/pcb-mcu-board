@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"lcsc\": \"C3024449\",\n  \"name\": \"BAV21W\",\n  \"manufacturer\": \"ST(先科)\",\n  \"footprint\": \"SOD-123\",\n  \"datasheet\": \"https://item.szlcsc.com/datasheet/BAV21W/3551222.html\",\n  \"description\": \"二极管配置:1个独立式;整流电流:200mA;直流反向耐压(Vr):200V;正向压降(Vf):1V@100mA;反向恢复时间(Trr):50ns;\",\n  \"pinCount\": 2,\n  \"bbox\": {\n    \"minX\": -20,\n    \"maxX\": 20,\n    \"minY\": 0,\n    \"maxY\": 0\n  },\n  \"diodeHint\": {\n    \"cathodePin\": \"1\",\n    \"anodePin\": \"2\",\n    \"source\": \"symbol\"\n  },\n  \"pins\": [\n    {\n      \"num\": \"2\",\n      \"name\": \"A\",\n      \"type\": \"Undefined\",\n      \"x\": 20,\n      \"y\": 0,\n      \"symRot\": 180\n    },\n    {\n      \"num\": \"1\",\n      \"name\": \"K\",\n      \"type\": \"Undefined\",\n      \"x\": -20,\n      \"y\": 0,\n      \"symRot\": 0\n    }\n  ]\n}"
+    }
+  ]
+}

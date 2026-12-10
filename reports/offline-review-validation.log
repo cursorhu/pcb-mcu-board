@@ -1,0 +1,104 @@
+{"recordedHashesPassed": true, "pdfCount": 31, "unlinkedFiles": ["docs/evidence/stm32g474-ds12288.pdf", "docs/evidence/tlin1029a-q1.pdf"], "issues": []}
+{
+  "design_sha256": "62a4acf0df09af4ead96b21d61b8b3471378dcd125914c5c11dab05cb528dab9",
+  "source_files": [
+    "docs/evidence/tps2553.pdf",
+    "docs/evidence/c175051.pdf",
+    "docs/evidence/esd1lin24-q1.pdf",
+    "docs/evidence/c330065.pdf"
+  ],
+  "main_current_limit": {
+    "minimum_mA": 343.3188739738179,
+    "maximum_mA": 439.43491799592994
+  },
+  "dut_current_limit": {
+    "minimum_mA": 104.1418506529273,
+    "maximum_mA": 145.7389450344681
+  },
+  "usb_direct_load_budget_mA": 60.565082004070064,
+  "lin_master_pullup": {
+    "input_max_V": 16,
+    "resistor_min_ohm": 990,
+    "power_upper_bound_W": 0.2585858585858586,
+    "rating_W_through_70C": 0.75,
+    "rating_utilization": 0.3447811447811448,
+    "legacy_250mW_utilization": 1.0343434343434343
+  },
+  "lin_supply_protection": {
+    "smbj18ca_clamp_V_at_20_6A": 29.2,
+    "C29_rating_V": 50,
+    "clamp_to_cap_rating_margin_V": 20.8
+  },
+  "qualification_open": [
+    "Measure direct USB loads across voltage, temperature and USB states; CP2102N current table provides typical values.",
+    "Measure total input current during concurrent CAN dominant, DUT load and MCU peripheral activity.",
+    "Verify USB 500mA descriptor by readback before fitting JP1.",
+    "Qualify LIN clamp at the board connector; ESD1LIN24 table provides typical clamping voltage.",
+    "Validate buck effective output capacitance, transient response and thermal performance on the final layout."
+  ],
+  "checks": {
+    "dut_100mA_below_minimum_limit": true,
+    "main_max_below_500mA": true,
+    "pullup_below_50percent_rating": true,
+    "lin_cap_above_supply_tvs_clamp": true
+  },
+  "calculated_checks_passed": true
+}
+{
+  "components": 102,
+  "expectedComponents": 102,
+  "issues": [],
+  "passed": true
+}
+{
+  "passed": true,
+  "counts": {
+    "components": 102,
+    "pads": 416,
+    "tracks": 1190,
+    "vias": 191,
+    "pours": 2
+  },
+  "issues": [],
+  "usb": [
+    {
+      "orientation": "A",
+      "positiveMm": 12.901197713145347,
+      "negativeMm": 12.815039070324543,
+      "mismatchMm": 0.08615864282080388
+    },
+    {
+      "orientation": "B",
+      "positiveMm": 14.0577209252864,
+      "negativeMm": 14.055713798374535,
+      "mismatchMm": 0.002007126911864887
+    }
+  ]
+}
+{"passed": true, "issues": [], "copies": {"U1": 2, "U2": 2, "U6": 2}}
+{"components": 102, "footprints": 30, "openFindings": 3}
+{
+  "passed": true,
+  "fixtures": {
+    "current_export_passes": true,
+    "old_central_block_rejected": true,
+    "missing_window_rejected": true,
+    "duplicate_window_rejected": true,
+    "undersize_mask_rejected": true,
+    "u6_missing_windows_rejected": true
+  }
+}
+{
+  "passed": true,
+  "issues": [],
+  "bomComponents": 102,
+  "cplComponents": 102,
+  "viaDrills": 191
+}
+{
+  "programmaticChecksPassed": true,
+  "fabricationReleased": false,
+  "candidateSha256": "2fd93afdf965c3d5f93738aac3e7b519ac98db083e36b63a7eda37f84310ec4c",
+  "inputMismatches": []
+}
+Open mandatory gates: human_visual_review, manufacturer_stackup_impedance, complete_footprint_assembly_review, stencil_process, native_source_format_compatibility, factory_cam_dfm, purchasing_assembly_configuration, electrical_design_review

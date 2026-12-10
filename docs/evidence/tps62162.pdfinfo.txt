@@ -1,0 +1,23 @@
+Title:           TPS6216x 3-V to 17-V, 1-A Step-Down Converters	 with DCS-Control™ datasheet (Rev. E)
+Subject:         Data Sheet
+Keywords:        , SLVSAM2,SLVSAM2E
+Author:          Texas Instruments, Incorporated [SLVSAM2,E
+]
+Creator:         TopLeaf 8.0.019
+Producer:        iText 2.1.7 by 1T3XT
+CreationDate:    Fri Sep  4 14:05:49 2026 CST
+ModDate:         Fri Sep  4 14:05:49 2026 CST
+Custom Metadata: no
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            AcroForm
+JavaScript:      no
+Pages:           42
+Encrypted:       no
+Page size:       612 x 792 pts (letter)
+Page rot:        0
+File size:       2784747 bytes
+Optimized:       no
+PDF version:     1.6

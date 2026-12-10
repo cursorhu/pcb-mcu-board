@@ -1,0 +1,49 @@
+[
+  {
+    "id": "c175051",
+    "mpn": "CR2010F1K00E04Z",
+    "url": "https://item.szlcsc.com/datasheet/CR2010F1K00E04Z/186441.html",
+    "catalog_page": true,
+    "retrieved_at": "2026-12-09T11:25:48.613362+00:00",
+    "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20250725/88D6B0FBDD5EA0CBAC61CDC8208240BE.pdf",
+    "status": "downloaded-and-pdf-validated",
+    "path": "docs/evidence/c175051.pdf",
+    "sha256": "38f1969852daf97b6af2d90e4af6558ecad325869999c9d756672bf7c3664bbb",
+    "bytes": 919975
+  },
+  {
+    "id": "esd1lin24-q1",
+    "mpn": "ESD1LIN24DYFRQ1",
+    "url": "https://www.ti.com/lit/ds/symlink/esd1lin24-q1.pdf",
+    "retrieved_at": "2026-12-09T11:25:48.613753+00:00",
+    "document_url": "https://www.ti.com/lit/ds/symlink/esd1lin24-q1.pdf",
+    "status": "downloaded-and-pdf-validated",
+    "path": "docs/evidence/esd1lin24-q1.pdf",
+    "sha256": "56cf3ea20ae4ab5558a2196dcb7ec56db5819b99dafaed5192952e22db8370eb",
+    "bytes": 2315514
+  },
+  {
+    "id": "c124375",
+    "mpn": "B-2100S02P-A110",
+    "url": "https://item.szlcsc.com/datasheet/B-2100S02P-A110/125650.html",
+    "catalog_page": true,
+    "retrieved_at": "2026-12-09T11:25:48.613992+00:00",
+    "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20221019/2EE72DAC61CAA62C0A53546E211F9C15.pdf",
+    "status": "downloaded-and-pdf-validated",
+    "path": "docs/evidence/c124375.pdf",
+    "sha256": "4b1a52c04934f83246bd70a2d592be7c3b947f1981ab834ce22fa85511a1717f",
+    "bytes": 460119
+  },
+  {
+    "id": "c13585",
+    "mpn": "CL31A106KBHNNNE",
+    "url": "https://item.szlcsc.com/datasheet/CL31A106KBHNNNE/14236.html",
+    "catalog_page": true,
+    "retrieved_at": "2026-12-09T11:25:48.614402+00:00",
+    "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20160218/1457707763339.pdf",
+    "status": "downloaded-and-pdf-validated",
+    "path": "docs/evidence/c13585.pdf",
+    "sha256": "96baebe4bd0ce363e87be28b5b003f511f1502e084a6fc4f02333ded56c808f6",
+    "bytes": 7856403
+  }
+]

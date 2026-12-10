@@ -1,0 +1,727 @@
+{
+  "date": "2026-12-10",
+  "recordedHashesPassed": true,
+  "issues": [],
+  "pdfCount": 31,
+  "unlinkedFiles": [
+    "docs/evidence/stm32g474-ds12288.pdf",
+    "docs/evidence/tlin1029a-q1.pdf"
+  ],
+  "documents": [
+    {
+      "file": "docs/evidence/ase-8mhz.pdf",
+      "bytes": 406886,
+      "sha256": "5f5a3070e85cac34ace32dc6dfbec8066f5b09e63e19ca7084fb208296e261f1",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-sources-results.json",
+          "id": "ase-8mhz",
+          "manufacturer": "Abracon",
+          "mpn": "ASE-8.000MHZ-LC-T",
+          "url": "https://abracon.com/Oscillators/ASEseries.pdf",
+          "retrieved_at": "2026-12-09T10:05:24.629681+00:00",
+          "document_url": "https://abracon.com/Oscillators/ASEseries.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/ase-8mhz.pdf",
+          "sha256": "5f5a3070e85cac34ace32dc6dfbec8066f5b09e63e19ca7084fb208296e261f1",
+          "bytes": 406886
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/ase-8mhz.txt"
+    },
+    {
+      "file": "docs/evidence/c124375.pdf",
+      "bytes": 460119,
+      "sha256": "4b1a52c04934f83246bd70a2d592be7c3b947f1981ab834ce22fa85511a1717f",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-final-protection-results.json",
+          "id": "c124375",
+          "mpn": "B-2100S02P-A110",
+          "url": "https://item.szlcsc.com/datasheet/B-2100S02P-A110/125650.html",
+          "catalog_page": true,
+          "retrieved_at": "2026-12-09T11:25:48.613992+00:00",
+          "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20221019/2EE72DAC61CAA62C0A53546E211F9C15.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/c124375.pdf",
+          "sha256": "4b1a52c04934f83246bd70a2d592be7c3b947f1981ab834ce22fa85511a1717f",
+          "bytes": 460119
+        },
+        {
+          "recordFile": "docs/evidence/mcu-header-evidence-results.json",
+          "id": "c124375",
+          "mpn": "B-2100S02P-A110",
+          "manufacturer": "Ckmtw(灿科盟)",
+          "url": "https://item.szlcsc.com/datasheet/B-2100S02P-A110/125650.html",
+          "catalog_page": true,
+          "retrieved_at": "2026-12-09T11:14:45.898026+00:00",
+          "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20221019/2EE72DAC61CAA62C0A53546E211F9C15.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/c124375.pdf",
+          "sha256": "4b1a52c04934f83246bd70a2d592be7c3b947f1981ab834ce22fa85511a1717f",
+          "bytes": 460119
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/c124375.txt"
+    },
+    {
+      "file": "docs/evidence/c13585.pdf",
+      "bytes": 7856403,
+      "sha256": "96baebe4bd0ce363e87be28b5b003f511f1502e084a6fc4f02333ded56c808f6",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-final-protection-results.json",
+          "id": "c13585",
+          "mpn": "CL31A106KBHNNNE",
+          "url": "https://item.szlcsc.com/datasheet/CL31A106KBHNNNE/14236.html",
+          "catalog_page": true,
+          "retrieved_at": "2026-12-09T11:25:48.614402+00:00",
+          "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20160218/1457707763339.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/c13585.pdf",
+          "sha256": "96baebe4bd0ce363e87be28b5b003f511f1502e084a6fc4f02333ded56c808f6",
+          "bytes": 7856403
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/c13585.txt"
+    },
+    {
+      "file": "docs/evidence/c151237.pdf",
+      "bytes": 833643,
+      "sha256": "8dcad3619453645fc4b391bad26320aeab35b7631b0231d9edd103fa536ee16f",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-additions-results.json",
+          "id": "c151237",
+          "manufacturer": "Littelfuse(美国力特)",
+          "mpn": "SM24CANB-02HTG",
+          "url": "https://item.szlcsc.com/datasheet/SM24CANB-02HTG/162577.html",
+          "catalog_page": true,
+          "retrieved_at": "2026-12-09T10:27:13.795078+00:00",
+          "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20171201/C151237_15121179073421156494.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/c151237.pdf",
+          "sha256": "8dcad3619453645fc4b391bad26320aeab35b7631b0231d9edd103fa536ee16f",
+          "bytes": 833643
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/c151237.txt"
+    },
+    {
+      "file": "docs/evidence/c165948.pdf",
+      "bytes": 118176,
+      "sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-additions-results.json",
+          "id": "c165948",
+          "manufacturer": "韩国韩荣",
+          "mpn": "TYPE-C-31-M-12",
+          "url": "https://item.szlcsc.com/datasheet/TYPE-C-31-M-12/177331.html",
+          "catalog_page": true,
+          "retrieved_at": "2026-12-09T10:27:13.793924+00:00",
+          "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20220525/466408E853115E789EDB0DDC29077C05.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/c165948.pdf",
+          "sha256": "6ae33d50ac47820114661138dc4e4659f40fdc5d4f485b46685dfec338da1a9e",
+          "bytes": 118176
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/c165948.txt"
+    },
+    {
+      "file": "docs/evidence/c17313.pdf",
+      "bytes": 386743,
+      "sha256": "1cfc3ae1da3d5aed41e614d85d3c01dea2fa67d14c760e882e400a1138ee1cd8",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-additions-results.json",
+          "id": "c17313",
+          "manufacturer": "BOURNS",
+          "mpn": "MF-MSMF050-2",
+          "url": "https://item.szlcsc.com/datasheet/MF-MSMF050-2/17998.html",
+          "catalog_page": true,
+          "retrieved_at": "2026-12-09T10:27:16.229351+00:00",
+          "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20161125/1480068354310.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/c17313.pdf",
+          "sha256": "1cfc3ae1da3d5aed41e614d85d3c01dea2fa67d14c760e882e400a1138ee1cd8",
+          "bytes": 386743
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/c17313.txt"
+    },
+    {
+      "file": "docs/evidence/c175051.pdf",
+      "bytes": 919975,
+      "sha256": "38f1969852daf97b6af2d90e4af6558ecad325869999c9d756672bf7c3664bbb",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-final-protection-results.json",
+          "id": "c175051",
+          "mpn": "CR2010F1K00E04Z",
+          "url": "https://item.szlcsc.com/datasheet/CR2010F1K00E04Z/186441.html",
+          "catalog_page": true,
+          "retrieved_at": "2026-12-09T11:25:48.613362+00:00",
+          "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20250725/88D6B0FBDD5EA0CBAC61CDC8208240BE.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/c175051.pdf",
+          "sha256": "38f1969852daf97b6af2d90e4af6558ecad325869999c9d756672bf7c3664bbb",
+          "bytes": 919975
+        },
+        {
+          "recordFile": "docs/evidence/mcu-upgrade-evidence-results.json",
+          "id": "c175051",
+          "mpn": "CR2010F1K00E04Z",
+          "manufacturer": "EVER OHMS(天二科技)",
+          "url": "https://item.szlcsc.com/datasheet/CR2010F1K00E04Z/186441.html",
+          "catalog_page": true,
+          "retrieved_at": "2026-12-09T11:03:52.800871+00:00",
+          "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20250725/88D6B0FBDD5EA0CBAC61CDC8208240BE.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/c175051.pdf",
+          "sha256": "38f1969852daf97b6af2d90e4af6558ecad325869999c9d756672bf7c3664bbb",
+          "bytes": 919975
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/c175051.txt"
+    },
+    {
+      "file": "docs/evidence/c206035.pdf",
+      "bytes": 813455,
+      "sha256": "15dab14095892f561bc7407dde6c7fb2fb75d92c6bdafc34e949e5dca1fed340",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-additions-results.json",
+          "id": "c206035",
+          "manufacturer": "TI(德州仪器)",
+          "mpn": "SN74LVC2G125DCTR",
+          "url": "https://www.ti.com/cn/lit/ds/symlink/sn74lvc2g125.pdf",
+          "catalog_page": false,
+          "retrieved_at": "2026-12-09T10:27:15.122854+00:00",
+          "document_url": "https://www.ti.com/cn/lit/ds/symlink/sn74lvc2g125.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/c206035.pdf",
+          "sha256": "15dab14095892f561bc7407dde6c7fb2fb75d92c6bdafc34e949e5dca1fed340",
+          "bytes": 813455
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/c206035.txt"
+    },
+    {
+      "file": "docs/evidence/c2480.pdf",
+      "bytes": 1903102,
+      "sha256": "1c2e8ca38c0a1afef95e4e329afc215094264244d161999f40765f5ef79d5720",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-additions-results.json",
+          "id": "c2480",
+          "manufacturer": "MDD(辰达半导体)",
+          "mpn": "SS14_C2480",
+          "url": "https://item.szlcsc.com/datasheet/SS14/2857.html",
+          "catalog_page": true,
+          "retrieved_at": "2026-12-09T10:27:15.526020+00:00",
+          "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20260330/082613F0B1B134F09A6BAD75DA01CCBF.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/c2480.pdf",
+          "sha256": "1c2e8ca38c0a1afef95e4e329afc215094264244d161999f40765f5ef79d5720",
+          "bytes": 1903102
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/c2480.txt"
+    },
+    {
+      "file": "docs/evidence/c2759843.pdf",
+      "bytes": 556578,
+      "sha256": "841da3b9377d4f34fbcf9ffffd61910ed1447e7d82ed750459d5da3b52e69638",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-additions-results.json",
+          "id": "c2759843",
+          "manufacturer": "Leiditech(雷卯电子)",
+          "mpn": "PESD1LIN",
+          "url": "https://item.szlcsc.com/datasheet/PESD1LIN/2879109.html",
+          "catalog_page": true,
+          "retrieved_at": "2026-12-09T10:27:13.795658+00:00",
+          "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20210330/C2759843_61E32A0480EB86E7F58BC70AD0A95005.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/c2759843.pdf",
+          "sha256": "841da3b9377d4f34fbcf9ffffd61910ed1447e7d82ed750459d5da3b52e69638",
+          "bytes": 556578
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/c2759843.txt"
+    },
+    {
+      "file": "docs/evidence/c2904944.pdf",
+      "bytes": 271591,
+      "sha256": "a9b479a25e266042adcd3b85da8d0be45df91a68904c9c45dfc832fe4a82aa61",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-additions-results.json",
+          "id": "c2904944",
+          "manufacturer": "DEALON(德艺隆)",
+          "mpn": "XH-4A",
+          "url": "https://item.szlcsc.com/datasheet/XH-4A/3172229.html",
+          "catalog_page": true,
+          "retrieved_at": "2026-12-09T10:27:14.850033+00:00",
+          "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20211108/999EC64900B7536806BD07ACE6E27A9C.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/c2904944.pdf",
+          "sha256": "a9b479a25e266042adcd3b85da8d0be45df91a68904c9c45dfc832fe4a82aa61",
+          "bytes": 271591
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/c2904944.txt"
+    },
+    {
+      "file": "docs/evidence/c2908600.pdf",
+      "bytes": 187154,
+      "sha256": "a476bcdba9185cb62ae77f5ddef6dd9ec1c342b984c6ce51cc309ff14219389a",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-additions-results.json",
+          "id": "c2908600",
+          "manufacturer": "HCTL(华灿天禄)",
+          "mpn": "XH-2A",
+          "url": "https://item.szlcsc.com/datasheet/XH-2A/3184371.html",
+          "catalog_page": true,
+          "retrieved_at": "2026-12-09T10:27:15.969917+00:00",
+          "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20230711/68D365716984B4AFE576D1D73D61B465.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/c2908600.pdf",
+          "sha256": "a476bcdba9185cb62ae77f5ddef6dd9ec1c342b984c6ce51cc309ff14219389a",
+          "bytes": 187154
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/c2908600.txt"
+    },
+    {
+      "file": "docs/evidence/c2908601.pdf",
+      "bytes": 187154,
+      "sha256": "a476bcdba9185cb62ae77f5ddef6dd9ec1c342b984c6ce51cc309ff14219389a",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-additions-results.json",
+          "id": "c2908601",
+          "manufacturer": "HCTL(华灿天禄)",
+          "mpn": "XH-3A",
+          "url": "https://item.szlcsc.com/datasheet/XH-3A/3184372.html",
+          "catalog_page": true,
+          "retrieved_at": "2026-12-09T10:27:15.632800+00:00",
+          "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20230711/68D365716984B4AFE576D1D73D61B465.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/c2908601.pdf",
+          "sha256": "a476bcdba9185cb62ae77f5ddef6dd9ec1c342b984c6ce51cc309ff14219389a",
+          "bytes": 187154
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/c2908601.txt"
+    },
+    {
+      "file": "docs/evidence/c2908604.pdf",
+      "bytes": 187154,
+      "sha256": "a476bcdba9185cb62ae77f5ddef6dd9ec1c342b984c6ce51cc309ff14219389a",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-additions-results.json",
+          "id": "c2908604",
+          "manufacturer": "HCTL(华灿天禄)",
+          "mpn": "XH-6A",
+          "url": "https://item.szlcsc.com/datasheet/XH-6A/3184375.html",
+          "catalog_page": true,
+          "retrieved_at": "2026-12-09T10:27:14.467586+00:00",
+          "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20230711/68D365716984B4AFE576D1D73D61B465.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/c2908604.pdf",
+          "sha256": "a476bcdba9185cb62ae77f5ddef6dd9ec1c342b984c6ce51cc309ff14219389a",
+          "bytes": 187154
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/c2908604.txt"
+    },
+    {
+      "file": "docs/evidence/c2908606.pdf",
+      "bytes": 187154,
+      "sha256": "a476bcdba9185cb62ae77f5ddef6dd9ec1c342b984c6ce51cc309ff14219389a",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-additions-results.json",
+          "id": "c2908606",
+          "manufacturer": "HCTL(华灿天禄)",
+          "mpn": "XH-8A",
+          "url": "https://item.szlcsc.com/datasheet/XH-8A/3184377.html",
+          "catalog_page": true,
+          "retrieved_at": "2026-12-09T10:27:14.738675+00:00",
+          "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20230711/68D365716984B4AFE576D1D73D61B465.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/c2908606.pdf",
+          "sha256": "a476bcdba9185cb62ae77f5ddef6dd9ec1c342b984c6ce51cc309ff14219389a",
+          "bytes": 187154
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/c2908606.txt"
+    },
+    {
+      "file": "docs/evidence/c3024449.pdf",
+      "bytes": 119858,
+      "sha256": "74b5a94f970be419cc87e23634aac974d568257757909317e087550e122a3b2a",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-additions-results.json",
+          "id": "c3024449",
+          "manufacturer": "ST(先科)",
+          "mpn": "BAV21W",
+          "url": "https://item.szlcsc.com/datasheet/BAV21W/3551222.html",
+          "catalog_page": true,
+          "retrieved_at": "2026-12-09T10:27:15.261458+00:00",
+          "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20220524/F6A4D24D35B14DD661D321877430C05E.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/c3024449.pdf",
+          "sha256": "74b5a94f970be419cc87e23634aac974d568257757909317e087550e122a3b2a",
+          "bytes": 119858
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/c3024449.txt"
+    },
+    {
+      "file": "docs/evidence/c318884.pdf",
+      "bytes": 805305,
+      "sha256": "64b75233cadaceb75ab3f3e33b532af8d04de98821c910ea13eb76c5fd1eed34",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-additions-results.json",
+          "id": "c318884",
+          "manufacturer": "XKB Connection(中国星坤)",
+          "mpn": "TS-1187A-B-A-B",
+          "url": "https://item.szlcsc.com/datasheet/TS-1187A-B-A-B/299976.html",
+          "catalog_page": true,
+          "retrieved_at": "2026-12-09T10:27:14.948051+00:00",
+          "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20200227/C318890_053E50208A88A7BA1965D8746000774E.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/c318884.pdf",
+          "sha256": "64b75233cadaceb75ab3f3e33b532af8d04de98821c910ea13eb76c5fd1eed34",
+          "bytes": 805305
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/c318884.txt"
+    },
+    {
+      "file": "docs/evidence/c330065.pdf",
+      "bytes": 272703,
+      "sha256": "02ac1bd93dfc4b0dc679a290fca4d7b156e5324bbdb9c28f8606b16742975d41",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-additions-results.json",
+          "id": "c330065",
+          "manufacturer": "JJW(捷捷微)",
+          "mpn": "SMBJ18CA",
+          "url": "https://item.szlcsc.com/datasheet/SMBJ18CA/309757.html",
+          "catalog_page": true,
+          "retrieved_at": "2026-12-09T10:27:16.154122+00:00",
+          "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20181224/C338783_C30EB8BBB8C528D881F4F6A96936F798.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/c330065.pdf",
+          "sha256": "02ac1bd93dfc4b0dc679a290fca4d7b156e5324bbdb9c28f8606b16742975d41",
+          "bytes": 272703
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/c330065.txt"
+    },
+    {
+      "file": "docs/evidence/c5155080.pdf",
+      "bytes": 630504,
+      "sha256": "f918233908dd8d2fc733c6bbf6582018be9acad50f1e193c27f8dc1e734ee754",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-additions-results.json",
+          "id": "c5155080",
+          "manufacturer": "SAMTEC",
+          "mpn": "FTSH-105-01-L-DV-K",
+          "url": "https://item.szlcsc.com/datasheet/FTSH-105-01-L-DV-K/5783631.html",
+          "catalog_page": true,
+          "retrieved_at": "2026-12-09T10:27:14.440387+00:00",
+          "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20260606/2FC57461F1F7C1940FAEEA4C16340B47.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/c5155080.pdf",
+          "sha256": "f918233908dd8d2fc733c6bbf6582018be9acad50f1e193c27f8dc1e734ee754",
+          "bytes": 630504
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/c5155080.txt"
+    },
+    {
+      "file": "docs/evidence/c58901.pdf",
+      "bytes": 200620,
+      "sha256": "1a643aaecfa380dad65c6fb4b178082689f3dbcbabff571c6660503ef91abedd",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/mcu-upgrade-evidence-results.json",
+          "id": "c58901",
+          "mpn": "PESD1LIN,115",
+          "manufacturer": "Nexperia(安世)",
+          "url": "https://item.szlcsc.com/datasheet/PESD1LIN%252C115/59946.html",
+          "catalog_page": true,
+          "retrieved_at": "2026-12-09T11:03:52.801317+00:00",
+          "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20150917/1457707389747.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/c58901.pdf",
+          "sha256": "1a643aaecfa380dad65c6fb4b178082689f3dbcbabff571c6660503ef91abedd",
+          "bytes": 200620
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/c58901.txt"
+    },
+    {
+      "file": "docs/evidence/c7519.pdf",
+      "bytes": 224255,
+      "sha256": "8ba7ab4ec1781b7f6052f5999a2304bd611c0ed2b5e8f36ffa5092552932a42e",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-additions-results.json",
+          "id": "c7519",
+          "manufacturer": "ST(意法半导体)",
+          "mpn": "USBLC6-2SC6_C7519",
+          "url": "https://item.szlcsc.com/datasheet/USBLC6-2SC6/7996.html",
+          "catalog_page": true,
+          "retrieved_at": "2026-12-09T10:27:13.794425+00:00",
+          "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20140724/1457707160627.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/c7519.pdf",
+          "sha256": "8ba7ab4ec1781b7f6052f5999a2304bd611c0ed2b5e8f36ffa5092552932a42e",
+          "bytes": 224255
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/c7519.txt"
+    },
+    {
+      "file": "docs/evidence/c913207.pdf",
+      "bytes": 463298,
+      "sha256": "afd68f191012051311d2ab5e7a18ec867d154263c3db303c0884b7744f38239d",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-additions-results.json",
+          "id": "c913207",
+          "manufacturer": "BOURNS",
+          "mpn": "SRN4018-2R2M",
+          "url": "https://item.szlcsc.com/datasheet/SRN4018-2R2M/983428.html",
+          "catalog_page": true,
+          "retrieved_at": "2026-12-09T10:27:16.570429+00:00",
+          "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/231023/srn4018-04a3bc27e8c35d57b2988e979c521430.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/c913207.pdf",
+          "sha256": "afd68f191012051311d2ab5e7a18ec867d154263c3db303c0884b7744f38239d",
+          "bytes": 463298
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/c913207.txt"
+    },
+    {
+      "file": "docs/evidence/cp2102n.pdf",
+      "bytes": 2251916,
+      "sha256": "70ea7a01045ccfb0c69f35f37bd65160a1080b54169cac1806416e482c796b53",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-sources-results.json",
+          "id": "cp2102n",
+          "manufacturer": "Silicon Labs",
+          "mpn": "CP2102N-A02-GQFN28",
+          "url": "https://item.szlcsc.com/datasheet/CP2102N-A02-GQFN28/1641359.html",
+          "catalog_page": true,
+          "retrieved_at": "2026-12-09T10:05:23.566399+00:00",
+          "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20201204/C964632_F2B790CC23A72455AEF523510305B30A.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/cp2102n.pdf",
+          "sha256": "70ea7a01045ccfb0c69f35f37bd65160a1080b54169cac1806416e482c796b53",
+          "bytes": 2251916
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/cp2102n.txt"
+    },
+    {
+      "file": "docs/evidence/esd1lin24-q1.pdf",
+      "bytes": 2315514,
+      "sha256": "56cf3ea20ae4ab5558a2196dcb7ec56db5819b99dafaed5192952e22db8370eb",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-final-protection-results.json",
+          "id": "esd1lin24-q1",
+          "mpn": "ESD1LIN24DYFRQ1",
+          "url": "https://www.ti.com/lit/ds/symlink/esd1lin24-q1.pdf",
+          "retrieved_at": "2026-12-09T11:25:48.613753+00:00",
+          "document_url": "https://www.ti.com/lit/ds/symlink/esd1lin24-q1.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/esd1lin24-q1.pdf",
+          "sha256": "56cf3ea20ae4ab5558a2196dcb7ec56db5819b99dafaed5192952e22db8370eb",
+          "bytes": 2315514
+        },
+        {
+          "recordFile": "docs/evidence/mcu-final-tvs-evidence-results.json",
+          "id": "esd1lin24-q1",
+          "mpn": "ESD1LIN24DYFRQ1",
+          "manufacturer": "TI(德州仪器)",
+          "url": "https://www.ti.com/lit/ds/symlink/esd1lin24-q1.pdf",
+          "retrieved_at": "2026-12-09T11:11:11.419841+00:00",
+          "document_url": "https://www.ti.com/lit/ds/symlink/esd1lin24-q1.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/esd1lin24-q1.pdf",
+          "sha256": "56cf3ea20ae4ab5558a2196dcb7ec56db5819b99dafaed5192952e22db8370eb",
+          "bytes": 2315514
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/esd1lin24-q1.txt"
+    },
+    {
+      "file": "docs/evidence/pca9306.pdf",
+      "bytes": 1546898,
+      "sha256": "1cd97c734729f2bfca26ccaa93521c04c373568e4ebe6d892267dba2571e21e6",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-sources-results.json",
+          "id": "pca9306",
+          "manufacturer": "Texas Instruments",
+          "mpn": "PCA9306DCUR",
+          "url": "https://www.ti.com/lit/ds/symlink/pca9306.pdf",
+          "retrieved_at": "2026-12-09T10:05:31.850030+00:00",
+          "document_url": "https://www.ti.com/lit/ds/symlink/pca9306.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/pca9306.pdf",
+          "sha256": "1cd97c734729f2bfca26ccaa93521c04c373568e4ebe6d892267dba2571e21e6",
+          "bytes": 1546898
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/pca9306.txt"
+    },
+    {
+      "file": "docs/evidence/stm32g474-ds12288.pdf",
+      "bytes": 3081623,
+      "sha256": "d493fe0ab22e61ffe0f77060800021ea74e580f175572416373bb5d004a03906",
+      "sources": [],
+      "sourceTraceability": "source_record_pending",
+      "textExtract": "docs/evidence/stm32g474-ds12288.txt"
+    },
+    {
+      "file": "docs/evidence/stm32g474-newer-catalog.pdf",
+      "bytes": 3106087,
+      "sha256": "e2e6db47d49faed319524ac87635f94bcc2e8e03c18e713e92db4e1fb793068f",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-sources-results.json",
+          "id": "stm32g474-newer-catalog",
+          "manufacturer": "STMicroelectronics",
+          "mpn": "STM32G474VET6TR",
+          "url": "https://item.szlcsc.com/datasheet/STM32G474VET6TR/1948251.html",
+          "catalog_page": true,
+          "retrieved_at": "2026-12-09T10:05:23.565950+00:00",
+          "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20210601/070C5CED5EB45737871E6667B39F1293.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/stm32g474-newer-catalog.pdf",
+          "sha256": "e2e6db47d49faed319524ac87635f94bcc2e8e03c18e713e92db4e1fb793068f",
+          "bytes": 3106087
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/stm32g474-newer-catalog.txt"
+    },
+    {
+      "file": "docs/evidence/tcan1042hgv.pdf",
+      "bytes": 1356220,
+      "sha256": "a42c674ec9090e728c30d2055875b42f3838361574a6071a83ba828f47cd152f",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-sources-results.json",
+          "id": "tcan1042hgv",
+          "manufacturer": "Texas Instruments",
+          "mpn": "TCAN1042HGVDR",
+          "url": "https://www.ti.com/lit/ds/symlink/tcan1042hv.pdf",
+          "retrieved_at": "2026-12-09T10:05:23.566961+00:00",
+          "document_url": "https://www.ti.com/lit/ds/symlink/tcan1042hv.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/tcan1042hgv.pdf",
+          "sha256": "a42c674ec9090e728c30d2055875b42f3838361574a6071a83ba828f47cd152f",
+          "bytes": 1356220
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/tcan1042hgv.txt"
+    },
+    {
+      "file": "docs/evidence/tlin1029a-q1.pdf",
+      "bytes": 1894185,
+      "sha256": "b26c0870d6bd13b3c11a8dea33892977dc433af94dc4c2a75ac48247aaa07de7",
+      "sources": [],
+      "sourceTraceability": "source_record_pending",
+      "textExtract": "docs/evidence/tlin1029a-q1.txt"
+    },
+    {
+      "file": "docs/evidence/tps2553.pdf",
+      "bytes": 2470936,
+      "sha256": "b6a2d18ce02fb21eafcc7e1f1d8c4d69074cac38fad44d496682f3393f26445e",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-sources-results.json",
+          "id": "tps2553",
+          "manufacturer": "Texas Instruments",
+          "mpn": "TPS2553DBVR",
+          "url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf",
+          "retrieved_at": "2026-12-09T10:05:24.715154+00:00",
+          "document_url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/tps2553.pdf",
+          "sha256": "b6a2d18ce02fb21eafcc7e1f1d8c4d69074cac38fad44d496682f3393f26445e",
+          "bytes": 2470936
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/tps2553.txt"
+    },
+    {
+      "file": "docs/evidence/tps62162.pdf",
+      "bytes": 2784747,
+      "sha256": "abc824ca04ee985ede3a513172ccdd2a42c8e1fdcfc3af5acdbe2c1af31aaa72",
+      "sources": [
+        {
+          "recordFile": "docs/evidence/evidence-sources-results.json",
+          "id": "tps62162",
+          "manufacturer": "Texas Instruments",
+          "mpn": "TPS62162DSGR",
+          "url": "https://www.ti.com/lit/ds/symlink/tps62162.pdf",
+          "retrieved_at": "2026-12-09T10:05:23.567360+00:00",
+          "document_url": "https://www.ti.com/lit/ds/symlink/tps62162.pdf",
+          "status": "downloaded-and-pdf-validated",
+          "path": "docs/evidence/tps62162.pdf",
+          "sha256": "abc824ca04ee985ede3a513172ccdd2a42c8e1fdcfc3af5acdbe2c1af31aaa72",
+          "bytes": 2784747
+        }
+      ],
+      "sourceTraceability": "linked",
+      "textExtract": "docs/evidence/tps62162.txt"
+    }
+  ],
+  "qualificationScope": "Archived document identity and existing download provenance; engineering qualification tracked separately"
+}

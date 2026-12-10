@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-10",
+  "passed": true,
+  "issues": [],
+  "copies": {
+    "U1": [
+      {
+        "file": "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2",
+        "pads": 100,
+        "pasteRegions": 0,
+        "geometrySha256": "2606881f3b0cc556f9a769a4f45d1bc97224529791951bce581843ddb84dc8f3"
+      },
+      {
+        "file": "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P1.esch2",
+        "pads": 100,
+        "pasteRegions": 0,
+        "geometrySha256": "2606881f3b0cc556f9a769a4f45d1bc97224529791951bce581843ddb84dc8f3"
+      }
+    ],
+    "U2": [
+      {
+        "file": "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2",
+        "pads": 29,
+        "pasteRegions": 32,
+        "geometrySha256": "c144724ff32286c04a338ee2407f22dae8c8cd9e1e70e7d25be936df88f87961"
+      },
+      {
+        "file": "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P2.esch2",
+        "pads": 29,
+        "pasteRegions": 32,
+        "geometrySha256": "c144724ff32286c04a338ee2407f22dae8c8cd9e1e70e7d25be936df88f87961"
+      }
+    ],
+    "U6": [
+      {
+        "file": "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2",
+        "pads": 9,
+        "pasteRegions": 10,
+        "geometrySha256": "8456c91a778341236149806a2102277f765d8346349a8418c97ab93e90a00d54"
+      },
+      {
+        "file": "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P3.esch2",
+        "pads": 9,
+        "pasteRegions": 10,
+        "geometrySha256": "8456c91a778341236149806a2102277f765d8346349a8418c97ab93e90a00d54"
+      }
+    ]
+  },
+  "scope": "Embedded PAD and top-paste FILL identity and geometry across native PCB and schematic copies; zIndex excluded"
+}

@@ -1,0 +1,18 @@
+Creator:         Adobe InDesign CC 2017 (Macintosh)
+Producer:        Adobe PDF Library 15.0
+CreationDate:    Mon Oct  9 21:59:27 2017 CST
+ModDate:         Mon Oct  9 21:59:28 2017 CST
+Custom Metadata: no
+Metadata Stream: yes
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           5
+Encrypted:       no
+Page size:       612 x 792 pts (letter)
+Page rot:        0
+File size:       833643 bytes
+Optimized:       yes
+PDF version:     1.7

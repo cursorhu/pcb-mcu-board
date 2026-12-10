@@ -1,0 +1,21 @@
+Title:           CP2102N Data Sheet
+Subject:         USBXpress™ Family CP2102N Data Sheet
+Author:          Silicon Labs
+Creator:         AH XSL Formatter V6.0 MR4a for Linux64 : 6.0.5.6999 (2012/08/28 12:05JST)
+Producer:        Antenna House PDF Output Library 6.0.283 (Linux64)
+CreationDate:    Sat Nov 14 05:07:04 2020 CST
+ModDate:         Tue Nov 24 23:57:01 2020 CST
+Custom Metadata: no
+Metadata Stream: yes
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           48
+Encrypted:       no
+Page size:       612 x 792 pts (letter)
+Page rot:        0
+File size:       2251916 bytes
+Optimized:       yes
+PDF version:     1.6

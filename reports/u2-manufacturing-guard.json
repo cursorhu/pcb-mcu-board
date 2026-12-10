@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "fixtures": {
+    "current_export_passes": true,
+    "old_central_block_rejected": true,
+    "missing_window_rejected": true,
+    "duplicate_window_rejected": true,
+    "undersize_mask_rejected": true,
+    "u6_missing_windows_rejected": true
+  },
+  "checks": {
+    "u2_qfn28_paste_geometry": {
+      "passed": true,
+      "actualCount": 32,
+      "expectedCount": 32,
+      "missingBoxesMm": [],
+      "unexpectedObjects": [],
+      "coordinateToleranceMm": 0.002,
+      "epWindowsMm": [
+        [
+          -33.35,
+          14.65,
+          -32.15,
+          15.85
+        ],
+        [
+          -33.35,
+          16.15,
+          -32.15,
+          17.35
+        ],
+        [
+          -31.85,
+          14.65,
+          -30.65,
+          15.85
+        ],
+        [
+          -31.85,
+          16.15,
+          -30.65,
+          17.35
+        ]
+      ],
+      "epPasteCoverageRatio": 0.5132546224103364,
+      "requiredStencilThicknessMm": 0.125,
+      "source": "CP2102N Rev1.5 Table6.2 p35 and notes p36; QFN28"
+    },
+    "u2_qfn28_nsmd_geometry": {
+      "passed": true,
+      "actualCount": 29,
+      "expectedCount": 29,
+      "missingBoxesMm": [],
+      "unexpectedObjects": [],
+      "coordinateToleranceMm": 0.002,
+      "nominalExpansionPerSideMm": 0.06
+    },
+    "u6_wson8_paste_geometry": {
+      "passed": true,
+      "actualCount": 10,
+      "expectedCount": 10,
+      "missingBoxesMm": [],
+      "unexpectedObjects": [],
+      "coordinateToleranceMm": 0.002,
+      "epWindowCount": 2,
+      "epWindowSizeMm": [
+        0.9,
+        0.7
+      ],
+      "epWindowPitchMm": 0.9,
+      "epPasteCoverageRatio": 0.875,
+      "requiredStencilThicknessMm": 0.125,
+      "source": "TPS62162 SLVSAM2E DSG0008A example stencil design, drawing4218900/E08/2022"
+    }
+  },
+  "scope": "Current EasyEDA QFN28/WSON8 rectangular paste regions and QFN28 RoundRect mask flashes; physical stencil and human review pending"
+}

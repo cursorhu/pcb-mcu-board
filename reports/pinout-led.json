@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"lcsc\": \"C2286\",\n  \"name\": \"KT-0603R\",\n  \"manufacturer\": \"KENTO\",\n  \"footprint\": \"0603\",\n  \"datasheet\": \"https://item.szlcsc.com/datasheet/KT-0603R/2659.html\",\n  \"description\": \"灯头类型:1.6mmx0.8mm方形灯头;发光颜色:红色;正向压降(Vf):1.8V~2.4V;功率:40mW;正向电流:20mA;波长:615nm~630nm;二极管配置:独立二极管;透镜颜色:无色透明透镜;色温:-;发光强度:300mcd;发光角度:120°;载带方式:-;工作温度:-40℃~+85℃;\",\n  \"pinCount\": 2,\n  \"bbox\": {\n    \"minX\": -20,\n    \"maxX\": 20,\n    \"minY\": 0,\n    \"maxY\": 0\n  },\n  \"diodeHint\": {\n    \"cathodePin\": \"2\",\n    \"anodePin\": \"1\",\n    \"source\": \"pinName\"\n  },\n  \"pins\": [\n    {\n      \"num\": \"2\",\n      \"name\": \"K\",\n      \"type\": \"Undefined\",\n      \"x\": -20,\n      \"y\": 0,\n      \"symRot\": 0\n    },\n    {\n      \"num\": \"1\",\n      \"name\": \"A\",\n      \"type\": \"Undefined\",\n      \"x\": 20,\n      \"y\": 0,\n      \"symRot\": 180\n    }\n  ]\n}"
+    }
+  ]
+}

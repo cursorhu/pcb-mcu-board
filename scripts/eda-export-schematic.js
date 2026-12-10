@@ -1,0 +1,11 @@
+const tab = await eda.dmt_EditorControl.openDocument('88852289654435b6');
+if (!await eda.dmt_EditorControl.waitForDocumentReady(tab,30000)) throw new Error('MCU sheet unavailable');
+await eda.sch_Document.waitForAllDocsConsistent();
+const netlist = await eda.sch_ManufactureData.getNetlistFile('mcu-board-netlist','EasyEDA');
+if (!netlist?.size) throw new Error('Empty native netlist');
+const svg = await eda.sch_ManufactureData.getSvgFile('mcu-board-schematics');
+if (!svg?.size) throw new Error('Empty schematic render');
+const bytes = new Uint8Array(await svg.arrayBuffer());
+let binary = '';
+for (let offset=0;offset<bytes.length;offset+=32768) binary += String.fromCharCode(...bytes.slice(offset,offset+32768));
+return {netlist:await netlist.text(),render:{name:svg.name,type:svg.type,size:svg.size,base64:btoa(binary)}};

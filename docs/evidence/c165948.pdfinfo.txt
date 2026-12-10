@@ -1,0 +1,19 @@
+Title:           Model
+Creator:         AutoCAD 2014 - 简体中文 (Simplified Chinese) 2014 (19.1s (LMS Tech))
+Producer:        pdfplot11.hdi 11.1.18.0
+CreationDate:    Tue Dec  8 19:16:34 2020 CST
+ModDate:         Wed May 25 14:14:10 2022 CST
+Custom Metadata: no
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           1
+Encrypted:       no
+Page size:       595 x 842 pts (A4)
+Page rot:        270
+File size:       118176 bytes
+Optimized:       no
+PDF version:     1.6

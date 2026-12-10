@@ -1,0 +1,23 @@
+import { spawnSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { resolve } from 'node:path';
+
+const projectRoot = fileURLToPath(new URL('..', import.meta.url));
+const cli = resolve(projectRoot, 'scripts/eda-cli.sh');
+const projectPath = resolve(projectRoot, 'output/easyeda-pro/mcu-peripheral-test-board/MCU Peripheral Test Board.eprj3');
+const [codeFile, argumentFile] = process.argv.slice(2);
+if (!codeFile) throw new Error('Usage: node scripts/eda-invoke.mjs CODE_FILE [ARGUMENT_FILE]');
+const sessions = spawnSync('bash', [cli, 'session', 'list'], { encoding: 'utf8' });
+if (sessions.status !== 0) throw new Error(sessions.stderr || sessions.stdout);
+const sessionResult = JSON.parse(sessions.stdout);
+const matches = sessionResult.value.filter(session => session.path === projectPath && session.status === 'alive');
+if (matches.length !== 1) throw new Error(`Expected one active project session; found ${matches.length}`);
+const options = ['invoke', '--session', matches[0].sessionId, '--timeout', '900000', '--code-file', resolve(codeFile)];
+if (argumentFile) options.push('--args', readFileSync(argumentFile, 'utf8'));
+const response = spawnSync('bash', [cli, ...options], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
+process.stdout.write(response.stdout);
+process.stderr.write(response.stderr);
+if (response.status !== 0) process.exit(response.status ?? 1);
+const result = JSON.parse(response.stdout);
+if (!result.ok || result.value?.ok === false) process.exitCode = 1;

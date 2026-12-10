@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"passed\": true,\n  \"strict\": true,\n  \"errorCount\": 0,\n  \"warnCount\": 2,\n  \"rules\": [\n    {\n      \"rule\": \"ATTRMATCHCODE\",\n      \"type\": \"warn\",\n      \"count\": 2,\n      \"samples\": [\n        {\n          \"primitiveId\": \"381010289c419d20\",\n          \"sheet\": \"88852289654435b6\",\n          \"name\": \"J2($1I24)\"\n        },\n        {\n          \"primitiveId\": \"c2960cde767f6ad1\",\n          \"sheet\": \"1c137eda970d2d24\",\n          \"name\": \"JP1($3I2)\"\n        }\n      ]\n    }\n  ]\n}"
+    }
+  ]
+}

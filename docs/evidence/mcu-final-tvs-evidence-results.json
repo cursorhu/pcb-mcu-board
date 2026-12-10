@@ -1,0 +1,14 @@
+[
+  {
+    "id": "esd1lin24-q1",
+    "mpn": "ESD1LIN24DYFRQ1",
+    "manufacturer": "TI(德州仪器)",
+    "url": "https://www.ti.com/lit/ds/symlink/esd1lin24-q1.pdf",
+    "retrieved_at": "2026-12-09T11:11:11.419841+00:00",
+    "document_url": "https://www.ti.com/lit/ds/symlink/esd1lin24-q1.pdf",
+    "status": "downloaded-and-pdf-validated",
+    "path": "docs/evidence/esd1lin24-q1.pdf",
+    "sha256": "56cf3ea20ae4ab5558a2196dcb7ec56db5819b99dafaed5192952e22db8370eb",
+    "bytes": 2315514
+  }
+]

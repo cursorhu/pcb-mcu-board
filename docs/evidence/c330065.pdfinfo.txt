@@ -1,0 +1,20 @@
+Title:           <4D6963726F736F667420576F7264202D20332D32A3A9534D424ACFB5C1D0B9E6B8F1CAE9A3A8B5DA342E31B0E6A3A9>
+Author:          NT0194
+Creator:         PScript5.dll Version 5.2.2
+Producer:        Acrobat Distiller 9.0.0 (Windows)
+CreationDate:    Wed Feb  7 15:45:54 2018 CST
+ModDate:         Wed Feb  7 15:45:54 2018 CST
+Custom Metadata: no
+Metadata Stream: yes
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           7
+Encrypted:       no
+Page size:       595.22 x 842 pts (A4)
+Page rot:        0
+File size:       272703 bytes
+Optimized:       yes
+PDF version:     1.5

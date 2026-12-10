@@ -1,0 +1,23 @@
+Title:           PCA9306 Dual Bidirectional I2C Bus and SMBus Voltage-Level Translator  datasheet (Rev. O)
+Subject:         Data Sheet
+Keywords:        SCPS113O
+Author:          Texas Instruments, Incorporated [SCPS113,O
+]
+Creator:         AH XSL Formatter V7.2 MR7 for Windows (x64) : 7.2.8.57525 (2022-08-18T17:06+09)
+Producer:        iText 2.1.7 by 1T3XT
+CreationDate:    Thu Jul 16 15:10:52 2026 CST
+ModDate:         Thu Jul 16 15:10:52 2026 CST
+Custom Metadata: no
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           38
+Encrypted:       no
+Page size:       612 x 792 pts (letter)
+Page rot:        0
+File size:       1546898 bytes
+Optimized:       no
+PDF version:     1.6

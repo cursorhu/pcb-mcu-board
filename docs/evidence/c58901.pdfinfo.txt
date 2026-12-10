@@ -1,0 +1,20 @@
+Title:           PESD1LIN LIN-bus ESD protection diode
+Author:          NXP Semiconductors
+Creator:         FrameMaker 9.0
+Producer:        Acrobat Distiller 9.4.0 (Windows)
+CreationDate:    Sat May 21 00:24:39 2011 CST
+ModDate:         Mon Jun  6 20:02:21 2011 CST
+Custom Metadata: no
+Metadata Stream: yes
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           12
+Encrypted:       yes (print:yes copy:yes change:no addNotes:no algorithm:RC4)
+Page size:       595.22 x 842 pts (A4)
+Page rot:        0
+File size:       200620 bytes
+Optimized:       yes
+PDF version:     1.6

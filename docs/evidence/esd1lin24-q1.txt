@@ -1,0 +1,1427 @@
+                                                                                           ESD1LIN24-Q1, ESD751-Q1, ESD761-Q1
+                                                                                   SLVSGS4D – SEPTEMBER 2022 – REVISED OCTOBER 2025
+
+      ESD1LIN24-Q1, ESD751-Q1, and ESD761-Q1 Automotive 24V, 1-Channel ESD
+                     Protection Diodes for In-Vehicle Networks
+1 Features                                                             3 Description
+•   IEC 61000-4-2 level 4 ESD protection:                              The ESD1LIN24-Q1, ESD751-Q1, and ESD761-Q1
+    – ±30kV, ±22kV or ±15kV contact discharge                          are single-channel low capacitance bidirectional ESD
+    – ±30kV, ±22kV or ±15kV air-gap discharge                          protection devices for local interconnect network
+•   ISO 10605 (330pF, 330Ω) ESD protection:                            (LIN). These devices are rated to dissipate contact
+    – ±25kV, ±20kV or ±12kV contact discharge                          ESD strikes beyond the maximum level specified
+    – ±25kV, ±20kV or ±12kV air-gap discharge                          in the IEC 61000-4-2 international standard (±30kV
+•   24V working voltage                                                Contact, ±30kV Airgap), (±22kV Contact, ±22kV
+•   Bidirectional ESD protection                                       Airgap), and (±15kV Contact, ±15kV Airgap),
+•   Low clamping voltage protects downstream                           respectively. The low dynamic resistance and low
+    components                                                         clamping voltage help protect systems against
+•   AEC-Q101 qualified                                                 transient events. This protection is key as automotive
+•   Temperature range: –55°C to +150°C                                 systems require a high level of robustness and
+•   I/O capacitance = 2.3pF, 1.6pF, or 1.1pF (typical)                 reliability when they control safety devices.
+•   Offered in industry standard packages: SOD-323                     The ESD1LIN24-Q1 and ESD751-Q1 are both offered
+    (DYF), SOD-523 (DYA), and 0402 size leadless                       in leaded packages for easy flow through routing.
+    package (DPY)
+•   Leaded packages used for automatic optical                                             Package Information
+    inspection (AOI)                                                   PART NUMBER              PACKAGE (1)          BODY SIZE (NOM)
+                                                                       ESD1LIN24-Q1         DYF (SOD-323, 2)        1.70mm × 1.30mm
+2 Applications                                                         ESD751-Q1            DYA (SOD-523, 2)        1.60mm × 0.80mm
+•   Automotive in-vehicle networks:                                    ESD761-Q1            DPY (X1SON, 2)          1.00mm × 0.60mm
+    – Local interconnect network (LIN)
+                                                                       (1)   For all available packages, see the orderable addendum at
+    – Single line CAN ESD protection                                         the end of the data sheet.
+•   Industrial control networks:
+    – DeviceNet
+    – Smart distribution systems
+
+
+
+
+                             A
+                      (for exa
+
+
+
+
+                                                       Typical Application
+
+
+
+
+     An IMPORTANT NOTICE at the end of this data sheet addresses availability, warranty, changes, use in safety-critical applications,
+     intellectual property matters and other important disclaimers. PRODUCTION DATA.
+ESD1LIN24-Q1, ESD751-Q1, ESD761-Q1
+SLVSGS4D – SEPTEMBER 2022 – REVISED OCTOBER 2025                                                                                                                 www.ti.com
+
+
+                                                                        Table of Contents
+1 Features............................................................................1     6.4 Device Functional Modes..........................................11
+2 Applications..................................................................... 1     7 Application and Implementation.................................. 12
+3 Description.......................................................................1       7.1 Application Information............................................. 12
+4 Pin Configuration and Functions...................................3                       7.2 Typical Application.................................................... 12
+5 Specifications.................................................................. 4      8 Power Supply Recommendations................................13
+  5.1 Absolute Maximum Ratings........................................ 4                  9 Layout.............................................................................13
+  5.2 ESD Ratings—AEC Specification............................... 4                        9.1 Layout Guidelines..................................................... 13
+  5.3 ESD Ratings—IEC Specification................................ 4                       9.2 Layout Example........................................................ 14
+  5.4 ESD Ratings - ISO Specification.................................5                   10 Device and Documentation Support..........................15
+  5.5 Recommended Operating Conditions.........................5                            10.1 Documentation Support.......................................... 15
+  5.6 Thermal Information....................................................5              10.2 Receiving Notification of Documentation Updates..15
+  5.7 Electrical Characteristics.............................................6              10.3 Support Resources................................................. 15
+  5.8 Typical Characteristics – ESD751...............................7                      10.4 Trademarks............................................................. 15
+  5.9 Typical Characteristics – ESD1LIN24......................... 8                        10.5 Electrostatic Discharge Caution..............................15
+  5.10 Typical Characteristics - ESD761............................. 9                      10.6 Glossary..................................................................15
+6 Detailed Description......................................................10            11 Revision History.......................................................... 16
+  6.1 Overview................................................................... 10      12 Mechanical, Packaging, and Orderable
+  6.2 Functional Block Diagram......................................... 10                  Information.................................................................... 16
+  6.3 Feature Description...................................................10
+
+
+
+
+2       Submit Document Feedback                                                                                          Copyright © 2026 Texas Instruments Incorporated
+
+                                                 Product Folder Links: ESD1LIN24-Q1 ESD751-Q1 ESD761-Q1
+                                                                                            ESD1LIN24-Q1, ESD751-Q1, ESD761-Q1
+www.ti.com                                                                         SLVSGS4D – SEPTEMBER 2022 – REVISED OCTOBER 2025
+
+
+4 Pin Configuration and Functions
+
+                                                                           1
+
+
+                                                                           2
+
+                                        Figure 4-1. DPY Package, 2-Pin X1SON (Top View)
+
+                                                     ID Area
+
+
+
+
+                                                        1                               2
+
+
+
+
+                                       Figure 4-2. DYF Package, 2-Pin SOD-323 (Top View)
+
+                                                            Table 4-1. Pin Functions
+                   PIN
+                                           TYPE(1)                                     DESCRIPTION
+        NAME                  NO.
+ IO                             1            I/O      ESD protected IO
+ GND                            2             G       Connect to ground.
+
+(1)    I = Input, O = Output, I/O = Input or Output, G = Ground, P = Power.
+
+
+
+
+Copyright © 2026 Texas Instruments Incorporated                                                      Submit Document Feedback    3
+                                          Product Folder Links: ESD1LIN24-Q1 ESD751-Q1 ESD761-Q1
+ESD1LIN24-Q1, ESD751-Q1, ESD761-Q1
+SLVSGS4D – SEPTEMBER 2022 – REVISED OCTOBER 2025                                                                                     www.ti.com
+
+5 Specifications
+5.1 Absolute Maximum Ratings
+over operating free-air temperature range (unless otherwise noted)(1)
+                                                                                   DEVICE                     MIN           MAX        UNIT
+                                                                          ESD1LIN24-Q1                                        159
+    PPP            IEC 61000-4-5 Power (tp - 8/20 µs) at 25°C             ESD751-Q1                                           102        W
+                                                                          ESD761-Q1                                            65
+                                                                          ESD1LIN24-Q1                                        4.3
+    IPP            IEC 61000-4-5 current (tp - 8/20 µs) at 25°C           ESD751-Q1                                           2.8        A
+                                                                          ESD761-Q1                                           1.8
+    TA             Operating free-air temperature                                                              -55            150
+    TJ             Junction temperature                                                                        -55            150        °C
+    Tstg           Storage temperature                                                                         -65            155
+
+(1)        Operation outside the Absolute Maximum Ratings may cause permanent device damage. Absolute Maximum Ratings do not imply
+           functional operation of the device at these or any other conditions beyond those listed under Recommended Operating Conditions.
+           If used outside the Recommended Operating Conditions but within the Absolute Maximum Ratings, the device may not be fully
+           functional, and this may affect device reliability, functionality, performance, and shorten the device lifetime.
+
+
+5.2 ESD Ratings—AEC Specification
+                                                                                                                        VALUE           UNIT
+                                                                   Human body model (HBM), per AEC Q101-001(1)           ± 2500
+    V(ESD)        Electrostatic discharge                          Charged device model (CDM), per AEC                                    V
+                                                                                                                         ± 1000
+                                                                   Q101-005
+
+(1)        AEC Q100-002 indicates that HBM stressing must be in accordance with the ANSI/ESDA/JEDEC JS-001 specification.
+
+
+5.3 ESD Ratings—IEC Specification
+                                                                                                         DEVICE             VALUE        UNIT
+                                                                                                    ESD1LIN24-Q1            ±30000
+                                                      IEC 61000-4-2 Contact Discharge, all pins     ESD751-Q1               ±22000
+                                                                                                    ESD761-Q1               ±15000
+    V(ESD)      Electrostatic discharge                                                                                                      V
+                                                                                                    ESD1LIN24-Q1            ±30000
+                                                      IEC 61000-4-2 Air-gap Discharge, all pins     ESD751-Q1               ±22000
+                                                                                                    ESD761-Q1               ±15000
+
+
+
+
+4          Submit Document Feedback                                                                 Copyright © 2026 Texas Instruments Incorporated
+
+                                            Product Folder Links: ESD1LIN24-Q1 ESD751-Q1 ESD761-Q1
+                                                                                            ESD1LIN24-Q1, ESD751-Q1, ESD761-Q1
+www.ti.com                                                                           SLVSGS4D – SEPTEMBER 2022 – REVISED OCTOBER 2025
+
+
+5.4 ESD Ratings - ISO Specification
+                                                                                                           DEVICE         VALUE      UNIT
+                                                                                                        ESD1LIN24-Q1      ± 30000
+                                                                       ISO 10605, 150pF, 330Ω, IO       ESD751-Q1         ± 22000
+                                                                                                        ESD761-Q1         ± 15000
+                                            Contact discharge
+                                                                                                        ESD1LIN24-Q1      ± 25000
+                                                                       ISO 10605, 330pF, 330Ω, IO       ESD751-Q1         ± 20000
+                                                                                                        ESD761-Q1         ± 12000
+ V(ESD) Electrostatic discharge                                                                                                           V
+                                                                                                        ESD1LIN24-Q1      ± 30000
+                                                                       ISO 10605, 150pF, 330Ω, IO       ESD751-Q1         ± 22000
+                                                                                                        ESD761-Q1         ± 15000
+                                            Air-gap discharge
+                                                                                                        ESD1LIN24-Q1      ± 25000
+                                                                       ISO 10605, 330pF, 330Ω, IO       ESD751-Q1         ± 20000
+                                                                                                        ESD761-Q1         ± 12000
+
+
+
+5.5 Recommended Operating Conditions
+over operating free-air temperature range (unless otherwise noted)
+                                                                                                  MIN       NOM           MAX       UNIT
+ VIN           Input voltage                                                                      -24                      24        V
+ TA            Operating free-air temperature                                                     -55                     150        °C
+
+
+
+5.6 Thermal Information
+                                                                ESD1LIN24-Q1           ESD751-Q1             ESD761-Q1
+                    THERMAL METRIC(1)                           DYF (SOD-323)        DYA (SOD-523)           DPY (X1SON)            UNIT
+                                                                   2 PINS                2 PINS                 2 PINS
+ RθJA         Junction-to-ambient thermal resistance                705.4                 746.3                  282.3              °C/W
+ RθJC(top)    Junction-to-case (top) thermal resistance             315                   301.2                  150.6              °C/W
+ RθJB         Junction-to-board thermal resistance                  561.5                 509.6                   98.3              °C/W
+ ΨJT          Junction-to-top characterization parameter            145                   81.8                      9.6             °C/W
+ ΨJB          Junction-to-board characterization parameter          550.2                 503.0                   97.7              °C/W
+ RθJC(bot)    Junction-to-case (bottom) thermal resistance          N/A                    N/A                    N/A               °C/W
+
+(1)     For more information about traditional and new thermal metrics, see the Semiconductor and IC Package Thermal Metrics application
+        note.
+
+
+
+
+Copyright © 2026 Texas Instruments Incorporated                                                          Submit Document Feedback             5
+                                          Product Folder Links: ESD1LIN24-Q1 ESD751-Q1 ESD761-Q1
+ESD1LIN24-Q1, ESD751-Q1, ESD761-Q1
+SLVSGS4D – SEPTEMBER 2022 – REVISED OCTOBER 2025                                                                                         www.ti.com
+
+
+5.7 Electrical Characteristics
+over TA = 25°C (unless otherwise noted)
+                  PARAMETER                             TEST CONDITIONS                       DEVICE           MIN      TYP     MAX        UNIT
+    VRWM         Reverse stand-off voltage                                                                     –24                 24        V
+    VBRF         Breakdown voltage(1)        IIO = 10mA, IO to GND                                             25.5              35.5        V
+    VBRR         Breakdown voltage(1)        IIO = –10mA, IO to GND                                           –35.5             –25.5        V
+                                             IPP = 4.3A, tp = 8/20µs, IO to GND and GND
+                                                                                        ESD1LIN24-Q1                      37
+                                             to IO
+                                             IPP = 2.8A, tp = 8/20µs, IO to GND and GND
+    VCLAMP       Clamping voltage(2)                                                    ESD751-Q1                       36.5                 V
+                                             to IO
+                                             IPP = 1.8A, tp = 8/20µs, IO to GND and GND
+                                                                                        ESD761-Q1                       36.3
+                                             to IO
+                                                                                          ESD1LIN24-Q1                    40
+                                                                                                                                             V
+    VCLAMP       Clamping voltage(3)         IPP = 16A, TLP, IO to GND and GND to IO      ESD751-Q1                     41.5
+                                                                                          ESD761-Q1                     42.5                 V
+    ILEAK        Leakage current             VIO = ±24V, IO to GND                                              -50        1       50       nA
+                                                                                          ESD1LIN24-Q1                   0.5
+    RDYN         Dynamic resistance(3)                                                    ESD751-Q1                      0.6                 Ω
+                                                                                          ESD761-Q1                     0.53
+                                                                                          ESD1LIN24-Q1                   2.3       3.8
+    CL           Line capacitance            VIO = 0V, f = 1MHz, Vpp = 30mV, IO to GND    ESD751-Q1                      1.6       2.7      pF
+                                                                                          ESD761-Q1                      1.1       1.8
+
+(1)         VBRF and VBRR are defined as the voltage when ±10mA is applied in the positive-going direction, before the device latches into the
+            snapback state.
+(2)         Device stressed with 8/20μs exponential decay waveform according to IEC 61000-4-5.
+(3)         Non-repetitive current pulse, Transmission Line Pulse (TLP); square pulse; ANSI / ESD STM5.5.1-2008
+
+
+
+
+6           Submit Document Feedback                                                                   Copyright © 2026 Texas Instruments Incorporated
+
+                                             Product Folder Links: ESD1LIN24-Q1 ESD751-Q1 ESD761-Q1
+                                                                                                                                     ESD1LIN24-Q1, ESD751-Q1, ESD761-Q1
+www.ti.com                                                                                                                SLVSGS4D – SEPTEMBER 2022 – REVISED OCTOBER 2025
+
+
+5.8 Typical Characteristics – ESD751
+
+                       32                                                                                     32
+                       30                                                                                     30
+                       28                                                                                     28
+                       26                                                                                     26
+                       24                                                                                     24
+                       22                                                                                     22
+                       20                                                                                     20
+                       18                                                                                     18
+    Ipp (A)
+
+
+
+
+                                                                                                 Ipp (A)
+                       16                                                                                     16
+                       14                                                                                     14
+                       12                                                                                     12
+                       10                                                                                     10
+                        8                                                                                      8
+                        6                                                                                      6
+                        4                                                                                      4
+                        2                                                                                      2
+                        0                                                                                      0
+                            0         5     10   15     20    25       30      35    40     45                     0      5      10     15       20    25       30    35    40     45
+                                                       Vclamp (V)                                                                               Vclamp (V)
+                                          Figure 5-1. Positive TLP Curve                                                       Figure 5-2. Negative TLP Curve
+
+
+
+
+                                    Figure 5-3. +8-kV Clamped IEC Waveform                                              Figure 5-4. -8-kV Clamped IEC Waveform
+
+                        2.17                                                                                  12
+                       2.165                                                                                  11
+                        2.16
+                                                                                                              10
+                       2.155
+                                                                                                               9
+                        2.15
+                                                                                                               8
+    Capacitance (pF)
+
+
+
+
+                       2.145
+                                                                                                 ILEAK (nA)
+
+
+
+
+                        2.14                                                                                   7
+                       2.135                                                                                   6
+                        2.13                                                                                   5
+                       2.125
+                                                                                                               4
+                        2.12
+                                                                                                               3
+                       2.115
+                        2.11                                                                                   2
+                       2.105                                                                                   1
+                         2.1                                                                                   0
+                                0     2.5    5   7.5   10    12.5 15    17.5    20   22.5   25                  -50      -30   -10    10      30   50     70     90   110   130   150
+                                                            V R (V)                                                                          Temperature ( C)
+                                    Figure 5-5. Capacitance vs. Bias Voltage                                           Figure 5-6. Leakage Current vs. Temperature
+
+
+
+
+Copyright © 2026 Texas Instruments Incorporated                                                                                                    Submit Document Feedback             7
+                                                              Product Folder Links: ESD1LIN24-Q1 ESD751-Q1 ESD761-Q1
+ESD1LIN24-Q1, ESD751-Q1, ESD761-Q1
+SLVSGS4D – SEPTEMBER 2022 – REVISED OCTOBER 2025                                                                     www.ti.com
+
+5.9 Typical Characteristics – ESD1LIN24
+
+
+
+
+                Figure 5-7. Positive TLP Curve                              Figure 5-8. Negative TLP Curve
+
+
+
+
+            Figure 5-9. +8kV Clamped IEC Waveform                      Figure 5-10. −8kV Clamped IEC Waveform
+
+
+
+
+           Figure 5-11. Capacitance vs. Bias Voltage                    Figure 5-12. DC Voltage Sweep I-V Curve
+
+
+
+
+8     Submit Document Feedback                                                      Copyright © 2026 Texas Instruments Incorporated
+
+                                  Product Folder Links: ESD1LIN24-Q1 ESD751-Q1 ESD761-Q1
+                                                                                            ESD1LIN24-Q1, ESD751-Q1, ESD761-Q1
+www.ti.com                                                                            SLVSGS4D – SEPTEMBER 2022 – REVISED OCTOBER 2025
+
+
+5.10 Typical Characteristics - ESD761
+
+
+
+
+                    Figure 5-13. Positive TLP Curve                                     Figure 5-14. Negative TLP Curve
+
+
+
+
+              Figure 5-15. Capacitance vs. Bias Voltage                           Figure 5-16. DC Voltage Sweep I-V Curve
+
+
+
+
+                                                        Figure 5-17. Insertion Loss
+
+
+
+
+Copyright © 2026 Texas Instruments Incorporated                                                        Submit Document Feedback     9
+                                          Product Folder Links: ESD1LIN24-Q1 ESD751-Q1 ESD761-Q1
+ESD1LIN24-Q1, ESD751-Q1, ESD761-Q1
+SLVSGS4D – SEPTEMBER 2022 – REVISED OCTOBER 2025                                                                     www.ti.com
+
+6 Detailed Description
+6.1 Overview
+The ESD1LIN24-Q1, ESD751-Q1, and ESD761-Q1 are single-channel ESD diodes available in industry
+standard packages (SOD-323 and SOD-523) which are convenient for automatic optical inspection as well
+as a smaller leadless package X1SON (DPY). These products offer ISO 10605 ESD ratings of (±25kV Contact,
+±25kV Airgap), (±20kV Contact, ±20kV Airgap), and (±12kV Contact, ±12kV Airgap), respectively. The 2.3pF,
+1.6pF, and 1.1pF line capacitance of these ESD protection diodes are suitable for LIN applications that support
+data rates from 20Kbps to 10Mbps.
+Typical application of these products is the ESD circuit protection for LIN transceivers used in automotive
+applications. These devices are commonly used for ESD protection inside automotive electronic control units
+(ECUs) for head lights, door modules, climate control, roof control, wipers, cluster, audio, and many other
+automotive applications.
+6.2 Functional Block Diagram
+                                                            1
+
+
+
+
+                                                            2
+6.3 Feature Description
+The ESD1LIN24-Q1, ESD751-Q1, and ESD761-Q1 are single-channel bidirectional ESD diodes with a high
+ESD protection level. These devices have a small dynamic resistance, which makes the clamping voltage low
+when the device is actively protecting other circuits. The breakdown is bidirectional so these protection devices
+can prevent system damage if battery leads are swapped. Low leakage allows the diodes to conserve power
+when working below the VRWM. The temperature range of −55°C to +150°C makes these ESD devices work at
+extensive temperatures in most environments.
+6.3.1 IEC 61000-4-5 Surge Protection
+The I/O pins of the ESD1LIN24-Q1, ESD751-Q1, ESD761-Q1 have the following surge ratings (8/20 µs
+waveform): 4.3A, 2.8A, and 1.8A, respectively. An ESD-surge clamp diverts this current to ground.
+6.3.2 IO Capacitance
+The capacitance between the I/O pins of the ESD1LIN24-Q1, ESD751-Q1, and ESD761-Q1 devices are as
+follows: 2.3pF, 1.6pF, and 1.1pF, respectively. The capacitance of these devices support data rates for LIN up to
+10Mbps.
+
+
+
+
+10    Submit Document Feedback                                                      Copyright © 2026 Texas Instruments Incorporated
+
+                                  Product Folder Links: ESD1LIN24-Q1 ESD751-Q1 ESD761-Q1
+                                                                                        ESD1LIN24-Q1, ESD751-Q1, ESD761-Q1
+www.ti.com                                                                        SLVSGS4D – SEPTEMBER 2022 – REVISED OCTOBER 2025
+
+
+6.3.3 Dynamic Resistance
+The I/O pins feature an ESD clamp that have a low RDYN of 0.48Ω for the ESD1LIN24-Q1, 0.6Ω for the
+ESD751-Q1, and 0.58Ω for the ESD761-Q1.
+6.3.4 DC Breakdown Voltage
+The DC breakdown voltage between the I/O pins is a minimum of ± 25.5V. This shields sensitive equipment from
+surges above the reverse standoff voltage of ± 24V.
+6.3.5 Ultra Low Leakage Current
+The I/O pins feature an ultra-low leakage current of 50nA (maximum) with a bias of ± 24V.
+6.3.6 Clamping Voltage
+The I/O pins of the ESD1LIN24-Q1 feature an ESD clamp that is capable of clamping the voltage to 37V ( IPP
+= 4.3A) and 37.7V (IPP = 16A for TLP). The I/O pins of the ESD751-Q1 feature an ESD clamp that is capable
+of clamping the voltage to 36.5V (IPP = 2.8A) and 39.7V (IPP = 16A for TLP). The I/O pins of the ESD761-Q1
+feature an ESD clamp that is capable of clamping the voltage to 36.3V (IPP = 1.8A) and 39.3V (IPP = 16A for
+TLP).
+6.3.7 Industry Standard Packages
+The ESD1LIN24-Q1 and ESD751-Q1 feature industry standard SOD-323 (DYF) and SOD-523 (DYA) leaded
+packages for automatic optical inspection (AOI). The ESD761-Q1 is offered in the leadless X1SON (DPY)
+package
+6.4 Device Functional Modes
+The ESD1LIN24-Q1, ESD751-Q1, and ESD761-Q1 are single channel passive clamps that have low leakage
+during normal operation when the voltage between I/O and GND is below VRWM, and activate when the voltage
+between I/O and GND goes above VBR. During ISO 10605 ESD events, transient voltages from ±25kV to ±12kV
+can be clamped on either channel. When the voltages on the protected lines fall below the VHOLD, the device
+reverts back to the low leakage passive state
+
+
+
+
+Copyright © 2026 Texas Instruments Incorporated                                                    Submit Document Feedback    11
+                                          Product Folder Links: ESD1LIN24-Q1 ESD751-Q1 ESD761-Q1
+ESD1LIN24-Q1, ESD751-Q1, ESD761-Q1
+SLVSGS4D – SEPTEMBER 2022 – REVISED OCTOBER 2025                                                                           www.ti.com
+
+7 Application and Implementation
+                                                                Note
+      Information in the following applications sections is not part of the TI component specification,
+      and TI does not warrant its accuracy or completeness. TI’s customers are responsible for
+      determining suitability of components for their purposes, as well as validating and testing their design
+      implementation to confirm system functionality.
+
+7.1 Application Information
+The ESD1LIN24-Q1, ESD751-Q1, and ESD761-Q1 are single channel TVS diodes which are used to provide
+a path to ground for dissipating ESD events on LIN signal lines. The LIN signal lines are typically routed
+throughout the automobile to connect between the different ECUs. As the current from ESD passes through the
+TVS, only a small voltage drop is present across the diode. This is the voltage presented to the protected IC.
+The low RDYN of the triggered TVS holds this voltage, VCLAMP, to a safe level for the protected IC.
+7.2 Typical Application
+
+
+
+
+                             A
+                      (for exa
+
+
+
+
+                                                 Figure 7-1. Typical Application
+
+7.2.1 Design Requirements
+For this design example, the ESD1LIN24-Q1 is used to provide ESD protection to a LIN transceiver. The
+parameters listed in Table 7-1 are the known design parameters for this application.
+                                  Table 7-1. Design Parameters for Typical Applications
+                    DESIGN PARAMETERS                                                         VALUE
+                       Diode configuration                                                 Bidirectional
+                         VIO signal range                                                   Up to 18V
+                                 VRWM                                                            ±24V
+              Jumpstart short to battery event on VIO                                            ±2V
+                             Data rate                                                     Up to 10Mbps
+                          Pullup resistor                                                        1kΩ
+
+
+
+
+12    Submit Document Feedback                                                            Copyright © 2026 Texas Instruments Incorporated
+
+                                        Product Folder Links: ESD1LIN24-Q1 ESD751-Q1 ESD761-Q1
+                                                                                                       ESD1LIN24-Q1, ESD751-Q1, ESD761-Q1
+www.ti.com                                                                                     SLVSGS4D – SEPTEMBER 2022 – REVISED OCTOBER 2025
+
+
+7.2.2 Detailed Design Procedure
+The ESD1LIN24-Q1, ESD751-Q1, and ESD761-Q1 have a VRWM of ±24V to protect the diode from being
+damaged during a short to battery event that can occur by reversing the terminal connections during jumpstart.
+The bidirectional characteristic ensures both positive and negative polarity are protected. The low capacitance of
+5pF or less permits data rates up to 10Mbps, which allows the designer to meet the requirements for LIN. The
+1kΩ and VSUP diode allows the LIN signal to be pulled up to a diode drop below the battery voltage.
+7.2.3 Application Curves
+
+                  175                                                                 25
+
+                  150                                                                   0
+
+                                                                                      -25
+                  125
+                                                                                      -50
+                  100
+
+
+
+
+                                                                       Voltage (V)
+    Voltage (V)
+
+
+
+
+                                                                                      -75
+                   75
+                                                                                     -100
+                   50
+                                                                                     -125
+                   25                                                                -150
+
+                   0                                                                 -175
+
+                  -25                                                                -200
+                    -25   25   75     125       175   225    275                         -25      25      75    125       175   225   275
+                                      Time (ns)                                                                 Tine (ns)
+
+                   Figure 7-2. +8kV Clamped IEC Waveform                              Figure 7-3. −8kV Clamped IEC Waveform
+
+
+8 Power Supply Recommendations
+This device is a passive TVS diode-based ESD protection device, therefore there is no requirement to power it.
+Ensure that the maximum voltage specifications for each pin is not violated.
+9 Layout
+9.1 Layout Guidelines
+•        The optimum placement is as close to the connector as possible.
+         – EMI during an ESD event can couple from the trace being struck to other nearby unprotected traces,
+             resulting in early system failures.
+         – The PCB designer must minimize the possibility of EMI coupling by keeping any unprotected traces away
+             from the protected traces which are between the TVS and the connector.
+•        Route the protected traces as straight as possible.
+•        Eliminate any sharp corners on the protected traces between the TVS and the connector by using rounded
+         corners with the largest radii possible.
+         – Electric fields tend to build up on corners, increasing EMI coupling.
+•        If pin 1 or 2 is connected to ground, use a thick and short trace for this return path.
+
+
+
+
+Copyright © 2026 Texas Instruments Incorporated                                                                 Submit Document Feedback    13
+                                          Product Folder Links: ESD1LIN24-Q1 ESD751-Q1 ESD761-Q1
+ESD1LIN24-Q1, ESD751-Q1, ESD761-Q1
+SLVSGS4D – SEPTEMBER 2022 – REVISED OCTOBER 2025                                                                                www.ti.com
+
+9.2 Layout Example
+
+                                             VBUS                            To power supply
+
+
+                                                           ESD1LIN24-Q1
+
+                                             CC1
+
+
+
+
+                                             CC2
+
+
+                                                           ESD1LIN24-Q1
+                                                                 ESD751-Q1
+
+                                            SBU1
+
+
+
+
+                                            SBU2
+
+
+                                                                 ESD751-Q1
+                                                          ESD761-Q1
+
+                                             D+
+
+
+
+
+                                              D-
+                                                          ESD761-Q1
+
+
+                                                        Legend
+
+                                             GND
+                                                             Pin to GND
+
+
+
+                                        Figure 9-1. Layout Recommendation
+
+
+
+
+14    Submit Document Feedback                                                                 Copyright © 2026 Texas Instruments Incorporated
+
+                                  Product Folder Links: ESD1LIN24-Q1 ESD751-Q1 ESD761-Q1
+                                                                                             ESD1LIN24-Q1, ESD751-Q1, ESD761-Q1
+www.ti.com                                                                           SLVSGS4D – SEPTEMBER 2022 – REVISED OCTOBER 2025
+
+
+10 Device and Documentation Support
+TI offers an extensive line of development tools. Tools and software to evaluate the performance of the device,
+generate code, and develop solutions are listed below.
+10.1 Documentation Support
+10.1.1 Related Documentation
+For related documentation, see the following:
+• Texas Instruments, ESD Layout Guide application reports
+• Texas Instruments, Generic ESD Evaluation Module user's guide
+• Texas Instruments, Picking ESD Diodes for Ultra High-Speed Data Lines application reports
+• Texas Instruments, Reading and Understanding an ESD Protection data sheet
+10.2 Receiving Notification of Documentation Updates
+To receive notification of documentation updates, navigate to the device product folder on ti.com. Click on
+Notifications to register and receive a weekly digest of any product information that has changed. For change
+details, review the revision history included in any revised document.
+10.3 Support Resources
+TI E2E™ support forums are an engineer's go-to source for fast, verified answers and design help — straight
+from the experts. Search existing answers or ask your own question to get the quick design help you need.
+Linked content is provided "AS IS" by the respective contributors. They do not constitute TI specifications and do
+not necessarily reflect TI's views; see TI's Terms of Use.
+10.4 Trademarks
+TI E2E™ is a trademark of Texas Instruments.
+All trademarks are the property of their respective owners.
+10.5 Electrostatic Discharge Caution
+                    This integrated circuit can be damaged by ESD. Texas Instruments recommends that all integrated circuits be handled
+                    with appropriate precautions. Failure to observe proper handling and installation procedures can cause damage.
+                    ESD damage can range from subtle performance degradation to complete device failure. Precision integrated circuits may
+                    be more susceptible to damage because very small parametric changes could cause the device not to meet its published
+                    specifications.
+
+
+10.6 Glossary
+ TI Glossary             This glossary lists and explains terms, acronyms, and definitions.
+
+
+
+
+Copyright © 2026 Texas Instruments Incorporated                                                          Submit Document Feedback         15
+                                          Product Folder Links: ESD1LIN24-Q1 ESD751-Q1 ESD761-Q1
+ESD1LIN24-Q1, ESD751-Q1, ESD761-Q1
+SLVSGS4D – SEPTEMBER 2022 – REVISED OCTOBER 2025                                                                                                      www.ti.com
+
+
+
+11 Revision History
+NOTE: Page numbers for previous revisions may differ from page numbers in the current version.
+Changes from Revision C (December 2022) to Revision D (October 2025)                                                    Page
+• Updated ISO 330pF/330Ω spec from 30kV to 25kV for ESD1LIN24-Q1........................................................... 1
+• Updated ISO 330pF/330Ω spec from 22kV to 20kV for ESD751-Q1................................................................. 1
+• Updated ISO 330pF/330Ω spec from 15kV to 12kV for ESD761-Q1................................................................. 1
+
+
+
+Changes from Revision B (November 2022) to Revision C (December 2022)                                                                                        Page
+• Changed the status of the ESD1LIN24-Q1 and ESD761-Q1 device from: Advanced Information to:
+  Production Data..................................................................................................................................................1
+• Updated the Thermal Specifications and Clamping Voltages in the Thermal Information and Electrical
+  Characteristics table........................................................................................................................................... 4
+
+
+
+Changes from Revision A (September 2022) to Revision B (November 2022)                                    Page
+• Changed the status of the ESD751-Q1 device from: Advanced Information to: Production Data......................1
+
+
+
+
+12 Mechanical, Packaging, and Orderable Information
+The following pages include mechanical, packaging, and orderable information. This information is the most
+current data available for the designated devices. This data is subject to change without notice and revision of
+this document. For browser-based versions of this data sheet, refer to the left-hand navigation.
+
+
+
+
+16     Submit Document Feedback                                                                                   Copyright © 2026 Texas Instruments Incorporated
+
+                                             Product Folder Links: ESD1LIN24-Q1 ESD751-Q1 ESD761-Q1
+                                                                                                                                                                      PACKAGE OPTION ADDENDUM
+
+       www.ti.com                                                                                                                                                                                                     8-Oct-2026
+
+
+
+
+PACKAGING INFORMATION
+
+       Orderable part number          Status     Material type      Package | Pins      Package qty | Carrier        RoHS             Lead finish/              MSL rating/               Op temp (°C)          Part marking
+                                        (1)            (2)                                                             (3)            Ball material             Peak reflow                                           (6)
+                                                                                                                                            (4)                      (5)
+
+        ESD1LIN24DYFRQ1               Active      Production            SOT (DYF) | 2    3000 | LARGE T&R             Yes                  SN              Level-3-260C-168 HR             -55 to 150               2QKF
+       ESD1LIN24DYFRQ1.B              Active      Production            SOT (DYF) | 2    3000 | LARGE T&R             Yes                  SN              Level-3-260C-168 HR             -55 to 150               2QKF
+          ESD751DYARQ1                Active      Production      SOT-5X3 (DYA) | 2      8000 | LARGE T&R             Yes                  SN              Level-3-260C-168 HR             -55 to 150                1MO
+         ESD751DYARQ1.B               Active      Production      SOT-5X3 (DYA) | 2      8000 | LARGE T&R             Yes                  SN              Level-3-260C-168 HR             -55 to 150                1MO
+          ESD761DPYRQ1                Active      Production       X1SON (DPY) | 2       10000 | LARGE T&R            Yes              NIPDAUAG            Level-1-260C-UNLIM              -55 to 150                 NF
+         ESD761DPYRQ1.B               Active      Production       X1SON (DPY) | 2       10000 | LARGE T&R            Yes              NIPDAUAG            Level-1-260C-UNLIM              -55 to 150                 NF
+
+(1)
+      Status: For more details on status, see our product life cycle.
+
+(2)
+   Material type: When designated, preproduction parts are prototypes/experimental devices, and are not yet approved or released for full production. Testing and final process, including without limitation quality assurance,
+reliability performance testing, and/or process qualification, may not yet be complete, and this item is subject to further changes or possible discontinuation. If available for ordering, purchases will be subject to an additional
+waiver at checkout, and are intended for early internal evaluation purposes only. These items are sold without warranties of any kind.
+
+(3)
+      RoHS values: Yes, No, RoHS Exempt. See the TI RoHS Statement for additional information and value definition.
+
+(4)
+   Lead finish/Ball material: Parts may have multiple material finish options. Finish options are separated by a vertical ruled line. Lead finish/Ball material values may wrap to two lines if the finish value exceeds the maximum
+column width.
+
+(5)
+  MSL rating/Peak reflow: The moisture sensitivity level ratings and peak solder (reflow) temperatures. In the event that a part has multiple moisture sensitivity ratings, only the lowest level per JEDEC standards is shown.
+Refer to the shipping label for the actual reflow temperature that will be used to mount the part to the printed circuit board.
+
+(6)
+      Part marking: There may be an additional marking, which relates to the logo, the lot trace code information, or the environmental category of the part.
+
+Multiple part markings will be inside parentheses. Only one part marking contained in parentheses and separated by a "~" will appear on a part. If a line is indented then it is a continuation of the previous line and the two
+combined represent the entire part marking for that device.
+
+Important Information and Disclaimer:The information provided on this page represents TI's knowledge and belief as of the date that it is provided. TI bases its knowledge and belief on information provided by third parties, and
+makes no representation or warranty as to the accuracy of such information. Efforts are underway to better integrate information from third parties. TI has taken and continues to take reasonable steps to provide representative
+and accurate information but may not have conducted destructive testing or chemical analysis on incoming materials and chemicals. TI and TI suppliers consider certain information to be proprietary, and thus CAS numbers
+and other limited information may not be available for release.
+
+In no event shall TI's liability arising out of such information exceed the total purchase price of the TI part(s) at issue in this document sold by TI to Customer on an annual basis.
+
+
+
+                                                                                                          Addendum-Page 1
+                                                                                     PACKAGE OPTION ADDENDUM
+
+   www.ti.com                                                                                          8-Oct-2026
+
+
+
+
+OTHER QUALIFIED VERSIONS OF ESD1LIN24-Q1, ESD751-Q1, ESD761-Q1 :
+
+• Catalog : ESD1LIN24, ESD751, ESD761
+
+NOTE: Qualified Version Definitions:
+
+       • Catalog - TI's standard catalog product
+
+
+
+
+                                                                   Addendum-Page 2
+                                                                                PACKAGE MATERIALS INFORMATION
+
+www.ti.com                                                                                                                                        12-Aug-2025
+
+
+
+TAPE AND REEL INFORMATION
+
+       REEL DIMENSIONS                                                                       TAPE DIMENSIONS
+                                                                                        K0         P1
+
+
+
+                                                                                                                          B0 W
+                                          Reel
+                                        Diameter
+                                                                                     Cavity             A0
+                                                                 A0   Dimension designed to accommodate the component width
+                                                                 B0   Dimension designed to accommodate the component length
+                                                                 K0   Dimension designed to accommodate the component thickness
+                                                                 W    Overall width of the carrier tape
+                                                                 P1   Pitch between successive cavity centers
+
+
+                                         Reel Width (W1)
+                              QUADRANT ASSIGNMENTS FOR PIN 1 ORIENTATION IN TAPE
+
+                                                                                                         Sprocket Holes
+
+
+                                                   Q1       Q2          Q1    Q2
+
+                                                   Q3       Q4          Q3    Q4                    User Direction of Feed
+
+
+
+                                                             Pocket Quadrants
+
+
+*All dimensions are nominal
+             Device           Package Package Pins               SPQ       Reel   Reel   A0                     B0         K0     P1     W     Pin1
+                               Type Drawing                              Diameter Width (mm)                   (mm)       (mm)   (mm)   (mm) Quadrant
+                                                                           (mm) W1 (mm)
+   ESD1LIN24DYFRQ1             SOT        DYF           2        3000        178.0           9.5        1.48    3.3       1.25   4.0    8.0     Q1
+     ESD751DYARQ1             SOT-5X3     DYA           2        8000        178.0           9.5        0.5    1.94       0.73   2.0    8.0     Q1
+     ESD761DPYRQ1             X1SON       DPY           2        10000       178.0           8.4        0.7    1.15       0.47   2.0    8.0     Q1
+
+
+
+
+                                                                       Pack Materials-Page 1
+                                                                PACKAGE MATERIALS INFORMATION
+
+www.ti.com                                                                                                               12-Aug-2025
+
+
+
+ TAPE AND REEL BOX DIMENSIONS
+
+
+
+
+                                                               Width (mm)
+                                                                               H
+                      W
+
+
+
+
+                                                          L
+
+
+
+
+*All dimensions are nominal
+             Device           Package Type   Package Drawing   Pins         SPQ     Length (mm)   Width (mm)   Height (mm)
+   ESD1LIN24DYFRQ1                SOT             DYF           2           3000       210.0        200.0         42.0
+     ESD751DYARQ1               SOT-5X3           DYA           2           8000       210.0        200.0         42.0
+     ESD761DPYRQ1               X1SON             DPY           2           10000      205.0        200.0         33.0
+
+
+
+
+                                                        Pack Materials-Page 2
+                                                                GENERIC PACKAGE VIEW
+DPY 2                                                              X1SON - 0.45 mm max height
+1 x 0.6 mm                                                                PLASTIC SMALL OUTLINE - NO LEAD
+
+
+
+
+             This image is a representation of the package family, actual package may vary.
+                           Refer to the product data sheet for package details.
+
+
+
+
+                                                                                                 4231484/A
+
+
+
+
+                                                  www.ti.com
+                                                                                                                    PACKAGE OUTLINE
+DPY0002A                                                         SCALE 11.000
+                                                                                                            X1SON - 0.45 mm max height
+                                                                                                                    PLASTIC SMALL OUTLINE - NO LEAD
+
+
+
+
+                                                     1.1                                        B
+                               A
+                                                     0.9
+
+
+
+
+            PIN 1 INDEX AREA
+                                                                                                0.7
+                                                                                                0.5
+
+
+
+
+                     0.45
+                     0.30                                                                              C
+
+
+                                                                                                            SEATING PLANE
+                       0.05
+                       0.00                                                                                0.08 C
+
+
+
+                                                     0.65
+
+
+
+
+                                   1                                                   2
+                                                                                       SYMM
+                                                                                                          0.55
+                                                                                                       2X
+                                                                                                          0.45
+                    PIN 1 ID                                                                          0.1    C A B
+                  OPTIONAL
+                  (45 X 0.1)
+
+
+                                                    SYMM
+                                                                                                0.3
+                                                                                           2X
+                                                                                                0.2
+                                                                                                 0.05       C A B
+
+
+
+
+                                                                                                                                   4224561/C 07/2024
+
+NOTES:
+
+1. All linear dimensions are in millimeters. Any dimensions in parenthesis are for reference only. Dimensioning and tolerancing
+   per ASME Y14.5M
+2. This drawing is subject to change without notice.
+
+
+
+
+                                                                                www.ti.com
+                                                                                        EXAMPLE BOARD LAYOUT
+ DPY0002A                                                                                      X1SON - 0.45 mm max height
+                                                                                                        PLASTIC SMALL OUTLINE - NO LEAD
+
+
+
+
+                                   2X (0.3)                          SYMM
+
+
+
+                                              1                                                   2
+
+                                                                                                      SYMM
+                                  2X (0.5)
+
+
+
+
+                          (R0.05) TYP
+                                                                      (0.7)
+
+
+                                                       LAND PATTERN EXAMPLE
+                                                           EXPOSED METAL SHOWN
+                                                                SCALE:60X
+
+
+
+
+                         0.07 MAX                                                                             0.07 MIN
+                     ALL AROUND                                                                               ALL AROUND
+                                                       METAL EDGE
+                                                                                                              METAL UNDER
+                                                                               EXPOSED                        SOLDER MASK
+                                                                                 METAL
+                        EXPOSED
+                          METAL                        SOLDER MASK                                            SOLDER MASK
+                                                       OPENING                                                OPENING
+
+                                  NON SOLDER MASK                                           SOLDER MASK
+                                      DEFINED                                                 DEFINED
+                                                                                            (PREFERRED)
+
+
+
+
+                                                        SOLDER MASK DETAILS
+                                                                                                                             4224561/C 07/2024
+
+NOTES: (continued)
+
+3. For more information, see Texas Instruments literature number SLUA271 (www.ti.com/lit/slua271).
+4. Vias are optional depending on application, refer to device data sheet. If any vias are implemented, refer to their locations shown on this view.
+   It is recommended that vias under paste be filled, plugged or tented.
+
+
+
+
+                                                                        www.ti.com
+                                                                               EXAMPLE STENCIL DESIGN
+DPY0002A                                                                              X1SON - 0.45 mm max height
+                                                                                                 PLASTIC SMALL OUTLINE - NO LEAD
+
+
+
+
+                                   2X (0.3)                                                          (0)
+                                                                  SYMM
+
+                                                                                                      PCB PAD METAL
+                                                                                                      UNDER SOLDER PASTE
+
+
+                                                                                                   SYMM
+                                  2X (0.5)
+                                              1                                              2
+
+
+
+
+                           (R0.05) TYP
+                                                                   (0.7)
+
+
+
+
+                                                       SOLDER PASTE EXAMPLE
+                                                      BASED ON 0.1 mm THICK STENCIL
+                                                                SCALE:60X
+
+
+
+
+                                                                                                                  4224561/C 07/2024
+NOTES: (continued)
+
+5. Laser cutting apertures with trapezoidal walls and rounded corners may offer better paste release. IPC-7525 may have alternate
+  design recommendations.
+
+
+
+
+                                                                 www.ti.com
+                                                                                                     PACKAGE OUTLINE
+ DYA0002A                                                                    SOT (SOD-523) - 0.77 mm max height
+                                                                                                             PLASTIC SMALL OUTLINE
+
+
+
+
+                                                   1.7
+                                                   1.5
+                         A                                PIN 1
+                                                          ID AREA
+
+
+
+                       0.85
+                       0.75                                             2
+                                1
+                      NOTE 3
+
+
+
+
+                                                   1.3                            0.3         2X 0 -10         0.7
+                                B                                            2X                                    TYP
+                                                   1.1                            0.1                          0.5
+
+
+
+
+                                                                            2X 8 -10
+
+
+
+
+                 0.77 MAX
+                                                                                        C
+
+                                                                                            SEATING PLANE
+
+                      0.15
+                 2X                                                                         0.05 C
+                      0.08
+
+
+                                                 SYMM
+
+
+
+
+                         SYMM
+
+
+
+                                                                                        0.40
+                                                                                  2X
+                                                                                        0.25
+                                                                                          0.1    C A B
+                                                          0.4                             0.05
+                                                     2X
+                                                          0.2
+
+
+
+
+                                                                                                                     4224978/D 08/2026
+
+NOTES:
+
+1. All linear dimensions are in millimeters. Any dimensions in parenthesis are for reference only. Dimensioning and tolerancing
+   per ASME Y14.5M.
+2. This drawing is subject to change without notice.
+3. This dimension does not include mold flash, protrusions, or gate burrs. Mold flash, protrusions, or gate burrs shall not
+   exceed 0.15 mm per side.
+4. Reference JEITA SC-79 registration except for package height
+
+
+
+
+                                                                    www.ti.com
+                                                                                 EXAMPLE BOARD LAYOUT
+DYA0002A                                                                    SOT (SOD-523) - 0.77 mm max height
+                                                                                                         PLASTIC SMALL OUTLINE
+
+
+
+
+                                                                SYMM
+                                         2X (0.67)                                                         (R0.05) TYP
+
+
+
+                                  1                                                                  2   SYMM
+                      2X (0.4)
+
+
+
+
+                                                                 (1.48)
+
+
+                                                     LAND PATTERN EXAMPLE
+                                                              SCALE:40X
+
+
+
+
+                   0.05 MAX                                               0.05 MIN
+                   AROUND                                                 AROUND
+
+
+
+
+                 SOLDER MASK                         METAL                METAL UNDER                    SOLDER MASK
+                 OPENING                                                  SOLDER MASK                    OPENING
+                                 NON SOLDER MASK                                        SOLDER MASK
+                                     DEFINED                                              DEFINED
+                                   (PREFERRED)
+
+                                                       SOLDERMASK DETAILS
+
+
+
+
+                                                                                                                4224978/D 08/2026
+
+NOTES: (continued)
+
+5. Publication IPC-7351 may have alternate designs.
+6. Solder mask tolerances between and around signal pads can vary based on board fabrication site.
+
+
+
+
+                                                                 www.ti.com
+                                                                               EXAMPLE STENCIL DESIGN
+ DYA0002A                                                                 SOT (SOD-523) - 0.77 mm max height
+                                                                                                           PLASTIC SMALL OUTLINE
+
+
+
+
+                                       2X (0.67)               SYMM
+                                                                                                          (R0.05) TYP
+
+
+
+                                 1                                                                  2   SYMM
+                      2X (0.4)
+
+
+
+
+                                                                (1.48)
+
+
+                                                   SOLDER PASTE EXAMPLE
+                                                   BASED ON 0.1 mm THICK STENCIL
+                                                            SCALE:40X
+
+
+
+
+                                                                                                                   4224978/D 08/2026
+
+NOTES: (continued)
+
+7. Laser cutting apertures with trapezoidal walls and rounded corners may offer better paste release. IPC-7525 may have alternate
+   design recommendations.
+8. Board assembly site may have different recommendations for stencil design.
+
+
+
+
+                                                                  www.ti.com
+                                                                                                            PACKAGE OUTLINE
+DYF0002A                                                         SCALE 6.000
+                                                                                              SOT(SOD-323) - 1 mm max height
+                                                                                                                SMALL OUTLINE TRANSISTOR
+
+
+
+
+                                               2.72
+                                               2.55
+                                               1.80                                                                 1 MAX
+                                               1.55
+
+
+
+
+                                                                                               1.4
+                                                                                               1.2
+                       1 (-)                                                          2 (+)
+
+          0.40
+     2X
+          0.25
+                       PIN 1 ID
+
+
+                                                                                                     4X 0 -10                     0.1
+                                                                                                                                      TYP
+                                                                                                                                  0.0
+
+
+
+
+                                                                                    4X 8 -10
+
+
+
+                 0.2
+   GAGE PLANE                                                                                  0.15
+                                                                                                    TYP
+                                                                                               0.08
+
+
+
+                                   0.45
+    0 -8 TYP                            TYP
+                                   0.25
+
+
+
+
+                                                                                                                         4228484/D 09/2026
+
+NOTES:
+
+1. All linear dimensions are in millimeters. Any dimensions in parenthesis are for reference only. Dimensioning and tolerancing
+   per ASME Y14.5M.
+2. This drawing is subject to change without notice.
+
+
+
+
+                                                                               www.ti.com
+                                                                               EXAMPLE BOARD LAYOUT
+DYF0002A                                                                       SOT(SOD-323) - 1 mm max height
+                                                                                                     SMALL OUTLINE TRANSISTOR
+
+
+
+
+                                       2X (0.9)
+                                                                 PKG
+
+
+                                                                                                         PKG
+                      2X (0.5)
+                                 1                                                                   2
+
+
+                 (R0.05) TYP
+                                                                 (2.6)
+
+
+                                                  LAND PATTERN EXAMPLE
+                                                      EXPOSED METAL SHOWN
+                                                           SCALE:25X
+
+
+
+
+                                                                                                         SOLDER MASK
+                 SOLDER MASK                      METAL                  METAL UNDER                     OPENING
+                 OPENING                                                 SOLDER MASK
+
+
+
+
+         EXPOSED METAL                                        EXPOSED METAL
+
+                                       0.07 MAX                                            0.07 MIN
+                                       ARROUND                                             ARROUND
+
+                                 NON SOLDER MASK                                       SOLDER MASK
+                                     DEFINED                                             DEFINED
+                                   (PREFERRED)
+
+                                                     SOLDER MASK DETAILS
+
+
+
+
+                                                                                                               4228484/D 09/2026
+
+NOTES: (continued)
+
+3. Publication IPC-7351 may have alternate designs.
+4. Solder mask tolerances between and around signal pads can vary based on board fabrication site.
+
+
+
+
+                                                                www.ti.com
+                                                                               EXAMPLE STENCIL DESIGN
+ DYF0002A                                                                       SOT(SOD-323) - 1 mm max height
+                                                                                                         SMALL OUTLINE TRANSISTOR
+
+
+
+
+                                      2X (0.9)                   PKG
+
+
+                                                                                                           PKG
+                   2X (0.5)
+                               1                                                                     2
+
+
+               (R0.05) TYP
+
+                                                                (2.6)
+
+
+
+                                                   SOLDER PASTE EXAMPLE
+                                                 BASED ON 0.125 mm THICK STENCIL
+                                                            SCALE:25X
+
+
+
+
+                                                                                                                   4228484/D 09/2026
+
+NOTES: (continued)
+
+5. Laser cutting apertures with trapezoidal walls and rounded corners may offer better paste release. IPC-7525 may have alternate
+    design recommendations.
+6. Board assembly site may have different recommendations for stencil design.
+
+
+
+
+                                                                  www.ti.com
+                                         IMPORTANT NOTICE AND DISCLAIMER
+TI PROVIDES TECHNICAL AND RELIABILITY DATA (INCLUDING DATASHEETS), DESIGN RESOURCES (INCLUDING REFERENCE
+DESIGNS), APPLICATION OR OTHER DESIGN ADVICE, WEB TOOLS, SAFETY INFORMATION, AND OTHER RESOURCES “AS IS”
+AND WITH ALL FAULTS, AND DISCLAIMS ALL WARRANTIES, EXPRESS AND IMPLIED, INCLUDING WITHOUT LIMITATION ANY
+IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR NON-INFRINGEMENT OF THIRD
+PARTY INTELLECTUAL PROPERTY RIGHTS.
+These resources are intended for skilled developers designing with TI products. You are solely responsible for (1) selecting the appropriate
+TI products for your application, (2) designing, validating and testing your application, and (3) ensuring your application meets applicable
+standards, and any other safety, security, regulatory or other requirements.
+These resources are subject to change without notice. TI grants you permission to use these resources only for development of an
+application that uses the TI products described in the resource. Other reproduction and display of these resources is prohibited. No license
+is granted to any other TI intellectual property right or to any third party intellectual property right. TI disclaims responsibility for, and you fully
+indemnify TI and its representatives against any claims, damages, costs, losses, and liabilities arising out of your use of these resources.
+TI’s products are provided subject to TI’s Terms of Sale, TI’s General Quality Guidelines, or other applicable terms available either on
+ti.com or provided in conjunction with such TI products. TI’s provision of these resources does not expand or otherwise alter TI’s applicable
+warranties or warranty disclaimers for TI products. Unless TI explicitly designates a product as custom or customer-specified, TI products
+are standard, catalog, general purpose devices.
+TI objects to and rejects any additional or different terms you may propose.
+IMPORTANT NOTICE
+
+                                                Copyright © 2026, Texas Instruments Incorporated
+                                                                Last updated 10/2025
+

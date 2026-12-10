@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"lcsc\": \"C124014\",\n  \"name\": \"TCAN1042HGVDR\",\n  \"manufacturer\": \"TI(德州仪器)\",\n  \"footprint\": \"SOIC-8\",\n  \"datasheet\": \"https://www.ti.com/cn/lit/ds/symlink/tcan1042hgv.pdf\",\n  \"description\": \"类型:CAN-FD收发器;数据速率:5Mbps;\",\n  \"pinCount\": 8,\n  \"bbox\": {\n    \"minX\": -50,\n    \"maxX\": 50,\n    \"minY\": -15,\n    \"maxY\": 15\n  },\n  \"diodeHint\": null,\n  \"pins\": [\n    {\n      \"num\": \"1\",\n      \"name\": \"TXD\",\n      \"type\": \"Undefined\",\n      \"x\": -50,\n      \"y\": -15,\n      \"symRot\": 0\n    },\n    {\n      \"num\": \"2\",\n      \"name\": \"GND\",\n      \"type\": \"Undefined\",\n      \"x\": -50,\n      \"y\": -5,\n      \"symRot\": 0\n    },\n    {\n      \"num\": \"3\",\n      \"name\": \"VCC\",\n      \"type\": \"Undefined\",\n      \"x\": -50,\n      \"y\": 5,\n      \"symRot\": 0\n    },\n    {\n      \"num\": \"4\",\n      \"name\": \"RXD\",\n      \"type\": \"Undefined\",\n      \"x\": -50,\n      \"y\": 15,\n      \"symRot\": 0\n    },\n    {\n      \"num\": \"5\",\n      \"name\": \"VIO\",\n      \"type\": \"Undefined\",\n      \"x\": 50,\n      \"y\": 15,\n      \"symRot\": 180\n    },\n    {\n      \"num\": \"6\",\n      \"name\": \"CANL\",\n      \"type\": \"Undefined\",\n      \"x\": 50,\n      \"y\": 5,\n      \"symRot\": 180\n    },\n    {\n      \"num\": \"7\",\n      \"name\": \"CANH\",\n      \"type\": \"Undefined\",\n      \"x\": 50,\n      \"y\": -5,\n      \"symRot\": 180\n    },\n    {\n      \"num\": \"8\",\n      \"name\": \"STB\",\n      \"type\": \"Undefined\",\n      \"x\": 50,\n      \"y\": -15,\n      \"symRot\": 180\n    }\n  ]\n}"
+    }
+  ]
+}

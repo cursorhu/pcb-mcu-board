@@ -1,0 +1,479 @@
+                                                                Features
+
+
+          ED T
+                                                                n Compliant with AEC-Q200 Rev-C- Stress                        n Surface mount packaging for automated
+
+
+        OV AN
+      PR LI
+                                                                  Test Qualification for Passive Components                        assembly
+    AP P
+   C OM
+                                                                  in Automotive Applications
+ AE C
+
+                                                                                                                               n Agency recognition:
+& oHS
+ *R
+
+
+
+
+                                                                n 100 % electrically compatible with all                       n Standard 4532 mm (1812 mils) footprint
+                                                                  previous generations of 1812 SMT devices
+                                                                                                                               n Patents pending
+                                                                n Compatible with Pb and Pb-free solder
+                                                                  reflow profiles
+
+
+
+
+                                                       s)
+                                                                n RoHS compliant* and halogen free**
+
+
+
+
+                                                     el
+                                              ec T
+                                                   od
+                                            el IAN
+                                                tM
+                                          (S PL
+                                                               MF-MSMF Series - PTC Resettable Fuses
+                                        ED OM
+                                      OV C
+                                    PR HS
+                                  AP *Ro
+
+
+
+
+  Electrical Characteristics
+                                 C
+                               AE
+
+
+
+
+                                                                                                                                                                        Tripped
+                                                                                                                                           Max. Time
+                                                                             Ihold          Itrip           Resistance                                                   Power
+                                                                                                                                            To Trip
+                                          V max.            I max.                                                                                                    Dissipation
+              Model
+                                           Volts            Amps                Amperes                       Ohms                  Amperes         Seconds              Watts
+                                                                                at 23 °C                     at 23 °C               at 23 °C        at 23 °C           at 23 °C
+                                                                             Hold       Trip             RMin.     R1Max.                                                 Typ.
+MF-MSMF010                                  60.0               40            0.10       0.30              0.70      15.00               0.5              1.50              0.8
+MF-MSMF014                                  60.0               40            0.14       0.34              0.40       6.50               1.5              0.15              0.8
+MF-MSMF020                                  30.0               80            0.20      0.40               0.40       6.00               6.0              0.06              0.8
+MF-MSMF020/60                               60.0               40            0.20      0.40               0.40       6.00               1.5              0.15              0.8
+MF-MSMF030                                  30.0               10            0.30      0.60               0.30       3.00               8.0             0.10               0.8
+MF-MSMF050                                  15.0              100            0.50      1.00               0.15       1.00               8.0             0.15               0.8
+MF-MSMF075                                  13.2              100            0.75      1.50               0.11       0.45               8.0             0.20               0.8
+MF-MSMF075/24                               24.0               40            0.75      1.50               0.11       0.45               8.0             0.20               0.8
+MF-MSMF110                                   6.0              100            1.10      2.20               0.04       0.21               8.0             0.30               0.8
+MF-MSMF110/16                               16.0              100            1.10      2.20               0.04       0.21               8.0             0.30               0.8
+MF-MSMF110/24X                              24.0               20            1.10      2.20               0.06       0.18               8.0             0.50               0.8
+MF-MSMF125                                   6.0              100            1.25      2.50              0.035       0.14               8.0             0.40               0.8
+MF-MSMF150                                   6.0              100            1.50      3.00               0.03      0.120               8.0              0.5               0.8
+MF-MSMF150/24X                              24.0               20            1.50      3.00               0.03      0.120               8.0             1.50               1.0
+MF-MSMF160                                   8.0              100            1.60      2.80              0.035      0.099               8.0             2.0                0.8
+MF-MSMF200                                   8.0               40            2.00      4.00              0.020      0.080               8.0             3.0                0.8
+MF-MSMF250/16X                              16.0              100            2.50      5.00              0.015      0.100               8.0             5.0                1.2
+MF-MSMF260                                  6.0               100            2.60      5.20              0.015      0.080               8.0             5.0                0.8
+
+
+
+ Environmental Characteristics
+
+Operating Temperature.......................................... -40 °C to +85 °C
+Maximum Device Surface Temperature
+in Tripped State..................................................... 125 °C
+Passive Aging........................................................ +85 °C, 1000 hours................................................ ±5 % typical resistance change
+Humidity Aging...................................................... +85 °C, 85 % R.H. 1000 hours.............................. ±5 % typical resistance change
+Thermal Shock...................................................... +85 °C to -40 °C, 20 times..................................... ±10 % typical resistance change
+Solvent Resistance................................................ MIL-STD-202, Method 215.................................... No change
+Vibration................................................................ MIL-STD-883C, Method 2007.1,............................ No change
+                                                                          Condition A
+
+ Test Procedures And Requirements For Model MF-MSMF Series
+
+Test                                                                     Test Conditions                                                       Accept/Reject Criteria
+Visual/Mech........................................................... Verify dimensions and materials............................ Per MF physical description
+Resistance............................................................. In still air @ 23 °C.................................................. Rmin ≤ R ≤ R1max
+Time to Trip............................................................ At specified current, Vmax, 23 °C.......................... T ≤ max. time to trip (seconds)
+Hold Current.......................................................... 30 min. at Ihold...................................................... No trip
+Trip Cycle Life........................................................ Vmax, Imax, 100 cycles......................................... No arcing or burning
+Trip Endurance...................................................... Vmax, 48 hours...................................................... No arcing or burning
+Solderability........................................................... ANSI/J-STD-002.................................................... 95 % min. coverage
+
+UL File Number..................................................... E174545
+                                                                    http://www.ul.com/ Follow link to Certifications, then UL File No., enter E174545
+TÜV Certificate Number........................................ R 02057213
+                                                                    http://www.tuvdotcom.com/ Follow link to “other certificates”, enter File No. 2057213
+
+
+
+                                                                                                                             *RoHS Directive 2002/95/EC Jan 27, 2003 including Annex.
+                       **Bourns is using the definition that appears to be the prevalent definition used as the industry standard at this time. The Bourns definition of “halogen-free” is:
+                                                                                Bromine (Br) content: ≤ 900 ppm; Chlorine (Cl) content: ≤ 900 ppm; Total Br + Cl content: ≤1500 ppm.
+                                                                                                                                      Specifications are subject to change without notice.
+                             The device characteristics and parameters in this data sheet can and do vary in different applications and actual device performance may vary over time.
+                                                                                                             Users should verify actual device performance in their specific applications.
+Applications
+n Overcurrent and overtemperature                      n Point-of-sale (POS) equipment
+  protection of automotive electronics                 n PCMCIA cards
+n Hard disk drives                                     n USB port protection - USB 2.0, 3.0 & OTG
+n PC motherboards                                      n HDMI 1.4 Source protection
+n PC peripherals
+
+
+      MF-MSMF Series - PTC Resettable Fuses
+  Product Dimensions (see next page for outline drawings)
+
+                                             A                                     B                                     C                          D
+          Model                                                                                                                                                      Style
+                                  Min.              Max.                Min.              Max.                Min.             Max.                Min.
+                                  4.37               4.73               3.07               3.41               0.70              1.10               0.30
+MF-MSMF010                                                                                                                                                              1
+                                (0.172)            (0.186)            (0.121)            (0.134)            (0.028)           (0.043)            (0.012)
+                                  4.37               4.73               3.07               3.41               0.70              1.10               0.30
+MF-MSMF014                                                                                                                                                              1
+                                (0.172)            (0.186)            (0.121)            (0.134)            (0.028)           (0.043)            (0.012)
+                                  4.37               4.73               3.07               3.41               0.70              1.10               0.30
+MF-MSMF020                                                                                                                                                              1
+                                (0.172)            (0.186)            (0.121)            (0.134)            (0.028)           (0.043)            (0.012)
+                                  4.37               4.73               3.07               3.41               0.70              1.10               0.30
+MF-MSMF020/60                                                                                                                                                           1
+                                (0.172)            (0.186)            (0.121)            (0.134)            (0.028)           (0.043)            (0.012)
+                                  4.37               4.73               3.07               3.41               0.70              1.10               0.30
+MF-MSMF030                                                                                                                                                              1
+                                (0.172)            (0.186)            (0.121)            (0.134)            (0.028)           (0.043)            (0.012)
+                                  4.37               4.73               3.07               3.41               0.55              0.85               0.30
+MF-MSMF050                                                                                                                                                              1
+                                (0.172)            (0.186)            (0.121)            (0.134)            (0.022)           (0.033)            (0.012)
+                                  4.37               4.73               3.07               3.41               0.55              0.85               0.30
+MF-MSMF075                                                                                                                                                              1
+                                (0.172)            (0.186)            (0.121)            (0.134)            (0.022)           (0.033)            (0.012)
+                                  4.37               4.73               3.07               3.41               0.55              0.85               0.30
+MF-MSMF075/24                                                                                                                                                           1
+                                (0.172)            (0.186)            (0.121)            (0.134)            (0.022)           (0.033)            (0.012)
+                                  4.37               4.73               3.07               3.41               0.45              0.85               0.30
+MF-MSMF110                                                                                                                                                              1
+                                (0.172)            (0.186)            (0.121)            (0.134)            (0.018)           (0.033)            (0.012)
+                                  4.37               4.73               3.07               3.41               0.45              0.85               0.30
+MF-MSMF110/16                                                                                                                                                           1
+                                (0.172)            (0.186)            (0.121)            (0.134)            (0.018)           (0.033)            (0.012)
+                                  4.37               4.83               3.07               3.41               0.70              1.60               0.30
+MF-MSMF110/24X                                                                                                                                                          2
+                                (0.172)            (0.190)            (0.121)            (0.134)            (0.028)           (0.063)            (0.012)
+                                  4.37               4.73               3.07               3.41               0.55              0.85               0.30
+MF-MSMF125                                                                                                                                                              1
+                                (0.172)            (0.186)            (0.121)            (0.134)            (0.022)           (0.033)            (0.012)
+                                  4.37               4.73               3.07               3.41               0.55              0.85               0.30
+MF-MSMF150                                                                                                                                                              1
+                                (0.172)            (0.186)            (0.121)            (0.134)            (0.022)           (0.033)            (0.012)
+                                  4.37               4.83               3.07               3.41               0.70              1.60               0.30
+MF-MSMF150/24X                                                                                                                                                          2
+                                (0.172)            (0.190)            (0.121)            (0.134)            (0.028)           (0.063)            (0.012)
+                                  4.37               4.73               3.07               3.41               0.55              0.85               0.30
+MF-MSMF160                                                                                                                                                              1
+                                (0.172)            (0.186)            (0.121)            (0.134)            (0.022)           (0.033)            (0.012)
+                                  4.37               4.73               3.07               3.41               0.55              0.85               0.30
+MF-MSMF200                                                                                                                                                              1
+                                (0.172)            (0.186)            (0.121)            (0.134)            (0.022)           (0.033)            (0.012)
+                                  4.37               4.83               3.07               3.41               0.70              1.60               0.30
+MF-MSMF250/16X                                                                                                                                                          2
+                                (0.172)            (0.190)            (0.121)            (0.134)            (0.028)           (0.063)            (0.012)
+                                  4.37               4.73               3.07               3.41               0.48              0.85               0.30
+MF-MSMF260                                                                                                                                                              1
+                                (0.172)            (0.186)            (0.121)            (0.134)            (0.019)           (0.033)            (0.012)
+
+Packaging:                                                                                                                                            DIMENSIONS:
+                                                                                                                                                                           MM
+MF-MSMF010 through MF-MSMF030 = 1500 pcs. per reel.                                                                                                                     (INCHES)
+MF-MSMF050 through MF-MSMF200 & MF-MSMF260 = 2000 pcs. per reel.
+MF-MSMF110/24X , MF-MSMF150/24X & MF-MSMF250/16X = 1500 pcs. per reel.
+
+
+
+
+                                                                                                                               Specifications are subject to change without notice.
+                         The device characteristics and parameters in this data sheet can and do vary in different applications and actual device performance may vary over time.
+                                                                                                     Users should verify actual device performance in their specific applications.
+       MF-MSMF Series - PTC Resettable Fuses
+  Product Dimensions (see previous page for dimensions)
+
+Style 1
+     Top and Bottom View                                        Side View            Recommended Pad Layout                                                                Terminal material:
+                                                                                                                                                                              Electroless Ni under immersion Au
+                                    A                           C                      1.5 ± 0.05                                 1.5 ± 0.05
+                                                                                     (.059 ± .002)                              (.059 ± .002)
+                                                                                                                                                                           Termination pad solderability:
+                                                                                                                                                                              Standard Au finish:
+                                                                                                                                3.2 ± 0.1
+                                                        B                                                                                                                     Meets ANSI/J-STD-002 Category 2.
+                                                                                                                             (0.126 ± .004)
+
+                                                                                                                                                                           Recommended Storage:
+                                                                                                2.7 ± 0.1
+                                                                                             (.106 ± .004)
+                                                                                                                                                                              40 °C max./70 % RH max.
+                                                        D
+
+Style 2
+                         Top View                                   Bottom View                      Side View                Recommended Pad Layout
+                                                                            A                                    C
+
+
+
+                                   8                                                                                                                               2.95 ± 0.10
+
+                                   C
+                                                                                             B                                                                    (.114 ± .004)
+
+
+
+                                                                                                              1.68 ± 0.05                                    3.1 ± 0.10
+                                                       D
+                                                                                                             (.066 ± .002)                                 (.122 ± .004)
+
+
+  Typical Time to Trip at 23 °C
+
+                                    100
+                                                                                                       MF-MSMF110/24X                                                      The Time to Trip curves represent typical
+                              MF-MSMF010                                                                                                                                   performance of a device in a simulated
+                                                                                                              MF-MSMF200                                                   application environment. Actual performance
+                                                                                                                                                                           in specific customer applications may differ
+                                                                                                                                                                           from these values due to the influence of
+                                        10                                                                                                                                 other variables.
+                                                   MF-MSMF030
+          Time to Trip (Seconds)
+
+
+
+
+                                        1
+
+
+                                                                                                                              MF-MSMF260
+
+
+
+
+                                     0.1
+
+                                                                                                                                        MF-MSMF160
+
+                                                                                                                                          MF-MSMF150
+
+                                                                                                                                              MF-MSMF125
+
+                                    0.01
+                                                                                                                                         MF-MSMF110
+
+                                                                                                                                         MF-MSMF075
+                                                                                              MF-MSMF014
+
+                                                                                                 MF-MSMF020
+                                                                                                                                          MF-MSMF110/16
+                                                                                                   MF-MSMF075/24
+                                   0.001                                                                MF-MSMF050
+                                             0.1                                1                                10                               100
+                                                                                    Fault Current (Amps)
+Specifications are subject to change without notice.
+The device characteristics and parameters in this data sheet can and do vary in different applications and actual device performance may vary over time.
+Users should verify actual device performance in their specific applications.
+                      MF-MSMF Series - PTC Resettable Fuses
+  Thermal Derating Chart - Ihold (Amps)
+
+                                                                                 Ambient Operating Temperature
+    Model                             -40 ˚C    -20 ˚C            0 ˚C            23 ˚C     40 ˚C       50 ˚C                          60 ˚C            70 ˚C             85 ˚C
+MF-MSMF010                             0.16      0.14             0.12            0.10       0.08        0.07                          0.06             0.05              0.03
+MF-MSMF014                             0.23      0.19             0.17            0.14       0.12        0.10                          0.09             0.08              0.06
+MF-MSMF020                             0.29      0.26             0.23            0.20       0.17        0.15                          0.14             0.12              0.10
+MF-MSMF020/60                          0.29      0.26             0.23            0.20       0.17        0.15                          0.14             0.12              0.10
+MF-MSMF030                             0.44      0.39             0.35            0.30       0.26        0.23                          0.21             0.18              0.15
+MF-MSMF050                             0.77      0.68             0.59            0.50       0.44        0.40                          0.37             0.33              0.29
+MF-MSMF075                             1.15      1.01             0.88            0.75       0.65        0.60                          0.55             0.49              0.43
+MF-MSMF075/24                          1.15      1.01             0.88            0.75       0.65       0.60                           0.55             0.49              0.43
+MF-MSMF110                             1.59      1.43             1.26            1.10       0.95       0.87                           0.80             0.71              0.60
+MF-MSMF110/16                          1.59      1.43             1.26            1.10       0.95       0.87                           0.80             0.71              0.60
+MF-MSMF110/24X                         2.00      1.70             1.40            1.10       0.95       0.88                           0.80             0.73              0.61
+MF-MSMF125                             1.80      1.63             1.43            1.25       1.08       0.99                           0.91             0.81              0.68
+MF-MSMF150                             2.17      1.95             1.72            1.50       1.30       1.18                           1.09             0.97              0.82
+MF-MSMF150/24X                         2.10      1.90             1.70            1.50       1.25       1.13                           1.00             0.88              0.69
+MF-MSMF160                             2.30      2.20             1.90            1.60       1.45       1.30                           1.15             1.03              0.91
+MF-MSMF200                             3.08      2.71             2.35            2.00       1.80       1.60                           1.50             1.40              1.25
+MF-MSMF250/16X                         3.90      3.42             2.96            2.50       2.24       1.98                           1.85             1.29              0.94
+MF-MSMF260                             4.00      3.52             3.06            2.60       2.34       2.08                           1.95             1.39              1.04
+
+
+  Solder Reflow Recommendations
+                                 Preheating     Soldering           Cooling
+                       300
+                                                                                           Notes:
+                       250
+                                                                                           •   MF-MSMF models cannot be wave soldered. Please contact Bourns for
+                                                                                               hand soldering recommendations.
+   Temperature (°C)
+
+
+
+
+                       200
+                                                                                           •   If reflow temperatures exceed the recommended profile, devices may
+                                                                                               not meet the performance requirements.
+                       150
+                                                                                           •   Compatible with Pb and Pb-free solder reflow profiles.
+                       100                                                                 •   Excess solder may cause a short circuit, especially during hand
+                                                                                               soldering. Please refer to the Multifuse® Polymer PTC product soldering
+                           50                                                                  recommendation guidelines.
+
+                            0
+
+
+                                     160–220       10–20             120                                                                       BI-WEEKLY DATE CODE:
+                                                                                                                                               WEEKS 49-50 = Y
+                                                 Time (seconds)
+                                                                                                                                                    YEAR CODE:
+                                                                                                                                    115Y
+
+
+
+
+                                                                                                                                                    5 = 2005
+
+  How to Order                                                    Typical Part Marking                                                              PART IDENTIFICATION EXAMPLES:
+                                                                                                                                                    MF-MSMF050 = 50
+                                                                                                                                                    MF-MSMF075 = 75
+                                MF - MSMF 075/24 - 2         Represents total content. Layout may vary.                                             MF-MSMF110 = 11
+                                                                                                                                                    MF-MSMF150 = 15
+Multifuse Product      ®                                                             BI-WEEKLY DATE CODE:                                          PART IDENTIFICATION EXAMPLES:
+Designator                                                                           WEEKS 49-50 = Y                                               MF-MSMF110/24X = 6
+                                                                                          YEAR CODE:                                               MF-MSMF150/24X = 8
+Series
+                                                                                                                                      8
+                                                                           115Y
+
+
+
+
+                                                                                          5 = 2005                                                 MF-MSMF250/16X = C
+    MSMF = 4532 mm (1812 mils)
+    Surface Mount Component                                                               PART IDENTIFICATION EXAMPLES:               C            BI-WEEKLY DATE CODE:
+Hold Current, Ihold                                                                       MF-MSMF050 = 50                                          WEEKS 5-6 = C
+                                                                                          MF-MSMF075 = 75
+    010-260 (0.10 Amps - 2.60 Amps)                                                       MF-MSMF110 = 11
+Higher Voltage Option                                                                     MF-MSMF150 = 15
+    __ = Standard Voltage                                                                PART IDENTIFICATION EXAMPLES:
+     /16 = 16 Volt Rated                                                                 MF-MSMF110/24X = 6
+    /24 = 24 Volt Rated                                                                  MF-MSMF150/24X = 8
+    /60 = 60 Volt Rated
+    X=      Multifuse® freeXpansion Design™
+                                                                             8           MF-MSMF250/16X = C
+                                                                                                                                       MF-MSMF SERIES, REV. AG, 08/16
+		          MF-MSMF Series                                                   C           BI-WEEKLY DATE CODE:
+                                                                                                                                “freeXpansion Design” is a trademark of Bourns, Inc.
+                                                                                         WEEKS 5-6 = C
+Packaging                                                                                                                         Specifications are subject to change without notice.
+    Packaged per EIA 481-1                                            The device characteristics and parameters in this data sheet can and do vary in different applications and actual
+    -2 = Tape and Reel                                                                                                                        device performance may vary over time.
+                                                                                                         Users should verify actual device performance in their specific applications.
+       MF-MSMF Series Tape and Reel Specifications
+
+			MF-MSMF-110/24X
+                 MF-MSMF010 -       MF-MSMF050 -      MF-MSMF150/24X
+                  MF-MSMF030         MF-MSMF260       MF-MSMF250/16X
+Tape Dimensions   per EIA-481-1      per EIA 481-1      per EIA 481-1
+                    12.0 ± 0.30        12.0 ± 0.30        12.0 ± 0.30
+W
+                 (0.472 ± 0.012)    (0.472 ± 0.012)    (0.472 ± 0.012)
+                     4.0 ± 0.10         4.0 ± 0.10         4.0 ± 0.10
+P0
+                 (0.157 ± 0.004)    (0.157 ± 0.004)    (0.157 ± 0.004)
+                     8.0 ± 0.10         8.0 ± 0.10         8.0 ± 0.10
+P1
+                 (0.315 ± 0.004)    (0.315 ± 0.004)    (0.315 ± 0.004)
+                     2.0 ± 0.05         2.0 ± 0.05         2.0 ± 0.05
+P2
+                 (0.079 ± 0.002)    (0.079 ± 0.002)    (0.079 ± 0.002)
+                    3.58 ± 0.10        3.66 ± 0.15        3.70 ± 0.10
+A0
+                 (0.141 ± 0.004)    (0.144 ± 0.006)    (0.146 ± 0.004)
+                    4.93 ± 0.10        4.98 ± 0.10        5.10 ± 0.10
+B0
+                 (0.194 ± 0.004)    (0.196 ± 0.004)    (0.200 ± 0.004)
+                         5.9                5.9                5.9
+B1 max.
+                      (0.232)            (0.232)            (0.232)
+                  1.5 + 0.10/-0.0    1.5 + 0.10/-0.0    1.5 + 0.10/-0.0
+D0
+                (0.059 + 0.004/-0) (0.059 + 0.004/-0) (0.059 + 0.004/-0)
+                     5.5 ± 0.05         5.5 ± 0.05         5.5 ± 0.05
+F
+                 (0.217 ± 0.002)    (0.217 ± 0.002)    (0.217 ± 0.002)
+                    1.75 ± 0.10        1.75 ± 0.10        1.75 ± 0.10
+E1
+                 (0.069 ± 0.004)    (0.069 ± 0.004)    (0.069 ± 0.004)
+                       10.25              10.25              10.25
+E2 min.
+                      (0.404)            (0.404)            (0.404)
+                         0.6                0.6                0.6
+T max.
+                      (0.024)            (0.024)            (0.024)
+                         0.1                0.1                0.1
+T1 max.
+                      (0.004)            (0.004)            (0.004)
+                    1.30 ± 0.10        0.95 ± 0.10        1.50 ± 0.10
+K0
+                 (0.051 ± 0.004)    (0.037 ± 0.004)    (0.059 ± 0.004)
+                        390                390                390
+Leader min.
+                      (15.35)            (15.35)            (15.35)
+                        160                160                160
+Trailer min.
+                       (6.30)             (6.30)             (6.30)
+Reel Dimensions
+                                                     185                                               185                                                 185
+A max.
+                                                    (7.28)                                            (7.28)                                              (7.28)
+                                                      50                                                50                                                  50
+N min.
+                                                    (1.97)                                            (1.97)                                              (1.97)
+                                                12.4 + 2.0/-0.0                                   12.4 + 2.0/-0.0                                     12.4 + 2.0/-0.0
+W1
+                                             (0.488 + 0.079/-0.0)                              (0.488 + 0.079/-0.0)                                (0.488 + 0.079/-0.0)
+                                                     18.4                                              18.4                                                18.4
+W2 max.
+                                                   (0.724)                                           (0.724)                                             (0.724)
+                                                                                                                                                                             MM
+                                                                                                                                                           DIMENSIONS:
+                                                                                                                                                                          (INCHES)
+                                                                   P0
+            T                         D0                      P2                                         E1
+                                                                                                                                                                   W2(MEASURED
+                                                                                                                                                                     AT HUB)
+            COVER
+             TAPE
+
+                                                                                                     F
+                                                                                                                        A                                           N(HUB DIA.)
+                                                                                                         E2 W
+ B1
+
+
+                                                                                                B0
+
+                                                         P1                                                                                                        W1(MEASURED
+            K0                                                                                                                                                       AT HUB)
+            T1                                  A0
+
+Specifications are subject to change without notice.
+Users should verify actual device performance in their specific applications.
+The device characteristics and parameters in this data sheet can and do vary in different applications and actual device performance may vary over time.
+

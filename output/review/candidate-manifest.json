@@ -1,0 +1,21 @@
+{
+  "candidateSha256": "2fd93afdf965c3d5f93738aac3e7b519ac98db083e36b63a7eda37f84310ec4c",
+  "nativeFiles": {
+    "output/easyeda-pro/mcu-peripheral-test-board/MCU Peripheral Test Board.eprj3": "ad4ad5a289ed08ece06d078c013afd75bdf53ea2439d3b87b1d4fd9a21899550",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P1.esch2": "0757dd758f42f9b036d794a04c1cf02f8a21ca2df03b44d6e3d5a5773cfff62c",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P2.esch2": "44c7c0a9a3db1d57490e290fc2ee11d671c0a234a653eb8a9aa722743801aa1e",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P3.esch2": "feb8e538017f5a7c5f5daec3ba9cb3f16d9a56341b6418841eedfc5f24ff3287",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P4.esch2": "afd84f979a211c3a54923fbfb4e36447a04febc7ee6ad304d357fe94497feec1",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P5.esch2": "4f8aa4faa1dfd78ad1dd815bae99279af8dc55ee627919b736791e22de45f588",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "78d54f0330be94d7d0f6e60fc5c593404061f291b19b126a5762e91f005c06cc",
+    "output/review/native-netlist.json": "cc5a116c7a053605cd5f23733f2ef606e384b57596f43d33479d2578f38a8620"
+  },
+  "manufacturingFiles": {
+    "MCU_RevA_REVIEW_ONLY_BOM.csv": "1f9b925426e5ef90ade55434bf64c8ba1df2e0bd6aac7723c9f5bd4be45dfb55",
+    "MCU_RevA_REVIEW_ONLY_BOM_UTF8.csv": "d88ca011ff13c1de04d1427d76fbb7c02fcceecc813ac0f717b4cf035a40d1b3",
+    "MCU_RevA_REVIEW_ONLY_CPL.csv": "45cd835e6e3594a97079603cc34ac428d6f0825e0801961f6a5583d25b0fd07d",
+    "MCU_RevA_REVIEW_ONLY_CPL_UTF8.csv": "8f2bcc17d5aa4c42a4f9e743c527f07bc58ad292acad1c9ecd0a8809f982e436",
+    "MCU_RevA_REVIEW_ONLY_Gerber.zip": "d1ec397e586f6d242ced6fb52863613eb1963febf44ab7aa4736207f8cd8f2eb",
+    "MCU_RevA_REVIEW_ONLY_iBOM.html": "adfc4b09dc7bc4f4e85bcd10ae9f11b34b83218647df2163d35a1bed5ead79e0"
+  }
+}

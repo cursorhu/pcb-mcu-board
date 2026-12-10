@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"lcsc\": \"C151237\",\n  \"name\": \"SM24CANB-02HTG\",\n  \"manufacturer\": \"Littelfuse(美国力特)\",\n  \"footprint\": \"SOT-23\",\n  \"datasheet\": \"https://item.szlcsc.com/datasheet/SM24CANB-02HTG/162577.html\",\n  \"description\": \"极性:双向;反向工作电压(Vrwm):24V;钳位电压:50V;峰值脉冲电流(Ipp):10A@8/20us;峰值脉冲功率(Ppp):500W@8/20us;击穿电压(VBR):26.7V;\",\n  \"pinCount\": 3,\n  \"bbox\": {\n    \"minX\": -10,\n    \"maxX\": 10,\n    \"minY\": -30,\n    \"maxY\": 30\n  },\n  \"diodeHint\": null,\n  \"pins\": [\n    {\n      \"num\": \"2\",\n      \"name\": \"2\",\n      \"type\": \"Undefined\",\n      \"x\": 10,\n      \"y\": 30,\n      \"symRot\": 90\n    },\n    {\n      \"num\": \"3\",\n      \"name\": \"3\",\n      \"type\": \"Undefined\",\n      \"x\": 0,\n      \"y\": -30,\n      \"symRot\": 270\n    },\n    {\n      \"num\": \"1\",\n      \"name\": \"1\",\n      \"type\": \"Undefined\",\n      \"x\": -10,\n      \"y\": 30,\n      \"symRot\": 90\n    }\n  ]\n}"
+    }
+  ]
+}

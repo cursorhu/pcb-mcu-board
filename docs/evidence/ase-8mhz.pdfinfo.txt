@@ -1,0 +1,22 @@
+Title:           ASE Series
+Subject:         
+Keywords:        
+Author:          Brooke Cushman
+Creator:         Acrobat PDFMaker 22 for Word
+Producer:        Adobe PDF Library 22.1.117
+CreationDate:    Wed Mar 23 06:57:07 2022 CST
+ModDate:         Wed Mar 23 06:57:14 2022 CST
+Custom Metadata: yes
+Metadata Stream: yes
+Tagged:          yes
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           6
+Encrypted:       yes (print:yes copy:yes change:no addNotes:no algorithm:AES)
+Page size:       612 x 792 pts (letter)
+Page rot:        0
+File size:       406886 bytes
+Optimized:       yes
+PDF version:     1.6

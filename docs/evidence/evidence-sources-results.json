@@ -1,0 +1,98 @@
+[
+  {
+    "id": "stm32g474-newer-catalog",
+    "manufacturer": "STMicroelectronics",
+    "mpn": "STM32G474VET6TR",
+    "url": "https://item.szlcsc.com/datasheet/STM32G474VET6TR/1948251.html",
+    "catalog_page": true,
+    "retrieved_at": "2026-12-09T10:05:23.565950+00:00",
+    "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20210601/070C5CED5EB45737871E6667B39F1293.pdf",
+    "status": "downloaded-and-pdf-validated",
+    "path": "docs/evidence/stm32g474-newer-catalog.pdf",
+    "sha256": "e2e6db47d49faed319524ac87635f94bcc2e8e03c18e713e92db4e1fb793068f",
+    "bytes": 3106087
+  },
+  {
+    "id": "cp2102n",
+    "manufacturer": "Silicon Labs",
+    "mpn": "CP2102N-A02-GQFN28",
+    "url": "https://item.szlcsc.com/datasheet/CP2102N-A02-GQFN28/1641359.html",
+    "catalog_page": true,
+    "retrieved_at": "2026-12-09T10:05:23.566399+00:00",
+    "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20201204/C964632_F2B790CC23A72455AEF523510305B30A.pdf",
+    "status": "downloaded-and-pdf-validated",
+    "path": "docs/evidence/cp2102n.pdf",
+    "sha256": "70ea7a01045ccfb0c69f35f37bd65160a1080b54169cac1806416e482c796b53",
+    "bytes": 2251916
+  },
+  {
+    "id": "tcan1042hgv",
+    "manufacturer": "Texas Instruments",
+    "mpn": "TCAN1042HGVDR",
+    "url": "https://www.ti.com/lit/ds/symlink/tcan1042hv.pdf",
+    "retrieved_at": "2026-12-09T10:05:23.566961+00:00",
+    "document_url": "https://www.ti.com/lit/ds/symlink/tcan1042hv.pdf",
+    "status": "downloaded-and-pdf-validated",
+    "path": "docs/evidence/tcan1042hgv.pdf",
+    "sha256": "a42c674ec9090e728c30d2055875b42f3838361574a6071a83ba828f47cd152f",
+    "bytes": 1356220
+  },
+  {
+    "id": "tps62162",
+    "manufacturer": "Texas Instruments",
+    "mpn": "TPS62162DSGR",
+    "url": "https://www.ti.com/lit/ds/symlink/tps62162.pdf",
+    "retrieved_at": "2026-12-09T10:05:23.567360+00:00",
+    "document_url": "https://www.ti.com/lit/ds/symlink/tps62162.pdf",
+    "status": "downloaded-and-pdf-validated",
+    "path": "docs/evidence/tps62162.pdf",
+    "sha256": "abc824ca04ee985ede3a513172ccdd2a42c8e1fdcfc3af5acdbe2c1af31aaa72",
+    "bytes": 2784747
+  },
+  {
+    "id": "usb-type-c-hro",
+    "manufacturer": "HRO",
+    "mpn": "TYPE-C-31-M-12",
+    "url": "https://item.szlcsc.com/datasheet/TYPE-C-31-M-12/165789.html",
+    "catalog_page": true,
+    "retrieved_at": "2026-12-09T10:05:24.439788+00:00",
+    "status": "failed",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "ase-8mhz",
+    "manufacturer": "Abracon",
+    "mpn": "ASE-8.000MHZ-LC-T",
+    "url": "https://abracon.com/Oscillators/ASEseries.pdf",
+    "retrieved_at": "2026-12-09T10:05:24.629681+00:00",
+    "document_url": "https://abracon.com/Oscillators/ASEseries.pdf",
+    "status": "downloaded-and-pdf-validated",
+    "path": "docs/evidence/ase-8mhz.pdf",
+    "sha256": "5f5a3070e85cac34ace32dc6dfbec8066f5b09e63e19ca7084fb208296e261f1",
+    "bytes": 406886
+  },
+  {
+    "id": "tps2553",
+    "manufacturer": "Texas Instruments",
+    "mpn": "TPS2553DBVR",
+    "url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf",
+    "retrieved_at": "2026-12-09T10:05:24.715154+00:00",
+    "document_url": "https://www.ti.com/lit/ds/symlink/tps2553.pdf",
+    "status": "downloaded-and-pdf-validated",
+    "path": "docs/evidence/tps2553.pdf",
+    "sha256": "b6a2d18ce02fb21eafcc7e1f1d8c4d69074cac38fad44d496682f3393f26445e",
+    "bytes": 2470936
+  },
+  {
+    "id": "pca9306",
+    "manufacturer": "Texas Instruments",
+    "mpn": "PCA9306DCUR",
+    "url": "https://www.ti.com/lit/ds/symlink/pca9306.pdf",
+    "retrieved_at": "2026-12-09T10:05:31.850030+00:00",
+    "document_url": "https://www.ti.com/lit/ds/symlink/pca9306.pdf",
+    "status": "downloaded-and-pdf-validated",
+    "path": "docs/evidence/pca9306.pdf",
+    "sha256": "1cd97c734729f2bfca26ccaa93521c04c373568e4ebe6d892267dba2571e21e6",
+    "bytes": 1546898
+  }
+]

@@ -1,0 +1,21 @@
+chunk 1/88
+Traceback (most recent call last):
+  File "/home/iauser/Documents/kane/pcb-mcu-board/scripts/download-router.py", line 40, in <module>
+    for index in executor.map(fetch_chunk, range(count)):
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/iauser/Documents/kane/pcb-mcu-board/scripts/download-router.py", line 35, in fetch_chunk
+    raise RuntimeError(f'Chunk {index} failed: {result.stderr.strip()}')
+RuntimeError: Chunk 1 failed: curl: (28) Operation timed out after 45000 milliseconds with 120088 out of 262144 bytes received

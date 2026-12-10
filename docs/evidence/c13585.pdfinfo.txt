@@ -1,0 +1,20 @@
+Title:           MLCC_2014_1_표지
+Author:          mac2
+Creator:         Adobe Illustrator CS5
+Producer:        Mac OS X 10.10.5 Quartz PDFContext
+CreationDate:    Wed Nov 18 08:22:43 2015 CST
+ModDate:         Wed Nov 18 08:22:43 2015 CST
+Custom Metadata: no
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           84
+Encrypted:       no
+Page size:       595.275 x 841.891 pts (A4)
+Page rot:        0
+File size:       7856403 bytes
+Optimized:       no
+PDF version:     1.4

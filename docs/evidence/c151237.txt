@@ -1,0 +1,390 @@
+                                                 TVS Diode Arrays (SPA®® Diodes)
+                                                 General Purpose ESD Protection - SM24CANB
+
+
+SM24CANB Series 500W TVS Diode Array                                                                                                    RoHS     Pb GREEN
+
+
+
+                                                                                           Description
+
+                                                                                           The SM24CANB TVS Diode Array is designed to protect
+                                                                                           automotive Controller Area Network (CAN) lines from
+                                                                                           damage due to electrostatic discharge (ESD), electrical fast
+                                                                                           transient (EFT), and other overvoltage transients.
+
+                                                                                           The SM24CANB Series can absorb repetitive ESD strikes
+                                                                                           above the maximum level specified in the IEC 61000-4-2
+                                                                                           international standard without performance degradation
+                                                                                           and safely dissipate 10A of 8/20µs surge current (IEC
+                                                                                           61000-4-5 2nd Edition) with very low clamping voltages.
+
+
+
+
+  Pinout and Functional Block Diagram                                                      Features
+                                                                                           • ESD, IEC 61000-4-2,                   (tp=8/20μs)
+                                                                                             ±30kV contact, ±30kV air          • Low clamping voltage
+                            Pin 2                                  Pin 1                   • EFT, IEC 61000-4-4,50A            • Low leakage current
+                                                                                             (5/50ns)
+                                                                                                                               • AEC-Q101 qualified
+                                                                                           • RoHS compliant and
+                                                                                                                               • Moisture Sensitivity
+                                                                                             Lead-free
+                                                                                                                                 Level (MSL-1)
+                                                                                           • Lightning, IEC 61000-
+                                                                                             4-5 2nd edition, 10A
+
+
+
+                                                                                           Applications
+                                                           Pin 3
+                                                                                           • CAN Bus Protection                • Industrial Control
+                                                                                           • Automotive Networks                  Networks
+  Functional Block Diagram                                                                 • On-Board Diagnostics              • Device Net
+                                                                                           • Sensors, Actuators                • Safety BUS
+                                        2                                                  • EnergyBus                         • CAN open
+                                                           1
+
+
+
+
+                                                                                           Application Example
+
+                                                       3
+                                                                                                SPLIT
+
+                                                                                                CANH
+  Additional Information
+                                                                                                                           R T/2
+                                                                                           CAN BUS                                            CAN
+                                                                                           Transceiver                                        BUS
+
+                                                                                                                           R T/2
+         Datasheet                        Resources                        Samples
+                                                                                                CANL
+                                                                                                         Common
+                                                                                                         Mode Choke
+Life Support Note:                                                                                       (optional)   CG
+Not Intended for Use in Life Support or Life Saving Applications
+The products shown herein are not designed for use in life sustaining or life saving                                                   SM24CANB-02HTG (500W)
+applications unless otherwise expressly indicated.
+
+
+©2017 Littelfuse, Inc.
+Specifications are subject to change without notice.
+                                                                                       1
+Revision: 10/09/17                                                                     1
+                                                      TVS Diode Arrays (SPA®® Diodes)
+                                                      General Purpose ESD Protection - SM24CANB
+
+
+
+     Absolute Maximum Ratings
+
+               Symbol                            Parameter                          Value             Units
+      PPk                             Peak Pulse Power (tp=8/20μs)                  500                W
+      IPP                             Peak Pulse Current (tp=8/20μs)                10.0               A
+      TOP                             Operating Temperature                    -40 to 125              °C
+      TSTOR                           Storage Temperature                      -55 to 150              °C
+
+Notes:
+CAUTION: Stresses above those listed in “Absolute Maximum Ratings” may cause permanent damage to the component. This is a stress only rating and
+operation of the component at these or any other conditions above those indicated in the operational sections of this specification is not implied.
+
+
+
+
+     Electrical Characteristics (TOP=25ºC)
+
+                                Parameter            Symbol                         Test Conditions                                           Min            Typ              Max                 Units
+    Reverse Standoff Voltage                          VRWM                IR≤1μA, Pin 1 or Pin 2 to Pin 3                                                                     24.0                 V
+    Reverse Breakdown Voltage                          VBR                IT=1mA, Pin 1 or Pin 2 to Pin 3                                     26.7                                                 V
+    Leakage Current                                    ILEAK              VR=24V, Pin 1 or Pin 2 to Pin 3                                                                         0.1              μA
+                                                                 IPP=1A, tp=8/20µs, Pin 1 or Pin 2 to Pin 3                                                                   34.0                 V
+    Clamp Voltage1                                      VC       IPP=8A, tp=8/20µs, Pin 1 or Pin 2 to Pin 3                                                                   46.0                 V
+                                                                 IPP=10A, tp=8/20µs, Pin 1 or Pin 2 to Pin 3                                                                      50               V
+    Dynamic Resistance2                                RDYN         TLP, tP=100ns, Pin 1 or Pin 2 to Pin 3                                                   0.6                                   Ω
+                                                                        IEC 61000-4-2 (Contact Discharge)                                     ±30                                                  kV
+    ESD Withstand Voltage1                             VESD
+                                                                          IEC 61000-4-2 (Air Discharge)                                       ±30                                                  kV
+                                                                           Reverse Bias=0V, f=1MHz;
+    Diode Capacitance1                               CI/O-GND                                                                                                30                                    pF
+                                                                             Pin 1 or Pin 2 to Pin 3
+Note:
+1
+     Parameter is guaranteed by design and/or device characterization.
+2
+    Transmission Line Pulse (TLP) test setting : Std.TDR(50Ω),tp=100ns, tr=0.2ns ITLP and VTLP averaging window: star t1=70ns to end t2=80ns
+
+
+
+
+    Pulse Waveform                                                                                     Capacitance vs. Reverse Bias
+                                                                                                       (Pin1 or Pin2 to Pin3)
+
+                         110%                                                                                                  50.0
+
+                         100%
+
+                         90%                                                                                                   40.0
+
+                         80%
+                                                                                                            Capacitance (pF)
+
+
+
+
+                         70%
+        Percent of IPP
+
+
+
+
+                                                                                                                               30.0
+                         60%
+
+                         50%
+                                                                                                                               20.0
+                         40%
+
+                         30%
+                                                                                                                               10.0
+                         20%
+
+                         10%                                                                                                   0.0
+                          0%                                                                                                          0   2     4    6   8   10    12   14   16    18   20   22   24
+                                0.0    5.0    10.0      15.0     20.0        25.0          30.0
+                                                                                                                                                         Bias Voltage (V)
+                                                     Time (μs)
+
+
+
+
+©2017 Littelfuse, Inc.
+Specifications are subject to change without notice.
+                                                                                                  2
+                                                                                                  2
+Revision: 10/09/17
+                                                            TVS Diode Arrays (SPA®® Diodes)
+                                                            General Purpose ESD Protection - SM24CANB
+
+
+
+
+  Clamping Voltage vs. Peak Pulse Current                                                             Transmission Line Pulsing (TLP) Plot
+  (Pin1 or Pin2 to Pin3)                                                                              (Pin1or Pin2 to Pin3)
+
+                            60                                                                                                20
+
+                                                                                                                              18
+                            50
+                                                                                                                              16
+      Clamp Voltage (V C)
+
+
+
+
+                                                                                                                              14
+                            40
+
+
+
+
+                                                                                                            TLP Current (A)
+                                                                                                                              12
+
+                            30                                                                                                10
+
+                                                                                                                               8
+                            20
+                                                                                                                                    60
+                                                                                                                               6
+
+                            10                                                                                                 4
+
+                                                                                                                               2
+                             0
+                                                                                                                               0
+                                 1.0          3.0          5.0        7.0        9.0      11.0
+                                                                                                                                    0        10           20             30        40          50
+                                       Peak Pulse Current -I PP (A)
+                                                                                                                                                           TLP Volts (V)
+
+
+
+
+  Soldering Parameters
+
+
+  Reflow Condition                                                          Pb – Free assembly                                                                                tP
+                                                                                                                                   TP                                                   Critical Zone
+                                                                                                                                                                                        TL to TP
+                                 - Temperature Min (Ts(min))                150°C                                                                              Ramp-up
+                                                                                                      Temperature
+
+
+
+
+  Pre Heat                       - Temperature Max (Ts(max))                200°C                                             TL
+                                                                                                                                                                              tL
+                                                                                                                          TS(max)
+                                 - Time (min to max) (ts)                   60 – 180 secs
+                                                                                                                                                                                   Ramp-do
+                                                                                                                                                                                   Ramp-down
+  Average ramp up rate (Liquidus) Temp (TL)                                                                                                             Preheat
+                                                                            3°C/second max                                    TS(min)
+  to peak
+                                                                                                                                                   tS
+  TS(max) to TL - Ramp-up Rate                                              3°C/second max
+                                 - Temperature (TL) (Liquidus)              217°C                                                  25
+  Reflow                                                                                                                                 time to peak temperature
+                                                                                                                                                                                    Time
+                                 - Temperature (tL)                         60 – 150 seconds
+  Peak Temperature (TP)                                                     260+0/-5 °C
+  Time within 5°C of actual peak
+                                                                            20 – 40 seconds
+  Temperature (tp)
+  Ramp-down Rate                                                            6°C/second max
+  Time 25°C to peak Temperature (TP)                                        8 minutes Max.
+  Do not exceed                                                             260°C
+
+
+
+
+©2017 Littelfuse, Inc.
+Specifications are subject to change without notice.
+                                                                                                 33
+Revision: 10/09/17
+                                                           TVS Diode Arrays (SPA®® Diodes)
+                                                           General Purpose ESD Protection - SM24CANB
+
+
+
+
+           Part Marking System                                                                         Part Numbering System
+
+                                                       3                                                                 SM 24 CAN B – 02 H T G
+                                                                                                            TVS Diode Arrays
+                                                                                                            (SPA® Diodes)                                          G= Green
+                                                                                                            Series
+                                                                                                                                                                   T= Tape & Reel
+                                                                                                           Working
+                                             M24CB                                                         Voltage                                             Package
+                                                                                                            CAN BUS                                            H: SOT23-3
+
+                                                                                                             Wattage                                         Number of
+                                                                                                                                                              Channels
+                                                                                                              B: 500W
+
+
+                                         1                           2
+
+                Part Number                    Package              Marking   Min. Order Qty.          Packaging Option                     P/P0         Packaging Specification
+
+          SM24CANB-02HTG                      SOT23-3               M24CB           3000        Tape & Reel – 8mm tape/7” reel         4mm/4mm                  EIA RS-481
+
+
+
+
+           Package Dimensions — SOT23-3
+
+                                                                                                           Package                                 SOT23-3
+                        b
+                                                                                                            Pins                                     3
+                        3
+                                                                                                           JEDEC                                   TO-236
+                 502B               E1   E
+                                                            Recommended Pad Layout
+                                                                                                                               Millimeters                          Inches
+                                                                                                                          Min               Max              Min              Max
+                1             2
+                    e                                                                      P
+                                                                                                             A     M      0.89              1.12            0.035            0.044
+E1   E                  e1
+                                                                                                             A1           0.01              0.10         0.0004              0.004
+                        D                                                                                    b            0.30              0.50            0.012            0.020
+                                                                                                             c     N      0.08              0.2             0.003            0.008
+                                                                                           M           0
+                                         A                      P                                            D            2.80              3.04            0.110            0.120
+                                                                                                             E            2.10              2.64            0.083            0.104
+                                   A1
+                                                                                                             E1           1.20              1.40            0.047            0.055
+           C                                                                                                 e                   0.95 BSC                       0.038 BSC
+                                                                                           N
+                                                                                0                            e1                  1.90 BSC                       0.075 BSC
+     A                              L1
+                                                                                                             L1                  0.54 REF                       0.021 REF
+
+A1
+                                                                                                             M                              2.29                             0.090
+                                                                                                             N                              0.95                             0.038
+                                                                                                             O                              0.78                         0.030TYP
+                                                                                                             P                              0.78                         0.030TYP
+
+L1
+
+
+
+
+         ©2017 Littelfuse, Inc.
+         Specifications are subject to change without notice.
+                                                                                                   4
+                                                                                                   4
+         Revision: 10/09/17
+                                                 TVS Diode Arrays (SPA®® Diodes)
+                                                 General Purpose ESD Protection - SM24CANB
+
+
+
+
+  Embossed Carrier Tape & Reel Speciﬁcation — SOT23-3
+
+                                                                                                                Millimetres              Inches
+                                                                                                    Symbol
+                                                                                                             Min          Max    Min              Max
+                                                                                                      E      1.65         1.85   0.065            0.073
+                                                                                                      F      3.40         3.60   0.134            0.142
+                                                                                                     P2      1.90         2.10   0.075            0.083
+                                                                                                      D      1.40         1.60   0.055            0.063
+                                                                                                     P0      3.90         4.10   0.154            0.161
+                                               8mm TAPE AND REEL
+                                               GENERAL INFORMATION                                    W      7.70         8.30   0.303            0.327
+                                               1. 3000 PIECES PER REEL.
+                                               2. ORDER IN MULTIPLES OF FULL REELS ONLY.              P      3.90         4.10   0.154            0.161
+                                               3. MEETS EIA-481 REVISION "A" SPECIFICATIONS.
+                       ACCESS HOLE                                                                   A0      3.05         3.25   0.120            0.128
+                                                         SOT23-3 (8mm POCKET PITCH)
+                                     14.4mm
+                                                                                                     B0      2.67         2.87   0.105            0.113
+                                     13mm
+                                                                                                     K0      1.12         1.32   0.044            0.052
+                                                                                                      t      0.22         0.24   0.009            0.009
+                       180mm           60mm
+
+
+
+                                                         USER DIRECTION OF FEED        PIN 1
+
+                                     8.4mm
+
+
+
+
+                                                                                   COVER TAPE
+
+
+
+
+Disclaimer Notice - Information furnished is believed to be accurate and reliable. However, users should independently evaluate the suitability of and
+test each product selected for their own applications. Littelfuse products are not designed for, and may not be used in, all applications.
+Read complete Disclaimer Notice at www.littelfuse.com/disclaimer-electronics.
+
+
+
+
+©2017 Littelfuse, Inc.
+Specifications are subject to change without notice.
+                                                                                                5
+Revision: 10/09/17                                                                              5
+

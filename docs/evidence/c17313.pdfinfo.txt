@@ -1,0 +1,21 @@
+Title:           Bourns® Multifuse® PPTC Resettable Fuses
+Subject:         MF-MSMF Series PTC Resettable Fuses
+Author:          Bourns, Inc.
+Creator:         Adobe InDesign CS6 (Macintosh)
+Producer:        Adobe PDF Library 10.0.1
+CreationDate:    Thu Aug 11 01:23:30 2016 CST
+ModDate:         Thu Aug 11 01:25:44 2016 CST
+Custom Metadata: no
+Metadata Stream: yes
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           5
+Encrypted:       no
+Page size:       594 x 792 pts
+Page rot:        0
+File size:       386743 bytes
+Optimized:       no
+PDF version:     1.5

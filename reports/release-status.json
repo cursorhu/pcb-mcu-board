@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-10",
+  "programmaticChecksPassed": true,
+  "fabricationReleased": false,
+  "fabricationRelease": "pending",
+  "candidateSha256": "2fd93afdf965c3d5f93738aac3e7b519ac98db083e36b63a7eda37f84310ec4c",
+  "programmaticChecks": {
+    "saved_native_erc": true,
+    "exact_netlist_audit": true,
+    "saved_native_drc_and_pcb_geometry": true,
+    "embedded_footprint_parity": true,
+    "three_core_perimeter_land_patterns": true,
+    "gerber_stencil_regression": true,
+    "manufacturing_parity": true,
+    "native_manufacturing_export_completed": true,
+    "electrical_limit_calculations": true,
+    "archived_evidence_hashes": true,
+    "native_source_compatibility": true,
+    "native_and_manufacturing_hash_bindings": true
+  },
+  "inputMismatches": [],
+  "mandatoryGates": {
+    "human_visual_review": {
+      "complete": false,
+      "record": {
+        "status": "pending",
+        "reviewer": null,
+        "date": null,
+        "evidence": []
+      }
+    },
+    "manufacturer_stackup_impedance": {
+      "complete": false,
+      "record": {
+        "status": "pending",
+        "reviewer": null,
+        "date": null,
+        "evidence": []
+      }
+    },
+    "complete_footprint_assembly_review": {
+      "complete": false,
+      "record": {
+        "status": "pending",
+        "reviewer": null,
+        "date": null,
+        "evidence": []
+      }
+    },
+    "stencil_process": {
+      "complete": false,
+      "record": {
+        "status": "pending",
+        "reviewer": null,
+        "date": null,
+        "evidence": []
+      }
+    },
+    "native_source_format_compatibility": {
+      "complete": false,
+      "record": {
+        "status": "pending",
+        "reviewer": null,
+        "date": null,
+        "evidence": []
+      }
+    },
+    "factory_cam_dfm": {
+      "complete": false,
+      "record": {
+        "status": "pending",
+        "reviewer": null,
+        "date": null,
+        "evidence": []
+      }
+    },
+    "purchasing_assembly_configuration": {
+      "complete": false,
+      "record": {
+        "status": "pending",
+        "reviewer": null,
+        "date": null,
+        "evidence": []
+      }
+    },
+    "electrical_design_review": {
+      "complete": false,
+      "record": {
+        "status": "pending",
+        "reviewer": null,
+        "date": null,
+        "evidence": []
+      }
+    }
+  },
+  "strictSourceValidation": {
+    "error": 4,
+    "warning": 0,
+    "info": 1,
+    "byCode": {
+      "SCHEMA_REQUIRED": 4,
+      "REF_UNVERIFIABLE": 1
+    }
+  },
+  "reportHashes": {
+    "reports/pcb-programmatic-audit.json": "ed7d6ddeb7ed508a306a0a36293328edcce84c800abd2fafc9781de0f6829a51",
+    "reports/manufacturing-programmatic-audit.json": "423864f13d3e8eaf354c2c3c77c4c14b6aa5c28a6c1456a002a49a48ac02c6e1",
+    "reports/schematic-erc-raw.json": "573bf6a29da1ce654d5fcc216a319ac0411dbcef924f06782610b651009381cd",
+    "reports/netlist-audit.json": "2a37f3d70aa1ce6ed982c22a3b3bfef40eab03f2c5a9c6f8139ded10ee54bab6",
+    "reports/embedded-footprint-audit.json": "b7fb9ae579b6a71b25345e1e0d08958ba5ae99694cb8e9d481f0d0f52e679742",
+    "reports/footprint-qualification-inventory.json": "7e4438d6d14fa383737a3063cda3c0c66df161e1cdb0ab34178b7c66404495a7",
+    "reports/u2-manufacturing-guard.json": "3f071651228c394fa7877e3a7d613ed72461e6ee6bdcdc264e03327b94f9b524",
+    "reports/electrical-limits.json": "7a91251e6b1adfb91d18ce222fd239545a5b6a1f140c6f9cd6e925fb4103ccbb",
+    "reports/pcb-source-validation.json": "d9fd00186d13f692645840527a268144b6f5855e9e73315667ab5c1a3296aecc",
+    "reports/pcb-source-compat-validation.json": "dadd85a4f8a684ff72d5f8dd8a5de000e9eca13e5805ea20fcc1737f5dbe670a",
+    "reports/native-checkpoint.json": "82ba0c2165c4556e7613b7146cb53c69e1980b98efdc88fcabeaed8fceb12063"
+  },
+  "verificationScope": "Saved native checks and current offline audits; human/manufacturer evidence remains mandatory"
+}

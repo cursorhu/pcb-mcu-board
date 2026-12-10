@@ -1,0 +1,114 @@
+BAV19W, BAV20W, BAV21W
+Silicon Epitaxial Planar Diodes
+High Voltage Switching Diode
+                                                                            PINNING
+                                                                              PIN           DESCRIPTION
+                                                                                  1         Cathode
+Features                                                                          2          Anode
+
+• Fast switching speed
+                                                                              1                       2
+• Surface mount package ideally suited for                                                 JX
+  automatic insertion
+                                                                             Top View
+                                                                             Marking Code: JX
+                                                                             Simplified outline SOD-123 and symbol
+
+
+
+
+Absolute Maximum Ratings (Ta = 25 OC)
+                      Parameter                                 Symbol                    Value                   Unit
+  Repetitive Peak Reverse Voltage                 BAV19W                                  120
+                                                  BAV20W         VRRM                     200                       V
+                                                  BAV21W                                  250
+  Reverse Voltage                                 BAV19W                                  100
+                                                  BAV20W               VR                 150                       V
+                                                  BAV21W                                  200
+  Average Rectified Forward Current                               IF(AV)                  200                      mA
+  Forward Continuous Current                                       IFM                    400                      mA
+  Repetitive Peak Forward Current                                 IFRM                    625                      mA
+  Non-repetitive Peak Forward Surge Current      at t = 1 ms      IFSM                    2.5                       A
+                                                 at t = 1 s                               0.5
+  Power Dissipation                                                    Pd                 250                     mW
+  Operating and Storage Temperature Range                        Tj, Tstg             - 65 to + 150                 O
+                                                                                                                     C
+
+
+Characteristics at Ta = 25 OC
+                            Parameter                          Symbol             Min.            Max.                  Unit
+  Forward Voltage
+   at IF = 100 mA                                                VF                   -            1                     V
+   at IF = 200 mA                                                                     -           1.25
+
+  Reverse Breakdown Voltage
+   at IR = 100 µA                                 BAV19W                          120                -
+                                                  BAV20W       V(BR)R             200                -                   V
+                                                  BAV21W                          250                -
+  Reverse Current
+   at VR = 100 V                                  BAV19W                              -           100
+   at VR = 150 V                                  BAV20W         IR                   -           100                   nA
+   at VR = 200 V                                  BAV21W                              -           100
+  Total Capacitance
+                                                                CT                    -              5                  pF
+   at VR = 0 , f = 1 MHz
+
+  Reverse Recovery Time                                          trr                  -           50                    ns
+   at IF = IR = 30 mA, Irr = 0.1IR, RL = 100 Ω
+
+
+
+
+                                                                                                                             ®
+                                                                                                          Dated : 15/06/2009
+BAV19W, BAV20W, BAV21W
+
+
+
+
+                                         ®
+                         Dated : 15/06/2009
+BAV19W, BAV20W, BAV21W
+
+PACKAGE OUTLINE
+
+Plastic surface mounted package; 2 leads                                                          SOD-123
+
+
+
+
+                                ∠ ALL ROUND
+
+
+
+
+                                                                           A
+                     c
+
+
+
+
+                                                HE
+
+
+
+
+                                                D                  A
+                 E
+                     bp
+
+
+
+
+                          UNIT      A     bp          c      D      E     HE      v    ∠
+
+                           mm     1.15    0.6        0.135   2.7   1.65   3.85   0.2   5   O
+
+                                  1.05    0.5        0.100   2.6   1.55   3.55
+
+
+
+
+                                                                                                               ®
+                                                                                               Dated : 15/06/2009
+

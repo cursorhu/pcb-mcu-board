@@ -1,0 +1,764 @@
+{
+  "date": "2026-12-10",
+  "components": 102,
+  "uniqueFootprints": 30,
+  "inventory": [
+    {
+      "footprintUuid": "8032a1bcfbeee997",
+      "name": "C0603",
+      "references": [
+        "C1",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C2",
+        "C21",
+        "C24",
+        "C26",
+        "C27",
+        "C28",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9"
+      ],
+      "mpns": [
+        "CC0603KRX7R9BB104",
+        "CL10A105KB8NNNC",
+        "CL10A475KO8NNNC",
+        "CL10B103KB8NNNC"
+      ],
+      "supplierParts": [
+        "C14663",
+        "C15849",
+        "C1589",
+        "C19666"
+      ],
+      "padCountPerComponent": 2,
+      "padShapesMm": [
+        "[\"RECT\", 0.8001, 0.8992]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "0dbcb5176590b434",
+      "name": "C0805",
+      "references": [
+        "C19",
+        "C20",
+        "C22",
+        "C23",
+        "C25"
+      ],
+      "mpns": [
+        "CL21A106KAYNNNE",
+        "CL21A226MAQNNNE"
+      ],
+      "supplierParts": [
+        "C15850",
+        "C45783"
+      ],
+      "padCountPerComponent": 2,
+      "padShapesMm": [
+        "[\"RECT\", 1.4097, 1.3487]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "9dc121eaa4eeac48",
+      "name": "C1206",
+      "references": [
+        "C29"
+      ],
+      "mpns": [
+        "CL31A106KBHNNNE"
+      ],
+      "supplierParts": [
+        "C13585"
+      ],
+      "padCountPerComponent": 2,
+      "padShapesMm": [
+        "[\"RECT\", 1.4859, 1.7272]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "ecb70efff37da4a1",
+      "name": "LED-SMD_L1.6-W0.8-R-RD",
+      "references": [
+        "D1"
+      ],
+      "mpns": [
+        "KT-0603R"
+      ],
+      "supplierParts": [
+        "C2286"
+      ],
+      "padCountPerComponent": 2,
+      "padShapesMm": [
+        "[\"RECT\", 0.8001, 0.8001]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "6bf4b4bf3f01f25f",
+      "name": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+      "references": [
+        "D2"
+      ],
+      "mpns": [
+        "SM24CANB-02HTG"
+      ],
+      "supplierParts": [
+        "C151237"
+      ],
+      "padCountPerComponent": 3,
+      "padShapesMm": [
+        "[\"RECT\", 1.0008, 0.6502]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "3d3b4bf2f1594918",
+      "name": "SMA_L4.2-W2.6-LS5.0-RD_1",
+      "references": [
+        "D3"
+      ],
+      "mpns": [
+        "SS14"
+      ],
+      "supplierParts": [
+        "C2480"
+      ],
+      "padCountPerComponent": 2,
+      "padShapesMm": [
+        "[\"RECT\", 1.5189, 1.6789]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "aafb221b584479d4",
+      "name": "SMB_L4.6-W3.6-LS5.3-BI",
+      "references": [
+        "D4"
+      ],
+      "mpns": [
+        "SMBJ18CA"
+      ],
+      "supplierParts": [
+        "C330065"
+      ],
+      "padCountPerComponent": 2,
+      "padShapesMm": [
+        "[\"RECT\", 2.0472, 2.4003]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "c160a98b1e1e49be",
+      "name": "SOD-323_L1.7-W1.3-LS2.5-BI-1",
+      "references": [
+        "D5"
+      ],
+      "mpns": [
+        "ESD1LIN24DYFRQ1"
+      ],
+      "supplierParts": [
+        "C20345390"
+      ],
+      "padCountPerComponent": 2,
+      "padShapesMm": [
+        "[\"RECT\", 0.8001, 0.8001]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "36138c15c34d8647",
+      "name": "SOD-123_L2.7-W1.6-LS3.7-RD",
+      "references": [
+        "D6"
+      ],
+      "mpns": [
+        "BAV21W"
+      ],
+      "supplierParts": [
+        "C3024449"
+      ],
+      "padCountPerComponent": 2,
+      "padShapesMm": [
+        "[\"RECT\", 0.9093, 1.2192]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "0fb75153cd5bedb2",
+      "name": "HDR-SMD_10P-P1.27-V-R2-C5-S5.8",
+      "references": [
+        "J1"
+      ],
+      "mpns": [
+        "FTSH-105-01-L-DV-K"
+      ],
+      "supplierParts": [
+        "C5155080"
+      ],
+      "padCountPerComponent": 10,
+      "padShapesMm": [
+        "[\"RECT\", 0.7595, 2.4003]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "3ec19fd86cb07625",
+      "name": "HDR-TH_2P-P2.54-V-M-1",
+      "references": [
+        "J2",
+        "JP1",
+        "JP2",
+        "JP3"
+      ],
+      "mpns": [
+        "B-2100S02P-A110"
+      ],
+      "supplierParts": [
+        "C124375"
+      ],
+      "padCountPerComponent": 2,
+      "padShapesMm": [
+        "[\"ELLIPSE\", 1.8009, 1.8009]",
+        "[\"RECT\", 1.8009, 1.8009]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "e5a38615316525af",
+      "name": "USB-C_SMD-TYPE-C-31-M-12_1",
+      "references": [
+        "J3"
+      ],
+      "mpns": [
+        "TYPE-C-31-M-12"
+      ],
+      "supplierParts": [
+        "C165948"
+      ],
+      "padCountPerComponent": 16,
+      "padShapesMm": [
+        "[\"OVAL\", 1.1989, 1.8009]",
+        "[\"OVAL\", 1.1989, 1.999]",
+        "[\"RECT\", 0.2997, 1.3005]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "c1470d758ce87cf2",
+      "name": "CONN-TH_2P-P2.50_HCTL_XH-2A-X",
+      "references": [
+        "J4",
+        "J6"
+      ],
+      "mpns": [
+        "XH-2A"
+      ],
+      "supplierParts": [
+        "C2908600"
+      ],
+      "padCountPerComponent": 2,
+      "padShapesMm": [
+        "[\"ELLIPSE\", 1.8009, 1.8009]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "73610d6e15af35b8",
+      "name": "CONN-TH_4P-P2.50-XH2.54-4P",
+      "references": [
+        "J10",
+        "J5"
+      ],
+      "mpns": [
+        "XH-4A"
+      ],
+      "supplierParts": [
+        "C2904944"
+      ],
+      "padCountPerComponent": 4,
+      "padShapesMm": [
+        "[\"ELLIPSE\", 1.6993, 1.6993]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "dcc514b6d285a551",
+      "name": "CONN-TH_XH-3A",
+      "references": [
+        "J7"
+      ],
+      "mpns": [
+        "XH-3A"
+      ],
+      "supplierParts": [
+        "C2908601"
+      ],
+      "padCountPerComponent": 3,
+      "padShapesMm": [
+        "[\"ELLIPSE\", 1.8009, 1.8009]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "6c1a991a66218a76",
+      "name": "CONN-TH_8P-P2.50_HCTL_XH-8A_C2908606",
+      "references": [
+        "J8"
+      ],
+      "mpns": [
+        "XH-8A"
+      ],
+      "supplierParts": [
+        "C2908606"
+      ],
+      "padCountPerComponent": 8,
+      "padShapesMm": [
+        "[\"ELLIPSE\", 1.8009, 1.8009]",
+        "[\"RECT\", 1.8009, 1.8009]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "24aeb29cebdb97b3",
+      "name": "CONN-TH_6P-P2.50_HCTL_XH-6A_C2908604",
+      "references": [
+        "J11",
+        "J9"
+      ],
+      "mpns": [
+        "XH-6A"
+      ],
+      "supplierParts": [
+        "C2908604"
+      ],
+      "padCountPerComponent": 6,
+      "padShapesMm": [
+        "[\"ELLIPSE\", 1.8009, 1.8009]",
+        "[\"RECT\", 1.8009, 1.8009]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "edce588fc4ea56f5",
+      "name": "IND-SMD_L4.0-W4.0_SNR4018",
+      "references": [
+        "L1"
+      ],
+      "mpns": [
+        "SRN4018-2R2M"
+      ],
+      "supplierParts": [
+        "C913207"
+      ],
+      "padCountPerComponent": 2,
+      "padShapesMm": [
+        "[\"RECT\", 3.5992, 1.6993]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "6cbdee896114d16f",
+      "name": "R0603",
+      "references": [
+        "R1",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18",
+        "R19",
+        "R2",
+        "R20",
+        "R21",
+        "R22",
+        "R23",
+        "R24",
+        "R25",
+        "R26",
+        "R28",
+        "R29",
+        "R3",
+        "R30",
+        "R31",
+        "R32",
+        "R33",
+        "R34",
+        "R35",
+        "R36",
+        "R37",
+        "R38",
+        "R39",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "mpns": [
+        "0603WAF0000T5E",
+        "0603WAF1001T5E",
+        "0603WAF1002T5E",
+        "0603WAF1003T5E",
+        "0603WAF100JT5E",
+        "0603WAF1200T5E",
+        "0603WAF2201T5E",
+        "0603WAF2203T5E",
+        "0603WAF2212T5E",
+        "0603WAF330JT5E",
+        "0603WAF4701T5E",
+        "0603WAF4752T5E",
+        "0603WAF5101T5E",
+        "0603WAF6802T5E"
+      ],
+      "supplierParts": [
+        "C21189",
+        "C21190",
+        "C22787",
+        "C22859",
+        "C22961",
+        "C23061",
+        "C23140",
+        "C23162",
+        "C23186",
+        "C23231",
+        "C25803",
+        "C25804",
+        "C25961",
+        "C4190"
+      ],
+      "padCountPerComponent": 2,
+      "padShapesMm": [
+        "[\"RECT\", 0.8077, 0.8636]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "3611c147073315d5",
+      "name": "R2010",
+      "references": [
+        "R27"
+      ],
+      "mpns": [
+        "CR2010F1K00E04Z"
+      ],
+      "supplierParts": [
+        "C175051"
+      ],
+      "padCountPerComponent": 2,
+      "padShapesMm": [
+        "[\"RECT\", 1.2827, 2.7]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "34f95a1060d49d09",
+      "name": "SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5",
+      "references": [
+        "SW1",
+        "SW2",
+        "SW3"
+      ],
+      "mpns": [
+        "TS-1187A-B-A-B"
+      ],
+      "supplierParts": [
+        "C318884"
+      ],
+      "padCountPerComponent": 4,
+      "padShapesMm": [
+        "[\"RECT\", 1.0008, 0.7493]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "f072c34131e9e943",
+      "name": "LQFP-100_L14.0-W14.0-P0.50-LS16.0-BL",
+      "references": [
+        "U1"
+      ],
+      "mpns": [
+        "STM32G474VET6"
+      ],
+      "supplierParts": [
+        "C431632"
+      ],
+      "padCountPerComponent": 100,
+      "padShapesMm": [
+        "[\"RECT\", 0.2997, 1.1989]",
+        "[\"RECT\", 1.1989, 0.2997]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "99332f8887d904a1",
+      "name": "QFN-28_L5.0-W5.0-P0.50-TL-EP3.3",
+      "references": [
+        "U2"
+      ],
+      "mpns": [
+        "CP2102N-A02-GQFN28"
+      ],
+      "supplierParts": [
+        "C1550553"
+      ],
+      "padCountPerComponent": 29,
+      "padShapesMm": [
+        "[\"RECT\", 0.2997, 0.95]",
+        "[\"RECT\", 0.95, 0.2997]",
+        "[\"RECT\", 3.3503, 3.3503]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "52ae53bcfc5fd1c7",
+      "name": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+      "references": [
+        "U3"
+      ],
+      "mpns": [
+        "USBLC6-2SC6"
+      ],
+      "supplierParts": [
+        "C7519"
+      ],
+      "padCountPerComponent": 6,
+      "padShapesMm": [
+        "[\"RECT\", 0.5309, 1.0719]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "a64320a27e3c8d54",
+      "name": "SM8_L3.2-W2.9-P0.65-LS4.3-BR",
+      "references": [
+        "U4"
+      ],
+      "mpns": [
+        "SN74LVC2G125DCTR"
+      ],
+      "supplierParts": [
+        "C206035"
+      ],
+      "padCountPerComponent": 8,
+      "padShapesMm": [
+        "[\"OVAL\", 0.315, 1.1963]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "02f027fcfb4131e6",
+      "name": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR",
+      "references": [
+        "U5",
+        "U7"
+      ],
+      "mpns": [
+        "TPS2553DBVR"
+      ],
+      "supplierParts": [
+        "C55266"
+      ],
+      "padCountPerComponent": 6,
+      "padShapesMm": [
+        "[\"RECT\", 1.0998, 0.5994]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "7b077a0369adc8c7",
+      "name": "WSON-8_L2.0-W2.0-P0.50-TL-EP",
+      "references": [
+        "U6"
+      ],
+      "mpns": [
+        "TPS62162DSGR"
+      ],
+      "supplierParts": [
+        "C40256"
+      ],
+      "padCountPerComponent": 9,
+      "padShapesMm": [
+        "[\"RECT\", 0.5004, 0.2489]",
+        "[\"RECT\", 0.8992, 1.6002]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "c60d63f6aa3952e4",
+      "name": "SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL",
+      "references": [
+        "U8"
+      ],
+      "mpns": [
+        "TCAN1042HGVDR"
+      ],
+      "supplierParts": [
+        "C124014"
+      ],
+      "padCountPerComponent": 8,
+      "padShapesMm": [
+        "[\"OVAL\", 0.5893, 1.8009]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "d6091254427aba58",
+      "name": "SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL",
+      "references": [
+        "U9"
+      ],
+      "mpns": [
+        "TLIN1029ADRQ1"
+      ],
+      "supplierParts": [
+        "C3235076"
+      ],
+      "padCountPerComponent": 8,
+      "padShapesMm": [
+        "[\"OVAL\", 0.569, 1.9507]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "7a2dc6826b7c2eab",
+      "name": "OSC-SMD_4P-L3.2-W2.5-CJ13-320001210A20",
+      "references": [
+        "Y1"
+      ],
+      "mpns": [
+        "ASE-8.000MHZ-LC-T"
+      ],
+      "supplierParts": [
+        "C6277872"
+      ],
+      "padCountPerComponent": 4,
+      "padShapesMm": [
+        "[\"RECT\", 1.3995, 1.1989]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    }
+  ],
+  "sources": {
+    "docs/evidence/stm32g474-ds12288.pdf": "d493fe0ab22e61ffe0f77060800021ea74e580f175572416373bb5d004a03906",
+    "docs/evidence/cp2102n.pdf": "70ea7a01045ccfb0c69f35f37bd65160a1080b54169cac1806416e482c796b53",
+    "docs/evidence/tps62162.pdf": "abc824ca04ee985ede3a513172ccdd2a42c8e1fdcfc3af5acdbe2c1af31aaa72"
+  },
+  "coreLandPatternChecks": [
+    {
+      "reference": "U1",
+      "passed": true,
+      "failedPins": [],
+      "requiredLongPadMm": 1.2,
+      "requiredShortPadMm": 0.3,
+      "requiredNormalOffsetMm": 7.75,
+      "implementation": "Native PCB component pad overrides",
+      "scope": "pad dimensions and row centers"
+    },
+    {
+      "reference": "U2",
+      "passed": true,
+      "failedPins": [],
+      "requiredLongPadMm": 0.95,
+      "requiredShortPadMm": 0.3,
+      "requiredNormalOffsetMm": 2.4,
+      "implementation": "Native PCB component pad overrides",
+      "scope": "pad dimensions and row centers"
+    },
+    {
+      "reference": "U6",
+      "passed": true,
+      "failedPins": [],
+      "requiredLongPadMm": 0.5,
+      "requiredShortPadMm": 0.25,
+      "requiredNormalOffsetMm": 0.95,
+      "implementation": "Native PCB component pad overrides",
+      "scope": "pad dimensions and row centers"
+    }
+  ],
+  "openFindings": [
+    {
+      "reference": "U1",
+      "source": "DS12288 Rev4 Figure72 p222",
+      "requiredAction": "Complete human pin-one/body/assembly review. Native pad size and row offsets are audited separately."
+    },
+    {
+      "reference": "U2",
+      "source": "CP2102N Rev1.5 Table6.2 p35 and notes p36",
+      "sourceEpMm": [
+        3.35,
+        3.35
+      ],
+      "nativeEpMm": [
+        3.3503,
+        3.3503
+      ],
+      "requiredAction": "Gerber NSMD and four-window geometry audited in manufacturing report. Confirm actual 0.125mm stencil, assembly process and human orientation review."
+    },
+    {
+      "reference": "U6",
+      "source": "TPS62162 SLVSAM2E DSG0008A land pattern",
+      "sourceEpMm": [
+        0.9,
+        1.6
+      ],
+      "nativeEpMm": [
+        0.8992,
+        1.6002
+      ],
+      "requiredAction": "Pad dimensions, two-window paste geometry and absence of via drills in EP audited separately. Confirm actual stencil/process, thermal performance, orientation and effective output capacitance."
+    }
+  ],
+  "fabricationRelease": "pending",
+  "visualReview": "not_performed_human_required"
+}

@@ -1,0 +1,2484 @@
+                                                                                                                                                                                                                   TLIN1029A-Q1
+                                                                                                                                                            SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022
+
+                  TLIN1029A-Q1 Fault Protected LIN Transceiver with Dominant State Timeout
+
+1 Features                                                                                                                    2 Applications
+•          AEC-Q100 (Grade 1) Qualified for automotive                                                                        •     Body electronics and lighting
+           applications                                                                                                       •     Infotainment and cluster
+•          Compliant with LIN 2.0, LIN 2.1, LIN 2.2, LIN 2.2                                                                  •     Hybrid electric vehicles and power train systems
+           A and ISO/DIS 17987–4 electrical physical layer                                                                    •     Passive safety
+           (EPL) specification                                                                                                •     Appliances
+•          Conforms to SAE J2602-1 LIN network for vehicle
+           applications
+                                                                                                                              3 Description
+•          Functional Safety-Capable                                                                                          The TLIN1029A-Q1 is a local interconnect network
+           – Documentation available to aid in functional                                                                     (LIN) physical layer transceiver with integrated wake-
+              safety system design                                                                                            up and protection features, compliant with LIN 2.0,
+•          Supports 12 V applications                                                                                         LIN 2.1, LIN 2.2, LIN 2.2 A and ISO/DIS 17987–
+•          LIN transmit data rate up to 20-kbps                                                                               4 standards. LIN is a single-wire bidirectional bus
+•          LIN receive data rate up to 100 kbps                                                                               typically used for in-vehicle networks using data rates
+•          Wide operational supply voltage range from 4-V to                                                                  up to 20 kbps. The TLIN1029A-Q1 is designed to
+           36-V                                                                                                               support 12-V applications with wider operating voltage
+•          Sleep mode: ultra-low current consumption allows                                                                   and additional bus-fault protection.
+           wake-up event from:                                                                                                The LIN receiver supports data rates up to 100 kbps
+           – LIN bus                                                                                                          for faster in-line programming. The TLIN1029A-Q1
+           – Local wake up through EN                                                                                         converts the data stream on the TXD input into a LIN
+•          Power up and down glitch free operation on LIN                                                                     bus signal using a current-limited wave-shaping driver
+           bus and RXD output                                                                                                 which reduces electromagnetic emissions (EME). The
+•          Protection features:                                                                                               receiver converts the data stream to logic level signals
+           – ±45-V LIN bus fault tolerant                                                                                     that are sent to the microprocessor through the
+           – Under voltage protection on VSUP                                                                                 open-drain RXD pin. Ultra-low current consumption is
+           – TXD Dominant time out protection (DTO)                                                                           possible using the sleep mode which allows wake-up
+           – Thermal shutdown protection                                                                                      via LIN bus or EN pin.
+           – Unpowered node or ground disconnection
+              failsafe at system level.                                                                                                                          Device Information
+•          Available in SOIC (8) and leadless VSON (8) with                                                                         PART NUMBER                            PACKAGE(1)                   BODY SIZE (NOM)
+           wettable flanks                                                                                                                                          SOIC (D) (8)                        4.90 mm x 3.91 mm
+                                                                                                                              TLIN1029A-Q1
+                                                                                                                                                                    VSON (DRB) (8)                      3.00 mm x 3.00 mm
+
+                                                                                                                              (1)    For all available packages, see the orderable addendum at
+                                                                                                                                     the end of the data sheet.
+space
+
+                                                                                                                          VBAT          VSUP
+    VBAT              VSUP
+                                                                                                                                         VREG
+                       VREG                                                                                                                        VSUP
+                           VSUP
+                                                                                                                              VDD      VDD
+            VDD      VDD                                                                                Commander
+                                                                                         VSUP
+                                                                                                          Node
+                                                                                                          Pullup                                                                                            VSUP
+                                                                                                                                                                                           NC   NC
+                                                                        NC   NC
+                                                    I/O
+                                                            EN
+                                                                    2   8        3   7
+                                                                                                                                                                             EN            8        3   7
+                           VDD                                                                                                               VDD                                       2
+                                                          MCU w/o                                                                                                    I/O
+                                                           pullup                                                                                                           MCU w/o
+                                                                                                                                                                             pull up
+                                                          VDD I/O                                           1 kŸ
+                                 MCU                                                         LIN                    LIN Bus                                                VDD I/O
+                                                                                         6
+                                                                                                                                                                                                                LIN            LIN Bu s
+                                       LIN Controller                                                                                   MCU                                                                 6
+                                                                    1
+                                            Or                                                     220 pF
+                                                            RXD                                                                                           LIN Controller
+                                        SCU/UART                                                                                                                                       1
+                                                                    4                                                                                           or                                                    220 pF
+                                                           TXD                                                                                                               RXD
+                            GND                                              5                                                                              SCI/UART
+                                                                                                                                                                                       4
+                                                                                                                                                                            TXD
+                                                                                                                                               GND                                              5
+
+
+
+
+              Simplified Schematics, Commander Mode                                                                                  Simplified Schematics, Responder Mode
+
+
+            An IMPORTANT NOTICE at the end of this data sheet addresses availability, warranty, changes, use in safety-critical applications,
+            intellectual property matters and other important disclaimers. PRODUCTION DATA.
+TLIN1029A-Q1
+SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022                                                                                                                    www.ti.com
+
+
+                                                                        Table of Contents
+1 Features............................................................................1     9.2 Functional Block Diagram......................................... 21
+2 Applications..................................................................... 1       9.3 Feature Description...................................................22
+3 Description.......................................................................1       9.4 Device Functional Modes..........................................25
+4 Revision History.............................................................. 2        10 Application Information Disclaimer........................... 27
+5 Description (continued).................................................. 3               10.1 Application Information........................................... 27
+6 Pin Configuration and Functions...................................4                       10.2 Typical Application.................................................. 27
+7 Specifications.................................................................. 5      11 Power Supply Recommendations..............................29
+  7.1 Absolute Maximum Ratings........................................ 5                  12 Layout...........................................................................30
+  7.2 ESD Ratings............................................................... 5          12.1 Layout Guidelines................................................... 30
+  7.3 ESD Ratings - IEC...................................................... 5             12.2 Layout Example...................................................... 31
+  7.4 Thermal Information....................................................5            13 Device and Documentation Support..........................32
+  7.5 Recommended Operating Conditions.........................6                            13.1 Documentation Support.......................................... 32
+  7.6 Electrical Characteristics.............................................6              13.2 Receiving Notification of Documentation Updates..32
+  7.7 Duty Cycle Characteristics..........................................8                 13.3 Support Resources................................................. 32
+  7.8 Switching Characteristics..........................................10                 13.4 Trademarks............................................................. 32
+  7.9 Typical Characteristics.............................................. 11              13.5 Electrostatic Discharge Caution..............................32
+8 Parameter Measurement Information.......................... 13                            13.6 Glossary..................................................................33
+9 Detailed Description......................................................21            14 Mechanical, Packaging, and Orderable
+  9.1 Overview................................................................... 21        Information.................................................................... 33
+
+
+
+4 Revision History
+NOTE: Page numbers for previous revisions may differ from page numbers in the current version.
+
+Changes from Revision * (December 2020) to Revision A (April 2022)                                                                         Page
+• Added the Functional Safety-Capable feature....................................................................................................1
+• Removed the Product Preview note from the D package in the Device Information table ................................ 1
+• Changed all instances of legacy terminology to commander and responder where mentioned.........................1
+• Deleted Notes 1 and 2 from the Simplified Schematics images......................................................................... 1
+
+
+
+
+2       Submit Document Feedback                                                                                           Copyright © 2022 Texas Instruments Incorporated
+
+                                                                  Product Folder Links: TLIN1029A-Q1
+                                                                                                                    TLIN1029A-Q1
+www.ti.com                                                                             SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022
+
+
+5 Description (continued)
+The TLIN1029A-Q1 integrates a resistor for LIN responder node applications, ESD protection, and fault
+protection which allow for a reduced amount of external components in the applications. The device prevents
+back-feed current through LIN to the supply input in case of a ground shift or supply voltage disconnection.
+The TLIN1029A-Q1 also includes undervoltage detection, temperature shutdown protection, and loss-of-ground
+protection.
+
+
+
+
+Copyright © 2022 Texas Instruments Incorporated                                                      Submit Document Feedback          3
+                                                  Product Folder Links: TLIN1029A-Q1
+TLIN1029A-Q1
+SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022                                                                                            www.ti.com
+
+
+6 Pin Configuration and Functions
+
+
+               RXD           1              8          NC
+                                                                                           RXD        1                8       NC
+                  EN         2              7          VSUP
+                                                                                            EN        2     Thermal    7       VSUP
+                NC           3              6          LIN                                                    Pad
+                                                                                            NC        3                6       LIN
+               TXD           4              5          GND
+                                                                                           TXD        4                5       GND
+
+
+                           Not to scale
+
+          Figure 6-1. D Package, 8-Pin (SOIC), Top View                                          Not to scale
+                                                                            Figure 6-2. DRB Package, 8-Pin (VSON), Top View
+
+                                                         Table 6-1. Pin Functions
+              PIN
+                                  Type                                                DESCRIPTION
+     Name           No.
+    RXD                1           DO     RXD output (open-drain) interface reporting state of LIN bus voltage
+    EN                 2           DI     Enable input - High puts the device in normal operation mode and low puts the device in sleep mode
+    NC                 3            –     Not connected
+    TXD                4           DI     TXD input interface to control state of LIN output - Internally pulled to ground
+    GND                5          GND     Ground
+    LIN                6         HV I/O   LIN bus single-wire transmitter and receiver
+    VSUP               7      HV Supply   Device supply voltage (connected to battery in series with external reverse blocking diode)
+    NC                 8            –     Not connected
+    Thermal Pad                     -     Can be connected to the PCB ground plane to improve thermal coupling (DRB package only)
+
+
+
+
+4          Submit Document Feedback                                                                       Copyright © 2022 Texas Instruments Incorporated
+
+                                                      Product Folder Links: TLIN1029A-Q1
+                                                                                                                                     TLIN1029A-Q1
+www.ti.com                                                                                          SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022
+
+
+7 Specifications
+7.1 Absolute Maximum Ratings
+(1) (2)
+
+          Symbol                             Parameter                                            MIN              MAX               UNIT
+ VSUP                   Supply voltage range (ISO 17987)                                          –0.3               45               V
+ VLIN                   LIN bus input voltage (ISO 17987)                                         –45                45               V
+ VLOGIC                 Logic pin voltage (RXD, TXD, EN)                                          –0.3                   6            V
+ IO                     Digital pin output current                                                                       8            mA
+ TJ                     Junction temperature range                                                –55               150               °C
+
+(1)       Stresses beyond those listed under Absolute Maximum Ratings may cause permanent damage to the device. These are stress
+          ratings only, which do not imply functional operation of the device at these or any other conditions beyond those indicated under
+          Recommended Operating Conditions. Exposure to absolute-maximum-rated conditions for extended periods may affect device
+          reliability.
+(2)       All voltage values are with respect to ground terminal.
+
+
+7.2 ESD Ratings
+                                                       ESD Ratings                                                           VALUE         UNIT
+                                                     Human body model (HBM) classification level 3A: TXD, RXD, EN
+                                                                                                                             ±4000
+                                                     Pins, per AEC Q100-002(1)
+                                                     Human body model (HBM) classification level 3B: LIN and VSUP
+                                                                                                                             ±8000
+ V(ESD)          Electrostatic discharge             Pin with respect to ground                                                                V
+                                                     Charged device model (CDM)
+                                                     classification level C5, per AEC All terminals                          ±1500
+                                                     Q100-011
+
+(1)       AEC Q100-002 indicates that HBM stressing shall be in accordance with the ANSI/ESDA/JEDEC JS-001 specification.
+
+
+7.3 ESD Ratings - IEC
+                                     ESD and Surge Protection Ratings                                             VALUE                UNIT
+                                                                   IEC 62228-2 per ISO 10605
+                    Electrostatic discharge, LIN, VSUP to
+ V(ESD)                                                            Contact discharge                              ±8000                    V
+                    GND(1)
+                                                                   R = 330 Ω, C = 150 pF
+                                                              Pulse 1                                              –100                    V
+                    ISO 7637-2 and IEC 62228-2 per IEC
+                    62215-3 transients according to IBEE LIN Pulse 2                                                75                     V
+ VTRAN
+                    EMC test specifications(2) (LIN , VSUP to Pulse 3a                                             –150                    V
+                    GND )
+                                                              Pulse 3b                                             100                     V
+
+(1)       Results given here are specific to the IEC 62228-2 Integrated circuits – EMC evaluation of transceivers – Part 2: LIN transceivers.
+          Testing performed by OEM approved independent 3rd party, EMC report available upon request.
+(2)       ISO 7637 is a system level transient test. Different system level configurations may lead to diffrent results
+
+
+7.4 Thermal Information
+                                                                                    TLIN1029AD-Q1          TLIN1029ADRB-Q1
+                             THERMAL METRIC(1)                                          D (SOIC)              DRB (VSON)                   UNIT
+                                                                                         8-PINS                  8-PINS
+ RΘJA                        Junction-to-ambient thermal resistance                       115.5                   48.5                     °C/W
+ RΘJC(top)                   Junction-to-case (top) thermal resistance                    58.7                    55.5                     °C/W
+ RΘJB                        Junction-to-board thermal resistance                         58.9                    22.2                     °C/W
+ ΨJT                         Junction-to-top characterization parameter                   14.1                     1.2                     °C/W
+ ΨJB                         Junction-to-board characterization parameter                 58.2                    22.2                     °C/W
+
+
+Copyright © 2022 Texas Instruments Incorporated                                                                   Submit Document Feedback          5
+                                                          Product Folder Links: TLIN1029A-Q1
+TLIN1029A-Q1
+SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022                                                                                             www.ti.com
+
+7.4 Thermal Information (continued)
+                                                                                 TLIN1029AD-Q1            TLIN1029ADRB-Q1
+                             THERMAL METRIC(1)                                       D (SOIC)                 DRB (VSON)                  UNIT
+                                                                                      8-PINS                     8-PINS
+    RΘJC(bot)                Junction-to-case (bottom) thermal resistance                                          4.8                    °C/W
+
+(1)        For more information about traditional and new thermal metrics, see the Semiconductor and IC Package Thermal Metrics application
+           report, SPRA953.
+
+
+7.5 Recommended Operating Conditions
+parameters valid across -40℃ ≤ TA ≤ 125℃ (unless otherwise noted)
+                              PARAMETER - DEFINITION                                            MIN             NOM              MAX          UNIT
+    VSUP                   Supply voltage                                                             4                           36           V
+    VLIN                   LIN Bus input voltage                                                      0                           36           V
+    VLOGIC                 Logic Pin Voltage (RXD, TXD, EN)                                           0                          5.25          V
+    TA                     Ambient temperature range                                             -40                             125           ℃
+    TSD                    Thermal shutdown temperature                                          165                                           °C
+    TSD(HYS)               Thermal shutdown hysteresis                                                             15                          °C
+
+
+
+7.6 Electrical Characteristics
+parameters valid across -40℃ ≤ TA ≤ 125℃ (unless otherwise noted)
+                          PARAMETER                                     TEST CONDITIONS                        MIN        TYP       MAX        UNIT
+    Power Supply
+                                                              Device is operational beyond the LIN
+                    Operational supply voltage (ISO/DIS
+    VSUP                                                      defined nominal supply voltage range                4                      36         V
+                    17987 Param 10)
+                                                              See Figure 8-1 and Figure 8-2
+                                                          Normal and Standby Modes: ramp VSUP
+                                                          while LIN signal is a 10 kHz square
+                    Nominal supply voltage (ISO/DIS 17987 wave with 50 % duty cycle and 36V                       4                      36         V
+    VSUP
+                    Param 10)                             swing. See Figure 8-1 and Figure 8-2
+                                                              Sleep Mode                                          4                      36         V
+                                                              Min is falling edge and Max is rising
+    UVSUP           Under voltage VSUP threshold                                                                2.9                  3.85           V
+                                                              edge
+                    Delta hysteresis voltage for VSUP under
+    UVHYS                                                                                                                  0.2                      V
+                    voltage threshold
+                                                              Normal Mode: EN = high, bus dominant:
+                                                              total bus load where RLIN > 500 Ω and                          1            5     mA
+                                                              CLIN < 10 nF
+    ISUP            Supply current
+                                                              Standby Mode: EN = low, bus dominant:
+                                                              total bus load where RLIN > 500 Ω and                          1          2.1     mA
+                                                              CLIN < 10 nF
+                                                              Normal Mode: EN = high, bus recessive
+                                                                                                                           300          650        µA
+                                                              (LIN = VSUP)
+                                                              Standby Mode: EN = low, bus recessive
+                                                                                                                            10           30        µA
+                                                              (LIN = VSUP)
+    ISUP            Supply current
+                                                              Sleep Mode: 4.0 V < VSUP ≤ 14 V, LIN =
+                                                                                                                             8           12        µA
+                                                              VSUP, EN = 0 V, TXD and RXD floating
+                                                              Sleep Mode: 14 V < VSUP ≤ 36 V, LIN =
+                                                                                                                                         20        µA
+                                                              VSUP, EN = 0 V, TXD and RXD floating
+    TSD             Thermal shutdown                                                                           165                                 ℃
+    TSD(HYS)        Thermal shutdown hysteresis                                                                             15                     ℃
+    RXD Output Pin (Open Drain)
+
+
+6          Submit Document Feedback                                                                       Copyright © 2022 Texas Instruments Incorporated
+
+                                                       Product Folder Links: TLIN1029A-Q1
+                                                                                                                                 TLIN1029A-Q1
+www.ti.com                                                                                          SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022
+
+7.6 Electrical Characteristics (continued)
+parameters valid across -40℃ ≤ TA ≤ 125℃ (unless otherwise noted)
+                            PARAMETER                                    TEST CONDITIONS                        MIN      TYP     MAX     UNIT
+ VOL              Output low voltage                           Based upon external pull-up to VCC (4)                              0.6    V
+ IOL              Low level output current, open drain         LIN = 0 V, RXD = 0.4 V                           1.5                       mA
+ IILG             Leakage current, high-level                  LIN = VSUP, RXD = 5 V                             –5        0         5    µA
+ TXD Input Pin
+ VIL              Low level input voltage                                                                      –0.3                0.8    V
+ VIH              High level input voltage                                                                        2               5.25    V
+ IILG             Low level input leakage current              TXD = low                                         –5        0         5    µA
+ RTXD             Internal pull-down resistor value                                                             125      350       800    kΩ
+ LIN PIN
+                  LIN recessive high-level output voltage      TXD = high, IO = 0 mA, 7 V ≤ VSUP ≤ 36
+ VOH              (3)                                                                                          0.85                      VSUP
+                                                               V
+                  LIN recessive high-level output voltage      TXD = high, IO = 0 mA, 7 V ≤ VSUP ≤ 18
+ VOH              (1) (2)                                                                                       0.8                      VSUP
+                                                               V
+                  LIN recessive high-level output voltage      TXD = high, IO = 0 mA, 4 V ≤ VSUP < 7
+ VOH              (3)                                                                                             3                       V
+                                                               V
+ VOL              LIN dominant low-level output voltage (3) TXD = low, 7 V ≤ VSUP ≤ 36 V                                           0.2   VSUP
+                  LIN dominant low-level output voltage (1)
+ VOL              (2)                                          TXD = low, 7 V ≤ VSUP ≤ 18 V                                        0.2   VSUP
+
+ VOL              LIN dominant low-level output voltage (3) TXD = low, 4 V ≤ VSUP < 7 V                                            1.2    V
+                  VSUP where impact of recessive LIN
+ VSUP_NON_OP                                                   TXD & RXD open LIN = 4 V to 45 V                –0.3                 45    V
+                  bus < 5% (ISO/DIS 17987 Param 11)
+                  Limiting current (ISO/DIS 17987 Param
+ IBUS_LIM                                                      TXD = 0 V, VLIN = 18 V, VSUP = 18 V               40       90       200    mA
+                  12)
+                  Receiver leakage current, dominant           LIN = 0 V, VSUP = 12 V Driver off/
+ IBUS_PAS_dom                                                                                                    –1                       mA
+                  (ISO/DIS 17987 Param 13)                     recessive Figure 8-6
+                  Receiver leakage current, recessive          LIN > VSUP, 4 V ≤ VSUP ≤ 36 V Driver
+ IBUS_PAS_rec1                                                                                                                      20    µA
+                  (ISO/DIS 17987 Param 14)                     off; Figure 8-7
+                  Receiver leakage current, recessive
+ IBUS_PAS_rec2                                                 LIN = VSUP, Driver off; Figure 8-7                –5                  5    µA
+                  (ISO/DIS 17987 Param 14)
+                  Leakage current, loss of ground              GND = VSUP, VSUP = 18 V, RMeas = 1
+ IBUS_NO_GND                                                                                                     –1                  1    mA
+                  (ISO/DIS 17987 Param 15)                     kΩ, 0 V < VLIN < 18 V; Figure 8-8
+                                                               VSUP = 8 V, GND = open, VSUP = 18 V,
+                                                               GND = open
+ Ileak gnd(dom)   Leakage current, loss of ground (5)          RCommander = 1 kΩ, CL = 1 nF                      -1                  1    mA
+                                                               RResponder = 20 kΩ, CL = 1 nF
+                                                               LIN = dominant
+                                                               VSUP = 8 V, GND = open, VSUP = 18 V,
+                                                               GND = open
+ Ileak gnd(rec)   Leakage current, loss of ground (5)          RCommander = 1 kΩ, CL = 1 nF                    -100                100    µA
+                                                               RResponder = 20 kΩ, CL = 1 nF
+                                                               LIN = recessive
+                  Leakage current, loss of supply
+ IBUS_NO_BAT                                                   LIN = 18 V, VSUP = GND; Figure 8-9                                    5    µA
+                  (ISO/DIS 17987 Param 16)
+                  Low level input voltage (ISO/DIS 17987       LIN dominant (including LIN dominant
+ VBUSdom                                                                                                                           0.4   VSUP
+                  Param 17) (3)                                for wake up) See Figure 8-4, Figure 8-3
+                  High level input voltage (ISO/DIS 17987 LIN recessive See Figure 8-4, Figure
+ VBUSrec                                                                                                        0.6                      VSUP
+                  Param 18) (3)                           8-3
+                  LIN recessive high-level input voltage (1)
+ VIH              (2)                                          7 V ≤ VSUP ≤ 18 V                               0.47                0.6   VSUP
+
+ VIL              LIN dominant low-level input voltge (1) (2) 7 V ≤ VSUP ≤ 18 V                                 0.4               0.53   VSUP
+
+
+
+
+Copyright © 2022 Texas Instruments Incorporated                                                                   Submit Document Feedback          7
+                                                        Product Folder Links: TLIN1029A-Q1
+TLIN1029A-Q1
+SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022                                                                                              www.ti.com
+
+7.6 Electrical Characteristics (continued)
+parameters valid across -40℃ ≤ TA ≤ 125℃ (unless otherwise noted)
+                           PARAMETER                                      TEST CONDITIONS                        MIN        TYP       MAX      UNIT
+                     Receiver center threshold (ISO/DIS        VBUS_CNT = (VBUSrec + VBUSdom)/2 See
+    VBUS_CNT                                                                                                   0.475         0.5      0.525    VSUP
+                     17987 Param 19)                           Figure 8-4, Figure 8-3
+                     Hysteresis voltage (ISO/DIS 17987         VHYS = (VBUSrec - VBUSdom) See Figure
+    VHYS                                                                                                                              0.175    VSUP
+                     Param 20)                                 8-4, Figure 8-3
+                                                               VHYS = VIH - VIL See Figure 8-4, Figure
+    VHYS             Hysteresis voltage (SAE J2602)                                                              0.07                 0.175    VSUP
+                                                               8-3
+    VSERIAL_DIODE Serial diode LIN termination pull-up path ISERIAL_DIODE = 10 μA                                 0.4        0.7           1     V
+    RPU              Internal pull-up resistor to VSUP         Normal and standby modes                            20         45         60      kΩ
+    IRSLEEP          Pull-up current source to VSUP            Sleep mode, VSUP = 14 V, LIN = GND                –20                     –2      µA
+    CLINPIN          Capacitance of the LIN pin                VSUP = 14 V                                                               25      pF
+    EN Input Pin
+    VIL              Low level input voltage                                                                     –0.3                    0.8     V
+    VIH              High level input voltage                                                                       2                  5.25      V
+    VIT              Hysteresis voltage                        By design and characterization                                 50        500     mV
+    IILG             Low level input current                   EN = low                                            –5          0           5     µA
+    REN              Internal pull-down resistor                                                                 125         350        800      kΩ
+
+(1)        SAE 2602 commander node load conditions: 5.5 nF/4 kΩ and 899 pF/20 kΩ
+(2)        SAE 2602 responder node load conditions: 5.5 nF/875 Ω and 899 pF/900 Ω
+(3)        ISO 17987 bus load conditions (CLINBUS, RLINBUS) include 1 nF/1 kΩ; 6.8 nF/660 Ω; 10 nF/500 Ω.
+(4)        RXD uses open drain output structure therefore VOL level is based upon microcontroller supply voltage VCC.
+(5)        Ileak gnd = (VBAT - VLIN)/RLoad
+
+
+7.7 Duty Cycle Characteristics
+parameters valid across -40℃ ≤ TA ≤ 125℃ (unless otherwise noted)
+                           PARAMETER                                      TEST CONDITIONS                        MIN        TYP       MAX      UNIT
+                                                               THREC(MAX) = 0.744 x VSUP THDOM(MAX)
+                     Duty Cycle 1 (ISO/DIS 17987 Param         = 0.581 x VSUP, VSUP = 7 V to 18 V, tBIT
+    D112V                                                                                                      0.396
+                     27) (3)                                   = 50 µs (20 kbps), D1 = tBUS_rec(min)/(2 x
+                                                               tBIT) (See Figure 8-10, Figure 8-11)
+                                                               THREC(MAX) = 0.625 x VSUP, THDOM(MAX)
+                     Duty Cycle 1 (ISO/DIS 17987 Param         = 0.581 x VSUP, VSUP = 4 V to 7 V, tBIT
+    D112V                                                                                                      0.396
+                     27) (3)                                   = 50 µs (20 kbps), D1 = tBUS_rec(min)/(2 x
+                                                               tBIT) (See Figure 8-10, Figure 8-11)
+                                                               THREC(MAX) = 0.744 x VSUP,
+                                                               THDOM(MAX) = 0.581 x VSUP,
+    D1               Duty cycle 1 (1) (2)                      VSUP = 7 V to 18 V, tBIT = 52 μs                0.396
+                                                               D1 = tBUS_rec(min)/(2 x tBIT) (See Figure
+                                                               8-10, Figure 8-11)
+                                                               THREC(MIN) = 0.422 x VSUP, THDOM(MIN)
+                     Duty Cycle 2 (ISO/DIS 17987 Param         = 0.284 x VSUP, VSUP = 7 V to 18 V, tBIT
+    D212V                                                                                                                             0.581
+                     28) (3)                                   = 50 µs (20 kbps), D2 = tBUS_rec(MAX)/(2
+                                                               x tBIT) (See Figure 8-10, Figure 8-11)
+                                                               THREC(MIN) = 0.546 x VSUP, THDOM(MIN)
+                                                               = 0.4 x VSUP, VSUP = 4 V to 7 V, tBIT =
+    D212V            Duty Cycle 2 (3)                                                                                                 0.581
+                                                               50 µs (20 kbps), D2 = tBUS_rec(MAX)/(2 x
+                                                               tBIT) (See Figure 8-10, Figure 8-11)
+                                                               THREC(MIN) = 0.422 x VSUP,
+                                                               THDOM(MIN) = 0.284 x VSUP,
+    D2               Duty Cycle 2 (1) (2)                      VSUP = 7 V to 18 V, tBIT = 52 μs                                       0.581
+                                                               D2 = tBUS_rec(MAX)/(2 x tBIT) (See Figure
+                                                               8-10, Figure 8-11)
+
+
+
+
+8          Submit Document Feedback                                                                         Copyright © 2022 Texas Instruments Incorporated
+
+                                                          Product Folder Links: TLIN1029A-Q1
+                                                                                                                              TLIN1029A-Q1
+www.ti.com                                                                                       SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022
+
+7.7 Duty Cycle Characteristics (continued)
+parameters valid across -40℃ ≤ TA ≤ 125℃ (unless otherwise noted)
+                        PARAMETER                                      TEST CONDITIONS                       MIN      TYP     MAX     UNIT
+                                                             THREC(MAX) = 0.778 x VSUP, THDOM(MAX)
+                  Duty Cycle 3 (ISO/DIS 17987 Param          = 0.616 x VSUP, VSUP = 7 V to 18 V, tBIT
+ D312V                                                                                                     0.417
+                  29) (3)                                    = 96 µs (10.4 kbps), D3 = tBUS_rec(min)/(2
+                                                             x tBIT) (See Figure 8-10, Figure 8-11)
+                                                             THREC(MAX) = 0.645 x VSUP, THDOM(MAX)
+                                                             = 0.616 x VSUP, VSUP = 4 V to 7 V, tBIT =
+ D312V            Duty Cycle 3 (3)                                                                         0.417
+                                                             96 µs (10.4 kbps), D3 = tBUS_rec(min)/(2 x
+                                                             tBIT) (See Figure 8-10, Figure 8-11)
+                                                             THREC(MAX) = 0.778 x VSUP
+                                                             THDOM(MAX) = 0.616 x VSUP
+ D3               Duty Cycle 3 (1) (2)                       VSUP = 7 V to 18 V, tBIT = 96 μs              0.417
+                                                             D3 = tBUS_rec(min)/(2 x tBIT) (See Figure
+                                                             8-10, Figure 8-11)
+                                                             THREC(MIN) = 0.389 x VSUP, THDOM(MIN)
+                                                             = 0.251 x VSUP, VSUP = 7 V to 18
+                  Duty Cycle 4 (ISO/DIS 17987 Param
+ D412V                                                       V, tBIT = 96 µs (10.4 kbps), D4 =                                 0.59
+                  30) (3)
+                                                             tBUS_rec(MAX)/(2 x tBIT) (See Figure 8-10,
+                                                             Figure 8-11)
+                                                             THREC(MIN) = 0.422 x VSUP, THDOM(MIN)
+                                                             = 0.284 x VSUP, VSUP = 4 V to 7 V, tBIT =
+ D412V            Duty Cycle 4 (3)                                                                                             0.59
+                                                             96 µs (10.4 kbps), D4 = tBUS_rec(MAX)/(2
+                                                             x tBIT) (See Figure 8-10, Figure 8-11)
+                                                             THREC(MIN) = 0.389 x VSUP
+                                                             THDOM(MIN) = 0.251 x VSUP
+ D4               Duty Cycle 4 (1) (2)                       VSUP = 7 V to 18 V, tBIT = 96 μs                                  0.59
+                                                             D4 = tBUS_rec(MAX)/(2 x tBIT) (See Figure
+                                                             8-10, Figure 8-11)
+                                                             THREC(MAX) = 0.665 x VSUP,
+ D1LB             Duty cycle 1 at low battery (1) (2)        THDOM(MAX) = 0.499 x VSUP,                    0.396
+                                                             VSUP = 5.5 V to 7 V, tBIT = 52 μs
+                                                             THREC(MAX) = 0.496 x VSUP
+ D2LB             Duty cycle 2 at low battery (1) (2)        THDOM(MAX) = 0.361 x VSUP                                        0.581
+                                                             VSUP = 6.1 V to 7 V, tBIT = 52 μs
+                                                             THREC(MAX) = 0.665 x VSUP,
+ D3LB             Duty cycle 3 at low battery (1) (2)        THDOM(MAX) = 0.499 x VSUP,                    0.396
+                                                             VSUP = 5.5 V to 7 V, tBIT = 96 μs
+                                                             THREC(MAX) = 0.496 x VSUP
+ D4LB             Duty cycle 4 at low battery (1) (2)        THDOM(MAX) = 0.361 x VSUP                                        0.581
+                                                             VSUP = 6.1 V to 7 V, tBIT = 96 μs
+                  Transmitter propagation delay timings      THREC(MAX) = 0.744 x VSUP,
+                  for                                        THDOM(MAX) = 0.581 x VSUP
+ Tr-d max                                                                                                                      10.8    µs
+                  the duty cycle(1) (2)                      7 V ≤ VSUP ≤ 18 V, tBIT = 52 μs
+                  Recessive to dominant                      tREC(MAX)_D1 - tDOM(MIN)_D1
+                  Transmitter propagation delay timings      THREC(MAX) = 0.422 x VSUP,
+                  for                                        THDOM(MAX) = 0.284 x VSUP
+ Td-r max                                                                                                                       8.4    µs
+                  the duty cycle(1) (2)                      7 V ≤ VSUP ≤ 18 V, tBIT = 52 μs
+                  Dominant to recessive                      tDOM(MAX)_D2 - tREC(MIN)_D2
+                  Transmitter propagation delay timings      THREC(MAX) = 0.778 x VSUP
+                  for                                        THDOM(MAX) = 0.616 x VSUP
+ Tr-d max                                                                                                                      15.9    µs
+                  the duty cycle(1) (2)                      7 V ≤ VSUP ≤ 18 V, tBIT = 96 μs
+                  Recessive to dominant                      tREC(MAX)_D3 - tDOM(MIN)_D3
+                  Transmitter propagation delay timings      THREC(MIN) = 0.389 x VSUP
+                  for                                        THDOM(MIN) = 0.251 x VSUP
+ Td-r max                                                                                                                     17.28    µs
+                  the duty cycle(1) (2)                      7 V ≤ VSUP ≤ 18 V, tBIT = 96 μs
+                  Dominant to recessive                      tDOM(MAX)_D4 - tREC(MIN)_D4
+
+
+
+
+Copyright © 2022 Texas Instruments Incorporated                                                                Submit Document Feedback          9
+                                                        Product Folder Links: TLIN1029A-Q1
+TLIN1029A-Q1
+SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022                                                                                         www.ti.com
+
+7.7 Duty Cycle Characteristics (continued)
+parameters valid across -40℃ ≤ TA ≤ 125℃ (unless otherwise noted)
+                         PARAMETER                                     TEST CONDITIONS                      MIN        TYP       MAX      UNIT
+              Low battery transmitter propagation            THREC(MAX) = 0.665 x VSUP,
+              delay                                          THDOM(MAX) = 0.499 x VSUP
+ Tr-d max_low                                                                                                                     10.8      µs
+              timings for the duty cycle(1) (2)              5.5 V ≤ VSUP ≤ 7 V, tBIT = 52 μs
+              Recessive to dominant                          tREC(MAX)_low - tDOM(MIN)_low
+              Low battery transmitter propagation            THREC(MAX) = 0.496 x VSUP
+              delay                                          THDOM(MAX) = 0.361 x VSUP
+ Td-r max_low                                                                                                                       8.4     µs
+              timings for the duty cycle(1) (2)              6.1 V ≤ VSUP ≤ 7 V, tBIT = 52 μs
+              Dominant to recessive                          tDOM(MAX)_low - tREC(MIN)_low
+
+(1)     SAE 2602 commander node load conditions: 5.5 nF/4 kΩ and 899 pF/20 kΩ
+(2)     SAE 2602 responder node load conditions: 5.5 nF/875 Ω and 899 pF/900 Ω
+(3)     ISO 17987 bus load conditions (CLINBUS, RLINBUS) include 1 nF/1 kΩ; 6.8 nF/660 Ω; 10 nF/500 Ω.
+
+
+7.8 Switching Characteristics
+parameters valid across -40℃ ≤ TA ≤ 125℃ (unless otherwise noted)
+      SYMBOL                    DESCRIPTION                            TEST CONDITIONS                      MIN       NOM        MAX      UNIT
+                    Receiver rising/falling propagation delay RRXD = 2.4 kΩ, CRXD = 20 pF
+ trx_pdr, trx_pdf                                                                                                                     6     µs
+                    time (ISO/DIS 17987 Param 31)             (See Figure 8-12 and Figure 8-13 )
+                                                           Rising edge with respect to falling edge,
+                    Symmetry of receiver propagation delay
+                                                           (trx_sym = trx_pdf – trx_pdr), RRXD =
+ trs_sym            time Receiver rising propagation delay                                                    –2                      2     µs
+                                                           2.4 kΩ, CRXD = 20 pF (See Figure
+                    time
+                                                           8-12 and Figure 8-13 )
+                    LIN wakeup time (Minimum dominant        See Figure 8-16, Figure 9-2, and Figure
+ tLINBUS                                                                                                      25         65        150      µs
+                    time on LIN bus for wakeup)              9-3
+                    Time to clear false wakeup prevention
+                    logic if LIN bus had a bus stuck
+ tCLEAR                                                      See Figure 9-3                                    8         25         50      µs
+                    dominant fault (recessive time on LIN
+                    bus to clear bus stuck dominant fault)
+ tDST               Dominant state time out                                                                   20         45         80      ms
+                                                             Time to change from standby mode to
+                                                             normal mode or normal mode to sleep
+ tMODE_CHANGE Mode change delay time                                                                           2                    15      µs
+                                                             mode through EN pin: (See Figure 8-14
+                                                             and Figure 9-4)
+                                                             Time for normal mode to initialize and
+ tNOMINT            Normal mode initialization time          data on RXD pin to be valid. See Figure                                35      µs
+                                                             8-14
+                                                             Upon power up time it takes for valid
+ tPWR               Power up time                                                                                                   1.5     ms
+                                                             data on RXD
+
+
+
+
+10      Submit Document Feedback                                                                       Copyright © 2022 Texas Instruments Incorporated
+
+                                                       Product Folder Links: TLIN1029A-Q1
+                                                                                                                                                                                     TLIN1029A-Q1
+www.ti.com                                                                                                                                         SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022
+
+
+7.9 Typical Characteristics
+
+                                       40                                                                                            1.8
+
+                                       35
+                                                                                                                                     1.6
+       High-level Output Voltage (V)
+
+
+
+
+                                                                                                      Low-level Output Voltage (V)
+                                       30
+                                                                                                                                     1.4
+                                       25
+
+                                       20                                                                                            1.2
+                                                                                       -55°C                                                                                            -55°C
+                                       15                                              25°C                                                                                             25°C
+                                                                                       125°C                                          1                                                 125°C
+                                       10
+                                                                                                                                     0.8
+                                        5
+
+                                        0                                                                                            0.6
+                                             0    5   10   15     20      25    30    35       40                                          0   5     10    15     20      25    30     35       40
+                                                           Supply voltage (V)                                                                              Supply voltage (V)
+                                       Figure 7-1. VOH vs VSUP and Temperature                                                       Figure 7-2. VOL vs VSUP and Temperature
+                                        2.5                                                                                          500
+
+                                       2.25
+                                                                                                                                     450
+                                         2
+                                                                                                                                     400
+                                       1.75
+    ISUP (mA)
+
+
+
+
+                                                                                                     ISUP (PA)
+
+
+                                        1.5                                                                                          350
+
+                                       1.25                                                -55°C                                     300                                                -55°C
+                                                                                           25°C                                                                                         25°C
+                                         1                                                 125°C                                                                                        125°C
+                                                                                                                                     250
+                                       0.75
+                                                                                                                                     200
+                                        0.5
+
+                                       0.25                                                                                          150
+                                              0   5   10   15     20      25    30    35       40                                          0   5     10    15     20      25    30     35       40
+                                                           Supply voltage (V)                                                                              Supply voltage (V)
+ Figure 7-3. Dominant ISUP vs VSUP and Temperature                                                                                    Figure 7-4. Recessive ISUP vs VSUP and
+                                                                                                                                                   Temperature
+                                         1                                                                                           13
+
+                                                                                                                                     12
+                                       0.8
+                                                                                                                                     11
+
+                                       0.6                                                                                           10
+      ISUP (mA)
+
+
+
+
+                                                                                                         ISUP (PA)
+
+
+
+
+                                                                                                                                      9
+                                                                                       -55°C                                                                                            -55°C
+                                       0.4                                             25°C                                           8                                                 25°C
+                                                                                       125°C                                                                                            125°C
+                                                                                                                                      7
+                                       0.2
+                                                                                                                                      6
+
+                                         0                                                                                            5
+                                             0    5   10   15     20      25    30    35       40                                          0   5     10    15     20      25    30     35   40
+                                                           Supply voltage (V)                                                                              Supply voltage (V)
+    Figure 7-5. Standby Dominant ISUP vs VSUP and                                                    Figure 7-6. Standby Recessive ISUP vs VSUP and
+                     Temperature                                                                                      Temperature
+
+
+
+
+Copyright © 2022 Texas Instruments Incorporated                                                                                                                    Submit Document Feedback          11
+                                                                                 Product Folder Links: TLIN1029A-Q1
+TLIN1029A-Q1
+SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022                                                                                          www.ti.com
+
+                                                13
+
+                                                12
+
+                                                11
+
+                                                10
+
+
+
+
+                                    ISUP (PA)
+                                                 9
+                                                                                                -55°C
+                                                 8                                              25°C
+                                                                                                125°C
+                                                 7
+
+                                                 6
+
+                                                 5
+                                                     0   5     10    15     20      25    30   35   40
+                                                                     Supply voltage (V)
+                                 Figure 7-7. Sleep Current vs VSUP and Temperature
+
+
+
+
+12    Submit Document Feedback                                                                          Copyright © 2022 Texas Instruments Incorporated
+
+                                                         Product Folder Links: TLIN1029A-Q1
+                                                                                                                                 TLIN1029A-Q1
+www.ti.com                                                                                     SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022
+
+
+8 Parameter Measurement Information
+                             1
+                                   RXD                         NC         8                   Power Supply
+                   5V                                                                     Resolution: 10mV/1mA
+                             2                                            7                  Accuracy: 0.2%
+                                   EN                         VSUP                       VPS
+
+                             3     NC                                     6
+                                                               LIN                                    Pulse Generator
+                                                                                              tR/tF: Square Wave: < 20 ns
+                             4     TXD                                    5                   tR/tF: Triangle Wave: < 40ns
+                                                              GND                                  Frequency: 20 ppm
+                                                                                                       Jitter: < 25 ns
+
+
+
+                                      Measurement Tools
+                                          O-scope:
+                                            DMM
+                                                                                    Copyright © 2017, Texas Instruments Incorporated
+
+          Figure 8-1. Test System: Operating Voltage Range with RX and TX Access: Parameters 9, 10
+                                                          Delta t = + 5 µs
+                                         Trigger Point
+                                                           (tBIT = 50 µs)
+
+
+
+
+                              RX
+
+
+
+
+                                                   2 x tBIT = 100 µs (20 kBaud)
+
+                                        Figure 8-2. RX Response: Operating Voltage Range
+
+                                                         Period T = 1/f
+
+
+                                                                                                    Amplitude
+                                                                                                  (signal range)
+                                                                  LIN Bus Input
+
+
+                                          Frequency: f = 20 Hz
+                                            Symmetry: 50%
+
+
+                                                     Figure 8-3. LIN Bus Input Signal
+
+
+
+
+Copyright © 2022 Texas Instruments Incorporated                                                                Submit Document Feedback     13
+                                                         Product Folder Links: TLIN1029A-Q1
+TLIN1029A-Q1
+SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022                                                                                   www.ti.com
+
+                        1
+                             RXD                      NC      8                         Power Supply
+                5V                                                                  Resolution: 10mV/1mA
+                        2                                     7                        Accuracy: 0.2%
+                             EN                      VSUP                          VPS
+
+                        3    NC                               6
+                                                      LIN                                   Pulse Generator
+                                                                                    tR/tF: Square Wave: < 20 ns
+                        4    TXD                              5                     tR/tF: Triangle Wave: < 40ns
+                                                     GND                                 Frequency: 20 ppm
+                                                                                             Jitter: < 25 ns
+
+
+
+                                 Measurement Tools
+                                     O-scope:
+                                       DMM
+                                                                             Copyright © 2017, Texas Instruments Incorporated
+
+                        Figure 8-4. LIN Receiver Test with RX access Param 17, 18, 19, 20
+
+                         1
+                             RXD                       NC      8                         Power Supply 1
+                 5V                                                                   Resolution: 10mV/1mA
+                         2                                     7                         Accuracy: 0.2%
+                             EN                       VSUP                         VPS1
+
+                                                                     D
+                         3                                     6                         Power Supply 2
+                             NC                        LIN                           Resolution: 10mV/1mA
+                                                                                         Accuracy: 0.2%
+                         4   TXD                               5                    VPS2
+                                                      GND          RBUS
+
+
+
+
+                                  Measurement Tools
+                                      O-scope:
+                                        DMM
+                                                                         Copyright © 2017, Texas Instruments Incorporated
+
+                                           Figure 8-5. VSUP_NON_OP Param 11
+
+
+
+
+14    Submit Document Feedback                                                                  Copyright © 2022 Texas Instruments Incorporated
+
+                                                Product Folder Links: TLIN1029A-Q1
+                                                                                                                            TLIN1029A-Q1
+www.ti.com                                                                                  SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022
+
+
+
+                         1    RXD                      NC     8                          Power Supply
+                                                                                     Resolution: 10mV/1mA
+                                                              7                         Accuracy: 0.2%
+                         2    EN                      VSUP                          VPS
+
+
+                                                               6      RMEAS = 499 Ÿ
+                         3    NC
+                                                       LIN
+
+                                                               5
+                         4    TXD                     GND
+
+
+
+
+                                  Measurement Tools
+                                      O-scope:
+                                        DMM
+                                                                         Copyright © 2017, Texas Instruments Incorporated
+
+                Figure 8-6. Test Circuit for IBUS_PAS_dom; TXD = Recessive State VBUS = 0 V, Param 13
+
+                                                                                       Power Supply 1
+                          1                             NC     8                    Resolution: 10mV/ 1mA
+                               RXD
+                                                                                   V   Accuracy: 0.2%
+                                                                                     PS1
+                                                               7
+                          2    EN                      VSUP
+                                                                                        Power Supply 2
+                                                                        1 kŸ        Resolution: 10mV/1mA
+                                                               6
+                          3    NC                      LIN                         VPS2 Accuracy: 0.2%
+                                                                                    VPS2 2 V/s ramp
+                                                                  5
+                          4    TXD                     GND                           [8 V Æ 36 V]
+                                                                                    V Drop across resistor
+                                                                                          < 20 mV
+
+
+
+                                   Measurement Tools
+                                       O-scope:
+                                         DMM
+                                                                        Copyright © 2017, Texas Instruments Incorporated
+
+                                          Figure 8-7. Test Circuit for IBUS_PAS_rec Param 14
+
+
+
+
+Copyright © 2022 Texas Instruments Incorporated                                                               Submit Document Feedback   15
+                                                    Product Folder Links: TLIN1029A-Q1
+TLIN1029A-Q1
+SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022                                                                                 www.ti.com
+
+
+                                                                                     Power Supply 1
+                          1                             NC     8                  Resolution: 10mV/ 1mA
+                              RXD
+                  5V                                                             V   Accuracy: 0.2%
+                                                                                     PS1
+
+                          2                                    7
+                              EN                       VSUP
+                                                                                       Power Supply 2
+                                                                      1 kŸ         Resolution: 10mV/1mA
+                                                               6
+                          3   NC                        LIN                       VPS2 Accuracy: 0.2%
+                                                                                     VPS2 2 V/s ramp
+                                                               5
+                          4   TXD                      GND                            [0 V Æ 36 V]
+                                                                                   V Drop across resistor
+                                                                                           < 1V
+
+
+
+                                 Measurement Tools
+                                     O-scope:
+                                       DMM
+                                                                       Copyright © 2017, Texas Instruments Incorporated
+
+                                 Figure 8-8. Test Circuit for IBUS_NO_GND Loss of GND
+
+
+                          1   RXD                       NC     8
+                  5V
+                          2                                    7
+                              EN                       VSUP
+                                                                                      Power Supply 2
+                                                                     10 kŸ         Resolution: 10mV/ 1mA
+                          3                                    6                  VPS Accuracy: 0.2%
+                              NC                        LIN
+                                                                                     VPS 2 V/s ramp
+                          4                                     5                     [0 V Æ 36 V]
+                              TXD                      GND
+                                                                                   V Drop across resistor
+                                                                                           < 1V
+
+
+
+                                 Measurement Tools
+                                     O-scope:
+                                       DMM
+                                                                       Copyright © 2017, Texas Instruments Incorporated
+
+                               Figure 8-9. Test Circuit for IBUS_NO_BAT Loss of Battery
+
+
+
+
+16    Submit Document Feedback                                                                 Copyright © 2022 Texas Instruments Incorporated
+
+                                                Product Folder Links: TLIN1029A-Q1
+                                                                                                                                         TLIN1029A-Q1
+www.ti.com                                                                                          SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022
+
+
+
+                                                     1     RXD                    NC      8
+                                         5V                                                                               Power Supply 1
+                                                     2                                    7                            Resolution: 10mV/1mA
+                                                           EN                    VSUP                                V    Accuracy: 0.2%
+                                                                                                                       PS1
+
+
+
+                                                                                          6     RMEAS
+                                                     3     NC                     LIN                                      Power Supply 2
+                                                                                                                       Resolution: 10mV/1mA
+            Pulse Generator                          4                                     5                          VPS2 Accuracy: 0.2%
+    tR/tF: Square Wave: < 20 ns                            TXD                   GND
+    tR/tF: Triangle Wave: < 40ns
+         Frequency: 20 ppm
+             Jitter: < 25 ns
+
+
+                                                               Measurement Tools
+                                                                   O-scope:
+                                                                     DMM
+                                                                                                           Copyright © 2017, Texas Instruments Incorporated
+
+                        Figure 8-10. Test Circuit Slope Control and Duty Cycle Param 27, 28, 29, 30
+
+
+
+                                          TBIT                                                                                 D = 50%
+ TXD (Input)
+
+
+
+
+                                                 D112: 0.744 * VSUP
+                                                 D312: 0.778 * VSUP
+                 THREC(MAX)
+                                                 D112: 0.581 * VSUP                                                                            Thresholds
+                                                 D312: 0.616 * VSUP                                                                            RX Node 1
+                 THDOM(MAX)
+LIN Bus                                          D212: 0.422 * VSUP                                                                          VSUP
+Signal                                           D412: 0.389 * VSUP
+                 THREC(MIN)
+                                                 D212: 0.284 * VSUP                                                                            Thresholds
+                                                 D412: 0.251 * VSUP                                                                            RX Node 2
+                 THDOM(MIN)
+
+
+
+
+                                                     tBUS_DOM(MAX)                      tBUS_REC(MIN)
+
+
+RXD: Node 1
+D1 (20 kbps)
+D3 (10.4 kbps)
+
+
+
+                                                     tBUS_DOM(MIN)                      tBUS_REC(MAX)
+
+
+RXD: Node 2
+D2 (20 kbps)
+D4 (10.4 kbps)
+
+
+
+                                         Figure 8-11. Definition of Bus Timing Parameters
+
+
+
+
+Copyright © 2022 Texas Instruments Incorporated                                                                     Submit Document Feedback                  17
+                                                            Product Folder Links: TLIN1029A-Q1
+TLIN1029A-Q1
+SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022                                                                                                      www.ti.com
+
+                   VCC
+
+          2.4 kŸ
+                                      1                                              8
+                                              RXD                         NC                                       Power Supply
+                                5V                                                                             Resolution: 10mV/1mA
+          20 pF                       2                                              7                            Accuracy: 0.2%
+                                             EN                         VSUP                                  VPS
+
+
+                                                                                      6
+                                      3      NC                          LIN                                            Pulse Generator
+                                                                                                                tR/tF: Square Wave: < 20 ns
+                                      4                                                5                        tR/tF: Triangle Wave: < 40ns
+                                             TXD                         GND                                         Frequency: 20 ppm
+                                                                                                                         Jitter: < 25 ns
+
+
+
+                                                    Measurement Tools
+                                                        O-scope:
+                                                          DMM
+                                                                                                         Copyright © 2017, Texas Instruments Incorporated
+
+
+                                     Figure 8-12. Propagation Delay Test Circuit; Param 31, 32
+
+
+                                                     D1: 0.744 * VSUP
+                  THREC(MAX)                         D3: 0.778 * VSUP
+                                                     D1: 0.581 * VSUP                                                                                 Thresholds
+                                                     D3: 0.616 * VSUP                                                                                 RX Node 1
+                  THDOM(MAX)
+LIN Bus                                              D2: 0.422 * VSUP                                                                               VSUP
+Signal                                               D4: 0.389 * VSUP
+                   THREC(MIN)
+                                                     D2: 0.284 * VSUP                                                                                 Thresholds
+                                                     D4: 0.251 * VSUP                                                                                 RX Node 2
+                  THDOM(MIN)
+
+
+
+
+RXD: Node 1                                                                                 trx_pdr(1)
+                                       trx_pdf(1)
+D1 (20 kbps)
+D3 (10.4 kbps)
+
+
+
+
+RXD: Node 2
+D2 (20 kbps)                                                                   trx_pdr(2)                                          trx_pdf(2)
+D4 (10.4 kbps)
+
+
+
+
+                                                         Figure 8-13. Propagation Delay
+
+
+
+
+18        Submit Document Feedback                                                                                 Copyright © 2022 Texas Instruments Incorporated
+
+                                                            Product Folder Links: TLIN1029A-Q1
+                                                                                                                            TLIN1029A-Q1
+www.ti.com                                                                                SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022
+
+                                                                Wake Event
+                            tMODE_CHANGE
+ EN
+                                                                                                 tMODE_CHANGE     tNOMINT
+
+
+
+
+MODE         Normal         Transition              Sleep                      Standby                    Transition           Normal
+
+
+
+
+                            Indetermin                                       Wake Request                                        Mirrors
+RXD      Mirrors Bus                               Floating                                          Indeterminate Ignore
+                            ate Ignore                                        RXD = Low                                           Bus
+
+
+                                                   Figure 8-14. Mode Transitions
+
+
+       EN
+
+
+
+
+       TXD                  Weak Internal Pulldown                                             Weak Internal Pulldown
+
+
+
+
+       LIN                                                                                                                      VSUP
+
+
+
+
+       RXD                 Floating
+
+
+
+
+       MODE                Sleep                                                     Normal
+
+
+                                                  Figure 8-15. Wakeup Through EN
+
+
+
+
+Copyright © 2022 Texas Instruments Incorporated                                                          Submit Document Feedback          19
+                                                     Product Folder Links: TLIN1029A-Q1
+TLIN1029A-Q1
+SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022                                                                            www.ti.com
+
+
+
+
+      LIN                            0.6 x VSUP                         0.6 x VSUP
+                                                                                                                                 VSUP
+         0.4 x VSUP                                 0.4 x VSUP
+
+
+
+
+      t < tLINBUS
+                                                    tLINBUS
+
+
+
+     TXD            Weak Internal Pulldown
+
+
+
+
+      EN
+
+
+
+
+  RXD                     Floating
+
+
+
+
+MODE                        Sleep                                               Standby                Normal
+
+
+                                                  Figure 8-16. Wakeup through LIN
+
+
+
+
+20       Submit Document Feedback                                                         Copyright © 2022 Texas Instruments Incorporated
+
+                                                    Product Folder Links: TLIN1029A-Q1
+                                                                                                                            TLIN1029A-Q1
+www.ti.com                                                                                    SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022
+
+
+9 Detailed Description
+9.1 Overview
+The TLIN1029A-Q1 is a Local Interconnect Network (LIN) physical layer transceiver, compliant with LIN 2.0,
+LIN 2.1, LIN 2.2, LIN 2.2A and ISO/DIS 17987–4 standards, with integrated wake-up and protection features.
+The LIN bus is a single-wire bidirectional bus typically used for low speed in-vehicle networks. The device
+transmitter supports data rates from 2.4-kbps to 20-kbps and the receiver works up to 100 kbps supporting
+in-line programming. The LIN protocol data stream on the TXD input is converted by the TLIN1029A-Q1 into a
+LIN bus signal using a current-limited wave-shaping driver as outlined by the LIN physical layer specification.
+The receiver converts the data stream to logic-level signals that are sent to the microprocessor through the
+open-drain RXD pin. The LIN bus has two states: dominant state (voltage near ground) and recessive state
+(voltage near battery). In the recessive state, the LIN bus is pulled high by the internal pull-up resistor (45 kΩ)
+and a series diode. No external pull-up components are required for responder node applications. commander
+node applications require an external pull-up resistor (1 kΩ) plus a series diode per the LIN specification.
+The device is designed to support 12-V applications with a wide input voltage operating range and also supports
+low-power sleep mode. The device also provides two methods to wake up: EN pin and from the LIN bus.
+The TLIN1029A-Q1 integrates ESD protection and fault protection which allow for a reduction in the required
+external components in the applications. In the event of a ground shift or supply voltage disconnection, the
+device prevents back-feed current through LIN to the supply input. The device also includes undervoltage
+detection, temperature shutdown protection, and loss-of-ground protection.
+9.2 Functional Block Diagram
+
+                                                                                                         NC
+
+
+RXD                                                                      VSUP/2
+                                                                                                         VSUP
+                                                              Comp
+
+
+
+
+                                                                            Filter           45 NŸ
+  EN
+
+                                               Wake Up
+                                            State & Control
+                         350 k
+ NC
+
+
+
+                                                       Fault Detection                                   LIN
+                                                        & Protection
+
+
+
+
+TXD                                                  DR/ Slope CTL
+
+
+
+                350 k
+                                                                                                        GND
+
+
+
+
+Copyright © 2022 Texas Instruments Incorporated                                                                Submit Document Feedback   21
+                                                        Product Folder Links: TLIN1029A-Q1
+TLIN1029A-Q1
+SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022                                                                                            www.ti.com
+
+9.3 Feature Description
+9.3.1 LIN (Local Interconnect Network) Bus
+This high voltage input/output pin is a single-wire LIN bus transmitter and receiver. The LIN pin can survive
+transient voltages up to 45 V. Reverse currents from the LIN to supply (VSUP) are minimized with blocking
+diodes, even in the event of a ground shift or loss of supply (VSUP).
+9.3.1.1 LIN Transmitter Characteristics
+The transmitter has thresholds and AC parameters according to the LIN specification. The transmitter is a
+low-side transistor with internal current limitation and thermal shutdown. During a thermal shut-down condition,
+the transmitter is disabled to protect the device. There is an internal pull-up resistor with a serial diode structure
+to VSUP, so no external pull-up components are required for the LIN responder node applications. An external
+pull-up resistor and series diode to VSUP must be added when the device is used for a commander node
+application.
+9.3.1.2 LIN Receiver Characteristics
+The receiver’s characteristic thresholds are proportional to the device supply pin in accordance to the LIN
+specification.
+The receiver is capable of receiving higher data rates (> 100 kbps) than supported by LIN or SAEJ2602
+specifications. This allows the TLIN1029A-Q1 to be used for high speed downloads at the end-of-line production
+or other applications. The actual data rate achievable depends on system time constants (bus capacitance and
+pull-up resistance) and driver characteristics used in the system.
+9.3.1.2.1 Termination
+There is an internal pull-up resistor with a serial diode structure to VSUP, so no external pull-up components are
+required for the LIN responder node applications. An external pull-up resistor (1 kΩ) and a series diode to VSUP
+must be added when the device is used for commander node applications as per the LIN specification.
+Figure 9-1 shows a commander node configuration and how the voltage levels are defined
+                                                                                                    Voltage drop across the
+                      Simplified Transceiver                                          VLIN_Bus      diodes in the pullup path
+     RXD                                                VSUP
+                                 VSUP/2                           VSUP
+                                                                                  VBattery
+                                                                                   VSUP
+                   Receiver                                                VLIN_Recessive
+                                 Filter
+                                                                  1 NŸ
+                                               45 NŸ
+                                                         LIN        LIN
+                                                                    Bus
+
+
+
+     TXD
+             350 NŸ                                      GND
+                     Transmitter
+                  with slope control
+                                                                          VLIN_Dominant
+                                                                                                                                              t
+                                                                                                 Copyright © 2017, Texas Instruments Incorporated
+
+                            Figure 9-1. Commander Node Configuration with Voltage Levels
+
+9.3.2 TXD (Transmit Input and Output)
+TXD is the interface to the MCUs LIN protocol controller or SCI and UART that is used to control the state of
+the LIN output. When TXD is low, the LIN output is dominant (near ground). When TXD is high, the LIN output is
+recessive (near VBattery). See Figure 9-1. The TXD input structure is compatible with microcontrollers with 3.3 V
+and 5 V I/O.
+
+
+
+22    Submit Document Feedback                                                                            Copyright © 2022 Texas Instruments Incorporated
+
+                                                       Product Folder Links: TLIN1029A-Q1
+                                                                                                                    TLIN1029A-Q1
+www.ti.com                                                                             SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022
+
+
+9.3.3 RXD (Receive Output)
+RXD is the interface to the MCU’s LIN protocol controller or SCI and UART, which reports the state of the LIN
+bus voltage. LIN recessive (near VBattery) is represented by a high level on the RXD and LIN dominant (near
+ground) is represented by a low level on the RXD pin. The RXD output structure is an open-drain output stage.
+This allows the device to be used with 3.3 V and 5 V I/O microcontrollers. If the microcontroller’s RXD pin does
+not have an integrated pull-up, an external pull-up resistor to the microcontroller I/O supply voltage is required. In
+standby mode the RXD pin is driven low to indicate a wake up request from the LIN bus.
+9.3.4 VSUP (Supply Voltage)
+VSUP is the power supply pin. VSUP is connected to the battery through an external reverse-blocking diode
+(Figure 9-1). If there is a loss of power at the ECU level, the device has extremely low leakage from the LIN pin,
+which does not load the bus down. This is optimal for LIN systems in which some of the nodes are unpowered
+(ignition supplied) while the rest of the network remains powered (battery supplied).
+9.3.5 GND (Ground)
+GND is the device ground connection. The device can operate with a ground shift as long as the ground shift
+does not reduce the VSUP below the minimum operating voltage, as well as ensuring the input and output
+voltages are within their appropriate thresholds. If there is a loss of ground at the ECU level, the device has
+extremely low leakage from the LIN pin, which does not load the bus down. This is optimal for LIN systems
+in which some of the nodes are unpowered (ignition supplied) while the rest of the network remains powered
+(battery supplied).
+9.3.6 EN (Enable Input)
+EN controls the operational modes of the device. When EN is high the device is in normal operating mode
+allowing a transmission path from TXD to LIN and from LIN to RXD. When EN is low the device is put into sleep
+mode and there are no transmission paths available. The device can enter normal mode only after wake up. EN
+has an internal pull-down resistor to ensure the device remains in low-power mode even if EN floats.
+9.3.7 Protection Features
+The TLIN1029A-Q1 has several protection features that will now be described.
+9.3.8 TXD Dominant Time Out (DTO)
+During normal mode, if TXD is inadvertently driven permanently low by a hardware or software application
+failure, the LIN bus is protected by the dominant state timeout timer. This timer is triggered by a falling edge on
+the TXD pin. If the low signal remains on TXD for longer than tDST, the transmitter is disabled, thus allowing the
+LIN bus to return to recessive state and communication to resume on the bus. The protection is cleared and the
+tDST timer is reset by a rising edge on TXD. The TXD pin has an internal pull-down to ensure the device fails to
+a known state if TXD is disconnected. During this fault, the transceiver remains in normal mode (assuming no
+change of stated request on EN), the transmitter is disabled, the RXD pin reflects the LIN bus and the LIN bus
+pull-up termination remains on.
+9.3.9 Bus Stuck Dominant System Fault: False Wake Up Lockout
+The TLIN1029A-Q1 contains logic to detect bus stuck dominant system faults and prevents the device from
+waking up falsely during the system fault. Upon entering sleep mode, the device detects the state of the LIN
+bus. If the bus is dominant, the wake-up logic is locked out until a valid recessive on the bus “clears” the bus
+stuck dominant, preventing excessive current consumption. Figure 9-2 and Figure 9-3 show the behavior of this
+protection.
+
+
+
+
+Copyright © 2022 Texas Instruments Incorporated                                                      Submit Document Feedback      23
+                                                  Product Folder Links: TLIN1029A-Q1
+TLIN1029A-Q1
+SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022                                                                        www.ti.com
+
+
+     RXD
+
+
+
+
+     EN
+
+
+
+
+LIN Bus
+
+
+
+
+                                                                                           tLINBUS
+                     < tLINBUS                   < tLINBUS
+
+           Figure 9-2. No Bus Fault: Entering Sleep Mode with Bus Recessive Condition and Wakeup
+
+
+     RXD
+
+
+
+
+      EN
+
+
+
+
+                       tLINBUS                    tLINBUS                                       tLINBUS
+LIN Bus
+                                                                             tCLEAR
+
+
+                                                  < tCLEAR
+
+     Figure 9-3. Bus Fault: Entering Sleep Mode with Bus Stuck Dominant Fault, Clearing, and Wakeup
+
+9.3.10 Thermal Shutdown
+The LIN transmitter is protected by current limiting circuitry; however, if the junction temperature of the device
+exceeds the thermal shutdown threshold, the device puts the LIN transmitter into the recessive state. Once
+the over-temperature fault condition has been removed and the junction temperature has cooled beyond the
+hysteresis temperature, the transmitter is re-enabled, assuming the device remained in the normal operation
+mode. During this fault, the transceiver remains in normal mode (assuming no change of state request on EN),
+the transmitter is in recessive state, the RXD pin reflects the LIN bus and LIN bus pull-up termination remains
+on.
+9.3.11 Under Voltage on VSUP
+The TLIN1029A-Q1 contains a power-on reset circuit to avoid false bus messages during under voltage
+conditions when VSUP is less than UVSUP.
+9.3.12 Unpowered Device and LIN Bus
+In automotive applications some LIN nodes in a system can be unpowered (ignition supplied) while others in the
+network remain powered by the battery. The TLIN1029A-Q1 has extremely low unpowered leakage current from
+the bus so an unpowered node does not affect the network or load it down.
+
+
+
+
+24    Submit Document Feedback                                                        Copyright © 2022 Texas Instruments Incorporated
+
+                                                Product Folder Links: TLIN1029A-Q1
+                                                                                                                                             TLIN1029A-Q1
+www.ti.com                                                                                              SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022
+
+
+9.4 Device Functional Modes
+The TLIN1029A-Q1 has three functional modes of operation: normal, sleep, and standby. The next sections will
+describe these modes as well as how the device moves between the different modes. Figure 9-4 graphically
+shows the relationship while Table 9-1 shows the state of pins.
+                                                         Table 9-1. Operating Modes
+                                                      LIN BUS
+    MODE             EN              RXD                                            TRANSMITTER                                 COMMENT
+                                                    TERMINATION
+     Sleep           Low            Floating      Weak current pull-up                     Off
+                                                                                                                        Wake-up event detected,
+   Standby           Low             Low             45 kΩ (typical)                       Off
+                                                                                                                        waiting on MCU to set EN
+                                    LIN bus
+    Normal          High                             45 kΩ (typical)                       On                        LIN transmission up to 20 kbps
+                                      data
+
+
+                                                                     Unpowered System
+
+
+
+                                                                       VSUP < UVSUP
+
+
+
+
+                                                                 VSUP < UVSUP            VSUP > UVSUP
+                                                                                          EN = Low
+
+                                                                                                                       VSUP < UVSUP
+                     VSUP > UVSUP
+                                                  VSUP < UVSUP
+                      EN = High
+
+                                                                       Standb y Mode
+
+                                                                        Driver: Off
+                                                                        RXD: Low
+                                                                    Termination: 45 kŸ
+
+
+
+                                                    EN = High                          LIN Bus Wake up
+               Normal Mo de                                                                                                         Sleep Mode
+
+                 Driver: On                                             EN = Low                                                    Driver: Off
+             RXD: LIN Bu s Data                                                                                                    RXD: Floating
+             Termination: 45 kŸ                                                                                              Terminat ion: Weak pull-up
+                                                                        EN = High
+
+                                                                                                        Copyright © 201 7, Texas Instrumen ts Incorpor ate d
+
+                                                   Figure 9-4. Operating State Diagram
+
+9.4.1 Normal Mode
+If the EN pin is high at power up, the device will power up in normal mode. If the EN pin is low, it will power
+up in standby mode. The EN pin controls the mode of the device. In normal operational mode the receiver and
+transmitter are active and the LIN transmission up to the LIN specified maximum of 20 kbps is supported. The
+receiver detects the data stream on the LIN bus and outputs it on RXD for the LIN controller. A recessive signal
+on the LIN bus is a logic high and a dominant signal on the LIN bus is a logic low. The driver transmits input data
+from TXD to the LIN bus. Normal mode is entered as EN transitions high while the TLIN1029A-Q1 is in sleep or
+standby mode for > tMODE_CHANGE plus tNOMINT.
+
+
+
+
+Copyright © 2022 Texas Instruments Incorporated                                                                           Submit Document Feedback             25
+                                                        Product Folder Links: TLIN1029A-Q1
+TLIN1029A-Q1
+SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022                                                                       www.ti.com
+
+9.4.2 Sleep Mode
+Sleep mode is the power saving mode for the TLIN1029A-Q1. Sleep mode is only entered when the EN pin
+is low and from normal mode. Even with extremely low current consumption in this mode, the TLIN1029A-Q1
+can still wake up from LIN bus through a wake-up signal or if EN is set high for ≥ tMODE_CHANGE. The LIN bus
+is filtered to prevent false wake up events. The wake-up events must be active for the respective time periods
+(tLINBUS).
+The sleep mode is entered by setting EN low for longer than tMODE_CHANGE.
+While the device is in sleep mode, the following conditions exist:
+•    The LIN bus driver is disabled and the internal LIN bus termination is switched off (to minimize power loss if
+     LIN is short circuited to ground). However, the weak current pull-up is active to prevent false wake up events
+     in case an external connection to the LIN bus is lost.
+•    The normal receiver is disabled.
+•    EN input and LIN wake up receiver are active.
+9.4.3 Standby Mode
+This mode is entered whenever a wake up event occurs through LIN bus while the device is in sleep mode.
+The LIN bus responder mode termination circuit is turned on when standby mode is entered. Standby mode
+is signaled through a low level on RXD. See the Standby Mode Application Note section for more application
+information.
+When EN is set high for longer than tMODE_CHANGE while the device is in standby mode, the device returns to
+normal mode. The normal transmission paths from TXD to LIN bus and LIN bus to RXD are enabled.
+9.4.4 Wake Up Events
+There are two ways to wake up from sleep mode:
+•    Remote wake up initiated by the falling edge of a recessive (high) to dominant (low) state transition on LIN
+     bus where the dominant state is be held for tLINBUS filter time. After this tLINBUS filter time has been met and
+     a rising edge on the LIN bus going from dominant state to recessive state initiates a remote wake up event,
+     eliminating false wake ups from disturbances on the LIN bus or if the bus is shorted to ground.
+•    Local wake up through EN being set high for longer than tMODE_CHANGE.
+9.4.4.1 Wake Up Request (RXD)
+When the TLIN1029A-Q1 encounters a wake up event from the LIN bus, RXD goes low and the device
+transitions to standby mode until EN is reasserted high and the device enters normal mode. Once the device
+enters normal mode, the RXD pin releases the wake up request signal and the RXD pin then reflects the
+receiver output from the LIN bus.
+9.4.4.2 Mode Transitions
+When the TLIN1029A-Q1 is transitioning from normal to sleep or standby modes the device needs the time
+tMODE_CHANGE to allow the change to fully propagate from the EN pin through the device into the new state.
+When transitioning from sleep or standby to normal mode the device needs tMODE_CHANGE plus tNOMINT.
+
+
+
+
+26    Submit Document Feedback                                                       Copyright © 2022 Texas Instruments Incorporated
+
+                                                Product Folder Links: TLIN1029A-Q1
+                                                                                                                    TLIN1029A-Q1
+www.ti.com                                                                             SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022
+
+
+10 Application Information Disclaimer
+                                                                Note
+       Information in the following applications sections is not part of the TI component specification,
+       and TI does not warrant its accuracy or completeness. TI’s customers are responsible for
+       determining suitability of components for their purposes, as well as validating and testing their design
+       implementation to confirm system functionality.
+
+10.1 Application Information
+The TLIN1029A-Q1 can be used as both a responder node device and a commander node device in a LIN
+network. The device comes with the ability to support both remote wake up request and local wake up request.
+10.2 Typical Application
+The device integrates a 45 kΩ pull-up resistor and series diode for responder node applications. For commander
+applications an external 1 kΩ pull-up resistor with series blocking diode can be used. Figure 10-1 shows the
+device being used in both commander mode and responder mode applications.
+
+
+
+
+Copyright © 2022 Texas Instruments Incorporated                                                      Submit Document Feedback      27
+                                                  Product Folder Links: TLIN1029A-Q1
+TLIN1029A-Q1
+SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022                                                                                             www.ti.com
+
+
+
+                               VSUP
+
+                                                                                                                   COMMANDER
+                                VREG                                                                                  NODE
+                                    VSUP
+                  VDD        VDD                                                                        VSUP
+      VBAT
+
+
+
+
+                                                                                       NC   NC
+                                                                        EN
+                                    VDD                         I/O               2    8        3   7
+                                                                                                                          Commander
+                                                                      MCU w/o                                               Node
+                                                                      pullup(2)                                            Pullup(3)
+                                                                      VDD I/O                                             1 kŸ
+                                          MCU                                                             LIN
+                                                                                      TLIN1029A-Q1 6
+                                                   LIN Controller
+
+
+
+
+                                                                                                                                           LIN Bus
+                                                                                  1
+                                                        Or                                                       220 pF
+                                                                        RXD
+                                                   SCU/UART(1)
+                                                                                  4
+                                                                       TXD
+                                     GND                                                    5
+
+
+
+
+                               VSUP
+
+                                                                                                                    RESPONDER
+                                VREG                                                                                   NODE
+                                    VSUP
+
+                  VDD         VDD                                                                       VSUP
+
+
+                                                                                      NC    NC
+                                                                        EN
+                                    VDD                         I/O               2    8     3      7
+                                                                      MCU w/o
+                                                                      pullup(2)
+                                                                      VDD I/O
+                                      MCU                                                                  LIN
+                                                                                      TLIN1029A-Q1 6
+                                                   LIN Controller
+                                                                                  1
+                                                        Or                                                       220 pF
+                                                                        RXD
+                                                   SCU/UART(1)
+                                                                                  4
+                                                                       TXD
+                                     GND                                                    5
+
+
+
+
+A.   If RXD on MCU on LIN responder node has internal pullup; no external pullup resistor is needed.
+B.   If RXD on MCU or LIN responder node does not have an internal pullup requires external pullup resistor.
+C.   Commander node applications require and external 1 kΩ pullup resistor and serial diode.
+D.   Decoupling capacitor values on VSUP are system dependent but usually have 100 nF, 1 µF and ≥ 10 µF.
+
+                                                   Figure 10-1. Typical LIN Bus
+
+10.2.1 Design Requirements
+The RXD output structure is an open-drain output stage. This allows the TLIN1029A-Q1 to be used with 3.3- V
+and 5-V I/O processor. If the RXD pin of the processor does not have an integrated pull-up, an external pull-up
+resistor to the processor I/O supply voltage is required. The select external pull-up resistor value should be
+between 1 kΩ to 10 kΩ, depending on supply used (See IOL in electrical characteristics). The VSUP pin of the
+device should be decoupled with a 100-nF capacitor by placing it close to the VSUP supply pin. The system
+should include additional decoupling on the VSUP line as needed per the application requirements.
+
+
+28    Submit Document Feedback                                                                             Copyright © 2022 Texas Instruments Incorporated
+
+                                                   Product Folder Links: TLIN1029A-Q1
+                                                                                                                    TLIN1029A-Q1
+www.ti.com                                                                             SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022
+
+
+10.2.2 Detailed Design Procedures
+10.2.2.1 Normal Mode Application Note
+When using the TLIN1029A-Q1 in systems which are monitoring the RXD pin for a wake up request, special
+care should be taken during the mode transitions. The output of the RXD pin is indeterminate for the transition
+period between states as the receivers are switched. The application software should not look for an edge on the
+RXD pin indicating a wake up request until tMODE_CHANGE. This is shown in Figure 8-14
+10.2.2.2 Standby Mode Application Note
+If the TLIN1029A-Q1 detects an under voltage on VSUP the RXD pin transitions low and would signal to the
+software that the TLIN1029A-Q1 is in standby mode and should be returned to sleep mode for the lowest power
+state.
+10.2.3 Application Curves
+The below figures show the propagation delay from the TXD pin to the LIN pin for both dominant to recessive
+and recessive to dominant edges. Device was configured in commander mode with external pull-up resistor (1
+kΩ) and 680 pF bus capacitance.
+
+
+
+
+   Figure 10-2. Recessive to Dominant Propagation                    Figure 10-3. Dominant to Recessive Propagation
+
+
+11 Power Supply Recommendations
+The TLIN1029A-Q1 was designed to operate directly off a car battery, or any other DC supply ranging from 4 V
+to 36 V. A 100 nF decoupling capacitor should be placed as close to the VSUP pin of the device as possible. It
+is good practice for some applications with noisier supplies to include 1 µF and 10 µF decoupling capacitor, as
+well.
+
+
+
+
+Copyright © 2022 Texas Instruments Incorporated                                                      Submit Document Feedback      29
+                                                  Product Folder Links: TLIN1029A-Q1
+TLIN1029A-Q1
+SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022                                                                       www.ti.com
+
+
+12 Layout
+In order for your PCB design to be successful, start with design of the protection and filtering circuitry. Because
+ESD transients have a wide frequency bandwidth from approximately 3 MHz to 3 GHz, high frequency layout
+techniques must be applied during PCB design. Placement at the connector also prevents these noisy events
+from propagating further into the PCB and system.
+12.1 Layout Guidelines
+•    Pin 1 (RXD): The pin is an open-drain output and requires an external pull-up resistor in the range of 1 kΩ
+     to 10 kΩ to function properly. Note that the minimum value will depend on the VIO supply used. See IOL in
+     electrical specifications. If the microprocessor paired with the transceiver does not have an integrated pull-up,
+     an external resistor should be placed between RXD and the regulated voltage supply for the microprocessor.
+•    Pin 2 (EN): EN is an input pin that is used to place the device in a low-power sleep mode. If this feature is
+     not used the pin should be pulled high to the regulated voltage supply of the microprocessor through a series
+     resistor between 1 kΩ and 10 kΩ. Additionally, a series resistor may be placed on the pin to limit current on
+     the digital lines in the case of an over voltage fault.
+•    Pin 3 (NC): Not Connected.
+•    Pin 4 (TXD): The TXD pin is used to transmit the input signal from the microcontroller. A series resistor can
+     be placed to limit the input current to the device in the case of an over-voltage on this pin. A capacitor to
+     ground can be placed close to the input pin of the device to filter noise.
+•    Pin 5 (GND): This is the ground connection for the device. This pin should be tied to the ground plane
+     through a short trace with the use of two vias to limit total return inductance.
+•    Pin 6 (LIN): This pin connects to the LIN bus. For responder mode applications a 220 pF capacitor to ground
+     is implemented. For commander mode applications an additional series resistor and blocking diode should be
+     placed between the LIN pin and the VSUP pin. See Figure 10-1.
+•    Pin 7 (VSUP): This is the supply pin for the device. A 100 nF decoupling capacitor should be placed as close
+     to the device as possible.
+•    Pin 8 (NC): Not Connected.
+
+                                                              Note
+       All ground and power connections should be made as short as possible and use at least two vias to
+       minimize the total loop inductance.
+
+
+
+
+30    Submit Document Feedback                                                       Copyright © 2022 Texas Instruments Incorporated
+
+                                                Product Folder Links: TLIN1029A-Q1
+                                                                                                                        TLIN1029A-Q1
+www.ti.com                                                                               SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022
+
+
+12.2 Layout Example
+
+
+
+                                  VDD
+
+
+
+
+                                   R1
+               RXD                       1    RXD           U1               NC   8
+
+                                  VDD
+                                                                                                      VSUP
+                                   R3
+
+
+
+
+                EN        R2             2    EN                           VSUP   7            C3
+
+
+
+
+                                                                                                      D2
+                                                                                                GND
+                                                                                                                   D1
+
+
+
+
+                                                                                                      R8
+                                                                                   Only needed for
+                                                                                    the commander
+                                                                                         node                       LIN
+                                         3    NC                            LIN   6
+
+
+
+
+                                                                                          C3
+
+
+
+
+                                                                                                                          J1
+                                                                                         GND
+                                                                                                                          GND
+               TXD       R6              5    TXD                          GND    5      GND
+                                 C1
+
+
+
+
+                                GND
+
+
+
+
+                                                    Figure 12-1. Layout Example
+
+
+
+
+Copyright © 2022 Texas Instruments Incorporated                                                        Submit Document Feedback      31
+                                                    Product Folder Links: TLIN1029A-Q1
+TLIN1029A-Q1
+SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022                                                                                 www.ti.com
+
+
+13 Device and Documentation Support
+13.1 Documentation Support
+13.1.1 Related Documentation
+For related documentation see the following:
+• LIN Standards:
+   – ISO/DIS 17987-1.2: Road vehicles -- Local Interconnect Network (LIN) -- Part 1: General information and
+       use case definition
+   – ISO/DIS 17987-4.2: Road vehicles -- Local Interconnect Network (LIN) -- Part 4: Electrical Physical Layer
+       (EPL) specification 12V/24V
+   – SAEJ2602-1: LIN Network for Vehicle Applications
+   – LIN Specifications LIN 2.0, LIN 2.1, LIN 2.2 and LIN 2.2A
+• EMC requirements:
+   – SAEJ2962-1: Communication Transceivers Qualification Requirements - LIN
+   – ISO 10605: Road vehicles - Test methods for electrical disturbances from electrostatic discharge
+   – ISO 11452-4:2011: Road vehicles - Component test methods for electrical disturbances from narrowband
+       radiated electromagnetic energy - Part 4: Harness excitation methods
+   – ISO 7637-1:2015: Road vehicles - Electrical disturbances from conduction and coupling - Part 1:
+       Definitions and general considerations
+   – ISO 7637-3: Road vehicles - Electrical disturbances from conduction and coupling - Part 3: Electrical
+       transient transmission by capacitive and inductive coupling via lines other than supply lines
+   – IEC 62132-4:2006: Integrated circuits - Measurement of electromagnetic immunity 150 kHz to 1 GHz -
+       Part 4: Direct RF power injection method
+   – IEC 61000-4-2
+   – IEC 61967-4
+   – CISPR25
+• Conformance Test requirements:
+   – ISO/DIS 17987-7.2: Road vehicles -- Local Interconnect Network (LIN) -- Part 7: Electrical Physical Layer
+       (EPL) conformance test specification
+   – SAEJ2602-2: LIN Network for Vehicle Applications Conformance Test
+•
+13.2 Receiving Notification of Documentation Updates
+To receive notification of documentation updates, navigate to the device product folder on ti.com. In the upper
+right corner, click on Alert me to register and receive a weekly digest of any product information that has
+changed. For change details, review the revision history included in any revised document.
+13.3 Support Resources
+TI E2E™ support forums are an engineer's go-to source for fast, verified answers and design help — straight
+from the experts. Search existing answers or ask your own question to get the quick design help you need.
+Linked content is provided "AS IS" by the respective contributors. They do not constitute TI specifications and do
+not necessarily reflect TI's views; see TI's Terms of Use.
+13.4 Trademarks
+TI E2E™ is a trademark of Texas Instruments.
+All trademarks are the property of their respective owners.
+13.5 Electrostatic Discharge Caution
+                This integrated circuit can be damaged by ESD. Texas Instruments recommends that all integrated circuits be handled
+                with appropriate precautions. Failure to observe proper handling and installation procedures can cause damage.
+                ESD damage can range from subtle performance degradation to complete device failure. Precision integrated circuits may
+                be more susceptible to damage because very small parametric changes could cause the device not to meet its published
+                specifications.
+
+
+
+
+32    Submit Document Feedback                                                                 Copyright © 2022 Texas Instruments Incorporated
+
+                                                Product Folder Links: TLIN1029A-Q1
+                                                                                                                    TLIN1029A-Q1
+www.ti.com                                                                             SLLSFK8A – DECEMBER 2020 – REVISED APRIL 2022
+
+
+13.6 Glossary
+ TI Glossary             This glossary lists and explains terms, acronyms, and definitions.
+
+14 Mechanical, Packaging, and Orderable Information
+The following pages include mechanical, packaging, and orderable information. This information is the most
+current data available for the designated devices. This data is subject to change without notice and revision of
+this document. For browser-based versions of this data sheet, refer to the left-hand navigation.
+
+
+
+
+Copyright © 2022 Texas Instruments Incorporated                                                      Submit Document Feedback      33
+                                                  Product Folder Links: TLIN1029A-Q1
+                                                                                                                                                                      PACKAGE OPTION ADDENDUM
+
+       www.ti.com                                                                                                                                                                                                    9-Nov-2025
+
+
+
+
+PACKAGING INFORMATION
+
+       Orderable part number          Status     Material type      Package | Pins      Package qty | Carrier        RoHS             Lead finish/              MSL rating/               Op temp (°C)          Part marking
+                                        (1)            (2)                                                             (3)            Ball material             Peak reflow                                           (6)
+                                                                                                                                            (4)                      (5)
+
+        TLIN1029ADRBRQ1               Active      Production        SON (DRB) | 8        3000 | LARGE T&R             Yes                NIPDAU           Level-2-260C-1 YEAR              -40 to 125         (TL029, TL029A)
+       TLIN1029ADRBRQ1.A              Active      Production        SON (DRB) | 8        3000 | LARGE T&R             Yes                NIPDAU           Level-2-260C-1 YEAR              -40 to 125         (TL029, TL029A)
+          TLIN1029ADRQ1               Active      Production            SOIC (D) | 8     2500 | LARGE T&R             Yes        NIPDAU | NIPDAUAG Level-1-260C-UNLIM                      -40 to 125              TL029A
+         TLIN1029ADRQ1.A              Active      Production            SOIC (D) | 8     2500 | LARGE T&R             Yes                NIPDAU            Level-1-260C-UNLIM              -40 to 125              TL029A
+        TLIN1029AMDRBRQ1              Active      Production        SON (DRB) | 8        3000 | LARGE T&R             Yes                NIPDAU           Level-2-260C-1 YEAR              -40 to 125         (TL029, TL029A)
+      TLIN1029AMDRBRQ1.A              Active      Production        SON (DRB) | 8        3000 | LARGE T&R             Yes                NIPDAU           Level-2-260C-1 YEAR              -40 to 125         (TL029, TL029A)
+
+(1)
+      Status: For more details on status, see our product life cycle.
+
+(2)
+   Material type: When designated, preproduction parts are prototypes/experimental devices, and are not yet approved or released for full production. Testing and final process, including without limitation quality assurance,
+reliability performance testing, and/or process qualification, may not yet be complete, and this item is subject to further changes or possible discontinuation. If available for ordering, purchases will be subject to an additional
+waiver at checkout, and are intended for early internal evaluation purposes only. These items are sold without warranties of any kind.
+
+(3)
+      RoHS values: Yes, No, RoHS Exempt. See the TI RoHS Statement for additional information and value definition.
+
+(4)
+   Lead finish/Ball material: Parts may have multiple material finish options. Finish options are separated by a vertical ruled line. Lead finish/Ball material values may wrap to two lines if the finish value exceeds the maximum
+column width.
+
+(5)
+  MSL rating/Peak reflow: The moisture sensitivity level ratings and peak solder (reflow) temperatures. In the event that a part has multiple moisture sensitivity ratings, only the lowest level per JEDEC standards is shown.
+Refer to the shipping label for the actual reflow temperature that will be used to mount the part to the printed circuit board.
+
+(6)
+      Part marking: There may be an additional marking, which relates to the logo, the lot trace code information, or the environmental category of the part.
+
+Multiple part markings will be inside parentheses. Only one part marking contained in parentheses and separated by a "~" will appear on a part. If a line is indented then it is a continuation of the previous line and the two
+combined represent the entire part marking for that device.
+
+Important Information and Disclaimer:The information provided on this page represents TI's knowledge and belief as of the date that it is provided. TI bases its knowledge and belief on information provided by third parties, and
+makes no representation or warranty as to the accuracy of such information. Efforts are underway to better integrate information from third parties. TI has taken and continues to take reasonable steps to provide representative
+and accurate information but may not have conducted destructive testing or chemical analysis on incoming materials and chemicals. TI and TI suppliers consider certain information to be proprietary, and thus CAS numbers
+and other limited information may not be available for release.
+
+In no event shall TI's liability arising out of such information exceed the total purchase price of the TI part(s) at issue in this document sold by TI to Customer on an annual basis.
+
+
+
+                                                                                                          Addendum-Page 1
+                               PACKAGE OPTION ADDENDUM
+
+www.ti.com                                       9-Nov-2025
+
+
+
+
+             Addendum-Page 2
+                                                                              PACKAGE MATERIALS INFORMATION
+
+www.ti.com                                                                                                                                      18-Jul-2025
+
+
+
+TAPE AND REEL INFORMATION
+
+       REEL DIMENSIONS                                                                     TAPE DIMENSIONS
+                                                                                      K0       P1
+
+
+
+                                                                                                                     B0 W
+                                        Reel
+                                      Diameter
+                                                                                   Cavity           A0
+                                                               A0   Dimension designed to accommodate the component width
+                                                               B0   Dimension designed to accommodate the component length
+                                                               K0   Dimension designed to accommodate the component thickness
+                                                               W    Overall width of the carrier tape
+                                                               P1   Pitch between successive cavity centers
+
+
+                                       Reel Width (W1)
+                              QUADRANT ASSIGNMENTS FOR PIN 1 ORIENTATION IN TAPE
+
+                                                                                                    Sprocket Holes
+
+
+                                                 Q1       Q2          Q1    Q2
+
+                                                 Q3       Q4          Q3    Q4                  User Direction of Feed
+
+
+
+                                                           Pocket Quadrants
+
+
+*All dimensions are nominal
+             Device           Package Package Pins             SPQ       Reel   Reel   A0                  B0         K0     P1     W     Pin1
+                               Type Drawing                            Diameter Width (mm)                (mm)       (mm)   (mm)   (mm) Quadrant
+                                                                         (mm) W1 (mm)
+   TLIN1029ADRBRQ1             SON      DRB           8        3000        330.0        12.4        3.3    3.3       1.1    8.0    12.0    Q2
+     TLIN1029ADRQ1             SOIC       D           8        2500        330.0        12.4        6.4    5.2       2.1    8.0    12.0    Q1
+  TLIN1029AMDRBRQ1             SON      DRB           8        3000        330.0        12.4        3.3    3.3       1.1    8.0    12.0    Q1
+
+
+
+
+                                                                     Pack Materials-Page 1
+                                                                PACKAGE MATERIALS INFORMATION
+
+www.ti.com                                                                                                              18-Jul-2025
+
+
+
+ TAPE AND REEL BOX DIMENSIONS
+
+
+
+
+                                                               Width (mm)
+                                                                              H
+                      W
+
+
+
+
+                                                          L
+
+
+
+
+*All dimensions are nominal
+             Device           Package Type   Package Drawing   Pins         SPQ    Length (mm)   Width (mm)   Height (mm)
+   TLIN1029ADRBRQ1                SON             DRB           8           3000      367.0        367.0         35.0
+     TLIN1029ADRQ1               SOIC              D            8           2500      353.0        353.0         32.0
+  TLIN1029AMDRBRQ1                SON             DRB           8           3000      367.0        367.0         35.0
+
+
+
+
+                                                        Pack Materials-Page 2
+                                                                                                    PACKAGE OUTLINE
+DRB0008J                                                                                          VSON - 1 mm max height
+                                                                                       PLASTIC QUAD FLAT PACK- NO LEAD
+
+
+
+                                             B                 3.1
+                                                               2.9                     A
+
+
+
+
+                             PIN 1 INDEX AREA
+                                                                                       3.1
+                                                                                       2.9
+                                                                                                                                 0.1 MIN
+
+
+
+                                                                                                            (0.13)
+
+                                                                                                             SECTION A-A
+                                                                                                                 TYPICAL
+
+
+
+
+                                      1 MAX                                                  C
+
+                                                                                                   SEATING PLANE
+                                     0.05                                                         0.08 C
+                                     0.00
+
+                                                               1.75
+                                                               1.55
+                                                                                                                     (0.2) TYP
+                                 6X 0.65                                                           (0.19)
+                                                 4                                 5
+
+
+
+
+                                                                 9                 SYMM
+                                       2.5                                                       1.95
+                                       2.3
+
+
+
+                                                 1
+                                                                                   8
+                                                                                           8X 0.36
+                                                                                              0.26
+                                   PIN 1 ID
+                                (OPTIONAL)                    SYMM                                 0.1      C A B
+                                                                                                   0.05      C
+                                                                      8X 0.5
+                                                                         0.3
+
+
+                                                                                                                       4225036/A 06/2019
+
+NOTES:
+
+ 1.   All linear dimensions are in millimeters. Any dimensions in parenthesis are for reference only. Dimensioning and tolerancing
+      per ASME Y14.5M.
+ 2.   This drawing is subject to change without notice.
+ 3.   The package thermal pad must be soldered to the printed circuit board for optimal thermal and mechanical performance.
+
+
+
+
+                                                              www.ti.com
+                                                                                       EXAMPLE BOARD LAYOUT
+DRB0008J                                                                                        VSON - 1 mm max height
+                                                                                         PLASTIC QUAD FLAT PACK- NO LEAD
+
+
+                                                                         (2.8)
+
+                                                                         (1.65)
+                                   8X (0.6)                            SYMM
+                            8X (0.31)
+                                              1
+                                                                                                   8
+
+
+                            6X (0.65)
+
+
+                                        SYMM                                9
+                                                                                                            (1.95) (2.4)
+
+
+                                                                                                   (0.95)
+                        (R0.05) TYP
+
+                                              4
+                                                                                                   5
+
+                                                  (Ø 0.2) VIA
+                                                     TYP                     (0.575)
+
+
+
+
+                                                          LAND PATTERN EXAMPLE
+                                                                EXPOSED METAL SHOWN
+                                                                     SCALE: 20X
+
+
+
+
+                               0.07 MAX                                       0.07 MIN
+                             ALL AROUND                                                                SOLDER MASK
+                                                                            ALL AROUND                 OPENING
+                                                                 METAL
+                                                                                                       EXPOSED METAL
+
+                       EXPOSED METAL                             SOLDER MASK
+                                                                 OPENING                                 METAL
+
+
+                                        NON- SOLDER MASK                               SOLDER MASK
+                                             DEFINED                                     DEFINED
+                                          (PREFERRED)
+
+
+                                                            SOLDER MASK DETAILS                                      4225036/A 06/2019
+
+NOTES: (continued)
+
+ 4.   This package is designed to be soldered to a thermal pad on the board. For more information, see Texas Instruments literature
+      number SLUA271 (www.ti.com/lit/slua271).
+ 5.   Vias are optional depending on application, refer to device data sheet. If any vias are implemented, refer to their locations shown
+      on this view. It is recommended that vias under paste be filled, plugged or tented.
+
+
+
+
+                                                                   www.ti.com
+                                                                               EXAMPLE STENCIL DESIGN
+DRB0008J                                                                                     VSON - 1 mm max height
+                                                                                       PLASTIC QUAD FLAT PACK- NO LEAD
+
+
+
+
+                                                                  (2.8)
+                                                                    2X
+                                                                  (1.51)
+                                 8X (0.6)                        SYMM
+                          8X (0.31)
+                                            1
+                                                                                               8
+
+                                                                                                                   2X
+                          6X (0.65)                                                                              (1.06)
+
+                                      SYMM
+
+                                                                                                        (1.95)
+                                                                                               (0.63)
+                                                                                   9
+                      (R0.05) TYP
+
+                                            4
+                                                                                               5
+                                        METAL
+                                          TYP
+
+
+
+
+                                                   SOLDER PASTE EXAMPLE
+                                                 BASED ON 0.125 mm THICK STENCIL
+
+                                                           EXPOSED PAD
+                                                  81% PRINTED COVERAGE BY AREA
+                                                            SCALE: 20X
+
+
+
+
+                                                                                                                    4225036/A 06/2019
+
+NOTES: (continued)
+
+ 6.   Laser cutting apertures with trapezoidal walls and rounded corners may offer better paste release. IPC-7525 may have alternate
+      design recommendations.
+
+
+
+
+                                                             www.ti.com
+                                                                                                                  PACKAGE OUTLINE
+D0008A                                                           SCALE 2.800
+                                                                                                          SOIC - 1.75 mm max height
+                                                                                                              SMALL OUTLINE INTEGRATED CIRCUIT
+
+
+
+                                                                                                                                        C
+
+                                                                                                                     SEATING PLANE
+                                      .228-.244 TYP
+                                      [5.80-6.19]
+                                                                                                                             .004 [0.1] C
+         A                                    PIN 1 ID AREA
+                                                                                           6X .050
+                                                                                              [1.27]
+                                                                               8
+                   1
+
+
+
+
+     .189-.197                                                                              2X
+     [4.81-5.00]                                                                          .150
+       NOTE 3                                                                             [3.81]
+
+
+                                                                                                               4X (0 -15 )
+
+                   4
+                                                                               5
+                                                                                           8X .012-.020
+                       B                .150-.157                                             [0.31-0.51]
+                                                                                                                                    .069 MAX
+                                        [3.81-3.98]                                       .010 [0.25]     C A B                      [1.75]
+                                          NOTE 4
+
+
+
+
+                                                                                            .005-.010 TYP
+                                                                                            [0.13-0.25]
+
+
+                                        4X (0 -15 )
+
+                       SEE DETAIL A
+                                                                                     .010
+                                                                                     [0.25]
+
+
+
+
+                                                                                                                                        .004-.010
+                                                                                   0 -8                                                 [0.11-0.25]
+                                                                                          .016-.050
+                                                                                          [0.41-1.27]                        DETAIL A
+                                                                                                            (.041)           TYPICAL
+                                                                                                            [1.04]
+
+                                                                                                                                     4214825/C 02/2019
+
+NOTES:
+
+1. Linear dimensions are in inches [millimeters]. Dimensions in parenthesis are for reference only. Controlling dimensions are in inches.
+   Dimensioning and tolerancing per ASME Y14.5M.
+2. This drawing is subject to change without notice.
+3. This dimension does not include mold flash, protrusions, or gate burrs. Mold flash, protrusions, or gate burrs shall not
+   exceed .006 [0.15] per side.
+4. This dimension does not include interlead flash.
+5. Reference JEDEC registration MS-012, variation AA.
+
+
+
+
+                                                                        www.ti.com
+                                                                              EXAMPLE BOARD LAYOUT
+D0008A                                                                                  SOIC - 1.75 mm max height
+                                                                                           SMALL OUTLINE INTEGRATED CIRCUIT
+
+
+
+
+                                8X (.061 )
+                                    [1.55]
+                                                               SYMM                        SEE
+                                                                                           DETAILS
+                                             1
+                                                                                       8
+
+                             8X (.024)
+                                 [0.6]                                                      SYMM
+
+
+
+                                                                                             (R.002 ) TYP
+                                                                                               [0.05]
+                                                                                       5
+                                             4
+                         6X (.050 )
+                             [1.27]
+                                                               (.213)
+                                                                [5.4]
+
+                                                   LAND PATTERN EXAMPLE
+                                                     EXPOSED METAL SHOWN
+                                                           SCALE:8X
+
+
+
+
+                                                 SOLDER MASK            SOLDER MASK
+                     METAL                                                                                  METAL UNDER
+                                                 OPENING                    OPENING                         SOLDER MASK
+
+
+           EXPOSED
+             METAL                                                      EXPOSED
+                                                                          METAL
+                                      .0028 MAX                                              .0028 MIN
+                                      [0.07]                                                 [0.07]
+                                      ALL AROUND                                             ALL AROUND
+
+                           NON SOLDER MASK                                                 SOLDER MASK
+                               DEFINED                                                       DEFINED
+
+
+                                                      SOLDER MASK DETAILS
+
+
+
+
+                                                                                                               4214825/C 02/2019
+
+NOTES: (continued)
+
+6. Publication IPC-7351 may have alternate designs.
+7. Solder mask tolerances between and around signal pads can vary based on board fabrication site.
+
+
+
+
+                                                                www.ti.com
+                                                                              EXAMPLE STENCIL DESIGN
+D0008A                                                                                   SOIC - 1.75 mm max height
+                                                                                            SMALL OUTLINE INTEGRATED CIRCUIT
+
+
+
+
+                                   8X (.061 )
+                                       [1.55]                       SYMM
+
+                                                 1
+                                                                                             8
+
+                                 8X (.024)
+                                     [0.6]                                                       SYMM
+
+
+
+
+                                                                                                   (R.002 ) TYP
+                                                                                             5       [0.05]
+                                                 4
+                             6X (.050 )
+                                 [1.27]
+                                                                    (.213)
+                                                                     [5.4]
+
+
+                                                       SOLDER PASTE EXAMPLE
+                                                BASED ON .005 INCH [0.125 MM] THICK STENCIL
+                                                                 SCALE:8X
+
+
+
+
+                                                                                                                  4214825/C 02/2019
+
+NOTES: (continued)
+
+8. Laser cutting apertures with trapezoidal walls and rounded corners may offer better paste release. IPC-7525 may have alternate
+   design recommendations.
+9. Board assembly site may have different recommendations for stencil design.
+
+
+
+
+                                                                 www.ti.com
+                                         IMPORTANT NOTICE AND DISCLAIMER
+TI PROVIDES TECHNICAL AND RELIABILITY DATA (INCLUDING DATASHEETS), DESIGN RESOURCES (INCLUDING REFERENCE
+DESIGNS), APPLICATION OR OTHER DESIGN ADVICE, WEB TOOLS, SAFETY INFORMATION, AND OTHER RESOURCES “AS IS”
+AND WITH ALL FAULTS, AND DISCLAIMS ALL WARRANTIES, EXPRESS AND IMPLIED, INCLUDING WITHOUT LIMITATION ANY
+IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR NON-INFRINGEMENT OF THIRD
+PARTY INTELLECTUAL PROPERTY RIGHTS.
+These resources are intended for skilled developers designing with TI products. You are solely responsible for (1) selecting the appropriate
+TI products for your application, (2) designing, validating and testing your application, and (3) ensuring your application meets applicable
+standards, and any other safety, security, regulatory or other requirements.
+These resources are subject to change without notice. TI grants you permission to use these resources only for development of an
+application that uses the TI products described in the resource. Other reproduction and display of these resources is prohibited. No license
+is granted to any other TI intellectual property right or to any third party intellectual property right. TI disclaims responsibility for, and you fully
+indemnify TI and its representatives against any claims, damages, costs, losses, and liabilities arising out of your use of these resources.
+TI’s products are provided subject to TI’s Terms of Sale, TI’s General Quality Guidelines, or other applicable terms available either on
+ti.com or provided in conjunction with such TI products. TI’s provision of these resources does not expand or otherwise alter TI’s applicable
+warranties or warranty disclaimers for TI products. Unless TI explicitly designates a product as custom or customer-specified, TI products
+are standard, catalog, general purpose devices.
+TI objects to and rejects any additional or different terms you may propose.
+IMPORTANT NOTICE
+
+                                                Copyright © 2025, Texas Instruments Incorporated
+                                                                Last updated 10/2025
+

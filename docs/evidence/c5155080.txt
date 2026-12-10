@@ -1,0 +1,150 @@
+SURFACE MOUNT
+MICRO HEADER                                                                                                8
+                                                                                                        G b p s
+    (1.27 mm) .050" PITCH • FTSH SERIES
+
+
+FTSH
+Board Mates:
+CLP, FLE
+                                       FTSH       -1       NO. PINS
+                                                           PER ROW        -     LEAD
+                                                                                STYLE          -   PLATING
+                                                                                                   OPTION          -    TAIL
+                                                                                                                       OPTION        -     OPTION            -   FLEX SHROUD
+                                                                                                                                                                   OPTIONS            -      OTHER
+                                                                                                                                                                                            OPTIONS
+
+Cable Mates:
+FFSD, FFTP                                                      02                –01                   –F                 –DV             Leave Blank
+                                                                                                                                            for -DH &
+                                                                                                                                                                 (Style –02 & –03
+                                                                                                                                                                 only, –DH & –MT
+                                                                                                                                                                                                –K
+                                                               thru           = (3.05 mm)
+                                                                               .120" Post
+                                                                                                   = Gold flash
+                                                                                                     on post,
+                                                                                                                        = Double
+                                                                                                                         Vertical              -MT                 not available)
+                                                                                                                                                                                              = Keying
+                                                                                                                                                                                             Shroud for
+    SPECIFICATIONS                                              50            (Mates with           Matte Tin                                                       9 pins/row                 mating
+                                                                                 FFSD)                on tail              –DH             –“XXX”                    minimum
+                                                                                                                                                                 (Other positions
+                                                                                                                                                                                             with FFSD
+                                                                                                                       = Double            = Polarized                                    (Style –01 only,
+Insulator Material:                                                                                                                                                available. Call
+Black Liquid Crystal Polymer                                                      –02                   –L             Horizontal           Position
+                                                                                                                                            (Specify                 Samtec.)
+                                                                                                                                                                                             05 thru 25
+                                                                              = (1.91 mm)            = 10 µ"             (Styles                                                           pins/row only.
+Terminal Material:                                                                                                                          position                                        13, 17, 20 &
+                                                                               .075" Post           (0.25 µm)          –01, –02 &
+Phosphor Bronze
+Plating:                                                                      (Mates with             Gold              –04 only)               of                     –ES                  25 only with
+                                                                                  FLE)               on post,                               omitted                = End Shroud             –EJ option)
+Sn or Au over                                                                                                                                  pin)                                          (-DV only)
+50 µ" (1.27 µm) Ni                                                                                  Matte Tin              –MT                (Not                     –EC
+Operating Temp Range:                                                             –03                 on tail           = Mixed
+-55 °C to +125 °C                                                             = (1.65 mm)                              Technology
+                                                                                                                                            available
+                                                                                                                                            with -EX
+                                                                                                                                                                  = End Shroud                  –A
+Current Rating (FTSH/CLP):                                                     .065" Post                                (Styles                                 with Locking Clip          = Alignment
+                                                                                                                                            options)                  (Manual                    Pin
+3.4 A per pin                                                                 (Mates with                              –01, –02 &
+(2 pins powered)                                                                 CLP–D)                                 –04 only)                                   placement             (–DV 3 positions
+Current Rating (FTSH/FLE):                                                                                                                                           required)               minimum)
+                                                                                                                                                                                          (–DH 5 positions
+2.9 A per pin
+(2 pins powered)
+                                                                                  –04                                                                                  –EP                   minimum)
+                                                                              = (3.81 mm)                                                                                                     (Metal or
+Voltage Rating:                                                                .150" Post                                                                          = End Shroud
+280 VAC/396 VDC                                                                                                                                                   with Guide Post             plastic at
+                                                                              (Mates with                                                                                                      Samtec
+                                                                                CLP-DH)
+                                                                                                                                                                       –EL                   discretion)
+       PROCESSING                                                                 –05                                                                            = End Shroud with
+                                                                                                                                                                    Board Lock                  –C
+                                                                              = (4.32 mm)                                                                                                   = (5.00 mm)
+Lead-Free Solderable:                                                          .170" Post                          OPTION                   Z                       (Boards are
+                                                                                                                                                                  positively locked           .197" DIA
+Yes                                                                           (Mates with                                                                                                  Polyimide film
+SMT Lead Coplanarity:                                                           CLP–BE)
+                                                                                                                       –ES              (2.57) .101                and cannot be
+–MT & –DV Tail Option:                                                                                                                                               unmated)             Pick & Place Pad
+(0.10 mm) .004" max (02-25)
+                                                                                                                       –EJ           (15.77) .621                                            (–DH only)
+–MT & –DH Tail Option:
+                                                          1RRISRVLWLRQV[  =
+                                                                                                                                                                       –EJ
+                                                                                                                                                                                                –P
+                                                                                                                       –EC              (3.33) .131
+(0.15 mm) .006" max (26-50)*                                                                                                                                     = Ejector Shroud
+*(.004" stencil solution                                                                                               –EP              (5.87) .231               (Style –01 only)             = Pick &
+may be available; contact                                                                                                                                       –DH & –MT                 Place Pad
+ipg@samtec.com)                                                                                                    –EL              (6.53) .257                not available          (–DV 4 positions
+                                                                                                                                                                    10 pins/row               minimum)
+                                                                                                                                                                     minimum                (–DH & –MT
+                                                             —EX OPTION SHOWN                                                                                                               not available)
+                                                                                                                                                                    25 pins/row
+                                                                                                                                                                     maximum
+   ALSO AVAILABLE                                          1RRISRVLWLRQV[  =                                                                                                 –TR
+       Contact Samtec                                                                                                                                                                      = Tape & Reel
+                                                                                                                                    $                                                  (Flex Shroud
+Molded Pick & Place pads                                                                                                                                         LEAD                     options
+                                                                                                                                                                                  A
+Latches                                                                                                                                                          STYLE                 not available
+                                                                                                                                                                                        except –ES
+Other platings                                                                                                                                                                 (3.05)
+                                                                                                                                                                       –01
+                                                                                                                                                                                .120           & –EJ)
+                                                                                                                                    
+                                                              —EJ OPTION SHOWN                                                      
+                                                                                                                                                                                               –FR
+                                                                                                                                                                               (1.91)
+                                                                                                                                                                       –02
+                                                                                                                                        —MT                                     .075
+                                                                                                                           (Styles –01, —02 & —04 only)                                      = Full Reel
+                                                                                                                                                                               (1.65)       Tape & Reel
+           10 YEAR MFG                                                                                                                                            –03
+                                                                                                                                                                                .065
+          WITH 30 µ" GOLD
+                                                             1RRISRVLWLRQV[                                                                                             (must order
+      EXTENDED LIFE                                                                                       64                                                           –04
+                                                                                                                                                                               (3.81)        maximum
+        PRODUCT                                                                                                                                                             .150          quantity
+                                                                                                    $                               $
+           HIGH MATING
+                                                                                                                                                      
+                                                                                                                                                                               (4.32)
+                                                                                                                                                                                              per reel;
+              CYCLES
+                                                                                                                                                                   –05
+                                                                                                                                                                                .170
+                                                                                                                                                                                              contact
+                                                                                                                                                                                         Samtec for
+                                                                                                                                                                                      quantity breaks)
+                                                                                                                         
+                                                                                                              —DV                        —DH
+                                                                                                                              (Styles —01, —02, —04 only)
+Notes:
+Severe Environment
+Testing qualified; aligns
+with MIL-DTL-55302.
+Visit samtec.com/set
+
+Some sizes, styles and
+options are non-standard,
+non-returnable.
+
+See SFM/TFM for positive                    —ES                                                  —EL                 —EJ                                 —K                     —P
+                                                                              —EP
+alignment feature.                                            —EC                                                                                                                                —A
+
+                                                                                 samtec.com?FTSH                                                                                                      F-226
+
+         Unless otherwise approved in writing by Samtec, all parts and components are designed and built according to Samtec’s specifications which are subject to change without notice.
+

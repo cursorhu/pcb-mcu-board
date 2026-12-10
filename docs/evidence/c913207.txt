@@ -1,0 +1,264 @@
+                                                                  Features                                                      Applications
+                                                                  n Semi-shielded construction                                  n DC/DC converters
+                                                                  n Miniature size                                              n Notebook computers
+
+                       4R7                                        n  Low profile - 1.8 mm max.
+                                                                  n  Inductance range: 0.82 to 220 µH
+                                                                                                                                n Digital video cameras
+                                                                                                                                n HDDs
+                                                                  n  High rated current - up to 4.0 A                           n Cell phones
+                                                                  n RoHS compliant* and halogen free**                          n Televisions, LCD displays
+
+
+
+                                                                  SRN4018 Series - Semi-shielded Power Inductors
+
+   Electrical Specifications @ 25 °C                                                                                              Additional Information
+                             Inductance                                                                                         Click these links for more information:
+                            @ 100 KHz/1 V                        Test         SRF 4.0 ± DCR
+                                                                                          0.2
+                                                      Q         Freq.        (MHz)(.157 ± .008)
+                                                                                           (W)        Irms         Isat
+Bourns Part No.            L (mH)       Tol. %      (Ref.)      (MHz)         Typ.       Max.          (A)          (A)
+ SRN4018-R82Y               0.82          30           9         7.96         100        0.019         4.0         4.7
+ SRN4018-1R0Y                1.0          30           9         7.96          90        0.023         3.7         4.2          PRODUCT TECHNICAL INVENTORY          SAMPLES    CONTACT
+                                                                                                                                SELECTOR LIBRARY
+ SRN4018-1R2Y                1.2          30           9         7.96          80    4R7
+                                                                                      0.025
+                                                                                                             4.0 ± 0.2
+                                                                                                       3.5(.157 ± .008)
+                                                                                                                    4.0
+ SRN4018-1R5Y                1.5          30           9         7.96          70        0.032         3.1         3.5
+                                                                                                                                   General Specifications
+ SRN4018-2R2M                2.2          20           9         7.96          60        0.044         2.9         3.0
+                                                                                                                                Operating Temperature
+ SRN4018-2R7M                2.7          20           9         7.96          52        0.052         2.3         2.4
+                                                                                                                                  .................................. -40 °C to +125 °C
+ SRN4018-3R3M                3.3          20           9         7.96         45         0.066         2.2         2.3          		                  (Temperature rise included)
+ SRN4018-4R7M                4.7          20           9         7.96         35         0.084         1.9         2.0          Storage Temperature (Component)
+ SRN4018-6R8M                6.8          20           9         7.96         30         0.118         1.5         1.6            .................................. -40 °C to +125 °C
+ SRN4018-100M                10           20          11         2.52         25         0.180         1.3         1.4
+                                                                                                                                Resistance to Solder Heat
+                                                                                                                                  ................................+260 °C for 10 sec.
+ SRN4018-150M                15           20          11         2.52         18         0.264         1.0         1.1          Temperature Rise......40 °C at rated Irms
+ SRN4018-220M                22           20          11         2.52         15         0.348         0.9        0.95          Rated Current
+ SRN4018-330M                33           20          11         2.52         12         0.552         0.7        0.75            ............. Inductance drops 30 % at Isat
+ SRN4018-470M                47           20          11         2.52         10         0.780         0.6        0.62          Moisture Sensitivity Level......................1
+                                                                                                                                ESD Classification (HBM)................. N/A
+ SRN4018-680M                68           20          11         2.52          8         1.128         0.5        0.50
+ SRN4018-101M                100          20          23        0.796          6         1.596        0.42        0.45
+                                                                                                                                   Materials
+ SRN4018-151M                150          20          23        0.796          5         2.400        0.32        0.35
+ SRN4018-221M                220          20          30        0.796          3         3.552        0.28        0.301.88
+                                                                                                                                Core...............................................Ferrite
+                                                                                                                       (.074)   Wire.............................Enameled copper
+ SRN4018-331M                330          20          30        0.796           6         6.36         0.2        0.21MAX.      Terminal Finish.........................Sn/Ag/Cu
+                                                                                                                                Coating..................Magnetic epoxy resin
+                                                                     Recommended Layout                                         Packaging...... 3000 pcs. per 13-inch reel
+   Electrical Schematic
+                                                                                            4.55
+                                                                                           (.179)                                  Product Dimensions
+                                                                                                                                                      4.0 ± 0.2
+                                                                                                                                                   (.157 ± .008)
+                                                                                                                       3.6
+                                                                                                                     (.142)
+   How to Order
+                             SRN4018 - 100M
+                                                                                                                                                    4R7
+
+
+
+
+                                                                                                                                                                              4.0 ± 0.2
+                                                                     1.5                                             1.5                                                   (.157 ± .008)
+Model
+                                                                   (.059)                                          (.059)
+Value Code (see table)
+                                                                                                       MM
+                                                                                   DIMENSIONS:
+                                                                                                    (INCHES)
+
+
+
+
+             WARNING Cancer and Reproductive Harm - www.P65Warnings.ca.gov
+* RoHS Directive 2015/863, Mar 31, 2015 and Annex.
+** Bourns considers a product to be “halogen free” if (a) the Bromine (Br ) content is 900 ppm or less;
+    (b) the Chlorine ( Cl ) content is 900 ppm or less; and (c) the total Bromine (Br)  and Chlorine ( Cl ) content is
+    1500 ppm or less.
+Specifications are subject to change without notice.                                                                                        SRN4018-R82Y to -2R7M:
+                                                                                                                                                                      1.88
+                                                                                                                                                                            MAX.
+Users should verify actual device performance in their specific applications.                                                                                        (.074)
+The products described herein and this document are subject to specific legal disclaimers as set forth on the last page of                                            1.80
+                                                                                                                                            SRN4018-3R3M to -331M:          MAX.
+this document, and at www.bourns.com/docs/legal/disclaimer.pdf.                                                                                                      (.071)
+
+
+
+                                                                                                                                                            4.55
+       SRN4018 Series
+       SRF0504 Series -- Line
+                         Semi-shielded
+                              Filter   Power Inductors
+
+  Soldering Profile
+
+                                                                      Temperature                     Preheat                      Reflow                    Forced
+                                                                      Rising Area                      Area                         Area                   Cooling Area
+
+                                                                     +4.0 °C/Sec. Max.         150~200 °C / 60~120 Sec.        +3.0 °C/Sec. Max.       -(1.0~5.0) °C/Sec. Max.
+
+                                                                                                                  Peak Temperature: 260 °C
+                                                            250
+                                                                                                                                                                          217 °C
+                                        Temperature (°C)
+
+
+
+
+                                                            200                                                                            60~150 Sec.
+                                                                                                                                     60 Sec.
+                                                                                                                                      Max.
+                                                            150
+                                                                                                  60~120 Sec.                         ReflowWLPHVPD[
+                                                            100                                                                       Peak Temp.r&PD[
+                                                                                                                                      Max. Peak Temp. -5 ഒ
+                                                             50                                                                       30 sec. max.
+                                                                                                                                      Max. Time Above 217 ഒ:
+                                                                                                                                      60~150 sec. max.
+
+                                                               0                         50               100                  150                  200                  250
+
+                                                                                                                  Time (Seconds)
+
+
+
+  Packaging Specifications
+
+                               330                                     2.0 ± 0.5
+                                      DIA.                                                          17.2
+                             (12.992)                               (.079 ± .020)                  (.677)
+
+
+                                                                                                 13.5 ± 0.5
+                                   21.0 ± 0.8
+                                                                                               (.531 ± .020)
+                                 (.827 ± .031)                                                       DIA.
+
+                                                                                                                         99.5
+                                                                                                                       (3.917)
+
+
+                                     13.5 ± 0.5
+                                                 DIA.
+                                   (.531 ± .020)
+
+
+                                                                                                      12.6
+                                                                                                     (.496)
+
+                                                                                                        4.0
+                                                                                                      (.157)                                                                        1.75
+                                                             0.3        2.0 ± 0.05                                       1.5 +0.1/-0.0
+                                                                                                                                         DIA.                                      (.069)
+                                                           (.012)     (.079 ± .002)                                   (.059 +.004/-.000)
+
+
+
+
+                                                                                                                                                                                   5.5
+                                                                                                                                                                                 (.217)
+                                                                                                            4R7              4R7                                                             12.0
+                                                                                                                                                                                            (.472)
+                                                                 4.35
+                                                                (.171)                                                                                   1.5
+                                                                                4.5                                   8.0                       DIA.
+                                                             2.0              (.177)                                (.315)                             (.059)
+                                                           (.079)
+                                                                               NO COMPONENT                                                        NO COMPONENT
+                                                                                      350                                                              400
+                                                                                                               COMPONENTS
+                                                                                    (13.780)                                                         (15.748)
+
+                                                                                                 USER DIRECTION OF FEED                                                                                 MM
+                                                                                                                                                                           DIMENSIONS:
+                                                                                                                                                                                                     (INCHES)
+                                                                                                   QTY: 3000 PCS. PER REEL
+
+REV. 01/22
+Specifications are subject to change without notice.
+Users should verify actual device performance in their specific applications.
+The products described herein and this document are subject to specific legal disclaimers as set forth on the last page of this document, and at www.bourns.com/docs/legal/disclaimer.pdf.
+     Legal Disclaimer Notice
+This legal disclaimer applies to purchasers and users of Bourns® products manufactured by or on behalf of Bourns, Inc. and its
+affiliates (collectively, “Bourns”).
+
+Unless otherwise expressly indicated in writing, Bourns® products and data sheets relating thereto are subject to change
+without notice. Users should check for and obtain the latest relevant information and verify that such information is current and
+complete before placing orders for Bourns® products.
+
+The characteristics and parameters of a Bourns® product set forth in its data sheet are based on laboratory conditions, and
+statements regarding the suitability of products for certain types of applications are based on Bourns’ knowledge of typical
+requirements in generic applications. The characteristics and parameters of a Bourns® product in a user application may vary
+from the data sheet characteristics and parameters due to (i) the combination of the Bourns® product with other components
+in the user’s application, or (ii) the environment of the user application itself. The characteristics and parameters of a Bourns®
+product also can and do vary in different applications and actual performance may vary over time. Users should always verify
+the actual performance of the Bourns® product in their specific devices and applications, and make their own independent
+judgments regarding the amount of additional test margin to design into their device or application to compensate for
+differences between laboratory and real world conditions.
+
+Unless Bourns has explicitly designated an individual Bourns® product as meeting the requirements of a particular industry
+standard (e.g., ISO/TS 16949) or a particular qualification (e.g., UL listed or recognized), Bourns is not responsible for any
+failure of an individual Bourns® product to meet the requirements of such industry standard or particular qualification. Users of
+Bourns® products are responsible for ensuring compliance with safety-related requirements and standards applicable to their
+devices or applications.
+
+Bourns® products are not recommended, authorized or intended for use in nuclear, lifesaving, life-critical or life-sustaining ap-
+plications, nor in any other applications where failure or malfunction may result in personal injury, death, or severe property or
+environmental damage. Unless expressly and specifically approved in writing by two authorized Bourns representatives on a
+case-by-case basis, use of any Bourns® products in such unauthorized applications might not be safe and thus is at the user’s
+sole risk. Life-critical applications include devices identified by the U.S. Food and Drug Administration as Class III devices and
+generally equivalent classifications outside of the United States.
+
+Bourns expressly identifies those Bourns® standard products that are suitable for use in automotive applications on such
+products’ data sheets in the section entitled “Applications.” Unless expressly and specifically approved in writing by two
+authorized Bourns representatives on a case-by-case basis, use of any other Bourns® standard products in an automotive
+application might not be safe and thus is not recommended, authorized or intended and is at the user’s sole risk. If Bourns
+expressly identifies a sub-category of automotive application in the data sheet for its standard products (such as infotainment
+or lighting), such identification means that Bourns has reviewed its standard product and has determined that if such Bourns®
+standard product is considered for potential use in automotive applications, it should only be used in such sub-category of
+automotive applications. Any reference to Bourns® standard product in the data sheet as compliant with the AEC-Q standard
+or “automotive grade” does not by itself mean that Bourns has approved such product for use in an automotive application.
+
+Bourns® standard products are not tested to comply with United States Federal Aviation Administration standards generally
+or any other generally equivalent governmental organization standard applicable to products designed or manufactured for
+use in aircraft or space applications. Bourns expressly identifies Bourns® standard products that are suitable for use in aircraft
+or space applications on such products’ data sheets in the section entitled “Applications.” Unless expressly and specifically
+approved in writing by two authorized Bourns representatives on a case-by-case basis, use of any other Bourns® standard
+product in an aircraft or space application might not be safe and thus is not recommended, authorized or intended and is at the
+user’s sole risk.
+
+The use and level of testing applicable to Bourns® custom products shall be negotiated on a case-by-case basis by Bourns and
+the user for which such Bourns® custom products are specially designed. Absent a written agreement between Bourns and the
+user regarding the use and level of such testing, the above provisions applicable to Bourns® standard products shall also apply
+to such Bourns® custom products.
+
+Users shall not sell, transfer, export or re-export any Bourns® products or technology for use in activities which involve the
+design, development, production, use or stockpiling of nuclear, chemical or biological weapons or missiles, nor shall they use
+Bourns® products or technology in any facility which engages in activities relating to such devices. The foregoing restrictions
+apply to all uses and applications that violate national or international prohibitions, including embargos or international
+regulations. Further, Bourns® products and Bourns technology and technical data may not under any circumstance be
+exported or re-exported to countries subject to international sanctions or embargoes. Bourns® products may not, without prior
+authorization from Bourns and/or the U.S. Government, be resold, transferred, or re-exported to any party not eligible
+to receive U.S. commodities, software, and technical data.
+
+To the maximum extent permitted by applicable law, Bourns disclaims (i) any and all liability for special, punitive, consequential,
+incidental or indirect damages or lost revenues or lost profits, and (ii) any and all implied warranties, including implied warranties
+of fitness for particular purpose, non-infringement and merchantability.
+For your convenience, copies of this Legal Disclaimer Notice with German, Spanish, Japanese, Traditional Chinese and Simplified Chinese
+bilingual versions are available at:
+		Web Page: http://www.bourns.com/legal/disclaimers-terms-and-policies
+		                         PDF: http://www.bourns.com/docs/Legal/disclaimer.pdf
+                                                                                                                           C1753 05/17/18R
+

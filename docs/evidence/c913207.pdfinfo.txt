@@ -1,0 +1,21 @@
+Title:           SRN4018 Series Semi-shielded Power Inductors
+Subject:         Bourns® Magnetics
+Author:          Bourns, Inc.
+Creator:         Adobe InDesign 16.4 (Macintosh)
+Producer:        Adobe PDF Library 16.0
+CreationDate:    Wed Dec 22 02:05:27 2021 CST
+ModDate:         Wed Jan  5 01:02:09 2022 CST
+Custom Metadata: no
+Metadata Stream: yes
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           3
+Encrypted:       no
+Page size:       594 x 792 pts
+Page rot:        0
+File size:       463298 bytes
+Optimized:       yes
+PDF version:     1.6

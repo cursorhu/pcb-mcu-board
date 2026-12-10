@@ -1,0 +1,371 @@
+{
+  "date": "2026-12-10",
+  "programmaticChecksPassed": true,
+  "fabricationRelease": "pending",
+  "visualReview": "not_performed_human_required",
+  "impedanceConfirmation": "impedance_geometry_pending_fabricator_confirmation",
+  "inputs": {
+    "reports/pcb-state-routed.json": "53362435e634d66edde0365fb217afd79b10eae98b349930e98b75b12aad938e",
+    "reports/pcb-pad-audit.json": "05a969514d512da1d2c172e55f309913e00034cf6f5275203d06ae26a6cf2d45",
+    "output/review/native-netlist.json": "cc5a116c7a053605cd5f23733f2ef606e384b57596f43d33479d2578f38a8620",
+    "design/critical-routes.json": "1b8dd02a84559655ab380417b71d13eab9ebb806dda3ab51dd1cf0f3f2e8c55b",
+    "design/usb-routes.json": "a46db40efff19f950d0c8daddc3e9577b79c1379fda52a1f06d9b40fc5b50aaa"
+  },
+  "counts": {
+    "components": 102,
+    "pads": 416,
+    "tracks": 1190,
+    "vias": 191,
+    "pours": 2
+  },
+  "outerCopperCenterSeparationMm": 1.529200015,
+  "checks": {
+    "protected_copper_guard_calibration": {
+      "passed": true,
+      "details": {
+        "exact": true,
+        "split": true,
+        "gap_rejected": true,
+        "wrong_net_rejected": true,
+        "wrong_layer_rejected": true,
+        "undersize_rejected": true,
+        "wider_round_end_coverage": true
+      }
+    },
+    "schematic_pcb_exact_pad_net_parity": {
+      "passed": true,
+      "details": []
+    },
+    "physical_copper_order": {
+      "passed": true,
+      "details": [
+        1,
+        15,
+        16,
+        2
+      ]
+    },
+    "inner_layers_reserved_for_ground_planes": {
+      "passed": true,
+      "details": []
+    },
+    "ground_planes": {
+      "passed": true,
+      "details": [
+        [
+          15,
+          "GND"
+        ],
+        [
+          16,
+          "GND"
+        ]
+      ]
+    },
+    "four_multilayer_mounting_keepouts": {
+      "passed": true,
+      "details": [
+        [
+          -45,
+          35
+        ],
+        [
+          45,
+          35
+        ],
+        [
+          -45,
+          -35
+        ],
+        [
+          45,
+          -35
+        ]
+      ]
+    },
+    "protected_copper_geometry_preserved": {
+      "passed": true,
+      "details": []
+    },
+    "buck_kelvin_no_load_taps": {
+      "passed": true,
+      "details": []
+    },
+    "usb_both_orientations_endpoint_length": {
+      "passed": true,
+      "details": [
+        {
+          "orientation": "A",
+          "positiveMm": 12.901197713145347,
+          "negativeMm": 12.815039070324543,
+          "mismatchMm": 0.08615864282080388
+        },
+        {
+          "orientation": "B",
+          "positiveMm": 14.0577209252864,
+          "negativeMm": 14.055713798374535,
+          "mismatchMm": 0.002007126911864887
+        }
+      ]
+    },
+    "usb_chip_side_core_length": {
+      "passed": true,
+      "details": {
+        "positiveMm": 3.891181067046621,
+        "negativeMm": 3.8909755974301223,
+        "mismatchMm": 0.00020546961649881013
+      }
+    },
+    "native_drc_complete_and_clean": {
+      "passed": true,
+      "details": {
+        "state": "passed",
+        "totalCount": 0,
+        "failedItems": 0
+      }
+    }
+  },
+  "widthLengthByNetMm": {
+    "+3V3": {
+      "8": 18.8544132349244,
+      "24": 4.499259492519643,
+      "6": 9.691329008297199,
+      "10": 3.564626101792449,
+      "16": 228.20659880057994
+    },
+    "VDDA_3V3": {
+      "8": 16.180403895088787
+    },
+    "VREF_3V3": {
+      "8": 8.812290163456138
+    },
+    "HSE_SRC": {
+      "6": 2.2684377659348334
+    },
+    "HSE_CLK": {
+      "6": 3.638920428299945
+    },
+    "+5V_SYS": {
+      "8": 1.8220009572103755,
+      "16": 73.2760536330298
+    },
+    "BUCK_SW": {
+      "8": 0.8492388483907998,
+      "20": 0.8203445331762732
+    },
+    "GND": {
+      "8": 4.109005838489654,
+      "16": 1.82430429455703,
+      "6": 70.99155289931822
+    },
+    "BUCK_PG": {
+      "6": 4.0601441104363145
+    },
+    "USB_DP": {
+      "5.5": 12.702700475405987
+    },
+    "USB_DM": {
+      "5.5": 12.121612450021734
+    },
+    "+5V_DUT": {
+      "16": 13.67081043328657
+    },
+    "BOOT0": {
+      "6": 32.78379113097272
+    },
+    "CAN_H": {
+      "10": 17.86687769658632
+    },
+    "CAN_L": {
+      "10": 22.62621280709629
+    },
+    "CAN_RX": {
+      "6": 48.34617518315072
+    },
+    "CAN_STB": {
+      "6": 34.86142408909534
+    },
+    "CAN_TERM": {
+      "10": 5.393000252900839
+    },
+    "CAN_TX": {
+      "6": 42.729130452505
+    },
+    "CP_RX": {
+      "6": 19.792128382772304
+    },
+    "CP_TX": {
+      "6": 20.40216374669377
+    },
+    "DUT_EN": {
+      "6": 28.902332913698537
+    },
+    "DUT_FAULT_N": {
+      "6": 24.55275803015212
+    },
+    "DUT_ILIM": {
+      "6": 4.654281162996724
+    },
+    "GPIO_PC6": {
+      "6": 46.24084398051325
+    },
+    "GPIO_PC7": {
+      "6": 43.9068312432303
+    },
+    "GPIO_PC8": {
+      "6": 42.8135946756219
+    },
+    "GPIO_PC9": {
+      "6": 41.73975961700958
+    },
+    "I2C_SCL": {
+      "6": 36.76913475963844
+    },
+    "I2C_SDA": {
+      "6": 36.738706471859004
+    },
+    "JNTRST": {
+      "6": 24.798033445827283
+    },
+    "JTDI": {
+      "6": 14.265824519171256
+    },
+    "LED_A": {
+      "6": 4.6652171856020495
+    },
+    "LIN_12V_IN": {
+      "16": 5.667120166535917
+    },
+    "LIN_BUS": {
+      "10": 24.360388369510563
+    },
+    "LIN_EN": {
+      "6": 29.374713190632963
+    },
+    "LIN_MASTER_JP": {
+      "6": 6.340155204006751
+    },
+    "LIN_PULLUP": {
+      "10": 9.33311965775694
+    },
+    "LIN_RX": {
+      "6": 27.425129471692358
+    },
+    "LIN_TX": {
+      "6": 33.39691796494815
+    },
+    "LIN_VSUP": {
+      "16": 50.01621598492826
+    },
+    "MCU_CON_RX": {
+      "6": 15.359668485840649
+    },
+    "MCU_CON_TX": {
+      "6": 18.79197666386992
+    },
+    "NRST": {
+      "6": 47.53597126669709
+    },
+    "SPI_CS0": {
+      "6": 26.292197627519243
+    },
+    "SPI_CS0_MCU": {
+      "6": 6.734045589951993
+    },
+    "SPI_CS1": {
+      "6": 49.769058463874465
+    },
+    "SPI_CS1_MCU": {
+      "6": 2.5593185612511795
+    },
+    "SPI_MISO": {
+      "6": 24.17090252138066
+    },
+    "SPI_MISO_MCU": {
+      "6": 11.777585056542632
+    },
+    "SPI_MOSI": {
+      "6": 34.78246771161017
+    },
+    "SPI_MOSI_MCU": {
+      "6": 4.768122445212518
+    },
+    "SPI_SCK": {
+      "6": 33.53160574465262
+    },
+    "SPI_SCK_MCU": {
+      "6": 6.764433347460434
+    },
+    "STATUS_LED": {
+      "6": 10.560462400217862
+    },
+    "SWCLK_TCK": {
+      "6": 12.538578344329462
+    },
+    "SWDIO_TMS": {
+      "6": 12.230317057991412
+    },
+    "SWO_JTDO": {
+      "6": 10.509318066879535
+    },
+    "SYS_EN": {
+      "6": 15.568475549123809
+    },
+    "SYS_FAULT_N": {
+      "6": 40.13880854775653
+    },
+    "SYS_ILIM": {
+      "6": 6.158443514321002
+    },
+    "UART_CTS": {
+      "6": 11.096426424848064
+    },
+    "UART_CTS_MCU": {
+      "6": 44.17901203916662
+    },
+    "UART_RTS": {
+      "6": 42.9284075498662
+    },
+    "UART_RTS_MCU": {
+      "6": 6.600060323944307
+    },
+    "UART_RX": {
+      "6": 8.401295967740316
+    },
+    "UART_RX_MCU": {
+      "6": 42.20071115848821
+    },
+    "UART_TX": {
+      "6": 43.712995562029946
+    },
+    "UART_TX_MCU": {
+      "6": 2.279049369967982
+    },
+    "USB_3V3": {
+      "6": 12.591233573644292
+    },
+    "USB_ACTIVE": {
+      "6": 28.463230618536297
+    },
+    "USB_CC1": {
+      "6": 12.494566275862319
+    },
+    "USB_CC2": {
+      "6": 10.601402795978425
+    },
+    "USB_RST_N": {
+      "6": 2.9925258395941046
+    },
+    "USB_VBUS_SENSE": {
+      "6": 10.37374878178171
+    },
+    "USER_BTN": {
+      "6": 23.90201319863281
+    },
+    "VBUS_USB": {
+      "16": 49.22394801793407,
+      "10": 1.5677599633776338
+    }
+  },
+  "issues": []
+}

@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"outDir\": \"/home/iauser/Documents/kane/pcb-mcu-board/output/manufacturing-review\",\n  \"files\": [\n    {\n      \"kind\": \"gerber\",\n      \"name\": \"MCU_RevA_REVIEW_ONLY_Gerber.zip\",\n      \"path\": \"/home/iauser/Documents/kane/pcb-mcu-board/output/manufacturing-review/MCU_RevA_REVIEW_ONLY_Gerber.zip\",\n      \"size\": 206449\n    },\n    {\n      \"kind\": \"bom\",\n      \"name\": \"MCU_RevA_REVIEW_ONLY_BOM.csv\",\n      \"path\": \"/home/iauser/Documents/kane/pcb-mcu-board/output/manufacturing-review/MCU_RevA_REVIEW_ONLY_BOM.csv\",\n      \"size\": 7830\n    },\n    {\n      \"kind\": \"cpl\",\n      \"name\": \"MCU_RevA_REVIEW_ONLY_CPL.csv\",\n      \"path\": \"/home/iauser/Documents/kane/pcb-mcu-board/output/manufacturing-review/MCU_RevA_REVIEW_ONLY_CPL.csv\",\n      \"size\": 40796\n    },\n    {\n      \"kind\": \"ibom\",\n      \"name\": \"MCU_RevA_REVIEW_ONLY_iBOM.html\",\n      \"path\": \"/home/iauser/Documents/kane/pcb-mcu-board/output/manufacturing-review/MCU_RevA_REVIEW_ONLY_iBOM.html\",\n      \"size\": 98220893,\n      \"chunks\": 375\n    }\n  ],\n  \"errors\": []\n}"
+    }
+  ]
+}

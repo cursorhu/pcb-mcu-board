@@ -1,0 +1,22 @@
+Title:           Very low capacitance ESD protection
+Subject:         -
+Keywords:        Technical Literature, 11265, Product Development, Specification, Datasheet, USBLC6-2
+Author:          STMICROELECTRONICS
+Creator:         C2 v2.0.0 build 003
+Producer:        Acrobat Distiller 7.0.5 (Windows)
+CreationDate:    Thu Oct 20 18:47:30 2005 CST
+ModDate:         Mon Oct 24 20:59:53 2011 CST
+Custom Metadata: no
+Metadata Stream: yes
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           14
+Encrypted:       no
+Page size:       595 x 842 pts (A4)
+Page rot:        0
+File size:       224255 bytes
+Optimized:       no
+PDF version:     1.3

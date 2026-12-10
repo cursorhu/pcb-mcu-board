@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-10",
+  "authorization": "继续执行非视觉设计与程序化检查，并将人工视觉复核保留为投板前的必验项",
+  "scope": ["nonvisual_design", "programmatic_verification"],
+  "visualReview": "not_performed",
+  "fabricationGate": "human_visual_review_required",
+  "probeEvidence": "reports/vision-gate-2026-12-09-resume.json"
+}

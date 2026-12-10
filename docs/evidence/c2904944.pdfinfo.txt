@@ -1,0 +1,20 @@
+Title:           <483A5CB9A4B3CCB2BF28B5E7C4D4295CB3C9C6B7CDBC2DD7EED0C22D313233315C31CDBCBFF25CD0C2BDA8CEC4BCFEBCD05C3530204D6F64656C20283129>
+Author:          Administrator
+Creator:         PScript5.dll Version 5.2.2
+Producer:        Acrobat Distiller 10.1.0 (Windows)
+CreationDate:    Fri Nov  5 00:51:37 2021 CST
+ModDate:         Fri Nov  5 00:51:37 2021 CST
+Custom Metadata: no
+Metadata Stream: yes
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           1
+Encrypted:       no
+Page size:       595.22 x 842 pts (A4)
+Page rot:        0
+File size:       271591 bytes
+Optimized:       yes
+PDF version:     1.5

@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-09",
+  "probe": "/tmp/mcu-next-vision/vision-probe-e9f7f178.png",
+  "submittedReading": "360870",
+  "result": "VISION-PROBE-FAIL",
+  "designChangesThisResume": false,
+  "visualReviewStatus": "unavailable_pending_user_confirmation",
+  "workflowStatus": "paused_at_visual_capability_gate",
+  "fabricationRelease": "pending",
+  "nextAction": "Request explicit confirmation before continuing design work; preserve visual review as a required fabrication-release gate."
+}

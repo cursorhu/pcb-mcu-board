@@ -1,0 +1,14 @@
+{
+  "status": "pending",
+  "candidateSha256": null,
+  "gates": {
+    "human_visual_review": {"status": "pending", "reviewer": null, "date": null, "evidence": []},
+    "manufacturer_stackup_impedance": {"status": "pending", "reviewer": null, "date": null, "evidence": []},
+    "complete_footprint_assembly_review": {"status": "pending", "reviewer": null, "date": null, "evidence": []},
+    "stencil_process": {"status": "pending", "reviewer": null, "date": null, "evidence": []},
+    "native_source_format_compatibility": {"status": "pending", "reviewer": null, "date": null, "evidence": []},
+    "factory_cam_dfm": {"status": "pending", "reviewer": null, "date": null, "evidence": []},
+    "purchasing_assembly_configuration": {"status": "pending", "reviewer": null, "date": null, "evidence": []},
+    "electrical_design_review": {"status": "pending", "reviewer": null, "date": null, "evidence": []}
+  }
+}

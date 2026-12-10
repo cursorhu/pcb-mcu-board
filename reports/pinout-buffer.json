@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"lcsc\": \"C206035\",\n  \"name\": \"SN74LVC2G125DCTR\",\n  \"manufacturer\": \"TI(德州仪器)\",\n  \"footprint\": \"SSOP-8\",\n  \"datasheet\": \"https://www.ti.com/cn/lit/ds/symlink/sn74lvc2g125.pdf\",\n  \"description\": \"输入类型:-;工作电压:1.65V~5.5V;元件数:2;每个元件位数:1;灌电流(IOL):32mA;拉电流(IOH):32mA;\",\n  \"pinCount\": 8,\n  \"bbox\": {\n    \"minX\": -50,\n    \"maxX\": 50,\n    \"minY\": -15,\n    \"maxY\": 15\n  },\n  \"diodeHint\": null,\n  \"pins\": [\n    {\n      \"num\": \"1\",\n      \"name\": \"1/OE\",\n      \"type\": \"Undefined\",\n      \"x\": -50,\n      \"y\": -15,\n      \"symRot\": 0\n    },\n    {\n      \"num\": \"2\",\n      \"name\": \"1A\",\n      \"type\": \"Undefined\",\n      \"x\": -50,\n      \"y\": -5,\n      \"symRot\": 0\n    },\n    {\n      \"num\": \"3\",\n      \"name\": \"2Y\",\n      \"type\": \"Undefined\",\n      \"x\": -50,\n      \"y\": 5,\n      \"symRot\": 0\n    },\n    {\n      \"num\": \"4\",\n      \"name\": \"GND\",\n      \"type\": \"Undefined\",\n      \"x\": -50,\n      \"y\": 15,\n      \"symRot\": 0\n    },\n    {\n      \"num\": \"5\",\n      \"name\": \"2A\",\n      \"type\": \"Undefined\",\n      \"x\": 50,\n      \"y\": 15,\n      \"symRot\": 180\n    },\n    {\n      \"num\": \"6\",\n      \"name\": \"1Y\",\n      \"type\": \"Undefined\",\n      \"x\": 50,\n      \"y\": 5,\n      \"symRot\": 180\n    },\n    {\n      \"num\": \"7\",\n      \"name\": \"2/OE\",\n      \"type\": \"Undefined\",\n      \"x\": 50,\n      \"y\": -5,\n      \"symRot\": 180\n    },\n    {\n      \"num\": \"8\",\n      \"name\": \"VCC\",\n      \"type\": \"Undefined\",\n      \"x\": 50,\n      \"y\": -15,\n      \"symRot\": 180\n    }\n  ]\n}"
+    }
+  ]
+}

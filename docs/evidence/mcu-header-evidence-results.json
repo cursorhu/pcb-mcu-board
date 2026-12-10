@@ -1,0 +1,15 @@
+[
+  {
+    "id": "c124375",
+    "mpn": "B-2100S02P-A110",
+    "manufacturer": "Ckmtw(灿科盟)",
+    "url": "https://item.szlcsc.com/datasheet/B-2100S02P-A110/125650.html",
+    "catalog_page": true,
+    "retrieved_at": "2026-12-09T11:14:45.898026+00:00",
+    "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20221019/2EE72DAC61CAA62C0A53546E211F9C15.pdf",
+    "status": "downloaded-and-pdf-validated",
+    "path": "docs/evidence/c124375.pdf",
+    "sha256": "4b1a52c04934f83246bd70a2d592be7c3b947f1981ab834ce22fa85511a1717f",
+    "bytes": 460119
+  }
+]

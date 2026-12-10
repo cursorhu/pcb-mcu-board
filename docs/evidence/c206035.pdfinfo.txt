@@ -1,0 +1,23 @@
+Title:           SN74LVC2G125 Dual Bus Buffer Gate With	 3-State Outputs datasheet (Rev. Q)
+Subject:         Data Sheet
+Keywords:        , SCES204,SCES204Q
+Author:          Texas Instruments, Incorporated [SCES204,Q
+]
+Creator:         TopLeaf 8.0.017
+Producer:        iText 2.1.7 by 1T3XT
+CreationDate:    Tue Sep 29 13:38:39 2026 CST
+ModDate:         Tue Sep 29 13:38:39 2026 CST
+Custom Metadata: no
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           30
+Encrypted:       no
+Page size:       612 x 792 pts (letter)
+Page rot:        0
+File size:       813455 bytes
+Optimized:       no
+PDF version:     1.6

@@ -1,0 +1,23 @@
+{
+  "grid":{"pitch":5,"maxNodes":2500000,"alignTo":"U1"},
+  "rules":{"clearance":6.2,"padClearance":6.2,"edge":20,"width":6,"via":{"d":24,"h":12}},
+  "layers":[
+    {"id":1,"use":"signal","dir":"H"},
+    {"id":15,"use":"plane","net":"GND"},
+    {"id":16,"use":"plane","net":"GND"},
+    {"id":2,"use":"signal","dir":"V"}
+  ],
+  "pours":[{"layer":15,"net":"GND"},{"layer":16,"net":"GND"}],
+  "classes":[
+    {"name":"power","nets":["VBUS_USB","+5V_SYS","+3V3","+5V_DUT","LIN_VSUP","LIN_12V_IN"],"widths":[16,10,8],"neck":8,"priority":30,"layers":[1,2],"viaCost":45},
+    {"name":"bus","nets":["CAN_H","CAN_L","LIN_BUS","LIN_PULLUP","CAN_TERM"],"widths":[10],"neck":10,"priority":20,"layers":[1,2],"viaCost":50},
+    {"name":"signal","nets":["*"],"widths":[6],"neck":6,"layers":[1,2],"viaCost":30}
+  ],
+  "power":{"decouple":false},
+  "ground":{"pattern":"^GND$","epVias":{"pitch":40,"max":1},"noDrop":12,"dropCost":20},
+  "cost":{"via":30,"turn45":1,"shortRun":3},
+  "skipNets":["USB_DP","USB_DM","BUCK_SW","HSE_SRC","HSE_CLK","VDDA_3V3","VREF_3V3"],
+  "keepExisting":true,
+  "rounds":12,
+  "pfPasses":8
+}
