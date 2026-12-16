@@ -45,7 +45,6 @@
             "66": "GPIO_PC7",
             "67": "I2C_SCL",
             "68": "I2C_SDA",
-            "69": "USER_BTN",
             "70": "MCU_CON_TX",
             "71": "MCU_CON_RX",
             "74": "GND",
@@ -421,32 +420,6 @@
             "2": "GND"
           },
           "role": "Status LED"
-        },
-        {
-          "ref": "R8",
-          "lcsc": "C25804",
-          "x": 1140,
-          "y": 700,
-          "rotation": 270,
-          "nets": {
-            "1": "+3V3",
-            "2": "USER_BTN"
-          },
-          "role": "User button pullup"
-        },
-        {
-          "ref": "SW3",
-          "lcsc": "C139797",
-          "x": 1300,
-          "y": 680,
-          "rotation": 0,
-          "nets": {
-            "1": "USER_BTN",
-            "2": "USER_BTN",
-            "3": "GND",
-            "4": "GND"
-          },
-          "role": "USER"
         },
         {
           "ref": "R40",
@@ -997,7 +970,8 @@
       "title": "CAN / LIN PHYSICAL INTERFACES",
       "notes": [
         "2.50 mm keyed XH headers: CAN 3-pin, LIN 4-pin; common signal ground",
-        "CAN: JP2 at the end of the bus only | LIN: JP3 for commander only; use isolated bench supply"
+        "CAN: JP2 at the end of the bus only | LIN: JP3 for commander only; use isolated bench supply",
+        "J14/J15 MCU logic probes only: pin 1 TX, pin 2 GND, pin 3 RX; 3.3 V / 1.27 mm"
       ],
       "components": [
         {
@@ -1267,6 +1241,32 @@
             "2": "LIN_RX"
           },
           "role": "LIN open-drain RX pullup 4.7k"
+        },
+        {
+          "ref": "J14",
+          "lcsc": "C5372826",
+          "x": 285,
+          "y": 490,
+          "rotation": 0,
+          "nets": {
+            "1": "CAN_TX",
+            "2": "GND",
+            "3": "CAN_RX"
+          },
+          "role": "CAN 3.3 V logic analyzer probe"
+        },
+        {
+          "ref": "J15",
+          "lcsc": "C5372826",
+          "x": 1020,
+          "y": 365,
+          "rotation": 0,
+          "nets": {
+            "1": "LIN_TX",
+            "2": "GND",
+            "3": "LIN_RX"
+          },
+          "role": "LIN 3.3 V logic analyzer probe"
         }
       ]
     },
@@ -1416,111 +1416,105 @@
       "uuid": "a62a886564f8dda5",
       "title": "2.54mm GPIO / UART / SPI / I2C / DUT POWER",
       "notes": [
-        "J11/J12: 2x15, J13: 2x6 | pitch 2.54 mm | 54 GPIO, all 3.3 V logic",
-        "J12.30 is switched 5V_DUT, 100 mA design load; all external interfaces share GND"
+        "J11/J12: 2x19 | pitch 2.54 mm | 54 GPIO, all 3.3 V logic",
+        "J12.34 is switched 5V_DUT, 100 mA design load; all external interfaces share GND"
       ],
       "components": [
         {
           "ref": "J11",
-          "lcsc": "C19630943",
-          "x": 280,
-          "y": 880,
-          "rotation": 0,
-          "nets": {
-            "1": "GND",
-            "2": "+3V3",
-            "3": "GPIO_PC4",
-            "4": "GPIO_PA3",
-            "5": "GPIO_PB0",
-            "6": "GPIO_PA2",
-            "7": "GPIO_PB1",
-            "8": "GPIO_PC5",
-            "9": "GPIO_PE7",
-            "10": "GPIO_PB2",
-            "11": "GPIO_PE9",
-            "12": "GPIO_PE8",
-            "13": "GPIO_PE12",
-            "14": "GPIO_PE10",
-            "15": "GPIO_PE13",
-            "16": "GPIO_PE11",
-            "17": "GPIO_PB10",
-            "18": "GPIO_PE14",
-            "19": "GPIO_PB11",
-            "20": "GPIO_PE15",
-            "21": "GPIO_PB12",
-            "22": "GPIO_PB13",
-            "23": "GPIO_PB14",
-            "24": "GPIO_PC6",
-            "25": "GPIO_PB15",
-            "26": "GPIO_PC11",
-            "27": "GPIO_PC7",
-            "28": "GPIO_PC10",
-            "29": "GPIO_PA11",
-            "30": "GPIO_PA12"
-          },
-          "role": "2.54mm GPIO and peripheral expansion J11"
-        },
-        {
-          "ref": "J12",
-          "lcsc": "C19630943",
-          "x": 790,
-          "y": 880,
-          "rotation": 0,
-          "nets": {
-            "1": "GND",
-            "2": "+3V3",
-            "3": "GPIO_PD7",
-            "4": "GPIO_PC12",
-            "5": "GPIO_PB6",
-            "6": "GPIO_PD2",
-            "7": "GPIO_PB9",
-            "8": "GPIO_PB7",
-            "9": "GPIO_PE1",
-            "10": "GPIO_PE0",
-            "11": "GPIO_PE2",
-            "12": "GPIO_PE3",
-            "13": "GPIO_PE4",
-            "14": "GPIO_PE5",
-            "15": "GPIO_PE6",
-            "16": "GPIO_PC13",
-            "17": "GPIO_PC14",
-            "18": "GPIO_PC15",
-            "19": "GPIO_PF9",
-            "20": "GPIO_PF10",
-            "21": "GPIO_PF1",
-            "22": "GPIO_PC1",
-            "23": "GPIO_PC0",
-            "24": "GPIO_PC2",
-            "25": "GPIO_PC3",
-            "26": "GPIO_PF2",
-            "27": "GPIO_PA0",
-            "28": "GPIO_PA1",
-            "29": "JNTRST",
-            "30": "+5V_DUT"
-          },
-          "role": "2.54mm GPIO and peripheral expansion J12"
-        },
-        {
-          "ref": "J13",
-          "lcsc": "C19630934",
-          "x": 1300,
-          "y": 880,
+          "lcsc": "C19630947",
+          "x": 320,
+          "y": 910,
           "rotation": 0,
           "nets": {
             "1": "SPI_SCK",
             "2": "SPI_MOSI",
             "3": "SPI_MISO",
             "4": "SPI_CS0",
-            "5": "SPI_CS1",
-            "6": "GND",
-            "7": "UART_TX",
-            "8": "UART_RX",
-            "9": "UART_RTS",
-            "10": "UART_CTS",
-            "11": "I2C_SCL",
-            "12": "I2C_SDA"
+            "5": "GND",
+            "6": "+3V3",
+            "7": "GPIO_PC4",
+            "8": "GPIO_PA3",
+            "9": "GPIO_PB0",
+            "10": "GPIO_PA2",
+            "11": "GPIO_PB1",
+            "12": "GPIO_PC5",
+            "13": "GPIO_PE7",
+            "14": "GPIO_PB2",
+            "15": "GPIO_PE9",
+            "16": "GPIO_PE8",
+            "17": "GPIO_PE12",
+            "18": "GPIO_PE10",
+            "19": "GPIO_PE13",
+            "20": "GPIO_PE11",
+            "21": "GPIO_PB10",
+            "22": "GPIO_PE14",
+            "23": "GPIO_PB11",
+            "24": "GPIO_PE15",
+            "25": "GPIO_PB12",
+            "26": "GPIO_PB13",
+            "27": "GPIO_PB14",
+            "28": "GPIO_PC6",
+            "29": "GPIO_PB15",
+            "30": "GPIO_PC11",
+            "31": "GPIO_PC7",
+            "32": "GPIO_PC10",
+            "33": "GPIO_PA11",
+            "34": "GPIO_PA12",
+            "35": "I2C_SCL",
+            "36": "GND",
+            "37": "I2C_SDA",
+            "38": "GND"
           },
-          "role": "2.54mm GPIO and peripheral expansion J13"
+          "role": "2.54mm GPIO and peripheral expansion J11"
+        },
+        {
+          "ref": "J12",
+          "lcsc": "C19630947",
+          "x": 1010,
+          "y": 910,
+          "rotation": 0,
+          "nets": {
+            "1": "UART_RTS",
+            "2": "UART_TX",
+            "3": "UART_CTS",
+            "4": "UART_RX",
+            "5": "GND",
+            "6": "+3V3",
+            "7": "GPIO_PD7",
+            "8": "GPIO_PC12",
+            "9": "GPIO_PB6",
+            "10": "GPIO_PD2",
+            "11": "GPIO_PB9",
+            "12": "GPIO_PB7",
+            "13": "GPIO_PE1",
+            "14": "GPIO_PE0",
+            "15": "GPIO_PE2",
+            "16": "GPIO_PE3",
+            "17": "GPIO_PE4",
+            "18": "GPIO_PE5",
+            "19": "GPIO_PE6",
+            "20": "GPIO_PC13",
+            "21": "GPIO_PC14",
+            "22": "GPIO_PC15",
+            "23": "GPIO_PF9",
+            "24": "GPIO_PF10",
+            "25": "GPIO_PF1",
+            "26": "GPIO_PC1",
+            "27": "GPIO_PC0",
+            "28": "GPIO_PC2",
+            "29": "GPIO_PC3",
+            "30": "GPIO_PF2",
+            "31": "GPIO_PA0",
+            "32": "GPIO_PA1",
+            "33": "JNTRST",
+            "34": "+5V_DUT",
+            "35": "SPI_CS1",
+            "36": "GND",
+            "37": "GND",
+            "38": "GND"
+          },
+          "role": "2.54mm GPIO and peripheral expansion J12"
         }
       ]
     }

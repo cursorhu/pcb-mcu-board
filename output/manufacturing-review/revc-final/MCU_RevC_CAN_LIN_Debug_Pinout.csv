@@ -1,0 +1,7 @@
+Header,Pin,Net,Logic Domain (V),"X (mm, top view)","Y (mm, top view)"
+J14,1,CAN_TX,3.3,23.23,15.5
+J14,2,GND,0,24.5,15.5
+J14,3,CAN_RX,3.3,25.77,15.5
+J15,1,LIN_TX,3.3,23.23,-15.5
+J15,2,GND,0,24.5,-15.5
+J15,3,LIN_RX,3.3,25.77,-15.5

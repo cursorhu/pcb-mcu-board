@@ -1,0 +1,57 @@
+{
+  "nativeChecksPassed": true,
+  "sourceBoardSha256": "bf71147c8a899545fe6c7b55022d5a05e83b8a67392b1bf94d0b1bc8cc832a11",
+  "unchangedMainRoutes": true,
+  "erc": 0,
+  "drc": 0,
+  "ratlines": 0,
+  "components": 99,
+  "pads": 466,
+  "vias": 350,
+  "paths": {
+    "CAN_TX": {
+      "probe": "J14.1",
+      "endpoints": [
+        "U1.83",
+        "U8.1"
+      ],
+      "addedCopperMm": 3.184,
+      "addedVias": 0
+    },
+    "CAN_RX": {
+      "probe": "J14.3",
+      "endpoints": [
+        "U8.4",
+        "U1.82"
+      ],
+      "addedCopperMm": 11.549,
+      "addedVias": 1
+    },
+    "LIN_TX": {
+      "probe": "J15.1",
+      "endpoints": [
+        "U1.55",
+        "U9.4"
+      ],
+      "addedCopperMm": 13.174,
+      "addedVias": 1
+    },
+    "LIN_RX": {
+      "probe": "J15.3",
+      "endpoints": [
+        "U9.1",
+        "U1.56"
+      ],
+      "addedCopperMm": 14.974,
+      "addedVias": 2
+    }
+  },
+  "inner1GroundPlane": {
+    "onlyGroundPours": true,
+    "nonGroundTrackCount": 0,
+    "mainRegionMm2": 1729.5658,
+    "totalGroundMm2": 1729.5658,
+    "mainRegionShare": 1.0
+  },
+  "fabricationReleased": false
+}

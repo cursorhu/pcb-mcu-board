@@ -1,0 +1,161 @@
+{
+  "nativeChecksPassed": true,
+  "checks": {
+    "placements": true,
+    "unrelatedPlacements": true,
+    "netAndFootprint": true,
+    "silk": true,
+    "noViaChanges": true,
+    "noLargeDetours": true,
+    "nativeDrc": true,
+    "nativeErc": true,
+    "nativeRatlines": true,
+    "headerAndCriticalRoutes": true
+  },
+  "positions": {
+    "J15": {
+      "before": [
+        23.5,
+        -15.5,
+        0
+      ],
+      "after": [
+        24.5,
+        -15.5,
+        0
+      ],
+      "layer": 1
+    },
+    "C13": {
+      "before": [
+        -17.3,
+        -1.6,
+        90
+      ],
+      "after": [
+        -17.15,
+        -1.22,
+        0
+      ],
+      "layer": 1
+    },
+    "R29": {
+      "before": [
+        11.0,
+        5.0,
+        0
+      ],
+      "after": [
+        12.0,
+        5.85,
+        0
+      ],
+      "layer": 1
+    },
+    "C8": {
+      "before": [
+        4.75,
+        5.45,
+        0
+      ],
+      "after": [
+        5.01,
+        5.45,
+        0
+      ],
+      "layer": 2
+    },
+    "C9": {
+      "before": [
+        5.316,
+        1.351,
+        0
+      ],
+      "after": [
+        5.01,
+        1.35,
+        0
+      ],
+      "layer": 2
+    }
+  },
+  "measuredNetCopperDeltaMm": {
+    "SPI_MOSI_MCU": 1.264,
+    "VBUS_USB": -0.858,
+    "LIN_TX": 0.961,
+    "LIN_RX": 0.978,
+    "GND": 1.203,
+    "VDDA_3V3": -0.401,
+    "SPI_MOSI": 0.366,
+    "VREF_3V3": 0.403
+  },
+  "criticalPaths": {
+    "SPI_SCK": {
+      "source": {
+        "start": "U1.27",
+        "end": "R28.1",
+        "mm": 4.581,
+        "layersMm": {
+          "TopLayer": 4.581
+        },
+        "vias": 0
+      },
+      "connector": {
+        "start": "R28.2",
+        "end": "J11.1",
+        "mm": 26.325,
+        "layersMm": {
+          "TopLayer": 26.325
+        },
+        "vias": 0
+      },
+      "totalMm": 30.906
+    },
+    "SPI_MOSI": {
+      "source": {
+        "start": "U1.29",
+        "end": "R29.1",
+        "mm": 5.624,
+        "layersMm": {
+          "TopLayer": 5.624
+        },
+        "vias": 0
+      },
+      "connector": {
+        "start": "R29.2",
+        "end": "J11.2",
+        "mm": 19.248,
+        "layersMm": {
+          "BottomLayer": 14.526,
+          "TopLayer": 4.723
+        },
+        "vias": 1
+      },
+      "totalMm": 24.872
+    },
+    "RESET": {
+      "start": "U1.14",
+      "end": "SW1.1",
+      "mm": 54.403,
+      "layersMm": {
+        "TopLayer": 12.51,
+        "Inner2": 29.825,
+        "BottomLayer": 12.067
+      },
+      "vias": 6
+    },
+    "SWD_RESET": {
+      "start": "U1.14",
+      "end": "J1.10",
+      "mm": 30.404,
+      "layersMm": {
+        "TopLayer": 13.688,
+        "Inner2": 9.579,
+        "BottomLayer": 7.137
+      },
+      "vias": 4
+    }
+  },
+  "sourceBoardSha256": "bf71147c8a899545fe6c7b55022d5a05e83b8a67392b1bf94d0b1bc8cc832a11",
+  "fabricationReleased": false
+}

@@ -1,0 +1,21 @@
+{
+  "lcsc": "C5372826",
+  "mpn": "PZ127-1-03-Z",
+  "footprint": "cf28e592a1874ec99ff9e5e6fc20988b",
+  "pitchMm": 1.27,
+  "logicVoltageV": 3.3,
+  "headers": {
+    "J14": {
+      "bus": "CAN",
+      "schematicPosition": [285, 490],
+      "pins": {"1": "CAN_TX", "2": "GND", "3": "CAN_RX"},
+      "logicEndpoints": {"CAN_TX": ["U1.83", "U8.1"], "CAN_RX": ["U8.4", "U1.82"]}
+    },
+    "J15": {
+      "bus": "LIN",
+      "schematicPosition": [1020, 365],
+      "pins": {"1": "LIN_TX", "2": "GND", "3": "LIN_RX"},
+      "logicEndpoints": {"LIN_TX": ["U1.55", "U9.4"], "LIN_RX": ["U9.1", "U1.56"]}
+    }
+  }
+}

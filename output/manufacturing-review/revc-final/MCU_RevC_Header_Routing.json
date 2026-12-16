@@ -1,0 +1,1579 @@
+{
+  "nativeChecksPassed": true,
+  "checks": {
+    "nativeErc": true,
+    "nativeDrc": true,
+    "nativeRatlines": true,
+    "padInventory": true,
+    "unrelatedParts": true,
+    "protectedCopper": true,
+    "noNewGpioVias": true,
+    "gpioPaths": true,
+    "stackupAndPours": true,
+    "groundPlane": true,
+    "usbReturn": true,
+    "fabricationGeometry": true,
+    "buttonPlacement": true,
+    "chipSelectSourceShortened": true,
+    "frontService": true,
+    "keyedSocketPitch": true
+  },
+  "sourceBoardSha256": "bf71147c8a899545fe6c7b55022d5a05e83b8a67392b1bf94d0b1bc8cc832a11",
+  "routesBefore": {
+    "SPI_SCK": {
+      "source": {
+        "start": "U1.27",
+        "end": "R28.1",
+        "mm": 4.581,
+        "layersMm": {
+          "TopLayer": 4.581
+        },
+        "vias": 0
+      },
+      "connector": {
+        "start": "R28.2",
+        "end": "J13.1",
+        "mm": 80.639,
+        "layersMm": {
+          "Inner2": 78.324,
+          "TopLayer": 2.316
+        },
+        "vias": 1
+      },
+      "totalMm": 85.22
+    },
+    "SPI_MOSI": {
+      "source": {
+        "start": "U1.29",
+        "end": "R29.1",
+        "mm": 4.36,
+        "layersMm": {
+          "TopLayer": 4.36
+        },
+        "vias": 0
+      },
+      "connector": {
+        "start": "R29.2",
+        "end": "J13.2",
+        "mm": 69.659,
+        "layersMm": {
+          "BottomLayer": 56.164,
+          "Inner2": 12.657,
+          "TopLayer": 0.838
+        },
+        "vias": 2
+      },
+      "totalMm": 74.019
+    },
+    "SPI_MISO": {
+      "source": {
+        "start": "U1.28",
+        "end": "R30.1",
+        "mm": 3.697,
+        "layersMm": {
+          "TopLayer": 3.697
+        },
+        "vias": 0
+      },
+      "connector": {
+        "start": "R30.2",
+        "end": "J13.3",
+        "mm": 85.418,
+        "layersMm": {
+          "Inner2": 83.216,
+          "TopLayer": 2.203
+        },
+        "vias": 1
+      },
+      "totalMm": 89.115
+    },
+    "SPI_CS0": {
+      "source": {
+        "start": "U1.26",
+        "end": "R31.1",
+        "mm": 24.25,
+        "layersMm": {
+          "TopLayer": 6.627,
+          "Inner2": 15.118,
+          "BottomLayer": 2.504
+        },
+        "vias": 3
+      },
+      "connector": {
+        "start": "R31.2",
+        "end": "J13.4",
+        "mm": 75.637,
+        "layersMm": {
+          "Inner2": 17.136,
+          "TopLayer": 58.501
+        },
+        "vias": 1
+      },
+      "totalMm": 99.887
+    },
+    "SPI_CS1": {
+      "source": {
+        "start": "U1.92",
+        "end": "R32.1",
+        "mm": 22.425,
+        "layersMm": {
+          "TopLayer": 3.027,
+          "Inner2": 14.908,
+          "BottomLayer": 4.49
+        },
+        "vias": 3
+      },
+      "connector": {
+        "start": "R32.2",
+        "end": "J13.5",
+        "mm": 14.42,
+        "layersMm": {
+          "TopLayer": 14.42
+        },
+        "vias": 0
+      },
+      "totalMm": 36.845
+    },
+    "UART_TX": {
+      "source": {
+        "start": "U1.87",
+        "end": "R33.1",
+        "mm": 13.85,
+        "layersMm": {
+          "TopLayer": 1.88,
+          "Inner2": 11.97
+        },
+        "vias": 2
+      },
+      "connector": {
+        "start": "R33.2",
+        "end": "J13.7",
+        "mm": 12.598,
+        "layersMm": {
+          "TopLayer": 12.598
+        },
+        "vias": 0
+      },
+      "totalMm": 26.448
+    },
+    "UART_RX": {
+      "source": {
+        "start": "U1.88",
+        "end": "R34.1",
+        "mm": 16.911,
+        "layersMm": {
+          "TopLayer": 6.499,
+          "BottomLayer": 2.749,
+          "Inner2": 7.663
+        },
+        "vias": 3
+      },
+      "connector": {
+        "start": "R34.2",
+        "end": "J13.8",
+        "mm": 12.685,
+        "layersMm": {
+          "TopLayer": 12.685
+        },
+        "vias": 0
+      },
+      "totalMm": 29.596
+    },
+    "UART_RTS": {
+      "source": {
+        "start": "U1.86",
+        "end": "R35.1",
+        "mm": 3.699,
+        "layersMm": {
+          "TopLayer": 3.699
+        },
+        "vias": 0
+      },
+      "connector": {
+        "start": "R35.2",
+        "end": "J13.9",
+        "mm": 31.931,
+        "layersMm": {
+          "BottomLayer": 13.663,
+          "Inner2": 17.132,
+          "TopLayer": 1.136
+        },
+        "vias": 2
+      },
+      "totalMm": 35.63
+    },
+    "UART_CTS": {
+      "source": {
+        "start": "U1.85",
+        "end": "R36.1",
+        "mm": 37.679,
+        "layersMm": {
+          "TopLayer": 10.449,
+          "Inner2": 19.108,
+          "BottomLayer": 8.122
+        },
+        "vias": 4
+      },
+      "connector": {
+        "start": "R36.2",
+        "end": "J13.10",
+        "mm": 7.17,
+        "layersMm": {
+          "TopLayer": 7.17
+        },
+        "vias": 0
+      },
+      "totalMm": 44.849
+    },
+    "I2C_SCL": {
+      "main": {
+        "start": "U1.67",
+        "end": "J13.11",
+        "mm": 64.197,
+        "layersMm": {
+          "TopLayer": 26.376,
+          "Inner2": 28.311,
+          "BottomLayer": 9.51
+        },
+        "vias": 4
+      },
+      "pullUp": {
+        "start": "U1.67",
+        "end": "R37.2",
+        "mm": 62.897,
+        "layersMm": {
+          "TopLayer": 25.076,
+          "Inner2": 28.311,
+          "BottomLayer": 9.51
+        },
+        "vias": 4
+      }
+    },
+    "I2C_SDA": {
+      "main": {
+        "start": "U1.68",
+        "end": "J13.12",
+        "mm": 32.973,
+        "layersMm": {
+          "TopLayer": 14.766,
+          "BottomLayer": 8.536,
+          "Inner2": 9.671
+        },
+        "vias": 4
+      },
+      "pullUp": {
+        "start": "U1.68",
+        "end": "R38.2",
+        "mm": 26.733,
+        "layersMm": {
+          "TopLayer": 8.525,
+          "BottomLayer": 8.536,
+          "Inner2": 9.671
+        },
+        "vias": 4
+      }
+    },
+    "BOOT": {
+      "start": "U1.95",
+      "end": "SW2.3",
+      "mm": 56.101,
+      "layersMm": {
+        "TopLayer": 32.303,
+        "Inner2": 20.006,
+        "BottomLayer": 3.791
+      },
+      "vias": 5
+    },
+    "RESET": {
+      "start": "U1.14",
+      "end": "SW1.1",
+      "mm": 30.947,
+      "layersMm": {
+        "TopLayer": 10.043,
+        "BottomLayer": 10.712,
+        "Inner2": 10.192
+      },
+      "vias": 4
+    },
+    "SWD_RESET": {
+      "start": "U1.14",
+      "end": "J1.10",
+      "mm": 23.879,
+      "layersMm": {
+        "BottomLayer": 1.239,
+        "TopLayer": 18.792,
+        "Inner2": 3.848
+      },
+      "vias": 3
+    },
+    "DUT_EN": {
+      "start": "U1.59",
+      "end": "U7.3",
+      "mm": 21.494,
+      "layersMm": {
+        "BottomLayer": 6.824,
+        "TopLayer": 2.378,
+        "Inner2": 12.293
+      },
+      "vias": 5
+    },
+    "USB_RUN_ACTIVE": {
+      "start": "U2.11",
+      "end": "JP1.1",
+      "mm": 29.128,
+      "layersMm": {
+        "TopLayer": 20.997,
+        "Inner2": 6.35,
+        "BottomLayer": 1.781
+      },
+      "vias": 3
+    },
+    "USB_RUN_ENABLE": {
+      "start": "U5.3",
+      "end": "JP1.2",
+      "mm": 35.397,
+      "layersMm": {
+        "BottomLayer": 30.149,
+        "TopLayer": 5.248
+      },
+      "vias": 2
+    }
+  },
+  "routesAfter": {
+    "SPI_SCK": {
+      "source": {
+        "start": "U1.27",
+        "end": "R28.1",
+        "mm": 4.581,
+        "layersMm": {
+          "TopLayer": 4.581
+        },
+        "vias": 0
+      },
+      "connector": {
+        "start": "R28.2",
+        "end": "J11.1",
+        "mm": 26.325,
+        "layersMm": {
+          "TopLayer": 26.325
+        },
+        "vias": 0
+      },
+      "totalMm": 30.906
+    },
+    "SPI_MOSI": {
+      "source": {
+        "start": "U1.29",
+        "end": "R29.1",
+        "mm": 5.624,
+        "layersMm": {
+          "TopLayer": 5.624
+        },
+        "vias": 0
+      },
+      "connector": {
+        "start": "R29.2",
+        "end": "J11.2",
+        "mm": 19.248,
+        "layersMm": {
+          "BottomLayer": 14.526,
+          "TopLayer": 4.723
+        },
+        "vias": 1
+      },
+      "totalMm": 24.872
+    },
+    "SPI_MISO": {
+      "source": {
+        "start": "U1.28",
+        "end": "R30.1",
+        "mm": 3.697,
+        "layersMm": {
+          "TopLayer": 3.697
+        },
+        "vias": 0
+      },
+      "connector": {
+        "start": "R30.2",
+        "end": "J11.3",
+        "mm": 22.215,
+        "layersMm": {
+          "Inner2": 14.28,
+          "TopLayer": 7.935
+        },
+        "vias": 1
+      },
+      "totalMm": 25.912
+    },
+    "SPI_CS0": {
+      "source": {
+        "start": "U1.26",
+        "end": "R31.1",
+        "mm": 6.339,
+        "layersMm": {
+          "TopLayer": 3.834,
+          "BottomLayer": 2.504
+        },
+        "vias": 2
+      },
+      "connector": {
+        "start": "R31.2",
+        "end": "J11.4",
+        "mm": 17.667,
+        "layersMm": {
+          "TopLayer": 9.326,
+          "Inner2": 8.341
+        },
+        "vias": 2
+      },
+      "totalMm": 24.006
+    },
+    "SPI_CS1": {
+      "source": {
+        "start": "U1.92",
+        "end": "R32.1",
+        "mm": 20.72,
+        "layersMm": {
+          "TopLayer": 2.433,
+          "Inner2": 18.287
+        },
+        "vias": 2
+      },
+      "connector": {
+        "start": "R32.2",
+        "end": "J12.35",
+        "mm": 36.601,
+        "layersMm": {
+          "TopLayer": 36.601
+        },
+        "vias": 0
+      },
+      "totalMm": 57.321
+    },
+    "UART_TX": {
+      "source": {
+        "start": "U1.87",
+        "end": "R33.1",
+        "mm": 13.325,
+        "layersMm": {
+          "TopLayer": 5.347,
+          "Inner2": 7.978
+        },
+        "vias": 2
+      },
+      "connector": {
+        "start": "R33.2",
+        "end": "J12.2",
+        "mm": 21.668,
+        "layersMm": {
+          "Inner2": 12.021,
+          "TopLayer": 9.647
+        },
+        "vias": 1
+      },
+      "totalMm": 34.993
+    },
+    "UART_RX": {
+      "source": {
+        "start": "U1.88",
+        "end": "R34.1",
+        "mm": 16.911,
+        "layersMm": {
+          "TopLayer": 6.499,
+          "BottomLayer": 2.749,
+          "Inner2": 7.663
+        },
+        "vias": 3
+      },
+      "connector": {
+        "start": "R34.2",
+        "end": "J12.4",
+        "mm": 27.318,
+        "layersMm": {
+          "BottomLayer": 7.64,
+          "Inner2": 7.619,
+          "TopLayer": 12.059
+        },
+        "vias": 4
+      },
+      "totalMm": 44.229
+    },
+    "UART_RTS": {
+      "source": {
+        "start": "U1.86",
+        "end": "R35.1",
+        "mm": 3.699,
+        "layersMm": {
+          "TopLayer": 3.699
+        },
+        "vias": 0
+      },
+      "connector": {
+        "start": "R35.2",
+        "end": "J12.1",
+        "mm": 39.804,
+        "layersMm": {
+          "Inner2": 22.139,
+          "TopLayer": 13.503,
+          "BottomLayer": 4.162
+        },
+        "vias": 4
+      },
+      "totalMm": 43.503
+    },
+    "UART_CTS": {
+      "source": {
+        "start": "U1.85",
+        "end": "R36.1",
+        "mm": 29.325,
+        "layersMm": {
+          "TopLayer": 5.788,
+          "BottomLayer": 6.915,
+          "Inner2": 16.621
+        },
+        "vias": 6
+      },
+      "connector": {
+        "start": "R36.2",
+        "end": "J12.3",
+        "mm": 10.319,
+        "layersMm": {
+          "BottomLayer": 4.079,
+          "TopLayer": 6.24
+        },
+        "vias": 1
+      },
+      "totalMm": 39.644
+    },
+    "I2C_SCL": {
+      "main": {
+        "start": "U1.67",
+        "end": "J11.35",
+        "mm": 29.578,
+        "layersMm": {
+          "TopLayer": 21.179,
+          "BottomLayer": 8.399
+        },
+        "vias": 2
+      },
+      "pullUp": {
+        "start": "U1.67",
+        "end": "R37.2",
+        "mm": 8.48,
+        "layersMm": {
+          "TopLayer": 8.48
+        },
+        "vias": 0
+      }
+    },
+    "I2C_SDA": {
+      "main": {
+        "start": "U1.68",
+        "end": "J11.37",
+        "mm": 36.598,
+        "layersMm": {
+          "TopLayer": 30.831,
+          "BottomLayer": 5.767
+        },
+        "vias": 2
+      },
+      "pullUp": {
+        "start": "U1.68",
+        "end": "R38.2",
+        "mm": 9.392,
+        "layersMm": {
+          "TopLayer": 3.625,
+          "BottomLayer": 5.767
+        },
+        "vias": 2
+      }
+    },
+    "BOOT": {
+      "start": "U1.95",
+      "end": "SW2.3",
+      "mm": 54.014,
+      "layersMm": {
+        "TopLayer": 16.925,
+        "BottomLayer": 37.089
+      },
+      "vias": 2
+    },
+    "RESET": {
+      "start": "U1.14",
+      "end": "SW1.1",
+      "mm": 54.403,
+      "layersMm": {
+        "TopLayer": 12.51,
+        "Inner2": 29.825,
+        "BottomLayer": 12.067
+      },
+      "vias": 6
+    },
+    "SWD_RESET": {
+      "start": "U1.14",
+      "end": "J1.10",
+      "mm": 30.404,
+      "layersMm": {
+        "TopLayer": 13.688,
+        "Inner2": 9.579,
+        "BottomLayer": 7.137
+      },
+      "vias": 4
+    },
+    "DUT_EN": {
+      "start": "U1.59",
+      "end": "U7.3",
+      "mm": 21.494,
+      "layersMm": {
+        "BottomLayer": 6.824,
+        "TopLayer": 2.378,
+        "Inner2": 12.293
+      },
+      "vias": 5
+    },
+    "USB_RUN_ACTIVE": {
+      "start": "U2.11",
+      "end": "JP1.1",
+      "mm": 34.411,
+      "layersMm": {
+        "TopLayer": 20.534,
+        "Inner2": 13.877
+      },
+      "vias": 2
+    },
+    "USB_RUN_ENABLE": {
+      "start": "U5.3",
+      "end": "JP1.2",
+      "mm": 6.054,
+      "layersMm": {
+        "TopLayer": 4.666,
+        "BottomLayer": 1.388
+      },
+      "vias": 1
+    },
+    "SWDIO_TMS": {
+      "start": "U1.76",
+      "end": "J1.2",
+      "mm": 27.166,
+      "layersMm": {
+        "TopLayer": 14.706,
+        "Inner2": 12.461
+      },
+      "vias": 2
+    },
+    "SWCLK_TCK": {
+      "start": "U1.77",
+      "end": "J1.4",
+      "mm": 20.319,
+      "layersMm": {
+        "TopLayer": 8.91,
+        "BottomLayer": 11.409
+      },
+      "vias": 2
+    },
+    "SWO_JTDO": {
+      "start": "U1.90",
+      "end": "J1.6",
+      "mm": 25.305,
+      "layersMm": {
+        "TopLayer": 12.036,
+        "BottomLayer": 13.269
+      },
+      "vias": 2
+    },
+    "JTDI": {
+      "start": "U1.78",
+      "end": "J1.8",
+      "mm": 30.304,
+      "layersMm": {
+        "TopLayer": 9.706,
+        "Inner2": 9.904,
+        "BottomLayer": 10.693
+      },
+      "vias": 5
+    }
+  },
+  "gpioPaths": {
+    "GPIO_PA0": {
+      "pins": [
+        "U1.20",
+        "J12.31"
+      ],
+      "straightMm": 18.795,
+      "totalVias": 2,
+      "totalInner2CopperMm": 0,
+      "pathMm": 22.94,
+      "detour": 1.2206,
+      "pathVias": 2,
+      "pathLayersMm": {
+        "BottomLayer": 14.224,
+        "TopLayer": 8.716
+      }
+    },
+    "GPIO_PA1": {
+      "pins": [
+        "U1.21",
+        "J12.32"
+      ],
+      "straightMm": 16.65,
+      "totalVias": 3,
+      "totalInner2CopperMm": 0,
+      "pathMm": 18.209,
+      "detour": 1.0937,
+      "pathVias": 3,
+      "pathLayersMm": {
+        "BottomLayer": 14.383,
+        "TopLayer": 3.826
+      }
+    },
+    "GPIO_PA11": {
+      "pins": [
+        "U1.72",
+        "J11.33"
+      ],
+      "straightMm": 22.011,
+      "totalVias": 2,
+      "totalInner2CopperMm": 17.278,
+      "pathMm": 31.252,
+      "detour": 1.4198,
+      "pathVias": 2,
+      "pathLayersMm": {
+        "BottomLayer": 10.636,
+        "Inner2": 17.278,
+        "TopLayer": 3.337
+      }
+    },
+    "GPIO_PA12": {
+      "pins": [
+        "U1.73",
+        "J11.34"
+      ],
+      "straightMm": 19.883,
+      "totalVias": 1,
+      "totalInner2CopperMm": 22.134,
+      "pathMm": 30.686,
+      "detour": 1.5434,
+      "pathVias": 1,
+      "pathLayersMm": {
+        "Inner2": 22.135,
+        "TopLayer": 8.552
+      }
+    },
+    "GPIO_PA2": {
+      "pins": [
+        "U1.22",
+        "J11.10"
+      ],
+      "straightMm": 22.454,
+      "totalVias": 2,
+      "totalInner2CopperMm": 5.743,
+      "pathMm": 31.544,
+      "detour": 1.4048,
+      "pathVias": 2,
+      "pathLayersMm": {
+        "BottomLayer": 14.897,
+        "Inner2": 6.41,
+        "TopLayer": 10.238
+      }
+    },
+    "GPIO_PA3": {
+      "pins": [
+        "U1.25",
+        "J11.8"
+      ],
+      "straightMm": 21.74,
+      "totalVias": 1,
+      "totalInner2CopperMm": 25.031,
+      "pathMm": 28.134,
+      "detour": 1.2941,
+      "pathVias": 1,
+      "pathLayersMm": {
+        "Inner2": 25.032,
+        "TopLayer": 3.102
+      }
+    },
+    "GPIO_PB0": {
+      "pins": [
+        "U1.32",
+        "J11.9"
+      ],
+      "straightMm": 19.644,
+      "totalVias": 1,
+      "totalInner2CopperMm": 20.097,
+      "pathMm": 21.525,
+      "detour": 1.0957,
+      "pathVias": 1,
+      "pathLayersMm": {
+        "Inner2": 20.095,
+        "TopLayer": 1.429
+      }
+    },
+    "GPIO_PB1": {
+      "pins": [
+        "U1.33",
+        "J11.11"
+      ],
+      "straightMm": 18.844,
+      "totalVias": 1,
+      "totalInner2CopperMm": 0,
+      "pathMm": 19.783,
+      "detour": 1.0498,
+      "pathVias": 1,
+      "pathLayersMm": {
+        "BottomLayer": 4.712,
+        "TopLayer": 15.071
+      }
+    },
+    "GPIO_PB10": {
+      "pins": [
+        "U1.47",
+        "J11.21"
+      ],
+      "straightMm": 14.499,
+      "totalVias": 1,
+      "totalInner2CopperMm": 15.982,
+      "pathMm": 19.709,
+      "detour": 1.3593,
+      "pathVias": 1,
+      "pathLayersMm": {
+        "Inner2": 15.982,
+        "TopLayer": 3.727
+      }
+    },
+    "GPIO_PB11": {
+      "pins": [
+        "U1.50",
+        "J11.23"
+      ],
+      "straightMm": 14.102,
+      "totalVias": 1,
+      "totalInner2CopperMm": 0,
+      "pathMm": 15.363,
+      "detour": 1.0894,
+      "pathVias": 1,
+      "pathLayersMm": {
+        "BottomLayer": 13.62,
+        "TopLayer": 1.743
+      }
+    },
+    "GPIO_PB12": {
+      "pins": [
+        "U1.51",
+        "J11.25"
+      ],
+      "straightMm": 14.132,
+      "totalVias": 1,
+      "totalInner2CopperMm": 0,
+      "pathMm": 17.539,
+      "detour": 1.2411,
+      "pathVias": 1,
+      "pathLayersMm": {
+        "BottomLayer": 11.994,
+        "TopLayer": 5.546
+      }
+    },
+    "GPIO_PB13": {
+      "pins": [
+        "U1.52",
+        "J11.26"
+      ],
+      "straightMm": 12.04,
+      "totalVias": 2,
+      "totalInner2CopperMm": 0,
+      "pathMm": 16.785,
+      "detour": 1.394,
+      "pathVias": 2,
+      "pathLayersMm": {
+        "BottomLayer": 9.742,
+        "TopLayer": 7.043
+      }
+    },
+    "GPIO_PB14": {
+      "pins": [
+        "U1.53",
+        "J11.27"
+      ],
+      "straightMm": 15.645,
+      "totalVias": 4,
+      "totalInner2CopperMm": 2.696,
+      "pathMm": 18.45,
+      "detour": 1.1793,
+      "pathVias": 4,
+      "pathLayersMm": {
+        "BottomLayer": 11.563,
+        "Inner2": 2.696,
+        "TopLayer": 4.191
+      }
+    },
+    "GPIO_PB15": {
+      "pins": [
+        "U1.54",
+        "J11.29"
+      ],
+      "straightMm": 17.175,
+      "totalVias": 1,
+      "totalInner2CopperMm": 20.935,
+      "pathMm": 22.293,
+      "detour": 1.298,
+      "pathVias": 1,
+      "pathLayersMm": {
+        "Inner2": 20.936,
+        "TopLayer": 1.357
+      }
+    },
+    "GPIO_PB2": {
+      "pins": [
+        "U1.34",
+        "J11.14"
+      ],
+      "straightMm": 15.742,
+      "totalVias": 0,
+      "totalInner2CopperMm": 0,
+      "pathMm": 16.3,
+      "detour": 1.0355,
+      "pathVias": 0,
+      "pathLayersMm": {
+        "TopLayer": 16.3
+      }
+    },
+    "GPIO_PB6": {
+      "pins": [
+        "U1.93",
+        "J12.9"
+      ],
+      "straightMm": 15.873,
+      "totalVias": 2,
+      "totalInner2CopperMm": 11.997,
+      "pathMm": 19.295,
+      "detour": 1.2156,
+      "pathVias": 2,
+      "pathLayersMm": {
+        "BottomLayer": 5.238,
+        "Inner2": 12.912,
+        "TopLayer": 1.145
+      }
+    },
+    "GPIO_PB7": {
+      "pins": [
+        "U1.94",
+        "J12.12"
+      ],
+      "straightMm": 12.252,
+      "totalVias": 1,
+      "totalInner2CopperMm": 8.294,
+      "pathMm": 13.185,
+      "detour": 1.0762,
+      "pathVias": 1,
+      "pathLayersMm": {
+        "Inner2": 8.963,
+        "TopLayer": 4.222
+      }
+    },
+    "GPIO_PB9": {
+      "pins": [
+        "U1.96",
+        "J12.11"
+      ],
+      "straightMm": 14.174,
+      "totalVias": 1,
+      "totalInner2CopperMm": 0,
+      "pathMm": 16.948,
+      "detour": 1.1957,
+      "pathVias": 1,
+      "pathLayersMm": {
+        "BottomLayer": 4.194,
+        "TopLayer": 12.754
+      }
+    },
+    "GPIO_PC0": {
+      "pins": [
+        "U1.15",
+        "J12.27"
+      ],
+      "straightMm": 16.057,
+      "totalVias": 0,
+      "totalInner2CopperMm": 0,
+      "pathMm": 17.14,
+      "detour": 1.0674,
+      "pathVias": 0,
+      "pathLayersMm": {
+        "TopLayer": 17.14
+      }
+    },
+    "GPIO_PC1": {
+      "pins": [
+        "U1.16",
+        "J12.26"
+      ],
+      "straightMm": 13.414,
+      "totalVias": 1,
+      "totalInner2CopperMm": 0,
+      "pathMm": 13.768,
+      "detour": 1.0264,
+      "pathVias": 1,
+      "pathLayersMm": {
+        "BottomLayer": 2.859,
+        "TopLayer": 10.91
+      }
+    },
+    "GPIO_PC10": {
+      "pins": [
+        "U1.79",
+        "J11.32"
+      ],
+      "straightMm": 23.047,
+      "totalVias": 3,
+      "totalInner2CopperMm": 7.293,
+      "pathMm": 28.076,
+      "detour": 1.2182,
+      "pathVias": 3,
+      "pathLayersMm": {
+        "BottomLayer": 12.984,
+        "Inner2": 7.293,
+        "TopLayer": 7.799
+      }
+    },
+    "GPIO_PC11": {
+      "pins": [
+        "U1.80",
+        "J11.30"
+      ],
+      "straightMm": 22.869,
+      "totalVias": 2,
+      "totalInner2CopperMm": 22.211,
+      "pathMm": 25.059,
+      "detour": 1.0958,
+      "pathVias": 2,
+      "pathLayersMm": {
+        "BottomLayer": 1.18,
+        "Inner2": 22.882,
+        "TopLayer": 0.998
+      }
+    },
+    "GPIO_PC12": {
+      "pins": [
+        "U1.81",
+        "J12.8"
+      ],
+      "straightMm": 16.483,
+      "totalVias": 3,
+      "totalInner2CopperMm": 2.535,
+      "pathMm": 17.754,
+      "detour": 1.0771,
+      "pathVias": 3,
+      "pathLayersMm": {
+        "BottomLayer": 2.253,
+        "Inner2": 2.535,
+        "TopLayer": 12.966
+      }
+    },
+    "GPIO_PC13": {
+      "pins": [
+        "U1.7",
+        "J12.20"
+      ],
+      "straightMm": 10.729,
+      "totalVias": 4,
+      "totalInner2CopperMm": 5.339,
+      "pathMm": 17.247,
+      "detour": 1.6074,
+      "pathVias": 4,
+      "pathLayersMm": {
+        "BottomLayer": 5.255,
+        "Inner2": 5.549,
+        "TopLayer": 6.444
+      }
+    },
+    "GPIO_PC14": {
+      "pins": [
+        "U1.8",
+        "J12.21"
+      ],
+      "straightMm": 13.136,
+      "totalVias": 1,
+      "totalInner2CopperMm": 14.372,
+      "pathMm": 17.142,
+      "detour": 1.3049,
+      "pathVias": 1,
+      "pathLayersMm": {
+        "Inner2": 15.066,
+        "TopLayer": 2.076
+      }
+    },
+    "GPIO_PC15": {
+      "pins": [
+        "U1.9",
+        "J12.22"
+      ],
+      "straightMm": 11.003,
+      "totalVias": 0,
+      "totalInner2CopperMm": 0,
+      "pathMm": 11.875,
+      "detour": 1.0793,
+      "pathVias": 0,
+      "pathLayersMm": {
+        "TopLayer": 11.875
+      }
+    },
+    "GPIO_PC2": {
+      "pins": [
+        "U1.17",
+        "J12.28"
+      ],
+      "straightMm": 14.109,
+      "totalVias": 3,
+      "totalInner2CopperMm": 0,
+      "pathMm": 15.037,
+      "detour": 1.0657,
+      "pathVias": 3,
+      "pathLayersMm": {
+        "BottomLayer": 6.815,
+        "TopLayer": 8.222
+      }
+    },
+    "GPIO_PC3": {
+      "pins": [
+        "U1.18",
+        "J12.29"
+      ],
+      "straightMm": 17.49,
+      "totalVias": 6,
+      "totalInner2CopperMm": 0,
+      "pathMm": 20.801,
+      "detour": 1.1893,
+      "pathVias": 6,
+      "pathLayersMm": {
+        "BottomLayer": 15.139,
+        "TopLayer": 5.662
+      }
+    },
+    "GPIO_PC4": {
+      "pins": [
+        "U1.30",
+        "J11.7"
+      ],
+      "straightMm": 20.865,
+      "totalVias": 3,
+      "totalInner2CopperMm": 1.974,
+      "pathMm": 24.369,
+      "detour": 1.1679,
+      "pathVias": 3,
+      "pathLayersMm": {
+        "BottomLayer": 17.298,
+        "Inner2": 1.974,
+        "TopLayer": 5.097
+      }
+    },
+    "GPIO_PC5": {
+      "pins": [
+        "U1.31",
+        "J11.12"
+      ],
+      "straightMm": 16.931,
+      "totalVias": 0,
+      "totalInner2CopperMm": 0,
+      "pathMm": 17.932,
+      "detour": 1.0591,
+      "pathVias": 0,
+      "pathLayersMm": {
+        "TopLayer": 17.932
+      }
+    },
+    "GPIO_PC6": {
+      "pins": [
+        "U1.65",
+        "J11.28"
+      ],
+      "straightMm": 15.536,
+      "totalVias": 2,
+      "totalInner2CopperMm": 7.123,
+      "pathMm": 18.558,
+      "detour": 1.1946,
+      "pathVias": 2,
+      "pathLayersMm": {
+        "BottomLayer": 10.433,
+        "Inner2": 7.123,
+        "TopLayer": 1.002
+      }
+    },
+    "GPIO_PC7": {
+      "pins": [
+        "U1.66",
+        "J11.31"
+      ],
+      "straightMm": 19.913,
+      "totalVias": 2,
+      "totalInner2CopperMm": 17.071,
+      "pathMm": 22.894,
+      "detour": 1.1497,
+      "pathVias": 2,
+      "pathLayersMm": {
+        "BottomLayer": 2.246,
+        "Inner2": 17.071,
+        "TopLayer": 3.577
+      }
+    },
+    "GPIO_PD2": {
+      "pins": [
+        "U1.84",
+        "J12.10"
+      ],
+      "straightMm": 14.904,
+      "totalVias": 3,
+      "totalInner2CopperMm": 5.344,
+      "pathMm": 17.995,
+      "detour": 1.2074,
+      "pathVias": 3,
+      "pathLayersMm": {
+        "BottomLayer": 4.373,
+        "Inner2": 5.344,
+        "TopLayer": 8.278
+      }
+    },
+    "GPIO_PD7": {
+      "pins": [
+        "U1.89",
+        "J12.7"
+      ],
+      "straightMm": 17.678,
+      "totalVias": 3,
+      "totalInner2CopperMm": 9.844,
+      "pathMm": 21.951,
+      "detour": 1.2417,
+      "pathVias": 3,
+      "pathLayersMm": {
+        "BottomLayer": 6.037,
+        "Inner2": 9.844,
+        "TopLayer": 6.07
+      }
+    },
+    "GPIO_PE0": {
+      "pins": [
+        "U1.97",
+        "J12.14"
+      ],
+      "straightMm": 10.566,
+      "totalVias": 3,
+      "totalInner2CopperMm": 11.722,
+      "pathMm": 14.757,
+      "detour": 1.3965,
+      "pathVias": 3,
+      "pathLayersMm": {
+        "BottomLayer": 0.671,
+        "Inner2": 12.393,
+        "TopLayer": 1.692
+      }
+    },
+    "GPIO_PE1": {
+      "pins": [
+        "U1.98",
+        "J12.13"
+      ],
+      "straightMm": 12.659,
+      "totalVias": 3,
+      "totalInner2CopperMm": 12.935,
+      "pathMm": 23.192,
+      "detour": 1.8321,
+      "pathVias": 3,
+      "pathLayersMm": {
+        "Inner2": 13.623,
+        "TopLayer": 9.57
+      }
+    },
+    "GPIO_PE10": {
+      "pins": [
+        "U1.41",
+        "J11.18"
+      ],
+      "straightMm": 13.384,
+      "totalVias": 2,
+      "totalInner2CopperMm": 2.925,
+      "pathMm": 14.774,
+      "detour": 1.1038,
+      "pathVias": 2,
+      "pathLayersMm": {
+        "Inner2": 2.925,
+        "TopLayer": 11.849
+      }
+    },
+    "GPIO_PE11": {
+      "pins": [
+        "U1.42",
+        "J11.20"
+      ],
+      "straightMm": 13.522,
+      "totalVias": 0,
+      "totalInner2CopperMm": 0,
+      "pathMm": 15.955,
+      "detour": 1.18,
+      "pathVias": 0,
+      "pathLayersMm": {
+        "TopLayer": 15.955
+      }
+    },
+    "GPIO_PE12": {
+      "pins": [
+        "U1.43",
+        "J11.17"
+      ],
+      "straightMm": 15.128,
+      "totalVias": 4,
+      "totalInner2CopperMm": 8.786,
+      "pathMm": 18.012,
+      "detour": 1.1906,
+      "pathVias": 4,
+      "pathLayersMm": {
+        "BottomLayer": 6.444,
+        "Inner2": 8.786,
+        "TopLayer": 2.782
+      }
+    },
+    "GPIO_PE13": {
+      "pins": [
+        "U1.44",
+        "J11.19"
+      ],
+      "straightMm": 15.107,
+      "totalVias": 3,
+      "totalInner2CopperMm": 5.53,
+      "pathMm": 19.765,
+      "detour": 1.3083,
+      "pathVias": 3,
+      "pathLayersMm": {
+        "BottomLayer": 7.84,
+        "Inner2": 5.53,
+        "TopLayer": 6.395
+      }
+    },
+    "GPIO_PE14": {
+      "pins": [
+        "U1.45",
+        "J11.22"
+      ],
+      "straightMm": 13.071,
+      "totalVias": 1,
+      "totalInner2CopperMm": 0,
+      "pathMm": 14.79,
+      "detour": 1.1316,
+      "pathVias": 1,
+      "pathLayersMm": {
+        "BottomLayer": 9.151,
+        "TopLayer": 5.639
+      }
+    },
+    "GPIO_PE15": {
+      "pins": [
+        "U1.46",
+        "J11.24"
+      ],
+      "straightMm": 13.844,
+      "totalVias": 0,
+      "totalInner2CopperMm": 0,
+      "pathMm": 15.642,
+      "detour": 1.1299,
+      "pathVias": 0,
+      "pathLayersMm": {
+        "TopLayer": 15.642
+      }
+    },
+    "GPIO_PE2": {
+      "pins": [
+        "U1.1",
+        "J12.15"
+      ],
+      "straightMm": 12.346,
+      "totalVias": 0,
+      "totalInner2CopperMm": 0,
+      "pathMm": 13.411,
+      "detour": 1.0863,
+      "pathVias": 0,
+      "pathLayersMm": {
+        "TopLayer": 13.411
+      }
+    },
+    "GPIO_PE3": {
+      "pins": [
+        "U1.2",
+        "J12.16"
+      ],
+      "straightMm": 10.744,
+      "totalVias": 0,
+      "totalInner2CopperMm": 0,
+      "pathMm": 12.66,
+      "detour": 1.1783,
+      "pathVias": 0,
+      "pathLayersMm": {
+        "TopLayer": 12.66
+      }
+    },
+    "GPIO_PE4": {
+      "pins": [
+        "U1.3",
+        "J12.17"
+      ],
+      "straightMm": 12.172,
+      "totalVias": 1,
+      "totalInner2CopperMm": 3.969,
+      "pathMm": 13.917,
+      "detour": 1.1433,
+      "pathVias": 1,
+      "pathLayersMm": {
+        "Inner2": 4.635,
+        "TopLayer": 9.282
+      }
+    },
+    "GPIO_PE5": {
+      "pins": [
+        "U1.4",
+        "J12.18"
+      ],
+      "straightMm": 10.332,
+      "totalVias": 0,
+      "totalInner2CopperMm": 0,
+      "pathMm": 11.581,
+      "detour": 1.1209,
+      "pathVias": 0,
+      "pathLayersMm": {
+        "TopLayer": 11.581
+      }
+    },
+    "GPIO_PE6": {
+      "pins": [
+        "U1.5",
+        "J12.19"
+      ],
+      "straightMm": 12.311,
+      "totalVias": 0,
+      "totalInner2CopperMm": 0,
+      "pathMm": 13.447,
+      "detour": 1.0923,
+      "pathVias": 0,
+      "pathLayersMm": {
+        "TopLayer": 13.447
+      }
+    },
+    "GPIO_PE7": {
+      "pins": [
+        "U1.38",
+        "J11.13"
+      ],
+      "straightMm": 16.986,
+      "totalVias": 1,
+      "totalInner2CopperMm": 0,
+      "pathMm": 18.574,
+      "detour": 1.0935,
+      "pathVias": 1,
+      "pathLayersMm": {
+        "BottomLayer": 5.089,
+        "TopLayer": 13.484
+      }
+    },
+    "GPIO_PE8": {
+      "pins": [
+        "U1.39",
+        "J11.16"
+      ],
+      "straightMm": 13.957,
+      "totalVias": 3,
+      "totalInner2CopperMm": 11.491,
+      "pathMm": 19.56,
+      "detour": 1.4014,
+      "pathVias": 3,
+      "pathLayersMm": {
+        "BottomLayer": 1.681,
+        "Inner2": 11.491,
+        "TopLayer": 6.388
+      }
+    },
+    "GPIO_PE9": {
+      "pins": [
+        "U1.40",
+        "J11.15"
+      ],
+      "straightMm": 16.147,
+      "totalVias": 1,
+      "totalInner2CopperMm": 0,
+      "pathMm": 19.182,
+      "detour": 1.1879,
+      "pathVias": 1,
+      "pathLayersMm": {
+        "BottomLayer": 5.497,
+        "TopLayer": 13.685
+      }
+    },
+    "GPIO_PF1": {
+      "pins": [
+        "U1.13",
+        "J12.25"
+      ],
+      "straightMm": 15.005,
+      "totalVias": 3,
+      "totalInner2CopperMm": 3.598,
+      "pathMm": 16.121,
+      "detour": 1.0744,
+      "pathVias": 3,
+      "pathLayersMm": {
+        "BottomLayer": 2.392,
+        "Inner2": 4.288,
+        "TopLayer": 9.441
+      }
+    },
+    "GPIO_PF10": {
+      "pins": [
+        "U1.11",
+        "J12.24"
+      ],
+      "straightMm": 11.607,
+      "totalVias": 5,
+      "totalInner2CopperMm": 2.504,
+      "pathMm": 17.194,
+      "detour": 1.4813,
+      "pathVias": 5,
+      "pathLayersMm": {
+        "BottomLayer": 11.106,
+        "Inner2": 2.504,
+        "TopLayer": 3.584
+      }
+    },
+    "GPIO_PF2": {
+      "pins": [
+        "U1.19",
+        "J12.30"
+      ],
+      "straightMm": 15.306,
+      "totalVias": 5,
+      "totalInner2CopperMm": 0,
+      "pathMm": 16.487,
+      "detour": 1.0771,
+      "pathVias": 5,
+      "pathLayersMm": {
+        "BottomLayer": 12.995,
+        "TopLayer": 3.492
+      }
+    },
+    "GPIO_PF9": {
+      "pins": [
+        "U1.10",
+        "J12.23"
+      ],
+      "straightMm": 13.805,
+      "totalVias": 0,
+      "totalInner2CopperMm": 0,
+      "pathMm": 15.009,
+      "detour": 1.0872,
+      "pathVias": 0,
+      "pathLayersMm": {
+        "TopLayer": 15.009
+      }
+    }
+  },
+  "inner1GroundPlane": {
+    "onlyGroundPours": true,
+    "nonGroundTrackCount": 0,
+    "mainRegionMm2": 1729.5658,
+    "totalGroundMm2": 1729.5658,
+    "mainRegionShare": 1.0
+  },
+  "vias": 350,
+  "scope": "Native CAD and copper geometry; first-article electrical validation not performed."
+}

@@ -1,0 +1,28 @@
+{
+  "placements": [
+    {"ref": "J15", "preferences": [[24.50, -15.50, 0]], "budgetMm": 1.2},
+    {"ref": "C13", "preferences": [[-17.15, -1.22, 0]], "budgetMm": 1.5},
+    {"ref": "R29", "preferences": [[12.00, 5.75, 0], [12.00, 5.85, 0], [12.00, 5.95, 0], [11.75, 5.35, 0]], "budgetMm": 1.4},
+    {"ref": "C8", "preferences": [[5.01, 5.45, 0]], "budgetMm": 0},
+    {"ref": "C9", "preferences": [[5.01, 1.35, 0]], "budgetMm": 0.45}
+  ],
+  "silk": [
+    {"id": "a44aa252cb4ca7b3", "text": "CAN DBG", "xMm": 25.60, "yMm": 17.02},
+    {"id": "5eb0ce88bcc805a8", "text": "LIN DBG", "xMm": 25.60, "yMm": -13.75},
+    {"id": "21c1b4ddd0779556", "text": "TX G RX", "xMm": 24.50, "yMm": -17.19}
+  ],
+  "finalSilk": {
+    "labels": [
+      {"id": "a44aa252cb4ca7b3", "from": "CAN DBG", "text": "CAN: TX G RX", "xMm": 24.70, "yMm": 17.04},
+      {"id": "5eb0ce88bcc805a8", "from": "LIN DBG", "text": "LIN: TX G RX", "xMm": 24.70, "yMm": -13.75}
+    ],
+    "obsolete": ["bb604823ccc8cb29", "21c1b4ddd0779556"],
+    "designators": {
+      "C13": [-17.15, -2.63],
+      "R24": [19.70, 8.17],
+      "R28": [12.75, -0.95],
+      "R30": [12.00, 4.56],
+      "R31": [16.43, 3.15]
+    }
+  }
+}

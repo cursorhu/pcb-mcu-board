@@ -1,6 +1,6 @@
 # 人工复核与签署
 
-1. 从 `output/manufacturing-review/MCU_RevC_58x46_REVIEW_ONLY.zip` 取同版 CAM、BOM、CPL 与审计。以包内 `MCU_RevC_Manifest.json` 绑定当前原生工程和制板数据，按 [放行清单](release-checklist.md) 核对。
+1. 从 `output/manufacturing-review/revc-final/MCU_RevC_58x46_Review.zip` 取同版 CAM、BOM、CPL 与审计。以包内 `MCU_RevC_Manifest.json` 绑定当前原生工程和制板数据，按 [放行清单](release-checklist.md) 核对。
 2. 在 `release-signoff.json` 记录候选散列、各门禁的状态、复核人、日期和证据。改动工程或制造文件后重新导出并审查受影响项目；程序检查不能代替人工确认。
 3. 同版程序检查和签署全部通过后再下单。当前状态与待确认项目见 [投板状态](release-status.md)。
 

@@ -4,17 +4,18 @@
 | --- | --- |
 | RevA | STM32G474VET6（LQFP100），五页原理图、102 个器件；实现 USB 供电及控制台、SWD/JTAG 和五类外设测试接口。 |
 | RevB | 沿用 STM32G474VET6，六页原理图、104 个器件、127 个网络；J11–J13 引出 54 路 GPIO。 |
-| RevC | STM32G431VBT6（LQFP100，C529359），六页原理图、100 个器件；保留 54 路独立 GPIO。I²C 从 RevA/RevB 的 I2C1（PB6/PB7）迁移至 I2C3（PC8/PC9，AF8），PB6/PB7 改为 GPIO。 |
+| RevC | STM32G431VBT6（LQFP100，C529359），六页原理图、99 个器件；保留 54 路独立 GPIO。I²C 从 RevA/RevB 的 I2C1（PB6/PB7）迁移至 I2C3（PC8/PC9，AF8），PB6/PB7 改为 GPIO。 |
 
 ## 接口与供电
 
 | 功能 | 实现 |
 | --- | --- |
-| MCU 与调试 | 3.3 V，8 MHz 外部有源时钟；1.27 mm Cortex 10-pin 提供 SWD、四线 JTAG 和 NRST，RevC 从 J12.29 引出 PB4/nTRST。BOOT0 默认下拉、NRST 上拉。 |
+| MCU 与调试 | 3.3 V，8 MHz 外部有源时钟；J1 为左下正面 1.27 mm Cortex-10，提供 SWD、四线 JTAG 和 NRST，RevC 从 J12.33 引出 PB4/nTRST。BOOT0 默认下拉、NRST 上拉；仅保留 BOOT 和 RESET，原 USER 输入 U1.69 标为 NC。 |
 | 控制台／UART | CP2102N 经带 Ioff 的缓冲器连接 USART1（PA9/PA10）；外设 USART2 使用 PD5/PD6，PD4 为 RTS、PD3 为 CTS。 |
 | SPI／I²C | SPI1 使用 PA4–PA7，GPIO 提供附加片选；I²C 使用 3.3 V、2.2 kΩ 上拉，引脚依版本区分。 |
-| CAN | FDCAN1（PD0/PD1，AF9）、TCAN1042HGVDR，5 V 总线侧／3.3 V VIO；TVS、跳帽可选 120 Ω 端接，STB 默认上拉。RevC 的 J5 为 XH-3A（C2908601），1/2/3 脚分别是 CAN_H、CAN_L、GND。 |
-| LIN | USART3（PD8/PD9，AF7）、TLIN1029ADRQ1；独立 9–16 V 输入，与逻辑共地；TVS、跳帽可选二极管和 1 kΩ 串联主节点上拉。EN 默认下拉、TXD 上拉。RevC 的 J7 为 XH-4A（C2904944），1/2/3/4 脚分别是 LIN_BUS、GND、LIN_VSUP、LIN_12V_IN。 |
-| USB 与电源 | Type-C CC1/CC2 各 5.1 kΩ Rd；CP2102N 由 VBUS 直接供电，其 SUSPENDb 经 10 kΩ 下拉控制主限流开关，复位或挂起时关闭 MCU 降压及 CAN 5 V。DUT 5 V 支路独立限流、默认关闭，额定连续输出 100 mA。 |
+| CAN | FDCAN1（PD0/PD1，AF9）、TCAN1042HGVDR，5 V 总线侧／3.3 V VIO；TVS、JP2 `CAN TERM` 在总线末端才闭合以接入 120 Ω 终端，STB 默认上拉。RevC 的 J5 为带键 2.50 mm XH-3A（C2908601），1/2/3 脚分别是 CAN_H、CAN_L、GND。 |
+| LIN | USART3（PD8/PD9，AF7）、TLIN1029ADRQ1；独立 9–16 V 输入，与逻辑共地；TVS、JP3 `LIN MASTER` 仅在主节点闭合以接入二极管和 1 kΩ 串联上拉。EN 默认下拉、TXD 上拉。RevC 的 J7 为同系列 2.50 mm XH-4A（C2904944），1/2/3/4 脚分别是 LIN_BUS、GND、LIN_VSUP、LIN_12V_IN。 |
+| 总线逻辑观测 | 顶面 J14（CAN）、J15（LIN）是同型 1.27 mm 三针排针。从方焊盘起：1 = MCU TX，2 = GND，3 = MCU RX。只在上电后高阻监听 3.3 V 逻辑，不给板供电或注入信号；不接 CANH/CANL 与 LIN 12 V。 |
+| USB 与电源 | Type-C CC1/CC2 各 5.1 kΩ Rd；CP2102N 由 VBUS 直接供电。JP1 将桥接器 `SUSPENDb / USB_ACTIVE` 接到带下拉的主限流开关 `SYS_EN`，支持复位或挂起时关闭 MCU 降压及 CAN 5 V；JP1 不切换 USB 数据。DUT 5 V 支路独立限流、默认关闭，设计负载 100 mA。 |
 
 CP2102N 出厂 MaxPower 为 100 mA，装配后编程并回读为 500 mA；按 [首板测试](../reviews/bringup-test-plan.md) 再接通主电源。电气计算见 [电气范围](electrical-limits.md)，数据手册见 [证据索引](../evidence/README.md)。

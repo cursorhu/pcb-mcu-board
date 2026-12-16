@@ -1,0 +1,10 @@
+{
+  "part": "C19630947",
+  "mpn": "KH-2.54PH180-2X19P-L11.5",
+  "footprint": "d250b2b9babd40f5b37e495d0fa72ec7",
+  "retainedPinOffset": 4,
+  "addedPins": {
+    "J11": {"1": "SPI_SCK", "2": "SPI_MOSI", "3": "SPI_MISO", "4": "SPI_CS0", "35": "I2C_SCL", "36": "GND", "37": "I2C_SDA", "38": "GND"},
+    "J12": {"1": "UART_RTS", "2": "UART_TX", "3": "UART_CTS", "4": "UART_RX", "35": "SPI_CS1", "36": "GND", "37": "GND", "38": "GND"}
+  }
+}

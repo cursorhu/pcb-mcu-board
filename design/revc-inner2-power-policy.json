@@ -1,0 +1,6 @@
+{
+  "revision": "RevC",
+  "layer": "Inner2",
+  "policy": "Power-only target for new routing; existing short signal corridors may remain until their outer-layer replacements pass connectivity and clearance checks.",
+  "approvedNets": ["+3V3", "+5V_DUT", "+5V_SYS", "VBUS_USB", "USB_3V3", "LIN_VSUP", "LIN_12V_IN", "VDDA_3V3", "VREF_3V3"]
+}

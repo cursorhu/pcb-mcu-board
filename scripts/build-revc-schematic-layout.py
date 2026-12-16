@@ -68,9 +68,9 @@ class Sheet:
             length = 20 if name.startswith('U1.') else 25
             end = (x + length*dx, y + length*dy)
             self.wire(net, name, end)
-            if net == 'GND' and not name.startswith(('J11.', 'J12.', 'J13.', 'U1.')):
+            if net == 'GND' and not name.startswith(('J11.', 'J12.', 'U1.')):
                 self.mark(net, end, 'ground', (angle+90) % 360)
-            elif net.startswith('+') and not name.startswith(('J11.', 'J12.', 'J13.', 'U1.')):
+            elif net.startswith('+') and not name.startswith(('J11.', 'J12.', 'U1.')):
                 self.mark(net, end, 'power', (angle-90) % 360)
             else:
                 self.mark(net, end, 'left' if angle == 180 else 'label')
@@ -98,12 +98,12 @@ def mcu(spec, geometry):
         R4=(105,825,270), C12=(245,740,270), SW1=(410,725,0), R1=(205,610,0), R2=(400,610,0),
         C7=(245,530,270), C8=(320,530,270), C9=(445,530,270), C10=(520,530,270),
         R5=(1130,865,270), SW2=(1280,935,0), R6=(1400,780,90), J1=(1235,430,0),
-        R8=(1140,700,270), SW3=(1300,680,0), R7=(1120,590,0), D1=(1275,590,180),
+        R7=(1120,590,0), D1=(1275,590,180),
         R40=(1120,545,0), D7=(1275,545,0),
         **{f'C{number}': (190 + 125*(number-1),315,270) for number in range(1,7)}),
         [(80,1045,0,0,'8 MHz HSE BYPASS'),(125,825,0,0,'RESET / POWER-ON RC'),
          (80,652,0,0,'ANALOG SUPPLY / REFERENCE'),(610,1045,0,0,'STM32G431 / MINIMUM SYSTEM'),
-         (1000,1045,0,0,'BOOT SELECT'),(1000,815,0,0,'USER INPUT / nTRST BIAS'),
+         (1000,1045,0,0,'BOOT SELECT'),(1000,815,0,0,'nTRST BIAS'),
          (1370,615,0,0,'RUN / POWER INDICATORS'),(1000,485,0,0,'CORTEX-10 SWD / JTAG'),
          (65,435,915,200,'VDD BYPASS / BULK')])
     wire, mark, chain = sheet.wire, sheet.mark, sheet.chain
@@ -134,11 +134,6 @@ def mcu(spec, geometry):
     wire('BOOT0','U1.95',(1040,920),(1040,900),(1235,900))
     wire('BOOT0','R5.1',(1130,900))
     mark('BOOT0',(1050,900),'hidden')
-    sheet.button('SW3','USER_BTN','GND')
-    wire('USER_BTN','U1.69',(1190,660),(1190,705),(1255,705))
-    wire('USER_BTN','R8.2',(1140,660))
-    mark('USER_BTN',(1170,660),'hidden')
-    mark('GND',(1255,645),'ground')
     wire('STATUS_LED','U1.62','R7.1')
     mark('STATUS_LED',(1050,590),'hidden')
     chain('R7.2','D1.1')
@@ -258,7 +253,9 @@ def buses(spec, geometry):
         R25=(855,745,270), R26=(950,755,90), R39=(875,970,270), C28=(1170,605,270), C29=(1240,605,270),
         D6=(1040,500,180), R27=(1180,500,0), JP3=(1420,495,0)),
         [(65,1055,670,470,'CAN / TRANSCEIVER / ESD / END TERMINATION'),
-         (750,1055,825,610,'LIN / TRANSCEIVER / REVERSE POLARITY / COMMANDER PULL-UP')])
+         (750,1055,825,610,'LIN / TRANSCEIVER / REVERSE POLARITY / COMMANDER PULL-UP'),
+         (70,555,445,120,'CAN MCU LOGIC PROBE / 3.3 V / 1.27 mm'),
+         (805,430,445,120,'LIN MCU LOGIC PROBE / 3.3 V / 1.27 mm')])
     wire, mark = sheet.wire, sheet.mark
     wire('CAN_H','U8.7',(590,895),(590,900),'J5.1')
     wire('CAN_L','U8.6',(610,885),(610,890),'J5.2')
@@ -311,9 +308,9 @@ def peripherals(spec, geometry):
 
 
 def headers(spec, geometry):
-    return Sheet(spec, geometry, {'J11':(280,880,0),'J12':(790,880,0),'J13':(1300,880,0)},
-                 [(65,1055,470,310,'J11 / GPIO A'),(550,1055,500,310,'J12 / GPIO B AND DUT POWER'),
-                  (1065,1055,510,310,'J13 / SPI / UART / I2C')])
+    return Sheet(spec, geometry, {'J11':(320,910,0),'J12':(1010,910,0)},
+                 [(65,1055,620,290,'J11 / GPIO A, SPI, I2C'),
+                  (755,1055,620,290,'J12 / GPIO B, UART, SPI CS1, DUT POWER')])
 
 
 design = json.loads(Path('design/board-design.json').read_text())

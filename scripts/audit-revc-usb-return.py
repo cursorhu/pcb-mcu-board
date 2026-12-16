@@ -63,6 +63,14 @@ for layer in (15, 16):
                 regions.append(make_valid(Polygon(rings[0].exterior.coords, [shape.exterior.coords for shape in rings[1:]])))
     reference[layer] = unary_union(regions)
 
+plane = reference[15]
+plane_polygons = [plane] if plane.geom_type == 'Polygon' else [shape for shape in plane.geoms if shape.geom_type == 'Polygon']
+main_plane = max(plane_polygons, key=lambda shape: shape.area)
+inner1 = dict(onlyGroundPours=all(pour['net'] == 'GND' for pour in pours if pour['layer'] == 15),
+              nonGroundTrackCount=sum(line['layer'] == 15 and line['net'] != 'GND' for line in state['lines']),
+              mainRegionMm2=round(main_plane.area, 4), totalGroundMm2=round(plane.area, 4),
+              mainRegionShare=round(main_plane.area / plane.area, 6))
+
 def mm_line(line):
     return LineString([(line['x1'] * .0254, line['y1'] * .0254), (line['x2'] * .0254, line['y2'] * .0254)])
 
@@ -113,6 +121,7 @@ result = dict(usbMainCorridorHasReference=uncovered < 1e-5, mainCorridorUncovere
               nonContinuousProjection=spans, manufacturerImpedanceConfirmed=False,
               scope='Native fill projection and uncoated microstrip approximation only; connector launches, slots and mask require CAM and hardware verification.',
               sourceHashes={str(path): hashlib.sha256(path.read_bytes()).hexdigest() for path in (args.state, args.pours, spec_path)})
+result['inner1GroundPlane'] = inner1
 args.report.write_text(json.dumps(result, indent=2) + '\n')
 print(json.dumps(result, indent=2))
 raise SystemExit(not (result['usbMainCorridorHasReference'] and result['returnDistancePass']))

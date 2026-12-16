@@ -39,11 +39,27 @@ parser.add_argument('--model',default='reports/revc-board-model.json')
 parser.add_argument('--ground-backbone',action='store_true')
 parser.add_argument('--prune-orphans',action='store_true')
 parser.add_argument('--signal-width-mm',type=float,default=.1524)
+parser.add_argument('--inner2-policy',type=Path,default=Path('design/revc-inner2-routing-allowlist.json'))
+parser.add_argument('--top-cost',type=float,default=1)
+parser.add_argument('--inner2-cost',type=float,default=1)
+parser.add_argument('--via-cost-mm',type=float)
+parser.add_argument('--max-detour',type=float,help='Reject a new point-to-point route longer than this multiple of the terminal distance')
+parser.add_argument('--rework-net',action='append',default=[],help='Try this connected two-pad net and keep its original copper if the result is not an improvement')
+parser.add_argument('--preserve-escapes-mm',type=float,default=0,help='Keep the existing SMD escapes of negotiable nets within this radius')
+parser.add_argument('--via-retries',type=int,default=0,help='Replan a local path with conflicting new via sites excluded')
+parser.add_argument('--attach-existing',action='append',default=[],metavar='NET:REF.PIN[,REF.PIN]',
+                    help='Connect listed new pads to existing copper on a split-by-pour net')
 arguments=parser.parse_args()
 if not .025<=arguments.pitch<=.2 or arguments.iterations<1:
     parser.error('pitch must be 0.025..0.2 mm and iterations must be positive')
 if not .1397<=arguments.signal_width_mm<=.254:
     parser.error('signal width must be 0.1397..0.254 mm')
+if min(arguments.top_cost, arguments.inner2_cost) < 1 or (arguments.via_cost_mm is not None and arguments.via_cost_mm <= 0):
+    parser.error('Layer costs must be >= 1 and via cost must be positive')
+if (arguments.rework_net and (arguments.negotiate or arguments.ground_backbone)) or (arguments.max_detour is not None and arguments.max_detour < 1):
+    parser.error('Rework requires fixed obstacles; maximum detour must be >= 1')
+if arguments.preserve_escapes_mm < 0 or not 0 <= arguments.via_retries <= 12:
+    parser.error('Escape radius must be nonnegative and via retries must be between 0 and 12')
 if Path(arguments.destination).exists():
     parser.error('Choose a new destination to preserve the existing candidate')
 tool_root=Path(os.environ.get('EDA_TOOL_ROOT','/home/iauser/Documents/kane/pcb-fpga-motherboard/.tools'))
@@ -53,6 +69,13 @@ from free_router.critical import _pcb, _splice, _tree, read_copper
 model=json.loads(Path(arguments.model).read_text())['value']['comps']
 component_drills=list(component_drill_envelopes(model))
 pins={part['des']+'.'+pin['n']:pin for part in model for pin in part['pins']}
+attachments={}
+for item in arguments.attach_existing:
+    net,separator,references=item.partition(':')
+    terminals=set(references.split(','))
+    if not separator or net not in {'GND','+3V3'} or any(pins.get(pin,{}).get('net')!=net for pin in terminals):
+        parser.error('--attach-existing requires GND or +3V3 and valid pad references')
+    attachments[net]=terminals
 layer_names=['TopLayer','Inner1' if arguments.ground_backbone else 'Inner2','BottomLayer']
 layer_ids=[1,15 if arguments.ground_backbone else 16,2]
 copper=read_copper(Path(arguments.session).read_text())
@@ -61,8 +84,10 @@ for kind,items in copper.items():
 protected_nets={'GND','+3V3','+5V_SYS','+5V_DUT','VBUS_USB','USB_3V3','VDDA_3V3','VREF_3V3','LIN_VSUP','LIN_12V_IN','USB_DP','USB_DM','HSE_CLK','HSE_SRC','BUCK_SW','BUCK_PG','CAN_H','CAN_L','CAN_RX','LIN_BUS'}
 if set(arguments.move_net)&protected_nets or (arguments.move_net and not arguments.negotiate):
     parser.error('--move-net requires negotiation and cannot unlock protected nets')
+if set(arguments.rework_net)&protected_nets:
+    parser.error('--rework-net cannot unlock protected nets')
 passthrough_wires=[wire for wire in copper['wires'] if wire['layer'] not in layer_names]
-inner2_allowlist=set(json.loads(Path('design/revc-inner2-routing-allowlist.json').read_text())['approvedNets'])
+inner2_allowlist=set(json.loads(arguments.inner2_policy.read_text())['approvedNets'])
 objects=[]
 pad_shapes=[]
 via_shapes=[]
@@ -119,14 +144,28 @@ for reference,pin in pins.items():
     objects.append(dict(net=pin['net'],layers=layers,shape=shape,pin=reference,fixed=True))
     if pin['layer'] in [1,2]:
         pad_shapes.append(shape)
+
+escapes=defaultdict(list)
+if arguments.preserve_escapes_mm:
+    for pin in pins.values():
+        if pin['layer'] in [1,2]:
+            escapes[pin['net']].append(Point(pin['x']*.0254,pin['y']*.0254))
+
+
+def preserve_escape(net, centerline):
+    return any(centerline.distance(point)<arguments.preserve_escapes_mm for point in escapes[net])
+
+
 for wire in copper['wires']:
     if wire['layer'] not in layer_names:
         continue
     points=[(horizontal*.0254-offset_x,vertical*.0254-offset_y) for horizontal,vertical in wire['pts']]
-    objects.append(dict(net=wire['net'],layers=[layer_names.index(wire['layer'])],shape=LineString(points).buffer(wire['width']*.0254/2),fixed=fixed_copper(wire),wire=wire))
+    centerline=LineString(points)
+    objects.append(dict(net=wire['net'],layers=[layer_names.index(wire['layer'])],shape=centerline.buffer(wire['width']*.0254/2),fixed=fixed_copper(wire) or preserve_escape(wire['net'],centerline),wire=wire))
 for via in copper['vias']:
-    shape=Point(via['x']*.0254-offset_x,via['y']*.0254-offset_y).buffer(via_radius)
-    objects.append(dict(net=via['net'],layers=[0,1,2],shape=shape,fixed=fixed_copper(via),via=via))
+    center=Point(via['x']*.0254-offset_x,via['y']*.0254-offset_y)
+    shape=center.buffer(via_radius)
+    objects.append(dict(net=via['net'],layers=[0,1,2],shape=shape,fixed=fixed_copper(via) or preserve_escape(via['net'],center),via=via))
     via_shapes.append(shape)
 holes=[Point(*position).buffer(board_geometry['mountingKeepoutDiameter']/2) for position in board_geometry['mountingHoles']]
 native_path=Path('output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2')
@@ -155,8 +194,6 @@ for part in model:
                 (part['y']+horizontal*math.sin(angle)+vertical*math.cos(angle))*.0254)
         holes.append(Point(*center).buffer(radius*.0254+.3))
 power_pours=json.loads(Path(arguments.power_spec).read_text())['pours']
-extra_wires=[]
-extra_vias=[]
 results=[]
 rip_counts=defaultdict(int)
 
@@ -179,6 +216,17 @@ def clusters(net):
     groups=defaultdict(list)
     for index,item in enumerate(selected):
         groups[root(index)].append(item)
+    if net in attachments:
+        existing, pending = [], []
+        for group in groups.values():
+            if any(('pin' not in item and item['fixed']) or
+                   ('pin' in item and item['pin'] not in attachments[net]) for item in group):
+                existing.extend(group)
+            else:
+                pending.append(group)
+        if not existing:
+            raise ValueError(f'{net} has no existing attachment anchor')
+        return [existing, *pending]
     return list(groups.values())
 
 
@@ -192,7 +240,7 @@ def prune_orphans(net):
         via_shapes[:]=[item['shape'] for item in objects if 'via' in item]
 
 
-def solve(net,groups,negotiate=False,source_index=-1):
+def solve(net,groups,negotiate=False,source_index=-1,via_exclusions=()):
     allowed_layers=[0,1,2] if net in inner2_allowlist or (net=='GND' and arguments.ground_backbone) else [0,2]
     groups.sort(key=lambda group:sum(item['shape'].area for item in group),reverse=True)
     target=groups[0]
@@ -253,6 +301,8 @@ def solve(net,groups,negotiate=False,source_index=-1):
     if not negotiate:
         via_block=via_block.union(unary_union(via_shapes).buffer(via_radius+.165))
     via_allowed=~contains_xy(via_block,grid_x,grid_y)
+    for center in via_exclusions:
+        via_allowed &= ~contains_xy(Point(*center).buffer(.16),grid_x,grid_y)
     via_edge_margin=via_radius+.3+geometry_margin
     via_allowed &= (np.abs(grid_x)<=offset_x-via_edge_margin)&(np.abs(grid_y)<=offset_y-via_edge_margin)
     via_allowed &= np.sum(np.logical_not(np.array(blocked)[allowed_layers]),axis=0)>=2
@@ -266,7 +316,9 @@ def solve(net,groups,negotiate=False,source_index=-1):
     maximum_row,maximum_column=target_points[:,1:].max(axis=0)
 
     def heuristic(row,column):
-        return math.hypot(max(minimum_row-row,row-maximum_row,0),max(minimum_column-column,column-maximum_column,0))
+        vertical=max(minimum_row-row,row-maximum_row,0)
+        horizontal=max(minimum_column-column,column-maximum_column,0)
+        return max(vertical,horizontal)+(math.sqrt(2)-1)*min(vertical,horizontal)
 
     queue=[]
     costs={}
@@ -276,6 +328,8 @@ def solve(net,groups,negotiate=False,source_index=-1):
         costs[key]=0
         heapq.heappush(queue,(heuristic(row,column),0,key))
     moves=[(vertical,horizontal) for vertical in [-1,0,1] for horizontal in [-1,0,1] if horizontal or vertical]
+    layer_costs=[arguments.top_cost,1 if arguments.ground_backbone else arguments.inner2_cost,1]
+    via_cost=55 if arguments.via_cost_mm is None else arguments.via_cost_mm/pitch
     finish=None
     while queue and len(costs)<1800000:
         _,current_cost,current=heapq.heappop(queue)
@@ -293,9 +347,10 @@ def solve(net,groups,negotiate=False,source_index=-1):
             if vertical and horizontal and (blocked[layer][row+vertical,column] or blocked[layer][row,column+horizontal]):
                 continue
             penalty=soft[layer][next_row,next_column] if negotiate else 1
+            penalty*=layer_costs[layer]
             neighbors.append(((layer,next_row,next_column),math.hypot(vertical,horizontal)*penalty))
         if via_allowed[row,column]:
-            neighbors.extend(((next_layer,row,column),55) for next_layer in allowed_layers if next_layer!=layer and not blocked[next_layer][row,column])
+            neighbors.extend(((next_layer,row,column),via_cost) for next_layer in allowed_layers if next_layer!=layer and not blocked[next_layer][row,column])
         for neighbor,distance in neighbors:
             candidate=current_cost+distance
             if candidate<costs.get(neighbor,math.inf):
@@ -336,7 +391,10 @@ def solve(net,groups,negotiate=False,source_index=-1):
             chunk.append(point)
     if len(chunk)>1:
         segments.append((path[-1][0],chunk))
-    if any(math.dist(first,last)<.615 for index,first in enumerate(vias) for last in vias[:index]):
+    conflict=next((first for index,first in enumerate(vias) for last in vias[:index] if math.dist(first,last)<.615),None)
+    if conflict is not None:
+        if len(via_exclusions)<arguments.via_retries:
+            return solve(net,groups,negotiate,source_index,(*via_exclusions,conflict))
         return None,'new via drill spacing check failed'
     simplified=[]
     for layer,points in segments:
@@ -382,13 +440,33 @@ def solve(net,groups,negotiate=False,source_index=-1):
         if any(LineString([first,last]).intersects(block_polygons[layer]) for first,last in zip(corners,corners[1:])):
             return None,'continuous geometry check failed'
         simplified.append((layer,corners))
+    terminal_pads=[item['shape'].centroid for group in groups for item in group if 'pin' in item]
+    if arguments.max_detour and len(terminal_pads)==2:
+        distance=terminal_pads[0].distance(terminal_pads[1])
+        length=sum(LineString(points).length for _,points in simplified)
+        if length>arguments.max_detour*distance:
+            return None,f'detour limit exceeded ({length:.2f} mm / {distance:.2f} mm)'
     return (simplified,vias),'ok'
+
+
+def add_route(net, solution, fixed):
+    segments,vias=solution
+    route_type='protect' if fixed else None
+    for layer,points in segments:
+        wire=dict(net=net,layer=layer_names[layer],width=width/.0254,
+                  pts=[((horizontal+offset_x)/.0254,(vertical+offset_y)/.0254) for horizontal,vertical in points],type=route_type)
+        objects.append(dict(net=net,layers=[layer],shape=LineString(points).buffer(width/2),fixed=fixed,wire=wire))
+    for horizontal,vertical in vias:
+        via=dict(net=net,x=(horizontal+offset_x)/.0254,y=(vertical+offset_y)/.0254,padstack='via0',type=route_type)
+        shape=Point(horizontal,vertical).buffer(via_radius)
+        objects.append(dict(net=net,layers=[0,1,2],shape=shape,fixed=fixed,via=via))
+        via_shapes.append(shape)
 
 
 issues=json.loads(Path(arguments.analysis).read_text())['issues']
 queue_nets=list(dict.fromkeys(issue['nets'][0] for issue in issues if issue['kind']=='unrouted'))
 queue_nets=list(dict.fromkeys(arguments.net+queue_nets+arguments.drop_normal_net+arguments.drop_net))
-queue_nets=[net for net in queue_nets if (net!='GND' or arguments.ground_backbone) and (not arguments.net or net in arguments.net)]
+queue_nets=[net for net in queue_nets if (net!='GND' or arguments.ground_backbone or net in attachments) and (not arguments.net or net in arguments.net)]
 if arguments.ground_backbone and queue_nets != ['GND']:
     parser.error('--ground-backbone requires --net GND and unresolved ground connectivity')
 iterations=0
@@ -436,17 +514,45 @@ while queue_nets and iterations<arguments.iterations:
                 prune_orphans(other_net)
                 if other_net not in queue_nets:
                     queue_nets.append(other_net)
+        add_route(net,solution,fixed_repair)
+
+for net in dict.fromkeys(arguments.rework_net):
+    if any(wire['net']==net for wire in passthrough_wires):
+        continue
+    groups=clusters(net)
+    if len(groups)!=1 or sum('pin' in item for item in groups[0])!=2:
+        continue
+    width=net_width(net)
+    original=[item for item in groups[0] if 'pin' not in item]
+    objects[:]=[item for item in objects if item['net']!=net or 'pin' in item]
+    via_shapes[:]=[item['shape'] for item in objects if 'via' in item]
+    solution,message=solve(net,clusters(net))
+    accepted=False
+    if solution:
+        segments,vias=solution
+        old_lengths=defaultdict(float)
+        for item in original:
+            if 'wire' in item:
+                old_lengths[item['layers'][0]]+=LineString(item['wire']['pts']).length*.0254
+        new_lengths=defaultdict(float)
         for layer,points in segments:
-            shape=LineString(points).buffer(width/2)
-            wire=dict(net=net,layer=layer_names[layer],width=width/.0254,pts=[((horizontal+offset_x)/.0254,(vertical+offset_y)/.0254) for horizontal,vertical in points],type='protect' if fixed_repair else None)
-            objects.append(dict(net=net,layers=[layer],shape=shape,fixed=fixed_repair,wire=wire))
-            extra_wires.append(wire)
-        for horizontal,vertical in vias:
-            shape=Point(horizontal,vertical).buffer(via_radius)
-            via_shapes.append(shape)
-            via=dict(net=net,x=(horizontal+offset_x)/.0254,y=(vertical+offset_y)/.0254,padstack='via0',type='protect' if fixed_repair else None)
-            objects.append(dict(net=net,layers=[0,1,2],shape=shape,fixed=fixed_repair,via=via))
-            extra_vias.append(via)
+            new_lengths[layer]+=LineString(points).length
+        costs=[arguments.top_cost,arguments.inner2_cost,1]
+        price=arguments.via_cost_mm or 55*pitch
+        old_score=sum(costs[layer]*span for layer,span in old_lengths.items())+price*sum('via' in item for item in original)
+        new_score=sum(costs[layer]*span for layer,span in new_lengths.items())+price*len(vias)
+        old_length=sum(old_lengths.values())
+        accepted=new_score<old_score-.10 and sum(new_lengths.values())<=old_length+min(1,old_length*.06)
+        if accepted:
+            add_route(net,solution,False)
+        else:
+            message='original route scored better'
+    if not accepted:
+        objects.extend(original)
+    via_shapes[:]=[item['shape'] for item in objects if 'via' in item]
+    results.append(dict(net=net,reworked=accepted,message=message))
+    print(net,'reworked' if accepted else 'retained',message,flush=True)
+
 source=Path(arguments.session).read_text()
 network=_pcb(_tree(source)).kids('routes')[0].kids('network_out')[0]
 additions=[]
@@ -469,5 +575,5 @@ result=_splice(source,[(network.s,network.e,'(network_out\n'+'\n'.join(additions
 destination=Path(arguments.destination)
 destination.parent.mkdir(parents=True,exist_ok=True)
 destination.write_text(result)
-source_paths=[Path(arguments.session),Path(arguments.analysis),Path(__file__),Path(__file__).with_name('pcb_drill_geometry.py'),Path(arguments.model),Path('design/board-geometry.json'),Path(arguments.power_spec),Path(arguments.native_rules_state),native_path]
-destination.with_suffix('.json').write_text(json.dumps(dict(results=results,wires=len(extra_wires),vias=len(extra_vias),pendingNets=queue_nets,ripCounts=dict(rip_counts),options=vars(arguments),sourceHashes={str(path):hashlib.sha256(path.read_bytes()).hexdigest() for path in source_paths},nativeImportPerformed=False,fabricationReleased=False,sha256=hashlib.sha256(result.encode()).hexdigest()),indent=2)+'\n')
+source_paths=[Path(arguments.session),Path(arguments.analysis),Path(__file__),Path(__file__).with_name('pcb_drill_geometry.py'),Path(arguments.model),Path('design/board-geometry.json'),Path(arguments.power_spec),Path(arguments.native_rules_state),arguments.inner2_policy,native_path]
+destination.with_suffix('.json').write_text(json.dumps(dict(results=results,wires=len(extra_wires),vias=len(extra_vias),pendingNets=queue_nets,ripCounts=dict(rip_counts),options=vars(arguments),sourceHashes={str(path):hashlib.sha256(path.read_bytes()).hexdigest() for path in source_paths},nativeImportPerformed=False,fabricationReleased=False,sha256=hashlib.sha256(result.encode()).hexdigest()),indent=2,default=str)+'\n')
