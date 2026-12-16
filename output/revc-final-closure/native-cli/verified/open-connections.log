@@ -1,0 +1,16 @@
+{
+  "records": 21,
+  "nets": {
+    "USB_ACTIVE": 2,
+    "VBUS_USB": 2,
+    "USB_VBUS_SENSE": 3,
+    "USB_RST_N": 2,
+    "SPI_CS1_MCU": 2,
+    "UART_TX_MCU": 2,
+    "MCU_CON_RX": 2,
+    "GPIO_PC6": 2,
+    "GPIO_PC7": 2,
+    "GPIO_PD7": 2
+  },
+  "unmapped": 0
+}

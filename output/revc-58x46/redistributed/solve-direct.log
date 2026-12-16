@@ -1,0 +1,10 @@
+{"net": "USB_VBUS_SENSE", "sourcePins": ["U2.8"], "targetPins": ["R11.2", "R12.1"], "reachable": {"TopLayer": {"count": 408, "boundsMm": [-15.480000000000281, 6.239999999999384, -14.760000000000296, 7.559999999999356], "viaSites": 0}}}
+USB_VBUS_SENSE 2 no path after 408 nodes
+SPI_MOSI 2 ok
+I2C_SCL 2 ok
+{"net": "I2C_SDA", "sourcePins": ["U1.68"], "targetPins": ["R38.2", "J13.12"], "reachable": {"TopLayer": {"count": 589542, "boundsMm": [-28.6, -22.6, 28.59999999999878, 22.599999999999035], "viaSites": 200214}, "Inner2": {"count": 595257, "boundsMm": [-28.360000000000007, -22.6, 28.59999999999878, 22.599999999999035], "viaSites": 199837}, "BottomLayer": {"count": 615203, "boundsMm": [-28.360000000000007, -22.6, 28.59999999999878, 22.599999999999035], "viaSites": 199830}}}
+I2C_SDA 2 no path after 1800002 nodes
+{"net": "CP_TX", "sourcePins": ["U2.26"], "targetPins": ["U4.2"], "reachable": {"TopLayer": {"count": 164, "boundsMm": [-14.040000000000312, 11.359999999999275, -13.760000000000318, 12.679999999999247], "viaSites": 0}}}
+CP_TX 2 no path after 164 nodes
+{"net": "GPIO_PB6", "sourcePins": ["U1.93"], "targetPins": ["J12.5"], "reachable": {"TopLayer": {"count": 732, "boundsMm": [-5.2800000000004985, -10.840000000000252, -3.200000000000543, -7.800000000000317], "viaSites": 0}}}
+GPIO_PB6 2 no path after 732 nodes

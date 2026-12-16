@@ -1,0 +1,23 @@
+{
+  "drop": ["GPIO_PC6","GPIO_PC7","I2C_SCL","I2C_SDA","USER_BTN","MCU_CON_TX","MCU_CON_RX","UART_CTS_MCU","UART_RTS_MCU","UART_TX_MCU","UART_RX_MCU","GPIO_PD7","SWO_JTDO","JNTRST","SPI_CS1_MCU","GPIO_PB6","GPIO_PB7","BOOT0"],
+  "fanout": {
+    "U1.65":{"angle":135,"prefer":-1},
+    "U1.66":{"angle":135,"prefer":1},
+    "U1.67":{"angle":135,"prefer":-1},
+    "U1.68":{"angle":135,"prefer":-1},
+    "U1.69":{"angle":135,"prefer":1},
+    "U1.70":{"angle":135,"prefer":-1},
+    "U1.71":{"angle":135,"prefer":1},
+    "U1.85":{"angle":225,"prefer":1},
+    "U1.86":{"angle":225,"prefer":1},
+    "U1.87":{"angle":225,"prefer":-1},
+    "U1.88":{"angle":225,"prefer":1},
+    "U1.89":{"angle":225,"prefer":-1},
+    "U1.90":{"angle":225,"prefer":1},
+    "U1.91":{"angle":225,"prefer":-1},
+    "U1.92":{"angle":225,"prefer":1},
+    "U1.93":{"angle":225,"prefer":-1},
+    "U1.94":{"angle":225,"prefer":1},
+    "U1.95":{"angle":225,"prefer":-1}
+  }
+}

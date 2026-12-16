@@ -1,0 +1,11 @@
+--net CP_RX
+--net GPIO_PB6
+--net GPIO_PC6
+--net GPIO_PC7
+--net GPIO_PD7
+--net MCU_CON_RX
+--net MCU_CON_TX
+--net SPI_CS1_MCU
+--net SYS_EN
+--net UART_TX_MCU
+--net USER_BTN

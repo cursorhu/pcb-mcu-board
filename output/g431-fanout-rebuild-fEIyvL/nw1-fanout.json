@@ -1,0 +1,56 @@
+{
+  "drop": [
+    "GPIO_PC6",
+    "GPIO_PC7",
+    "I2C_SCL",
+    "I2C_SDA",
+    "USER_BTN",
+    "MCU_CON_TX",
+    "MCU_CON_RX"
+  ],
+  "fanout": {
+    "U1.65": {
+      "angle": 135,
+      "prefer": -1,
+      "depth": 70,
+      "step": 0.05
+    },
+    "U1.66": {
+      "angle": 135,
+      "prefer": 1,
+      "depth": 70,
+      "step": 0.05
+    },
+    "U1.67": {
+      "angle": 135,
+      "prefer": -1,
+      "depth": 70,
+      "step": 0.05
+    },
+    "U1.68": {
+      "angle": 135,
+      "prefer": -1,
+      "depth": 70,
+      "step": 0.05
+    },
+    "U1.69": {
+      "angle": 135,
+      "prefer": 1,
+      "depth": 70,
+      "step": 0.05
+    },
+    "U1.70": {
+      "angle": 135,
+      "prefer": -1,
+      "depth": 70,
+      "step": 0.05
+    },
+    "U1.71": {
+      "angle": 135,
+      "prefer": 1,
+      "depth": 70,
+      "step": 0.05
+    }
+  },
+  "diagnose": true
+}

@@ -1,0 +1,44 @@
+GPIO_PE12 2 ok
+ripup GPIO_PE12 ['CAN_TX', 'GPIO_PB10', 'GPIO_PE10', 'GPIO_PE11', 'GPIO_PE13', 'GPIO_PE14', 'GPIO_PE15', 'GPIO_PE7', 'GPIO_PE9', 'LIN_RX', 'STATUS_LED', 'USER_BTN']
+GPIO_PE13 2 ok
+GPIO_PE10 2 ok
+ripup GPIO_PE10 ['GPIO_PE9', 'LIN_MASTER_JP', 'LIN_RX']
+LIN_RX 3 ok
+ripup LIN_RX ['GPIO_PB2']
+LIN_RX 2 ok
+GPIO_PB10 2 ok
+GPIO_PE11 2 ok
+ripup GPIO_PE11 ['GPIO_PB12', 'GPIO_PB14', 'GPIO_PE13', 'GPIO_PE14', 'GPIO_PE7', 'LIN_TX', 'STATUS_LED']
+GPIO_PE14 4 ok
+ripup GPIO_PE14 ['CAN_STB', 'CAN_TX', 'LIN_EN', 'STATUS_LED']
+GPIO_PE14 3 ok
+GPIO_PE14 2 ok
+ripup GPIO_PE14 ['GPIO_PE11', 'LIN_EN', 'LIN_RX', 'LIN_TX']
+GPIO_PE7 3 ok
+ripup GPIO_PE7 ['GPIO_PB15']
+GPIO_PE7 2 ok
+STATUS_LED 3 no path after 223 nodes
+USER_BTN 2 ok
+GPIO_PE15 2 ok
+GPIO_PE9 3 ok
+ripup GPIO_PE9 ['LIN_EN', 'LIN_MASTER_JP', 'LIN_TX']
+GPIO_PE9 2 ok
+CAN_TX 4 no path after 253 nodes
+LIN_MASTER_JP 2 ok
+GPIO_PB2 2 ok
+LIN_TX 4 new via drill spacing check failed
+GPIO_PB12 2 ok
+GPIO_PB14 2 ok
+GPIO_PE13 2 ok
+ripup GPIO_PE13 ['GPIO_PE11']
+CAN_STB 2 ok
+LIN_EN 4 ok
+LIN_EN 3 ok
+ripup LIN_EN ['CAN_TX', 'GPIO_PB13', 'GPIO_PB14', 'GPIO_PB15', 'GPIO_PC12', 'SYS_FAULT_N', 'USER_BTN']
+LIN_EN 2 ok
+GPIO_PE11 5 ok
+ripup GPIO_PE11 ['CAN_STB', 'GPIO_PE13', 'LIN_RX']
+GPIO_PE11 3 no legal grid terminal
+LIN_RX 2 new via drill spacing check failed
+GPIO_PB15 2 no path after 110 nodes
+SYS_FAULT_N 2 ok

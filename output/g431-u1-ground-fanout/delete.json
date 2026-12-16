@@ -1,0 +1,1 @@
+{"deleteLines": [{"id": "522e15a2eff323ce", "net": "GPIO_PA1"}, {"id": "68cb6c83b3ad01ee", "net": "GPIO_PA1"}, {"id": "e2fcbbea3ff547e3", "net": "GPIO_PA1"}, {"id": "7ef2c05475851cc3", "net": "GPIO_PA1"}, {"id": "e05c6d3a987c9ec4", "net": "GPIO_PA2"}, {"id": "b73ec9339070d00f", "net": "GPIO_PA2"}], "deleteVias": [{"id": "a8fc074d79fad08d", "net": "GPIO_PA2"}]}

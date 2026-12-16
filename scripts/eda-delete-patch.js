@@ -8,7 +8,7 @@ for (const [namespace,key] of [['pcb_PrimitiveLine','deleteLines'],['pcb_Primiti
     if (!actual || actual.net!==item.net) throw new Error(`Patch precondition failed: ${item.id}`);
   }
 }
-if (!await eda.pcb_PrimitiveLine.delete(args.deleteLines.map(line=>line.id))) throw new Error('Line deletion failed');
-if (!await eda.pcb_PrimitiveVia.delete(args.deleteVias.map(via=>via.id))) throw new Error('Via deletion failed');
+if (args.deleteLines.length && !await eda.pcb_PrimitiveLine.delete(args.deleteLines.map(line=>line.id))) throw new Error('Line deletion failed');
+if (args.deleteVias.length && !await eda.pcb_PrimitiveVia.delete(args.deleteVias.map(via=>via.id))) throw new Error('Via deletion failed');
 await eda.pcb_Document.save();
 return {deletedLines:args.deleteLines,deletedVias:args.deleteVias};

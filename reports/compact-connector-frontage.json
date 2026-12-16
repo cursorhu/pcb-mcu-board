@@ -1,0 +1,86 @@
+{
+  "source": "output/pcb-work/work/board.json",
+  "sourceSha256": "3a2aa804e0d9e107a60e3de0ddbb8f6d3f08baba0a6781d8e1b43ce9334dae08",
+  "connectors": [
+    {
+      "reference": "J1",
+      "footprint": "0fb75153cd5bedb2",
+      "boundingBoxMm": [
+        7.4186,
+        6.8221
+      ],
+      "longAxisMm": 7.4186
+    },
+    {
+      "reference": "J3",
+      "footprint": "e5a38615316525af",
+      "boundingBoxMm": [
+        8.3453,
+        9.8502
+      ],
+      "longAxisMm": 9.8502
+    },
+    {
+      "reference": "J11",
+      "footprint": "4a464e184d3621a1",
+      "boundingBoxMm": [
+        38.3032,
+        5.2832
+      ],
+      "longAxisMm": 38.3032
+    },
+    {
+      "reference": "J5",
+      "footprint": "1fba60eeb7003c62",
+      "boundingBoxMm": [
+        2.754,
+        7.874
+      ],
+      "longAxisMm": 7.874
+    },
+    {
+      "reference": "J7",
+      "footprint": "73610d6e15af35b8",
+      "boundingBoxMm": [
+        6.0539,
+        12.754
+      ],
+      "longAxisMm": 12.754
+    },
+    {
+      "reference": "J12",
+      "footprint": "4a464e184d3621a1",
+      "boundingBoxMm": [
+        38.3032,
+        5.2832
+      ],
+      "longAxisMm": 38.3032
+    },
+    {
+      "reference": "J13",
+      "footprint": "c9fbdbc42aed1e6c",
+      "boundingBoxMm": [
+        5.054,
+        15.554
+      ],
+      "longAxisMm": 15.554
+    }
+  ],
+  "connectorCount": 7,
+  "totalLongAxisMm": 130.0572,
+  "boardPerimeterMm": 208,
+  "excludes": [
+    "connector separation",
+    "corner allocation",
+    "cable envelopes",
+    "mounting holes"
+  ],
+  "scope": "One nonoverlapping perimeter row, long axes parallel to board edges, using current footprint bounding boxes",
+  "singlePerimeterRowBudgetPassed": true,
+  "compactPlacementVerified": false,
+  "compactRoutingVerified": false,
+  "nextEvaluation": [
+    "2.54mm shared GPIO and peripheral headers",
+    "connector allocation across both board faces"
+  ]
+}

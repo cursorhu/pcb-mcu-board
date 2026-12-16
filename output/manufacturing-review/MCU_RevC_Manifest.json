@@ -1,0 +1,38 @@
+{
+  "candidateSha256": "f2e5856bd788049f3743a1912f6b3746f979c87714994fb817f5ff05581e55a5",
+  "revision": "RevC",
+  "nativeFiles": {
+    "output/easyeda-pro/mcu-peripheral-test-board/MCU Peripheral Test Board.eprj3": "b6875551ffcf4b274eafed626727096d54654788a28e29a75fab9abc55266a4c",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "c427d705b3225ad58adb9cb5cc712eb758f38b2446f19b9d01a14af708d99ccc",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P1.esch2": "5d1179815368a9ecf4d14c2afab0b88db9d4a8852917955750f960daffe8dee0",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P2.esch2": "5213872fec97ecc223174ec1df3c9a80a3b4a5c0b52d1630532314a525b464c9",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P3.esch2": "a9d3681705980459b84aac40c3c52fb7e11ede82e0d565105b10fec6a794ebf0",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P4.esch2": "1f284c8a54473d8fc356fe08e08e11743880ea4d491fa1054722249fe222922a",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P5.esch2": "a9e4ef2cc56b8cbb737c10b3330da025655341c134785c8f0d71dd1c0f58ab04",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P6.esch2": "f6ef17ed0164f221745f90727805fb736cbcb05274de7c2ce53ef7299be7abf7"
+  },
+  "manufacturingFiles": {
+    "MCU_RevC_REVIEW_ONLY_CAM.zip": "1a9ad1c37f594405c04b4a3a4fad0ad7b739688ce55f37478f2e86c7397f8fe7",
+    "MCU_RevC_REVIEW_ONLY_BOM_UTF8.csv": "9de9d4889b70d945d84ea89adfefda39bca651d5693c195c0466e8d290da2797",
+    "MCU_RevC_REVIEW_ONLY_CPL_UTF8.csv": "73b8f414e26560bba856b63d3a541ed036db9fe491515b24ee88a91a2d17aacd"
+  },
+  "fabricationReleased": false,
+  "auditFiles": {
+    "output/revc-58x46/redistributed/final-native-parity.json": "bdb16ecae227652ee3ba92e8f517aab912f58ebe46124b637185040d4e92ce0e",
+    "output/revc-58x46/redistributed/final-qualified-copper-audit.json": "aa1e5e7d2ebce1bf5bf15caebe4eefbbaa13473d745fb37d0f4a1fa70c759e98",
+    "output/revc-58x46/redistributed/final-qualified-vias-audit.json": "be6ac731cd6d2410312063d0d6a85da641c9e0faa9bec32725788ccf7e574850",
+    "output/revc-58x46/redistributed/final-layout-audit.json": "499fde074cece54c059c6656988737c421c0e0082c6fd5011c921b3fb0a3b2c6",
+    "output/revc-58x46/redistributed/final-perimeter.json": "793f62cab6f25556d9510da570f07a92d742f10ddc62f693d8f9703d329a3b5b",
+    "output/revc-58x46/redistributed/final-usb-length.json": "b72229a7b4d06559ee97c64936df3a557872f46dc998c4ea5d95321e8959bdd5",
+    "output/revc-58x46/redistributed/final-usb-return.json": "5f16fde271f170dbbd2b81430cc569bd03649b1cb3e1ddd10f22c93e9abbe019",
+    "output/revc-58x46/redistributed/final-buck-audit.json": "98a6ba76a7a1c34db2caab8ce1b435a15f4a919d799d275c901d165a1ce5ee7c",
+    "output/revc-58x46/redistributed/final-source-compatibility.json": "e50ed44b95cce8f2491a655ee801085b15186edd61838db14c927db37c569d9a",
+    "output/manufacturing-review/MCU_RevC_REVIEW_ONLY_Audit.json": "4bb603424197d68991690119f21318e336514a6219953aaefc19a04fd4b62623"
+  },
+  "pending": [
+    "factory CAM/DFM",
+    "USB 90 ohm stackup and reference review",
+    "assembly and electrical signoff",
+    "first article bench validation"
+  ]
+}

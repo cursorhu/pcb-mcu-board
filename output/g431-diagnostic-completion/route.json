@@ -1,0 +1,46 @@
+{
+  "results": [
+    {
+      "net": "USB_ACTIVE",
+      "components": 2,
+      "message": "no path after 1617 nodes"
+    }
+  ],
+  "wires": 681,
+  "vias": 194,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/g431-cluster-completion/route.ses",
+    "analysis": "output/g431-cluster-completion/analysis/report.json",
+    "destination": "output/g431-diagnostic-completion/route.ses",
+    "negotiate": false,
+    "pitch": 0.05,
+    "net": [
+      "USB_ACTIVE"
+    ],
+    "drop_normal_net": [],
+    "drop_net": [],
+    "iterations": 1,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": false,
+    "native_rules_state": "reports/g431-integrated-native-state.json",
+    "power_spec": "design/g431-power-pours.json",
+    "try_all_clusters": false,
+    "diagnostics": true
+  },
+  "sourceHashes": {
+    "output/g431-cluster-completion/route.ses": "bbe362a151703f6be3debf4e480bdd63064000d46d01e18f699055d6fcb000d5",
+    "output/g431-cluster-completion/analysis/report.json": "42b54b233abb5aa284dfcf9647c59ea8558ceaa9ba990fbfd4477e3d1f40575a",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "ddb48d121e65a670f6356d61555fed55d3400b9e4cc9b7eba686a423e1723041",
+    "reports/revc-board-model.json": "69c29878f55fdd6aa253c9a56d43f3b05ac5106b0ba7364a59c93196340aa2e6",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "reports/g431-integrated-native-state.json": "3219eee8707efec98208cbe1c14c6f6d5876f07282c6d4bf6c219196c02d2d0d",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "60a045a8b51c946283a9d60e175a6fd274e98469160c59692bd6853a723992a9"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "bbe362a151703f6be3debf4e480bdd63064000d46d01e18f699055d6fcb000d5"
+}

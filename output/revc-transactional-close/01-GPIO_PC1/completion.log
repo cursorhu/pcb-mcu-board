@@ -1,0 +1,5 @@
+GPIO_PC1 2 ok
+ripup GPIO_PC1 ['GPIO_PC0']
+GPIO_PC0 2 ok
+ripup GPIO_PC0 ['NRST']
+NRST 2 ok

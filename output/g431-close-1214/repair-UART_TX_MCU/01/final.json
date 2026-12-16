@@ -1,0 +1,57 @@
+{
+  "results": [
+    {
+      "net": "UART_RTS",
+      "components": 2,
+      "message": "no path after 1659 nodes"
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "components": 2,
+      "message": "no path after 736 nodes"
+    }
+  ],
+  "wires": 1708,
+  "vias": 208,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/g431-close-1214/repair-UART_TX_MCU/01/local-repair.ses",
+    "analysis": "output/g431-close-1214/repair-UART_TX_MCU/01/repair/analysis/report.json",
+    "destination": "output/g431-close-1214/repair-UART_TX_MCU/01/final.ses",
+    "negotiate": false,
+    "pitch": 0.045,
+    "net": [
+      "UART_RTS",
+      "UART_RTS_MCU"
+    ],
+    "drop_normal_net": [],
+    "drop_net": [],
+    "iterations": 12,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": false,
+    "native_rules_state": "reports/g431-current-native-state.json",
+    "power_spec": "design/g431-power-pours.json",
+    "try_all_clusters": true,
+    "diagnostics": false,
+    "model": "reports/revc-board-model.json",
+    "ground_backbone": false,
+    "prune_orphans": true,
+    "signal_width_mm": 0.1397
+  },
+  "sourceHashes": {
+    "output/g431-close-1214/repair-UART_TX_MCU/01/local-repair.ses": "3abb48b174c0d146cab6a24f5ad511273bceb4f87170173c792ad84eec58823e",
+    "output/g431-close-1214/repair-UART_TX_MCU/01/repair/analysis/report.json": "cda7f94755829f2fad17de05cbcd55daed491c7da10aa37903e86930b94156ba",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "025140f2591aa5802cb4a4910b201ba69d3c124537cd26383bf0fccae26a177a",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/pcb_drill_geometry.py": "b20a067ef0869ea49daa29769ad3d405bcfb1a86c8775963da9c1ad3c7735d36",
+    "reports/revc-board-model.json": "e1a150843a66bc36a6a1d1cbb73e95efd9fedaa63558e192dd1773cc7894ee44",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "reports/g431-current-native-state.json": "7037977aef6a95258e17bad8da1e8b4f99b2f22f038a91d8cda29112a4c1d4bc",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "71e94798e1ed01f462b4c70d0e95db4948257dda140545f006e9bfe6c4b78275"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "501f55c884e3eee23635349c460389452c0f1b15dd415cfe656b6ac2a2f0f03c"
+}

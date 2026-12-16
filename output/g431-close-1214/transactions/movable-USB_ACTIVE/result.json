@@ -1,0 +1,60 @@
+{
+  "baseline": {
+    "GND": 18,
+    "VBUS_USB": 3,
+    "USB_ACTIVE": 1,
+    "USB_VBUS_SENSE": 2,
+    "USB_RST_N": 1,
+    "SPI_CS1_MCU": 1,
+    "UART_TX_MCU": 1,
+    "MCU_CON_RX": 1,
+    "GPIO_PC6": 1,
+    "GPIO_PC7": 1,
+    "GPIO_PD7": 1,
+    "GPIO_PB6": 1
+  },
+  "candidate": {
+    "GND": 18,
+    "VBUS_USB": 3,
+    "BOOT0": 1,
+    "JNTRST": 2,
+    "USB_VBUS_SENSE": 2,
+    "USB_RST_N": 1,
+    "SYS_FAULT_N": 1,
+    "DUT_FAULT_N": 1,
+    "UART_RTS": 1,
+    "UART_RTS_MCU": 1,
+    "UART_CTS_MCU": 1,
+    "CP_RX": 1,
+    "CP_TX": 1,
+    "MCU_CON_RX": 1,
+    "CAN_TX": 1,
+    "GPIO_PC6": 1,
+    "GPIO_PB15": 1,
+    "GPIO_PC7": 1,
+    "GPIO_PC10": 1
+  },
+  "steps": [
+    {
+      "nets": [
+        "USB_ACTIVE"
+      ],
+      "session": "output/g431-close-1214/transactions/movable-USB_ACTIVE/01/route.ses",
+      "geometryPassed": false,
+      "blockingScopeChange": [
+        "BOOT0",
+        "CP_TX",
+        "DUT_EN",
+        "GPIO_PA11",
+        "GPIO_PA12",
+        "MCU_CON_TX",
+        "SYS_FAULT_N",
+        "UART_CTS_MCU",
+        "USB_CC2",
+        "USER_BTN"
+      ]
+    }
+  ],
+  "passed": false,
+  "nativeImportPerformed": false
+}

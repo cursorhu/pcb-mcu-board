@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "session": "output/g431-clean-negotiated/01-GPIO_PB14/route.ses",
+  "wires": 692,
+  "vias": 201,
+  "issueCounts": {},
+  "issues": [],
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/g431-clean-negotiated/01-GPIO_PB14/route.ses": "917a3e4faf6b7f28d97134cf5093fc6c16910727c62d95f294f83724ab1df564",
+    "reports/revc-board-model.json": "69c29878f55fdd6aa253c9a56d43f3b05ac5106b0ba7364a59c93196340aa2e6",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "ced24e633c95781751cf9a2ff9f3ca7d7ba953412c71b2e84759440eac0153e2",
+    "reports/g431-integrated-native-state.json": "3219eee8707efec98208cbe1c14c6f6d5876f07282c6d4bf6c219196c02d2d0d",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "6dbce950085865c253b38ed6f90ef9ace628700894dec4ac7a5a1fc9ac36aec2"
+  }
+}

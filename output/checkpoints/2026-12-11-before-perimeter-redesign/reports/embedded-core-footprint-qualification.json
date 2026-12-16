@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-10",
+  "padRecordsQualified": 138,
+  "u2PasteApertures": 32,
+  "u2EpWindows": {
+    "count": 4,
+    "sideMm": 1.2,
+    "pitchMm": 1.5,
+    "stencilThicknessMm": 0.125
+  },
+  "u6PasteApertures": 10,
+  "u6EpWindows": {
+    "count": 2,
+    "sizeMm": [
+      0.9,
+      0.7
+    ],
+    "pitchMm": 0.9,
+    "coverageRatio": 0.875,
+    "stencilThicknessMm": 0.125
+  },
+  "sources": {
+    "U1": "DS12288 Rev4 Figure72 p222",
+    "U2": "CP2102N Rev1.5 Table6.2 p35 and notes p36",
+    "U6": "TPS62162 SLVSAM2E DSG0008A example board layout and stencil design, drawing4218900/E08/2022"
+  },
+  "scope": "All embedded copies of U1/U2/U6 footprints in native PCB and schematic sources; electrical symbols unchanged",
+  "updatedFiles": [
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P3.esch2",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P1.esch2",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P2.esch2"
+  ],
+  "visualReview": "not_performed_human_required"
+}

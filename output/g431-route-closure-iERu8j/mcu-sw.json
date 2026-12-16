@@ -1,0 +1,142 @@
+{
+  "results": [
+    {
+      "net": "GPIO_PD7",
+      "components": 2,
+      "message": "no path after 466757 nodes"
+    },
+    {
+      "net": "UART_TX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 2,
+      "message": "no path after 463182 nodes"
+    },
+    {
+      "net": "GPIO_PB6",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 2,
+      "message": "no path after 3551 nodes"
+    },
+    {
+      "net": "UART_RX_MCU",
+      "components": 2,
+      "message": "no path after 448390 nodes"
+    },
+    {
+      "net": "SWO_JTDO",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "BOOT0",
+      "components": 2,
+      "message": "no path after 2708 nodes"
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD2",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB7",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 3,
+      "message": "no path after 3551 nodes"
+    },
+    {
+      "net": "GPIO_PE1",
+      "components": 2,
+      "message": "no path after 161 nodes"
+    }
+  ],
+  "wires": 1692,
+  "vias": 215,
+  "pendingNets": [
+    "BOOT0"
+  ],
+  "ripCounts": {
+    "UART_RTS_MCU": 1,
+    "UART_RX_MCU": 1,
+    "SWO_JTDO": 1,
+    "BOOT0": 2,
+    "GPIO_PB7": 1,
+    "JNTRST": 4,
+    "GPIO_PE1": 1,
+    "GPIO_PD2": 1,
+    "UART_CTS_MCU": 2
+  },
+  "options": {
+    "session": "output/g431-close-1214/production.ses",
+    "analysis": "output/g431-close-1214/analysis/report.json",
+    "destination": "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-route-closure-iERu8j/mcu-sw.ses",
+    "negotiate": true,
+    "pitch": 0.06,
+    "net": [
+      "GPIO_PD7",
+      "UART_TX_MCU",
+      "SPI_CS1_MCU",
+      "GPIO_PB6"
+    ],
+    "drop_normal_net": [],
+    "drop_net": [],
+    "iterations": 14,
+    "ripup_scope": "object",
+    "protect_repairs": true,
+    "release_seed_signals": false,
+    "move_net": [
+      "SWO_JTDO",
+      "JNTRST",
+      "GPIO_PB7",
+      "BOOT0",
+      "UART_RX_MCU",
+      "UART_RTS_MCU",
+      "UART_CTS_MCU",
+      "GPIO_PD2",
+      "GPIO_PE1"
+    ],
+    "native_rules_state": "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-route-closure-iERu8j/baseline-state.json",
+    "power_spec": "design/g431-power-pours.json",
+    "try_all_clusters": true,
+    "diagnostics": true,
+    "model": "reports/revc-board-model.json",
+    "ground_backbone": false,
+    "prune_orphans": true,
+    "signal_width_mm": 0.1397
+  },
+  "sourceHashes": {
+    "output/g431-close-1214/production.ses": "af5a263cf4fe780fe9f19b71da68b34f4ad6fd96c36da04e209f2d181417b78e",
+    "output/g431-close-1214/analysis/report.json": "0ae46c4b9e1464300ed4d27e735adfe2cc8084d2f359f68ee7b0c59d8f89c1ba",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "7b1bb5b520afc8893e3fdb5c1dc2f58b40167fc55fd4ccc7a8bccc9944254b3f",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/pcb_drill_geometry.py": "b20a067ef0869ea49daa29769ad3d405bcfb1a86c8775963da9c1ad3c7735d36",
+    "reports/revc-board-model.json": "e1a150843a66bc36a6a1d1cbb73e95efd9fedaa63558e192dd1773cc7894ee44",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-route-closure-iERu8j/baseline-state.json": "954524c73aaedf646a944eb4e3f0be8736abdc660fc90f48f51b949ff7bc92a5",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "98c83aaaa1f5c0cd3bc9f9d120eb45ec01d608fa490bd6120aef3e23b97cb5f1"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "1f49a12df931ecf457c764842a8eadc63d1cea7078bb3806119f134c9955007f"
+}

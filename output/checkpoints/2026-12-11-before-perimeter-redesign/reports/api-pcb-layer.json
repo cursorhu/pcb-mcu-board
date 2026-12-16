@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"namespace\": \"pcb_Layer\",\n  \"methods\": [\n    \"addCustomLayer\",\n    \"deletePhysicalStackingConfiguration\",\n    \"getAllLayers\",\n    \"getAllPhysicalStackingConfigurations\",\n    \"getCurrentLayer\",\n    \"getCurrentPhysicalStackingConfiguration\",\n    \"getCurrentPhysicalStackingConfigurationName\",\n    \"getDefaultPhysicalStackingConfigurationName\",\n    \"getPhysicalStackingConfiguration\",\n    \"getStackup\",\n    \"getTheNumberOfCopperLayers\",\n    \"lockLayer\",\n    \"modifyLayer\",\n    \"overwriteCurrentPhysicalStackingConfiguration\",\n    \"removeLayer\",\n    \"renamePhysicalStackingConfiguration\",\n    \"savePhysicalStackingConfiguration\",\n    \"selectLayer\",\n    \"setAsDefaultPhysicalStackingConfiguration\",\n    \"setInactiveLayerDisplayMode\",\n    \"setInactiveLayerTransparency\",\n    \"setLayerColorConfiguration\",\n    \"setLayerInvisible\",\n    \"setLayerVisible\",\n    \"setPcbType\",\n    \"setTheNumberOfCopperLayers\",\n    \"unlockLayer\"\n  ]\n}"
+    }
+  ]
+}

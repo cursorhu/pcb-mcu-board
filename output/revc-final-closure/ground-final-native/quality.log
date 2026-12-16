@@ -1,0 +1,11 @@
+{
+  "report": "output/revc-final-closure/ground-final-native/quality.json",
+  "metrics": {
+    "totalLengthMm": 3043.738,
+    "segments": 1865,
+    "vias": 227
+  },
+  "findings": 66,
+  "blockers": 0,
+  "qualityReviewClosed": false
+}

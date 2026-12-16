@@ -1,0 +1,94 @@
+{
+  "issues": [
+    {
+      "kind": "unrouted",
+      "nets": [
+        "BOOT0"
+      ]
+    },
+    {
+      "kind": "unrouted",
+      "nets": [
+        "SPI_CS1_MCU"
+      ]
+    },
+    {
+      "kind": "unrouted",
+      "nets": [
+        "GPIO_PD7"
+      ]
+    },
+    {
+      "kind": "unrouted",
+      "nets": [
+        "GPIO_PB9"
+      ]
+    },
+    {
+      "kind": "unrouted",
+      "nets": [
+        "GPIO_PE1"
+      ]
+    },
+    {
+      "kind": "unrouted",
+      "nets": [
+        "GPIO_PE0"
+      ]
+    }
+  ],
+  "groups": {
+    "BOOT0": [
+      [
+        "SW2.3",
+        "SW2.4"
+      ],
+      [
+        "R5.1"
+      ],
+      [
+        "U1.95"
+      ]
+    ],
+    "SPI_CS1_MCU": [
+      [
+        "R32.1"
+      ],
+      [
+        "U1.92"
+      ]
+    ],
+    "GPIO_PD7": [
+      [
+        "J12.3"
+      ],
+      [
+        "U1.89"
+      ]
+    ],
+    "GPIO_PB9": [
+      [
+        "J12.7"
+      ],
+      [
+        "U1.96"
+      ]
+    ],
+    "GPIO_PE1": [
+      [
+        "J12.9"
+      ],
+      [
+        "U1.98"
+      ]
+    ],
+    "GPIO_PE0": [
+      [
+        "J12.10"
+      ],
+      [
+        "U1.97"
+      ]
+    ]
+  }
+}

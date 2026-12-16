@@ -1,0 +1,69 @@
+USB_VBUS_SENSE 3 ok
+ripup USB_VBUS_SENSE ['SYS_FAULT_N', 'USER_BTN']
+USB_VBUS_SENSE 2 ok
+SYS_FAULT_N 2 ok
+ripup SYS_FAULT_N ['GPIO_PA12', 'MCU_CON_TX']
+USER_BTN 2 ok
+ripup USER_BTN ['GPIO_PA11', 'GPIO_PC10', 'GPIO_PC11', 'I2C_SDA']
+GPIO_PA12 2 ok
+ripup GPIO_PA12 ['JTDI', 'SYS_EN']
+MCU_CON_TX 3 no path after 2759 nodes
+GPIO_PC11 2 ok
+GPIO_PA11 2 ok
+GPIO_PC10 2 ok
+ripup GPIO_PC10 ['GPIO_PC11', 'I2C_SDA']
+I2C_SDA 3 ok
+ripup I2C_SDA ['GPIO_PC10', 'GPIO_PC11', 'GPIO_PC12', 'UART_RTS']
+I2C_SDA 2 ok
+ripup I2C_SDA ['I2C_SCL']
+JTDI 2 ok
+ripup JTDI ['NRST', 'UART_RX_MCU']
+SYS_EN 2 ok
+ripup SYS_EN ['I2C_SCL', 'I2C_SDA', 'SPI_CS0', 'SWDIO_TMS', 'UART_TX']
+GPIO_PC11 2 ok
+ripup GPIO_PC11 ['GPIO_PC12']
+UART_RTS 2 ok
+ripup UART_RTS ['NRST', 'SYS_ILIM']
+GPIO_PC12 2 ok
+ripup GPIO_PC12 ['SWO_JTDO', 'UART_RTS']
+GPIO_PC10 2 ok
+I2C_SCL 3 ok
+I2C_SCL 2 no path after 108 nodes
+UART_RX_MCU 2 ok
+NRST 3 ok
+ripup NRST ['DUT_EN', 'SWDIO_TMS']
+NRST 2 ok
+SWDIO_TMS 4 ok
+SWDIO_TMS 3 ok
+ripup SWDIO_TMS ['SWCLK_TCK']
+SWDIO_TMS 2 ok
+UART_TX 2 ok
+SPI_CS0 2 ok
+ripup SPI_CS0 ['DUT_EN', 'UART_CTS_MCU', 'USB_ACTIVE']
+I2C_SDA 3 ok
+ripup I2C_SDA ['UART_CTS', 'UART_CTS_MCU', 'UART_RX']
+I2C_SDA 2 ok
+SYS_ILIM 2 no path after 676 nodes
+SWO_JTDO 2 ok
+ripup SWO_JTDO ['I2C_SDA']
+UART_RTS 2 ok
+ripup UART_RTS ['DUT_EN', 'MCU_CON_TX', 'SYS_FAULT_N', 'SYS_ILIM']
+DUT_EN 3 ok
+ripup DUT_EN ['JTDI']
+DUT_EN 2 ok
+ripup DUT_EN ['SYS_FAULT_N', 'USB_ACTIVE']
+SWCLK_TCK 2 no path after 804 nodes
+USB_ACTIVE 4 ok
+USB_ACTIVE 3 ok
+USB_ACTIVE 2 no path after 90 nodes
+UART_CTS_MCU 2 ok
+ripup UART_CTS_MCU ['GPIO_PB7', 'I2C_SCL', 'SPI_MOSI', 'SWO_JTDO']
+UART_RX 2 ok
+ripup UART_RX ['I2C_SCL']
+UART_CTS 2 ok
+I2C_SDA 2 ok
+ripup I2C_SDA ['DUT_EN', 'JTDI']
+SYS_FAULT_N 4 ok
+ripup SYS_FAULT_N ['DUT_EN', 'SPI_CS1', 'SPI_MISO', 'SPI_MOSI', 'SPI_SCK']
+SYS_FAULT_N 2 ok
+SYS_ILIM 2 no path after 1003328 nodes

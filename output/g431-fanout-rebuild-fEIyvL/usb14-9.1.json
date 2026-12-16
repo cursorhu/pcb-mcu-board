@@ -1,0 +1,114 @@
+{
+  "place": {
+    "R12": [
+      -10.94,
+      2.58,
+      0,
+      1
+    ],
+    "R13": [
+      -10.22,
+      4.9,
+      90,
+      1
+    ],
+    "R15": [
+      -8.5,
+      12.9,
+      0,
+      2
+    ],
+    "C15": [
+      -12.56,
+      4.9,
+      0,
+      1
+    ],
+    "C16": [
+      -15.12,
+      5.75,
+      90,
+      1
+    ],
+    "R11": [
+      -13.45,
+      2.23,
+      90,
+      1
+    ],
+    "C18": [
+      -15.7,
+      2.8,
+      0,
+      1
+    ],
+    "R16": [
+      -13.27,
+      -0.61,
+      0,
+      1
+    ],
+    "U2": [
+      -9.1,
+      10.15,
+      0,
+      1
+    ]
+  },
+  "drop": [
+    "MCU_CON_TX",
+    "USB_VBUS_SENSE",
+    "USB_ACTIVE",
+    "USB_RST_N",
+    "USER_BTN"
+  ],
+  "remove": [
+    "60a092709a068ee0",
+    "03a87e2f07bb9831",
+    "2080320002e485ad",
+    "432500ccbeddbd47",
+    "bee1c3a0e6587ebf",
+    "849cd702d3dd2e11",
+    "8b99b1a82f771493",
+    "0694d2a839ddcc81",
+    "6b455d9362ff1f8d",
+    "447ed122d12d8504",
+    "7c7051ee697e3fec",
+    "889381f49858049e",
+    "a58fb96b4a463623",
+    "787ec01b25876e9b"
+  ],
+  "release": [
+    "USER_BTN",
+    "GPIO_PC5",
+    "I2C_SDA",
+    "I2C_SCL",
+    "GPIO_PC10",
+    "GPIO_PC11",
+    "GND",
+    "USB_3V3",
+    "VBUS_USB",
+    "SYS_FAULT_N",
+    "CP_RX",
+    "CP_TX",
+    "VBUS_USB",
+    "USB_3V3",
+    "SYS_EN",
+    "SWDIO_TMS",
+    "GPIO_PA12",
+    "SPI_CS1",
+    "UART_TX",
+    "NRST",
+    "DUT_EN",
+    "GPIO_PA11",
+    "CP_RX",
+    "CP_TX",
+    "GPIO_PC10",
+    "USB_3V3",
+    "VBUS_USB",
+    "GND"
+  ],
+  "keepContact": [
+    "C16.1"
+  ]
+}

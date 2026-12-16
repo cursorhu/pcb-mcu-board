@@ -1,0 +1,60 @@
+{
+  "results": [
+    {
+      "net": "GND",
+      "components": 13,
+      "message": "no path after 7455 nodes"
+    }
+  ],
+  "wires": 1735,
+  "vias": 211,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/g431-joint-CFO0ma/main-ground/base.ses",
+    "analysis": "output/g431-close-1214/analysis/report.json",
+    "destination": "output/g431-joint-CFO0ma/main-ground/gnd.ses",
+    "negotiate": false,
+    "pitch": 0.044,
+    "net": [
+      "GND"
+    ],
+    "drop_normal_net": [],
+    "drop_net": [],
+    "iterations": 55,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": false,
+    "move_net": [],
+    "lock_net": [],
+    "reserve_vias": false,
+    "native_rules_state": "output/g431-joint-CFO0ma/main-ground/state.json",
+    "power_spec": "design/g431-power-pours.json",
+    "try_all_clusters": true,
+    "diagnostics": false,
+    "model": "output/g431-joint-CFO0ma/main-ground/model.json",
+    "ground_backbone": true,
+    "ground_pours": "output/g431-joint-CFO0ma/main-ground/pours.json",
+    "prune_orphans": false,
+    "signal_width_mm": 0.1524,
+    "grid_engine": "output/g431-joint-CFO0ma/grid.so",
+    "via_cost_mm": 2.75,
+    "move_window": null,
+    "connect_nearest": false,
+    "congestion_memory": false
+  },
+  "sourceHashes": {
+    "output/g431-joint-CFO0ma/main-ground/base.ses": "35d4ee050533854ea8f8ac5a24562e2dd94d41d8eddac676097bcefff1108bcc",
+    "output/g431-close-1214/analysis/report.json": "0ae46c4b9e1464300ed4d27e735adfe2cc8084d2f359f68ee7b0c59d8f89c1ba",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-CFO0ma/complete-revc-session.py": "b19a58c0d197359741aab5edc9f94cc3fd6f48aab30b1458bded236ecbbd1ad5",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-CFO0ma/pcb_drill_geometry.py": "b20a067ef0869ea49daa29769ad3d405bcfb1a86c8775963da9c1ad3c7735d36",
+    "output/g431-joint-CFO0ma/main-ground/model.json": "99d0ffb03d493900c006d1cfe0d1abe3eec0f7454c55a753979bca6a277d66e1",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "output/g431-joint-CFO0ma/main-ground/state.json": "970f6d5c5eb58a6c04f4f47cd43520133f67f7a1c032288bd3e0a620179e248c",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "8c8a850bab536a0dd4f9af9f45c2b4f39fcf3a33306a299a93daa488ce9f5cca"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "0396f0e15524c9ffe3f8b54039a11215e235f771818e8055901fa55faed10755"
+}

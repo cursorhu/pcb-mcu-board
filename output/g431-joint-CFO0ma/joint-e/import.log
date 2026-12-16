@@ -1,0 +1,1 @@
+Delete 63 11 add 88 16 nets ['+3V3', 'CAN_TX', 'CP_RX', 'CP_TX', 'DUT_EN', 'GND', 'GPIO_PA11', 'GPIO_PC10', 'I2C_SCL', 'I2C_SDA', 'JTDI', 'MCU_CON_RX', 'MCU_CON_TX', 'STATUS_LED', 'SYS_EN', 'USER_BTN']

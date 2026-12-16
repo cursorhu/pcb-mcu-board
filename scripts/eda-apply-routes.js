@@ -1,6 +1,8 @@
 const args = __CLI__.args;
 const tab = await eda.dmt_EditorControl.openDocument('d8438260eac7ffc6');
 if (!await eda.dmt_EditorControl.waitForDocumentReady(tab,30000)) throw new Error('PCB unavailable');
+const projectId = (await eda.dmt_Project.getCurrentProjectInfo())?.uuid;
+if (!projectId) throw new Error('PCB project unavailable');
 const components = await eda.pcb_PrimitiveComponent.getAll();
 const pins = new Map();
 for (const component of components) {
@@ -68,7 +70,7 @@ try {
   throw error;
 }
 await eda.pcb_Document.save();
-const persist = await eda.sch_SourceDocument.waitForPersistReady({projectId:'ad395ee9ae9d921754318377aadfd6fb2fd4b11ac6f386887febb6194c9d6bbe',timeoutMs:60000});
+const persist = await eda.sch_SourceDocument.waitForPersistReady({projectId,timeoutMs:60000});
 if (!persist.ok) throw new Error(`Persistence failed: ${JSON.stringify(persist)}`);
 const actualLines = await eda.pcb_PrimitiveLine.getAll();
 const actualVias = await eda.pcb_PrimitiveVia.getAll();
@@ -78,6 +80,40 @@ function covered(line) {
   if (length<0.15) return true;
   const axis = delta.map(coordinate=>coordinate/length);
   const intervals = [];
+  for (const via of actualVias) {
+    if (via.net!==line.net) continue;
+    const relative=[via.x-line.start[0],via.y-line.start[1]];
+    const projected=relative[0]*axis[0]+relative[1]*axis[1];
+    const distance=Math.abs(relative[0]*axis[1]-relative[1]*axis[0]);
+    const radius=(via.diameter-line.widthMil)/2+.15;
+    if (radius<distance) continue;
+    const half=Math.sqrt(radius*radius-distance*distance);
+    intervals.push([projected-half,projected+half]);
+  }
+  for (const pin of pins.values()) {
+    if (pin.getState_Net()!==line.net || ![line.layer,12].includes(pin.getState_Layer())) continue;
+    const pad=pin.getState_Pad();
+    if (pad[0]!=='RECT') continue;
+    const angle=pin.getState_Rotation()*Math.PI/180;
+    const relative=[line.start[0]-pin.getState_X(),line.start[1]-pin.getState_Y()];
+    const localStart=[relative[0]*Math.cos(angle)+relative[1]*Math.sin(angle),-relative[0]*Math.sin(angle)+relative[1]*Math.cos(angle)];
+    const localAxis=[axis[0]*Math.cos(angle)+axis[1]*Math.sin(angle),-axis[0]*Math.sin(angle)+axis[1]*Math.cos(angle)];
+    let entry=0;
+    let exit=length;
+    for (let dimension=0;dimension<2;dimension++) {
+      const limit=(pad[dimension+1]-line.widthMil)/2+.15;
+      if (limit<0) {exit=-1;break;}
+      if (Math.abs(localAxis[dimension])<1e-9) {
+        if (Math.abs(localStart[dimension])>limit) exit=-1;
+      } else {
+        const first=(-limit-localStart[dimension])/localAxis[dimension];
+        const second=(limit-localStart[dimension])/localAxis[dimension];
+        entry=Math.max(entry,Math.min(first,second));
+        exit=Math.min(exit,Math.max(first,second));
+      }
+    }
+    if (exit>=entry) intervals.push([entry,exit]);
+  }
   for (const actual of actualLines) {
     if (actual.net!==line.net || actual.layer!==line.layer || actual.lineWidth+0.01<line.widthMil) continue;
     const endpoints = [[actual.startX,actual.startY],[actual.endX,actual.endY]];
@@ -94,7 +130,7 @@ function covered(line) {
   return frontier>=length-0.15;
 }
 for (const line of made) {
-  if (!covered(line)) throw new Error(`Created copper missing on readback: ${line.name} / ${line.id}`);
+  if (!covered(line)) throw new Error(`Created copper missing on readback: ${line.name} / ${line.id} / ${JSON.stringify(line)}`);
 }
 for (const via of madeVias) {
   if (!actualVias.some(actual=>actual.primitiveId===via.id)) throw new Error(`Created via missing on readback: ${via.name}`);

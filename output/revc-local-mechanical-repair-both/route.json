@@ -1,0 +1,45 @@
+{
+  "results": [
+    {
+      "net": "SPI_MOSI",
+      "components": 2,
+      "message": "ok"
+    }
+  ],
+  "wires": 839,
+  "vias": 217,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/revc-local-mechanical-repair-pb9/route.ses",
+    "analysis": "output/revc-local-mechanical-repair/analysis/report.json",
+    "destination": "output/revc-local-mechanical-repair-both/route.ses",
+    "negotiate": false,
+    "pitch": 0.05,
+    "net": [
+      "SPI_MOSI"
+    ],
+    "drop_normal_net": [],
+    "drop_net": [
+      "SPI_MOSI"
+    ],
+    "iterations": 10,
+    "ripup_scope": "object",
+    "protect_repairs": true,
+    "release_seed_signals": false,
+    "native_rules_state": "reports/revc-completion-fanout-state.json"
+  },
+  "sourceHashes": {
+    "output/revc-local-mechanical-repair-pb9/route.ses": "37ff9f8a3d9bfa2d5d158681ab28df28cd30cf9ad6c6022614739c75a37e9a8c",
+    "output/revc-local-mechanical-repair/analysis/report.json": "2703b3d761936c039fc1623e6218c7de4feffe06b739717c89b9cf16f9a63ba8",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "c0f92084573913cab0d86a5bd412b87267b01d209c14860773d578e3e35f9e13",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/board-geometry.json": "a6190e130266572054ff25608a985d975ba1705d9b3a52a109ba7ffa8e9d1838",
+    "design/revc-power-pours.json": "f71f9b948408f3273aa8f5405534a34b3f03813326bbdef1bd7912d5fdf557d6",
+    "reports/revc-completion-fanout-state.json": "606232ebb38545ac81cd1b9f7d8091fc6be52debb9cd09a13714f74fa09a509f",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "be4868d0bf9e025acb377dae1e8cdb21a5fd54ff9be3f9b4232b29b9939b4af6"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "c2ac773d6c6ae7cfcdbe8db82247c194fd5fc5c5897b6e1f3a2363ed48f8f13d"
+}

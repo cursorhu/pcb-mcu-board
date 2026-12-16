@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-14",
+  "candidate": "output/g431-edge-routing/candidate-01/route.ses",
+  "accepted": false,
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "reasons": [
+    "TIMED_OUT",
+    "66 unrouted connections in router terminal stage",
+    "6 native minimum-width violations on LIN_PULLUP and CAN_TERM",
+    "1 via-to-SMD clearance violation at R40.2",
+    "USB differential gate remains open"
+  ],
+  "geometryFix": "Native per-net minimum widths propagated into output/g431-edge-width-corrected/route.dsn; 6mil to 10mil correction validated for LIN_PULLUP/CAN_TERM; corrected input has not been routed",
+  "detourReviews": [
+    {
+      "severity": "review",
+      "check": "point_to_point_detour",
+      "net": "GPIO_PC4",
+      "ratio": 1.97
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_detour",
+      "net": "HSE_CLK",
+      "ratio": 10.964
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_detour",
+      "net": "JTDI",
+      "ratio": 3.087
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_detour",
+      "net": "MCU_CON_RX",
+      "ratio": 4.553
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_detour",
+      "net": "PWR_LED_A",
+      "ratio": 1.811
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_detour",
+      "net": "SPI_MISO",
+      "ratio": 2.032
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_detour",
+      "net": "SPI_MOSI",
+      "ratio": 2.408
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_detour",
+      "net": "SPI_SCK",
+      "ratio": 2.052
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_detour",
+      "net": "SWO_JTDO",
+      "ratio": 2.371
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_detour",
+      "net": "UART_CTS_MCU",
+      "ratio": 3.628
+    }
+  ],
+  "historicalCandidate": {
+    "path": "output/g431-routing/candidate-03/route.ses",
+    "accepted": false,
+    "reason": "Header geometry superseded by current native placement"
+  },
+  "hashes": {
+    "output/g431-edge-routing/candidate-01/run.json": "0c00c9c899a4d60c0f2914e7fd856a96a4c4a507c488606b8910bbb2814ede26",
+    "reports/g431-edge-candidate-geometry.json": "1dc9c6e48155eda04d6054fdd32af638977818509ad53672bd7511e14922ce2b",
+    "reports/g431-edge-candidate-vias.json": "e664f508610af266e3a777f22d1e7734f00ccee3d7cc79034151d15d278dc9dd",
+    "reports/g431-edge-candidate-quality.json": "992218e888f99f83aa3a678d07ee60903d3a079695d02af852c9931feb9d48ba",
+    "reports/g431-edge-candidate-score.json": "c3abab50bc80f46c4ef8fe6a8348ed442e7dc5aa8701de5023cb76dc45cbb06e",
+    "reports/g431-dsn-width-parity.json": "7d140346b31f166d875059dd51adce39a8c1e84f729aa3ef170b3e1da7d85089"
+  }
+}

@@ -1,0 +1,4 @@
+{"net": "USB_VBUS_SENSE", "sourcePins": ["R12.1"], "targetPins": ["R11.2", "U2.8"], "reachable": {"TopLayer": {"count": 840, "boundsMm": [-9.520000000000074, 5.044999999999874, -6.825000000000088, 7.519999999999861], "viaSites": 0}}}
+USB_VBUS_SENSE 2 no path after 840 nodes
+{"net": "VBUS_USB", "sourcePins": ["J3.A4B9"], "targetPins": ["C13.1", "C14.1", "C18.1", "J3.B4A9", "R11.1", "U2.7", "U3.5", "U5.1"], "reachable": {"TopLayer": {"count": 339, "boundsMm": [-19.035000000000025, 10.489999999999846, -16.780000000000037, 11.42499999999984], "viaSites": 0}}}
+VBUS_USB 2 no path after 339 nodes

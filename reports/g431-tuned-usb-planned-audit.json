@@ -1,0 +1,54 @@
+{
+  "revision": "RevC",
+  "passed": false,
+  "issues": [
+    {
+      "check": "native_differential_pair",
+      "count": 1
+    }
+  ],
+  "positive": {
+    "totalTrackMm": 16.7293,
+    "endpointPathsMm": {
+      "J3.A6": 8.5565,
+      "J3.B6": 15.505
+    },
+    "trackPrimitives": 16,
+    "vias": 2
+  },
+  "negative": {
+    "totalTrackMm": 12.3051,
+    "endpointPathsMm": {
+      "J3.A7": 8.5565,
+      "J3.B7": 15.5051
+    },
+    "trackPrimitives": 13,
+    "vias": 2
+  },
+  "paths": [
+    {
+      "orientation": "A",
+      "positiveLengthMm": 8.5565,
+      "negativeLengthMm": 8.5565,
+      "mismatchMm": 0.0,
+      "passed": true
+    },
+    {
+      "orientation": "B",
+      "positiveLengthMm": 15.505,
+      "negativeLengthMm": 15.5051,
+      "mismatchMm": 0.0001,
+      "passed": true
+    }
+  ],
+  "endpointLengthMismatchMaxMm": 0.254,
+  "viaLengthModelMm": 1.6,
+  "scope": "Centerline shortest-path geometry including intersections, pad copper nodes and through-via transitions; impedance and coupled geometry require separate verification",
+  "couplingVerified": false,
+  "manufacturerImpedanceConfirmed": false,
+  "sourceHashes": {
+    "reports/g431-tuned-usb-planned-state.json": "562388f85e33abbea180c237622bd9e0d54fce39b4ea344af76ede1563e79982",
+    "reports/revc-board-model.json": "69c29878f55fdd6aa253c9a56d43f3b05ac5106b0ba7364a59c93196340aa2e6",
+    "design/g431-tuned-usb-candidate.json": "35a1cd9bf307f381a0a68279411654ec9f5a474f19f0543a043fbc102ab2b0f9"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "revision": "RevC",
+  "passed": true,
+  "issues": [],
+  "positive": {
+    "totalTrackMm": 15.5234,
+    "endpointPathsMm": {
+      "J3.A6": 9.1787,
+      "J3.B6": 18.724
+    },
+    "trackPrimitives": 19,
+    "vias": 2
+  },
+  "negative": {
+    "totalTrackMm": 15.7433,
+    "endpointPathsMm": {
+      "J3.A7": 9.4043,
+      "J3.B7": 18.9439
+    },
+    "trackPrimitives": 20,
+    "vias": 2
+  },
+  "paths": [
+    {
+      "orientation": "A",
+      "positiveLengthMm": 9.1787,
+      "negativeLengthMm": 9.4043,
+      "mismatchMm": 0.2256,
+      "passed": true
+    },
+    {
+      "orientation": "B",
+      "positiveLengthMm": 18.724,
+      "negativeLengthMm": 18.9439,
+      "mismatchMm": 0.2199,
+      "passed": true
+    }
+  ],
+  "plannedOnly": false,
+  "nativeDrcVerified": true,
+  "endpointLengthMismatchMaxMm": 0.254,
+  "viaLengthModelMm": 1.6,
+  "scope": "Centerline shortest-path geometry including intersections, pad copper nodes and through-via transitions; impedance and coupled geometry require separate verification",
+  "couplingVerified": false,
+  "manufacturerImpedanceConfirmed": false,
+  "sourceHashes": {
+    "output/g431-fanout-rebuild-fEIyvL/usb17/snapshot-11.30.json": "dfaf796723676756b04bc41828e923440dfeeabb944b60157fa78386422064cb",
+    "output/g431-fanout-rebuild-fEIyvL/usb17/model.json": "4d2ba1b50d815f5c090c02d2e036393cbf5b9f203e38f9b902a5fd46675e5611",
+    "design/g431-matched-critical-final.json": "946fd046f8a078cdec53c22ba9afc69492d0a4e4854fe983e51785e445e59438"
+  }
+}

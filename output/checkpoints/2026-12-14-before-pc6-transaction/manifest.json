@@ -1,0 +1,16 @@
+{
+  "projectFiles": {
+    "eprj3-intro.md": "562c143f175d6d8f86f9566f28444a5154caa9d4c01ee4d57eea092910486c5f",
+    "MCU Peripheral Test Board.eprj3": "b0e0b098d8e3b2f5f290400f5aa0d01d6a893c3b4b1a7d7aef2d39404aea470e",
+    "panel/Panel1.epan2": "e0035aa1c6a11fb88d484b7e1f77fc89603655fe2076cc987227ceed6e674cbd",
+    "pcb/MCU Peripheral Board RevA.epcb2": "0c1fb2a8e905ed71ba0f0497ef95c246c919e45fb9050af0ba954a3d2c43ccc0",
+    "sch/MCU Peripheral Board/P3.esch2": "a9d3681705980459b84aac40c3c52fb7e11ede82e0d565105b10fec6a794ebf0",
+    "sch/MCU Peripheral Board/P4.esch2": "1f284c8a54473d8fc356fe08e08e11743880ea4d491fa1054722249fe222922a",
+    "sch/MCU Peripheral Board/P1.esch2": "8b29d5b5db74d646dd32317888de1988b55368f45b815eaa85c61acda8d04be3",
+    "sch/MCU Peripheral Board/MCU Peripheral Board.ecfg": "3d4248eef6c96dd970fdb3a7698af5783d421245de4ba7f8c952b1f81b9217ed",
+    "sch/MCU Peripheral Board/P6.esch2": "6d3ec12fd9e8460498a259438f10472842b556835cf6c919e790bea49055dba6",
+    "sch/MCU Peripheral Board/P2.esch2": "5213872fec97ecc223174ec1df3c9a80a3b4a5c0b52d1630532314a525b464c9",
+    "sch/MCU Peripheral Board/P5.esch2": "3bb3af6c9fe6d53040169f7fbbf68ec9951fda98e23624bb73f03f76dad7a625"
+  },
+  "state": "reports/revc-2026-12-14-start-state.json"
+}

@@ -1,0 +1,68 @@
+{
+  "passed": false,
+  "session": "output/revc-final-closure/native-cli/desktop-2026-12-16/r13-fanout.ses",
+  "wires": 1933,
+  "vias": 236,
+  "issueCounts": {
+    "foreign_copper_clearance": 3
+  },
+  "issues": [
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 0,
+      "secondKind": "wire",
+      "second": 1780,
+      "net": "USB_RST_N",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 0,
+      "secondKind": "pad",
+      "second": "J11.22",
+      "net": "USB_RST_N",
+      "otherNet": "GPIO_PB13",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "via",
+      "first": 0,
+      "secondKind": "pad",
+      "second": "J11.22",
+      "net": "USB_RST_N",
+      "otherNet": "GPIO_PB13",
+      "layers": [
+        1,
+        2,
+        15,
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    }
+  ],
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/revc-final-closure/native-cli/desktop-2026-12-16/r13-fanout.ses": "d18d28fcb24fcffc17a6f51180465761d3dce4ce9d0586d02797ad4255a1e90b",
+    "output/revc-final-closure/native-cli/desktop-2026-12-16/model.json": "4bfd018312fccfb7eaae4639c03a44bde89a5f17b1a8552490fb7b93d096691a",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "9856418e91767c0eab9a32bff6e5ed6ede078e01eb0f9fc3b231501a904b9f34",
+    "output/revc-final-closure/native-cli/desktop-2026-12-16/final-state.json": "5791c21d15bc0d5972d0a520da83a4f2b944a5962c93340720ab928261ba2af4",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "62dbdf9698b25010deca3cdc26a9b0b2caa188005a2d5fe1db5944e4a58de08d"
+  }
+}

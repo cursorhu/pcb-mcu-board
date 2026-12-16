@@ -1,0 +1,28 @@
+{
+  "passed": false,
+  "session": "output/revc-native-critical-deduplicated-routed/route.ses",
+  "viaCount": 200,
+  "issues": [
+    {
+      "check": "via_to_smd_clearance",
+      "via": 121,
+      "net": "UART_RTS",
+      "pad": "R35.2",
+      "copperToPadMm": 0.01711,
+      "holeToPadMm": 0.16951
+    }
+  ],
+  "minimumClearance": {
+    "via": 121,
+    "net": "UART_RTS",
+    "pad": "R35.2",
+    "copperToPadMm": 0.01711,
+    "holeToPadMm": 0.16951
+  },
+  "drillMapping": "via0 requires 24mil copper / 12mil drill; actual native imported dimensions remain mandatory",
+  "sourceHashes": {
+    "output/revc-native-critical-deduplicated-routed/route.ses": "45082dc7a42f535e53045880e202a3540c0c432afd6cc9326ec6318185b56a11",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37"
+  }
+}

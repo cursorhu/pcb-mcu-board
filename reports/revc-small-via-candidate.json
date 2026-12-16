@@ -1,0 +1,8 @@
+{
+  "source": "output/revc-routing-last/route.dsn",
+  "destination": "output/revc-routing-small-vias/route.dsn",
+  "diameterMil": 20,
+  "drillRequirementMil": 12,
+  "nativeSizeRules": "0.5mm minimum diameter / 0.3mm minimum drill",
+  "sha256": "63063cdde4b57c649488dbaf761aeedd04fd4188a8856532729668e12bfaa485"
+}

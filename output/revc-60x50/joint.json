@@ -1,0 +1,105 @@
+{
+  "results": [
+    {
+      "net": "USB_ACTIVE",
+      "components": 2,
+      "message": "no non-regressive transaction"
+    },
+    {
+      "net": "USB_RST_N",
+      "components": 2,
+      "message": "no non-regressive transaction"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 2,
+      "message": "no non-regressive transaction"
+    },
+    {
+      "net": "UART_TX_MCU",
+      "components": 2,
+      "message": "no non-regressive transaction"
+    },
+    {
+      "net": "MCU_CON_RX",
+      "components": 2,
+      "message": "no non-regressive transaction"
+    },
+    {
+      "net": "GPIO_PC6",
+      "components": 2,
+      "message": "transaction ok",
+      "restored": [
+        "GPIO_PC11",
+        "SYS_FAULT_N",
+        "USER_BTN"
+      ]
+    },
+    {
+      "net": "GPIO_PC7",
+      "components": 2,
+      "message": "no non-regressive transaction"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 2,
+      "message": "no non-regressive transaction"
+    }
+  ],
+  "wires": 2185,
+  "vias": 236,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/revc-60x50/planned.ses",
+    "analysis": "output/revc-60x50/baseline-opens.json",
+    "destination": "output/revc-60x50/joint.ses",
+    "negotiate": true,
+    "pitch": 0.035,
+    "net": [],
+    "drop_normal_net": [],
+    "drop_net": [],
+    "iterations": 65,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": true,
+    "move_net": [],
+    "lock_net": [],
+    "reserve_vias": false,
+    "native_rules_state": "output/revc-60x50/planned-state.json",
+    "power_spec": "design/g431-power-pours.json",
+    "try_all_clusters": true,
+    "diagnostics": false,
+    "model": "output/revc-60x50/planned-model.json",
+    "ground_backbone": false,
+    "ground_pours": null,
+    "prune_orphans": false,
+    "signal_width_mm": 0.1524,
+    "grid_engine": "output/g431-joint-CFO0ma/grid.so",
+    "via_cost_mm": 1.25,
+    "move_window": [
+      -17.0,
+      -12.0,
+      -3.0,
+      15.0
+    ],
+    "connect_nearest": false,
+    "congestion_memory": true,
+    "transactional": true,
+    "repair_depth": 2
+  },
+  "sourceHashes": {
+    "output/revc-60x50/planned.ses": "fe3dea0491e374b52eddf2c61239e44904d66b7951a9b316227b78a39612d91f",
+    "output/revc-60x50/baseline-opens.json": "1058aac2e11d1f2f7d2504b8d8e210468eb8c50914e69b4c57b175110c4ee698",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/revc-final-closure/complete-joint.py": "45936864f75a31c9318a16e02ec37bca2ee507e47920815df774b71750926d57",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/revc-final-closure/pcb_drill_geometry.py": "b20a067ef0869ea49daa29769ad3d405bcfb1a86c8775963da9c1ad3c7735d36",
+    "output/revc-60x50/planned-model.json": "8e22d211be76fdc20b6cc7aed74418aeece1ec5a51e59fe1cffa6be7d3694fec",
+    "design/board-geometry.json": "bc006167d6e7295c0a03f2cfa06f2ce74370bf10cfa8c35874cce87118efc37e",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "output/revc-60x50/planned-state.json": "02523cda2b149384997f9138db2ec163bd6ff495bb75e24e1d7c1040613d11f8",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "d03deb1068cf2fda073df919d560c4f72b0d8b52155f4ebf5229c3116df76471"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "4cedc4973b5e9763ab8ddea0ebe0e131618a9181520f5a01ff1cc4a7f7e1e6ec"
+}

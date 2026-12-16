@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"lcsc\": \"C2759843\",\n  \"name\": \"PESD1LIN\",\n  \"manufacturer\": \"Leiditech(雷卯电子)\",\n  \"footprint\": \"SOD-323\",\n  \"datasheet\": \"https://item.szlcsc.com/datasheet/PESD1LIN/2879109.html\",\n  \"description\": \"极性:双向;反向工作电压(Vrwm):15V；24V;钳位电压:70V；44V;峰值脉冲电流(Ipp):3A；5A;峰值脉冲功率(Ppp):160W@8/20us;击穿电压(VBR):27.8V；18.9V;\",\n  \"pinCount\": 2,\n  \"bbox\": {\n    \"minX\": -20,\n    \"maxX\": 20,\n    \"minY\": 0,\n    \"maxY\": 0\n  },\n  \"diodeHint\": {\n    \"cathodePin\": \"1\",\n    \"anodePin\": \"2\",\n    \"source\": \"symbol\"\n  },\n  \"pins\": [\n    {\n      \"num\": \"1\",\n      \"name\": \"1\",\n      \"type\": \"Undefined\",\n      \"x\": -20,\n      \"y\": 0,\n      \"symRot\": 0\n    },\n    {\n      \"num\": \"2\",\n      \"name\": \"2\",\n      \"type\": \"Undefined\",\n      \"x\": 20,\n      \"y\": 0,\n      \"symRot\": 180\n    }\n  ]\n}"
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "results": [
+    {
+      "net": "GPIO_PC4",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC5",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS0_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_MISO",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS0",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "LIN_EN",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PA3",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PA2",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PA1",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PA0",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC3",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PF2",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB2",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PE14",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PE10",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USER_BTN",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "USER_BTN",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB15",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "DUT_FAULT_N",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB1",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "CAN_TERM",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "DUT_EN",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "STATUS_LED",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_MISO",
+      "components": 2,
+      "message": "ok"
+    }
+  ],
+  "wires": 875,
+  "vias": 254,
+  "pendingNets": [
+    "SWCLK_TCK",
+    "GPIO_PF1",
+    "SPI_SCK",
+    "GPIO_PC0",
+    "GPIO_PC2",
+    "GPIO_PF9",
+    "CAN_STB",
+    "LIN_EN"
+  ],
+  "ripCounts": {
+    "GPIO_PC5": 1,
+    "SPI_CS0_MCU": 1,
+    "SPI_MISO": 2,
+    "SPI_CS0": 1,
+    "LIN_EN": 2,
+    "GPIO_PA3": 1,
+    "JNTRST": 1,
+    "GPIO_PA2": 1,
+    "GPIO_PA1": 1,
+    "UART_RTS": 1,
+    "GPIO_PA0": 1,
+    "GPIO_PC3": 1,
+    "GPIO_PF2": 1,
+    "GPIO_PB2": 1,
+    "GPIO_PE14": 1,
+    "GPIO_PE10": 1,
+    "USER_BTN": 1,
+    "GPIO_PB15": 1,
+    "DUT_FAULT_N": 1,
+    "GPIO_PB1": 1,
+    "CAN_TERM": 1,
+    "DUT_EN": 1,
+    "STATUS_LED": 1,
+    "SWCLK_TCK": 1,
+    "GPIO_PF1": 1,
+    "SPI_SCK": 1,
+    "GPIO_PC0": 1,
+    "GPIO_PC2": 1,
+    "GPIO_PF9": 1,
+    "CAN_STB": 1
+  },
+  "options": {
+    "session": "output/revc-transactional-close/01-GPIO_PE13/route.ses",
+    "analysis": "output/revc-transactional-close/01-GPIO_PE13/analysis/report.json",
+    "destination": "output/revc-transactional-close/01-GPIO_PC4/route.ses",
+    "negotiate": true,
+    "pitch": 0.05,
+    "net": [
+      "GPIO_PC4"
+    ],
+    "iterations": 25,
+    "ripup_scope": "object",
+    "protect_repairs": true,
+    "release_seed_signals": false
+  },
+  "sourceHashes": {
+    "output/revc-transactional-close/01-GPIO_PE13/route.ses": "7fa119e3e58866d691fb6161a0d2b1d4e2b5c0c2098c901e82f8eac7fd3b1781",
+    "output/revc-transactional-close/01-GPIO_PE13/analysis/report.json": "7d2a3340d96cc7587c1ff24019cf55697dceef3df2d5dfd58d8ed18d72499cc8",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "2219820a9806b526650c71b163b1de63e7fb5fdbe926a295bee29ee922db6df6",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/board-geometry.json": "a6190e130266572054ff25608a985d975ba1705d9b3a52a109ba7ffa8e9d1838",
+    "design/revc-power-pours.json": "f71f9b948408f3273aa8f5405534a34b3f03813326bbdef1bd7912d5fdf557d6",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "0ed20815ad6919e32d6ccebc07f34a47c54e12924a8032c33ad8b2991b63c91b"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "00be119f0ea87b220045c0d527166e6a2a31db9f97e707f71a2bb94e06f95c49"
+}

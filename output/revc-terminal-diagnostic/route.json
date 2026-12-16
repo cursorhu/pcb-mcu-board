@@ -1,0 +1,38 @@
+{
+  "results": [],
+  "wires": 745,
+  "vias": 184,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/revc-signal-first-local/route.ses",
+    "analysis": "output/revc-signal-first-local/analysis/report.json",
+    "destination": "output/revc-terminal-diagnostic/route.ses",
+    "negotiate": false,
+    "pitch": 0.05,
+    "net": [
+      "DIAGNOSTIC_ONLY"
+    ],
+    "drop_normal_net": [
+      "GND"
+    ],
+    "iterations": 1,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": false,
+    "native_rules_state": "reports/revc-completion-fanout-state.json"
+  },
+  "sourceHashes": {
+    "output/revc-signal-first-local/route.ses": "5ecbd5067de6fb4691b9809b126ea6279729cabb62b017ed6445cf3a22d83259",
+    "output/revc-signal-first-local/analysis/report.json": "d6617d2002883204107e56720dff2788c9c8f3b72c0b2dc6680da4704dbc0f1c",
+    "scripts/complete-revc-session.py": "d4258afe0ae0a77a063624625b5b72e7f504dd15873fb73b47d6eccca920fe3f",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/board-geometry.json": "a6190e130266572054ff25608a985d975ba1705d9b3a52a109ba7ffa8e9d1838",
+    "design/revc-power-pours.json": "f71f9b948408f3273aa8f5405534a34b3f03813326bbdef1bd7912d5fdf557d6",
+    "reports/revc-completion-fanout-state.json": "606232ebb38545ac81cd1b9f7d8091fc6be52debb9cd09a13714f74fa09a509f",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "73695f9354b5bda291578ecd1c5aa2e455f583cc317ab85c7b8aaea6491a3bb5"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "0bc6284799904bab409c5ffa406c80f6296d01efabc8267a11d5fed444d56f32"
+}

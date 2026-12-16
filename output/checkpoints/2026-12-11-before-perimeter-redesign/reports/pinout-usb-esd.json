@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"lcsc\": \"C7519\",\n  \"name\": \"USBLC6-2SC6_C7519\",\n  \"manufacturer\": \"ST(意法半导体)\",\n  \"footprint\": \"SOT-23-6L\",\n  \"datasheet\": \"https://item.szlcsc.com/datasheet/USBLC6-2SC6/7996.html\",\n  \"description\": \"极性:单向;反向截止电压(Vrwm):5.25V;钳位电压:17V;峰值脉冲电流(Ipp):5A;击穿电压(VBR):6V;\",\n  \"pinCount\": 6,\n  \"bbox\": {\n    \"minX\": -65,\n    \"maxX\": 65,\n    \"minY\": -30,\n    \"maxY\": 30\n  },\n  \"diodeHint\": null,\n  \"pins\": [\n    {\n      \"num\": \"1\",\n      \"name\": \"1\",\n      \"type\": \"IN\",\n      \"x\": -65,\n      \"y\": -30,\n      \"symRot\": 0\n    },\n    {\n      \"num\": \"2\",\n      \"name\": \"2\",\n      \"type\": \"IN\",\n      \"x\": -65,\n      \"y\": 0,\n      \"symRot\": 0\n    },\n    {\n      \"num\": \"3\",\n      \"name\": \"3\",\n      \"type\": \"IN\",\n      \"x\": -65,\n      \"y\": 30,\n      \"symRot\": 0\n    },\n    {\n      \"num\": \"4\",\n      \"name\": \"4\",\n      \"type\": \"IN\",\n      \"x\": 65,\n      \"y\": 30,\n      \"symRot\": 180\n    },\n    {\n      \"num\": \"5\",\n      \"name\": \"5\",\n      \"type\": \"IN\",\n      \"x\": 65,\n      \"y\": 0,\n      \"symRot\": 180\n    },\n    {\n      \"num\": \"6\",\n      \"name\": \"6\",\n      \"type\": \"IN\",\n      \"x\": 65,\n      \"y\": -30,\n      \"symRot\": 180\n    }\n  ]\n}"
+    }
+  ]
+}

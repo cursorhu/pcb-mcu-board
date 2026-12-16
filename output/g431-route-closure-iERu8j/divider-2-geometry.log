@@ -1,0 +1,21 @@
+{
+  "passed": false,
+  "session": "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-route-closure-iERu8j/divider-2.ses",
+  "wires": 1713,
+  "vias": 208,
+  "issueCounts": {
+    "foreign_copper_clearance": 7
+  },
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-route-closure-iERu8j/divider-2.ses": "cd23cc86e0d99ab73cfbe8b85329875beb005ad78d1fff99eec2e84281f7f82e",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-route-closure-iERu8j/divider-2-model.json": "50d9529898b8e6726e4031be78259e9515b4d6859d83cac58f8a66a2c3d8f497",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "98c83aaaa1f5c0cd3bc9f9d120eb45ec01d608fa490bd6120aef3e23b97cb5f1",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-route-closure-iERu8j/c18-verified-state.json": "6829d2186e989a64c7571e69b29419b02b88653951194b686cfb68ba4b50060a",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "c9c07e1ab0256ac7e2adea8f3c57f3ff21e1b4c7b6d9021ea3fcb04f53334c34"
+  }
+}

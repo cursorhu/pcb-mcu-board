@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "session": "output/revc-native-mechanical-overlay-final/route.ses",
+  "wires": 2914,
+  "vias": 217,
+  "issueCounts": {},
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/revc-native-mechanical-overlay-final/route.ses": "dc17eb60f1dff87cd428a2d5f1a4b8937c26b207097181ba1d88d29555f56329",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "a6190e130266572054ff25608a985d975ba1705d9b3a52a109ba7ffa8e9d1838",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "be4868d0bf9e025acb377dae1e8cdb21a5fd54ff9be3f9b4232b29b9939b4af6",
+    "reports/revc-native-width-fixed-state.json": "aeaad4ac663d402575c81fb88d292b79110e343e69faa4e8eca9d50f37f644a5",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "835be5cc03f038ca72e8f7706f80acb9edcd360ffae40260d8ea98ccf2477d14"
+  }
+}

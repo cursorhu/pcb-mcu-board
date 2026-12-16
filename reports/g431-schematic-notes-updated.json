@@ -1,0 +1,1 @@
+{"ok":true,"value":{"changed":[{"page":"7fb9cbcac0222e84","previous":"SPI master pins: SCK/MOSI/CS outputs, MISO input; UART TX/RTS outputs","replacement":"J11/J12 expose 54 GPIO; J13 groups UART/SPI/I2C; PC8/PC9 serve I2C3"}],"persist":{"ok":true,"value":{"waitedMs":0,"pendingDocs":[]}}},"logs":[],"durationMs":1119}

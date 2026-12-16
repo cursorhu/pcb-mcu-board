@@ -1,0 +1,9 @@
+USB_3V3 3 no path after 147681 nodes
+USB_VBUS_SENSE 2 no path after 28 nodes
+UART_TX_MCU 2 no path after 217 nodes
+UART_RX 2 no path after 483 nodes
+GPIO_PD2 2 no path after 3867 nodes
+CAN_RX 2 no path after 90 nodes
+MCU_CON_RX 2 no path after 3900 nodes
+GPIO_PE10 2 no path after 95 nodes
+GPIO_PC5 2 no path after 424 nodes

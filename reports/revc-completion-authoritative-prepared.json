@@ -1,0 +1,41 @@
+classes rewritten: 128, no barrier keepout, npth expanded: 2
+planes: GND@Inner1 (power), GND@Inner2 (power)
+{
+  "sourceExport": "output/revc-completion-native-dsn.json",
+  "sourceSha256": "5681a92e63d0f4fe23c76ed9ef353c55624293111dee8fe67527cdba2bb2856c",
+  "preparedSha256": "f54d36a2507a99a2792b22d81430e2b461fd2e181e42e2fd33ab443007319e6f",
+  "preservedWiringSha256": "d3f68a508d40a32e9ffd19e2d2426f2d1d02c92b4594c10a99e6bb8cb6599dd8",
+  "movableSignalPrimitiveCount": 0,
+  "movableByNet": {},
+  "protectedNets": [
+    "+3V3",
+    "+5V_DUT",
+    "+5V_SYS",
+    "BUCK_PG",
+    "BUCK_SW",
+    "CAN_H",
+    "CAN_L",
+    "CAN_RX",
+    "GND",
+    "HSE_CLK",
+    "HSE_SRC",
+    "LIN_12V_IN",
+    "LIN_BUS",
+    "LIN_VSUP",
+    "USB_DM",
+    "USB_DP",
+    "VBUS_USB",
+    "VDDA_3V3",
+    "VREF_3V3"
+  ],
+  "releaseExistingSignals": true,
+  "signalLayers": [
+    "TopLayer",
+    "BottomLayer"
+  ],
+  "groundPlaneLayers": [
+    "Inner1",
+    "Inner2"
+  ],
+  "preparedDsn": "output/revc-completion-authoritative/base.dsn"
+}

@@ -1,0 +1,75 @@
+{
+  "issues": [
+    {
+      "first": "C9",
+      "second": "Y1",
+      "areaMm2": 0.1644
+    },
+    {
+      "first": "C10",
+      "second": "R39",
+      "areaMm2": 0.5072
+    },
+    {
+      "first": "C13",
+      "second": "R18",
+      "areaMm2": 0.0767
+    },
+    {
+      "first": "C14",
+      "second": "R18",
+      "areaMm2": 2.8761
+    },
+    {
+      "first": "C18",
+      "second": "R16",
+      "areaMm2": 2.467
+    },
+    {
+      "first": "C19",
+      "second": "J1",
+      "areaMm2": 1.3733
+    },
+    {
+      "first": "C19",
+      "second": "U5",
+      "areaMm2": 1.227
+    },
+    {
+      "first": "C22",
+      "second": "J3",
+      "areaMm2": 0.0522
+    },
+    {
+      "first": "R1",
+      "second": "R26",
+      "areaMm2": 0.0777
+    },
+    {
+      "first": "R2",
+      "second": "R25",
+      "areaMm2": 2.2245
+    },
+    {
+      "first": "R2",
+      "second": "R26",
+      "areaMm2": 0.3682
+    },
+    {
+      "first": "R2",
+      "second": "R39",
+      "areaMm2": 0.0508
+    },
+    {
+      "first": "R16",
+      "second": "R17",
+      "areaMm2": 0.4114
+    },
+    {
+      "first": "R21",
+      "second": "R22",
+      "areaMm2": 2.0246
+    }
+  ],
+  "componentCount": 100
+}

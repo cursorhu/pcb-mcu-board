@@ -1,0 +1,26 @@
+{
+  "revision": "RevC",
+  "checks": {
+    "usbRawVbusIsolatedFromProtectedLoads": false,
+    "usbCcProtectionPresent": false,
+    "usbMainCurrentLimitPresent": true,
+    "dutIndependentCurrentLimitPresent": true,
+    "linSupplyOvercurrentProtectionPresent": false,
+    "linInputSeparateFromProtectedOutput": true,
+    "linSupplyTransientClampOnProtectedSide": true,
+    "externallyFacingBusEsdPartsPresent": true,
+    "schematicProtectionComplete": false,
+    "systemFaultTestsPassed": false,
+    "systemEsdTestsPassed": false
+  },
+  "directRawUsbLoads": [
+    "U2.7",
+    "U5.1"
+  ],
+  "protectionQualificationPassed": false,
+  "sourceHashes": {
+    "output/revc-58x46/final-model.json": "2fea1888f662c6fd3596f83d8e0ec8c908065d7dc3cf5641d23c9245714f0517",
+    "design/revc-power-protection.json": "12a85bc472c7f54a01d53b680c25e30a50ba49364508aca27cb76fe72666aad4",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "61e8763ff6e1591d80749a5f907a2334b37fdd25d5c28a5dc9432c4cd086a58c"
+  }
+}

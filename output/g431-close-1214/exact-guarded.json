@@ -1,0 +1,21 @@
+{
+  "source": "output/g431-close-1214/exact-vias.dsn",
+  "inputSha256": "11a626686447a68814a2c4d9743775ed5845a0340442927e006478002348bc7f",
+  "output": "output/g431-close-1214/exact-guarded.dsn",
+  "outputSha256": "c1a5c6edebe2b77b56b85525c7bb9d6f367a2d8ee1b3789ba2f78d660144f995",
+  "copperCounts": {
+    "wire": 1708,
+    "via": 208
+  },
+  "exactDuplicateObjects": 0,
+  "alignedClearanceNets": [
+    "CAN_H",
+    "CAN_L",
+    "LIN_BUS"
+  ],
+  "clearanceMm": 0.1524,
+  "edgeCopperClearanceMm": 0.3,
+  "fixedInputDrcRequired": true,
+  "nativeImportPerformed": false,
+  "fabricationReleased": false
+}

@@ -1,5 +1,6 @@
 import copy
 import json
+import math
 import re
 import zipfile
 from pathlib import Path
@@ -66,11 +67,22 @@ def match_boxes(actual, expected, allowed_shapes):
             'missingBoxesMm': missing, 'unexpectedObjects': unmatched, 'coordinateToleranceMm': TOLERANCE_MM}
 
 
-def qualify_u2_layers(paste_text, mask_text):
+def shifted_box(target,old_center,new_center,rotation):
+    angle=math.radians(rotation)
+    points=[]
+    for horizontal,vertical in [(target[0],target[1]),(target[2],target[1]),(target[2],target[3]),(target[0],target[3])]:
+        horizontal-=old_center[0]
+        vertical-=old_center[1]
+        points.append((new_center[0]+horizontal*math.cos(angle)-vertical*math.sin(angle),
+                       new_center[1]+horizontal*math.sin(angle)+vertical*math.cos(angle)))
+    return [min(point[0] for point in points),min(point[1] for point in points),max(point[0] for point in points),max(point[1] for point in points)]
+
+
+def qualify_u2_layers(paste_text, mask_text, center=(-32,16), rotation=0):
     def local(text):
         return [item for item in objects(text)
-                if -35.1 < (item['box'][0] + item['box'][2]) / 2 < -28.9
-                and 12.9 < (item['box'][1] + item['box'][3]) / 2 < 19.1]
+                if abs((item['box'][0] + item['box'][2]) / 2-center[0])<3.1
+                and abs((item['box'][1] + item['box'][3]) / 2-center[1])<3.1]
 
     perimeter = []
     for offset in [-1.5, -1, -0.5, 0, 0.5, 1, 1.5]:
@@ -80,24 +92,28 @@ def qualify_u2_layers(paste_text, mask_text):
             perimeter.append((-32 + offset, vertical, 0.3, 0.95))
     windows = [box(horizontal, vertical, 1.2, 1.2)
                for horizontal in [-32.75, -31.25] for vertical in [15.25, 16.75]]
-    paste = match_boxes(local(paste_text), [box(*pad) for pad in perimeter] + windows, {'rectangle'})
+    transform=lambda target:shifted_box(target,(-32,16),center,rotation)
+    windows=[transform(window) for window in windows]
+    paste = match_boxes(local(paste_text), [transform(box(*pad)) for pad in perimeter] + windows, {'rectangle'})
     paste.update({'epWindowsMm': windows, 'epPasteCoverageRatio': 4 * 1.2 ** 2 / 3.35 ** 2,
                   'requiredStencilThicknessMm': 0.125,
                   'source': 'CP2102N Rev1.5 Table6.2 p35 and notes p36; QFN28'})
-    mask = match_boxes(local(mask_text), [box(horizontal, vertical, width + 0.12, height + 0.12)
+    mask = match_boxes(local(mask_text), [transform(box(horizontal, vertical, width + 0.12, height + 0.12))
                                         for horizontal, vertical, width, height in perimeter + [(-32, 16, 3.35, 3.35)]],
                        {'rectangle', 'round_rectangle'})
     mask['nominalExpansionPerSideMm'] = 0.06
     return {'u2_qfn28_paste_geometry': paste, 'u2_qfn28_nsmd_geometry': mask}
 
 
-def qualify_u6_paste(paste_text):
+def qualify_u6_paste(paste_text,center=(-19,27),rotation=0):
+    horizontal_limit,vertical_limit=(1.3,1) if rotation%180==0 else (1,1.3)
     actual = [item for item in objects(paste_text)
-              if -20.3 < (item['box'][0] + item['box'][2]) / 2 < -17.7
-              and 26 < (item['box'][1] + item['box'][3]) / 2 < 28]
+              if abs((item['box'][0] + item['box'][2]) / 2-center[0])<horizontal_limit
+              and abs((item['box'][1] + item['box'][3]) / 2-center[1])<vertical_limit]
     expected = [box(horizontal, vertical, 0.5, 0.25)
                 for horizontal in [-19.95, -18.05] for vertical in [26.25, 26.75, 27.25, 27.75]]
     expected += [box(-19, vertical, 0.9, 0.7) for vertical in [26.55, 27.45]]
+    expected=[shifted_box(target,(-19,27),center,rotation) for target in expected]
     result = match_boxes(actual, expected, {'rectangle'})
     result.update({'epWindowCount': 2, 'epWindowSizeMm': [0.9, 0.7], 'epWindowPitchMm': 0.9,
                    'epPasteCoverageRatio': 0.875, 'requiredStencilThicknessMm': 0.125,

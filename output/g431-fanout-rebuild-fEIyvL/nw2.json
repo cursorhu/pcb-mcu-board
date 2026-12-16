@@ -1,0 +1,47 @@
+{
+  "place": {
+    "C3": [
+      -3.95,
+      3.42,
+      0,
+      2
+    ]
+  },
+  "drop": [
+    "I2C_SCL",
+    "I2C_SDA",
+    "USER_BTN",
+    "MCU_CON_TX",
+    "MCU_CON_RX",
+    "DUT_EN",
+    "DUT_FAULT_N",
+    "GPIO_PA11"
+  ],
+  "remove": [
+    "e1f060aeac30d2aa",
+    "d4e1c5d0eb13932f",
+    "d9bfbdb4f1ef8e2d",
+    "a8a474bb4a42d205",
+    "0da77adf4d4c885b",
+    "c026331d3a4ba1c8",
+    "0053a45b421c78d5",
+    "f215bd28f6fe4c64",
+    "d594195b1ef8284c",
+    "509bae2e34df3f86",
+    "1363cd1620f194d5",
+    "9540d286ebd761a2",
+    "4345e1fc4695a435",
+    "ac7e613cd98db2ee",
+    "8f50d93d52808f26"
+  ],
+  "release": [
+    "+3V3",
+    "GND",
+    "GPIO_PA11",
+    "CAN_RX",
+    "SYS_EN",
+    "NRST",
+    "JTDI",
+    "SPI_SCK"
+  ]
+}

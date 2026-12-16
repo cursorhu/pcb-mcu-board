@@ -1,0 +1,39 @@
+SWO_JTDO 2 ok
+ripup SWO_JTDO ['BOOT0', 'GPIO_PE0', 'JNTRST', 'NRST', 'SPI_CS1_MCU', 'UART_RTS_MCU']
+JNTRST 2 ok
+ripup JNTRST ['SYS_FAULT_N', 'UART_CTS_MCU', 'UART_RTS_MCU']
+GPIO_PE0 2 no path after 185 nodes
+BOOT0 2 no path after 199 nodes
+NRST 2 ok
+SPI_CS1_MCU 2 no path after 153 nodes
+UART_RTS_MCU 3 ok
+UART_RTS_MCU 2 ok
+ripup UART_RTS_MCU ['UART_RTS']
+UART_CTS_MCU 2 ok
+ripup UART_CTS_MCU ['JTDI']
+SYS_FAULT_N 2 ok
+UART_RTS 2 no path after 945 nodes
+JTDI 2 ok
+ripup JTDI ['GPIO_PD2', 'GPIO_PE1', 'GPIO_PE4', 'MCU_CON_TX', 'SWDIO_TMS', 'UART_RTS_MCU', 'UART_RX_MCU']
+GPIO_PE1 2 no path after 229 nodes
+UART_RX_MCU 2 ok
+ripup UART_RX_MCU ['GPIO_PC14', 'GPIO_PE4', 'NRST', 'SWCLK_TCK', 'UART_CTS_MCU']
+SWDIO_TMS 2 ok
+GPIO_PD2 2 ok
+ripup GPIO_PD2 ['BOOT0', 'GPIO_PA11', 'GPIO_PC10', 'SWCLK_TCK']
+GPIO_PE4 3 ok
+GPIO_PE4 2 ok
+MCU_CON_TX 3 ok
+MCU_CON_TX 2 ok
+UART_RTS_MCU 2 ok
+GPIO_PC14 2 ok
+SWCLK_TCK 3 ok
+ripup SWCLK_TCK ['GPIO_PC3']
+SWCLK_TCK 2 ok
+UART_CTS_MCU 2 ok
+ripup UART_CTS_MCU ['SPI_CS1', 'SWDIO_TMS', 'SYS_ILIM', 'UART_TX']
+NRST 2 ok
+GPIO_PC10 2 ok
+ripup GPIO_PC10 ['USB_RST_N']
+GPIO_PA11 2 ok
+BOOT0 3 no path after 199 nodes

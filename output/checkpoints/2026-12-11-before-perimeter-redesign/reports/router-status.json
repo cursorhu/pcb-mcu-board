@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"default\": \"freerouting\",\n  \"routers\": {\n    \"freerouting\": {\n      \"version\": \"2.6.0\",\n      \"path\": null,\n      \"source\": \"missing\",\n      \"downloaded\": false,\n      \"home\": \"https://github.com/freerouting/freerouting\",\n      \"license\": \"GPL-3.0\"\n    },\n    \"fastroute\": {\n      \"version\": \"0.1.16\",\n      \"path\": null,\n      \"source\": \"missing\",\n      \"downloaded\": false,\n      \"home\": \"https://github.com/parisxmas/fastroute\",\n      \"license\": \"GPL-3.0\"\n    }\n  }\n}"
+    }
+  ]
+}

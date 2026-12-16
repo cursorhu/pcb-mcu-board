@@ -1,0 +1,3700 @@
+{
+  "passed": false,
+  "session": "output/revc-mature-native-ground-overlay/route.ses",
+  "wires": 1175,
+  "vias": 256,
+  "issueCounts": {
+    "foreign_copper_clearance": 252,
+    "via_drill_spacing": 10,
+    "copper_to_board_edge": 2
+  },
+  "issues": [
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 20,
+      "secondKind": "via",
+      "second": 51,
+      "net": "+3V3",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 32,
+      "secondKind": "via",
+      "second": 134,
+      "net": "+3V3",
+      "otherNet": "GPIO_PE11",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 79,
+      "secondKind": "via",
+      "second": 42,
+      "net": "+3V3",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 132,
+      "secondKind": "via",
+      "second": 56,
+      "net": "+5V_SYS",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 132,
+      "secondKind": "via",
+      "second": 247,
+      "net": "+5V_SYS",
+      "otherNet": "USB_RST_N",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.108128,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 161,
+      "secondKind": "via",
+      "second": 73,
+      "net": "BOOT0",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 161,
+      "secondKind": "wire",
+      "second": 359,
+      "net": "BOOT0",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.079219,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 162,
+      "secondKind": "via",
+      "second": 73,
+      "net": "BOOT0",
+      "otherNet": "GND",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 162,
+      "secondKind": "via",
+      "second": 246,
+      "net": "BOOT0",
+      "otherNet": "USB_RST_N",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 162,
+      "secondKind": "wire",
+      "second": 1095,
+      "net": "BOOT0",
+      "otherNet": "USB_RST_N",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 231,
+      "secondKind": "via",
+      "second": 246,
+      "net": "CP_RX",
+      "otherNet": "USB_RST_N",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.144758,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 236,
+      "secondKind": "wire",
+      "second": 1094,
+      "net": "CP_TX",
+      "otherNet": "USB_RST_N",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 236,
+      "secondKind": "via",
+      "second": 247,
+      "net": "CP_TX",
+      "otherNet": "USB_RST_N",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 237,
+      "secondKind": "wire",
+      "second": 284,
+      "net": "CP_TX",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.005842,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 237,
+      "secondKind": "wire",
+      "second": 283,
+      "net": "CP_TX",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 239,
+      "secondKind": "via",
+      "second": 247,
+      "net": "CP_TX",
+      "otherNet": "USB_RST_N",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 246,
+      "secondKind": "via",
+      "second": 48,
+      "net": "DUT_EN",
+      "otherNet": "GND",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 246,
+      "secondKind": "via",
+      "second": 67,
+      "net": "DUT_EN",
+      "otherNet": "GND",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 253,
+      "secondKind": "via",
+      "second": 63,
+      "net": "DUT_ILIM",
+      "otherNet": "GND",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 254,
+      "secondKind": "via",
+      "second": 63,
+      "net": "DUT_ILIM",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 254,
+      "secondKind": "wire",
+      "second": 331,
+      "net": "DUT_ILIM",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.14447,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 255,
+      "secondKind": "via",
+      "second": 63,
+      "net": "DUT_ILIM",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 255,
+      "secondKind": "wire",
+      "second": 331,
+      "net": "DUT_ILIM",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.14447,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 259,
+      "secondKind": "wire",
+      "second": 456,
+      "net": "GND",
+      "otherNet": "GPIO_PB2",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.000924,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 259,
+      "secondKind": "via",
+      "second": 112,
+      "net": "GND",
+      "otherNet": "GPIO_PB2",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 260,
+      "secondKind": "wire",
+      "second": 456,
+      "net": "GND",
+      "otherNet": "GPIO_PB2",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 260,
+      "secondKind": "via",
+      "second": 112,
+      "net": "GND",
+      "otherNet": "GPIO_PB2",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 261,
+      "secondKind": "wire",
+      "second": 456,
+      "net": "GND",
+      "otherNet": "GPIO_PB2",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 263,
+      "secondKind": "wire",
+      "second": 514,
+      "net": "GND",
+      "otherNet": "GPIO_PD7",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 264,
+      "secondKind": "wire",
+      "second": 514,
+      "net": "GND",
+      "otherNet": "GPIO_PD7",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 266,
+      "secondKind": "via",
+      "second": 104,
+      "net": "GND",
+      "otherNet": "GPIO_PA12",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 267,
+      "secondKind": "wire",
+      "second": 475,
+      "net": "GND",
+      "otherNet": "GPIO_PC11",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 268,
+      "secondKind": "wire",
+      "second": 475,
+      "net": "GND",
+      "otherNet": "GPIO_PC11",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 270,
+      "secondKind": "wire",
+      "second": 1033,
+      "net": "GND",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 272,
+      "secondKind": "wire",
+      "second": 430,
+      "net": "GND",
+      "otherNet": "GPIO_PA2",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.07428,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 273,
+      "secondKind": "wire",
+      "second": 430,
+      "net": "GND",
+      "otherNet": "GPIO_PA2",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 280,
+      "secondKind": "wire",
+      "second": 475,
+      "net": "GND",
+      "otherNet": "GPIO_PC11",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 286,
+      "secondKind": "wire",
+      "second": 571,
+      "net": "GND",
+      "otherNet": "GPIO_PE15",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 292,
+      "secondKind": "wire",
+      "second": 665,
+      "net": "GND",
+      "otherNet": "LIN_MASTER_JP",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.132664,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 293,
+      "secondKind": "wire",
+      "second": 514,
+      "net": "GND",
+      "otherNet": "GPIO_PD7",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 310,
+      "secondKind": "wire",
+      "second": 1033,
+      "net": "GND",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.094036,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 312,
+      "secondKind": "wire",
+      "second": 1033,
+      "net": "GND",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.094036,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 313,
+      "secondKind": "wire",
+      "second": 1033,
+      "net": "GND",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 318,
+      "secondKind": "wire",
+      "second": 619,
+      "net": "GND",
+      "otherNet": "I2C_SDA",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.010236,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 319,
+      "secondKind": "wire",
+      "second": 619,
+      "net": "GND",
+      "otherNet": "I2C_SDA",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.010236,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 320,
+      "secondKind": "wire",
+      "second": 706,
+      "net": "GND",
+      "otherNet": "MCU_CON_TX",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 324,
+      "secondKind": "wire",
+      "second": 514,
+      "net": "GND",
+      "otherNet": "GPIO_PD7",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 325,
+      "secondKind": "wire",
+      "second": 989,
+      "net": "GND",
+      "otherNet": "UART_CTS_MCU",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 326,
+      "secondKind": "wire",
+      "second": 989,
+      "net": "GND",
+      "otherNet": "UART_CTS_MCU",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 352,
+      "secondKind": "via",
+      "second": 151,
+      "net": "GND",
+      "otherNet": "GPIO_PE7",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 353,
+      "secondKind": "via",
+      "second": 151,
+      "net": "GND",
+      "otherNet": "GPIO_PE7",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 354,
+      "secondKind": "via",
+      "second": 151,
+      "net": "GND",
+      "otherNet": "GPIO_PE7",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 357,
+      "secondKind": "wire",
+      "second": 447,
+      "net": "GND",
+      "otherNet": "GPIO_PB11",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.048937,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 359,
+      "secondKind": "via",
+      "second": 13,
+      "net": "GND",
+      "otherNet": "BOOT0",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 360,
+      "secondKind": "via",
+      "second": 13,
+      "net": "GND",
+      "otherNet": "BOOT0",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.11218,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 410,
+      "secondKind": "wire",
+      "second": 619,
+      "net": "GND",
+      "otherNet": "I2C_SDA",
+      "layers": [
+        1
+      ],
+      "actualMm": 8.2e-05,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 412,
+      "secondKind": "wire",
+      "second": 514,
+      "net": "GND",
+      "otherNet": "GPIO_PD7",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 415,
+      "secondKind": "wire",
+      "second": 447,
+      "net": "GND",
+      "otherNet": "GPIO_PB11",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.047172,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 424,
+      "secondKind": "via",
+      "second": 46,
+      "net": "GPIO_PA11",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 426,
+      "secondKind": "via",
+      "second": 247,
+      "net": "GPIO_PA12",
+      "otherNet": "USB_RST_N",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.080569,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 427,
+      "secondKind": "via",
+      "second": 41,
+      "net": "GPIO_PA12",
+      "otherNet": "GND",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 428,
+      "secondKind": "via",
+      "second": 41,
+      "net": "GPIO_PA12",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 430,
+      "secondKind": "via",
+      "second": 63,
+      "net": "GPIO_PA2",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 432,
+      "secondKind": "via",
+      "second": 62,
+      "net": "GPIO_PA3",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.068013,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 447,
+      "secondKind": "via",
+      "second": 133,
+      "net": "GPIO_PB11",
+      "otherNet": "GPIO_PE11",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.119766,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 447,
+      "secondKind": "via",
+      "second": 72,
+      "net": "GPIO_PB11",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 456,
+      "secondKind": "via",
+      "second": 40,
+      "net": "GPIO_PB2",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 457,
+      "secondKind": "via",
+      "second": 134,
+      "net": "GPIO_PB2",
+      "otherNet": "GPIO_PE11",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 457,
+      "secondKind": "wire",
+      "second": 532,
+      "net": "GPIO_PB2",
+      "otherNet": "GPIO_PE11",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.003425,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 457,
+      "secondKind": "wire",
+      "second": 531,
+      "net": "GPIO_PB2",
+      "otherNet": "GPIO_PE11",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 457,
+      "secondKind": "via",
+      "second": 40,
+      "net": "GPIO_PB2",
+      "otherNet": "GND",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 458,
+      "secondKind": "wire",
+      "second": 534,
+      "net": "GPIO_PB2",
+      "otherNet": "GPIO_PE11",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 458,
+      "secondKind": "wire",
+      "second": 537,
+      "net": "GPIO_PB2",
+      "otherNet": "GPIO_PE11",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 458,
+      "secondKind": "wire",
+      "second": 536,
+      "net": "GPIO_PB2",
+      "otherNet": "GPIO_PE11",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 458,
+      "secondKind": "wire",
+      "second": 535,
+      "net": "GPIO_PB2",
+      "otherNet": "GPIO_PE11",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 460,
+      "secondKind": "via",
+      "second": 45,
+      "net": "GPIO_PB9",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 460,
+      "secondKind": "via",
+      "second": 55,
+      "net": "GPIO_PB9",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 466,
+      "secondKind": "via",
+      "second": 68,
+      "net": "GPIO_PC1",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.11166,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 467,
+      "secondKind": "via",
+      "second": 68,
+      "net": "GPIO_PC1",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 468,
+      "secondKind": "via",
+      "second": 41,
+      "net": "GPIO_PC10",
+      "otherNet": "GND",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 475,
+      "secondKind": "via",
+      "second": 59,
+      "net": "GPIO_PC11",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 475,
+      "secondKind": "via",
+      "second": 58,
+      "net": "GPIO_PC11",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 475,
+      "secondKind": "via",
+      "second": 42,
+      "net": "GPIO_PC11",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 476,
+      "secondKind": "via",
+      "second": 42,
+      "net": "GPIO_PC11",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 479,
+      "secondKind": "via",
+      "second": 42,
+      "net": "GPIO_PC12",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.107668,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 480,
+      "secondKind": "via",
+      "second": 42,
+      "net": "GPIO_PC12",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.107668,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 488,
+      "secondKind": "via",
+      "second": 68,
+      "net": "GPIO_PC2",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 489,
+      "secondKind": "via",
+      "second": 68,
+      "net": "GPIO_PC3",
+      "otherNet": "GND",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 491,
+      "secondKind": "via",
+      "second": 62,
+      "net": "GPIO_PC4",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.013808,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 498,
+      "secondKind": "via",
+      "second": 73,
+      "net": "GPIO_PC7",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 500,
+      "secondKind": "wire",
+      "second": 932,
+      "net": "GPIO_PC7",
+      "otherNet": "SPI_SCK_MCU",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.10959,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 500,
+      "secondKind": "via",
+      "second": 199,
+      "net": "GPIO_PC7",
+      "otherNet": "SPI_SCK_MCU",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 501,
+      "secondKind": "via",
+      "second": 52,
+      "net": "GPIO_PC7",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 510,
+      "secondKind": "wire",
+      "second": 1095,
+      "net": "GPIO_PD2",
+      "otherNet": "USB_RST_N",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 510,
+      "secondKind": "wire",
+      "second": 1094,
+      "net": "GPIO_PD2",
+      "otherNet": "USB_RST_N",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 514,
+      "secondKind": "via",
+      "second": 66,
+      "net": "GPIO_PD7",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 514,
+      "secondKind": "via",
+      "second": 60,
+      "net": "GPIO_PD7",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 515,
+      "secondKind": "via",
+      "second": 59,
+      "net": "GPIO_PD7",
+      "otherNet": "GND",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.083603,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 530,
+      "secondKind": "via",
+      "second": 110,
+      "net": "GPIO_PE11",
+      "otherNet": "GPIO_PB2",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.079977,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 531,
+      "secondKind": "via",
+      "second": 111,
+      "net": "GPIO_PE11",
+      "otherNet": "GPIO_PB2",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 531,
+      "secondKind": "via",
+      "second": 110,
+      "net": "GPIO_PE11",
+      "otherNet": "GPIO_PB2",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.066841,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 531,
+      "secondKind": "wire",
+      "second": 591,
+      "net": "GPIO_PE11",
+      "otherNet": "GPIO_PE9",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 536,
+      "secondKind": "wire",
+      "second": 587,
+      "net": "GPIO_PE11",
+      "otherNet": "GPIO_PE8",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 537,
+      "secondKind": "via",
+      "second": 109,
+      "net": "GPIO_PE11",
+      "otherNet": "GPIO_PB2",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 537,
+      "secondKind": "wire",
+      "second": 587,
+      "net": "GPIO_PE11",
+      "otherNet": "GPIO_PE8",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 537,
+      "secondKind": "via",
+      "second": 165,
+      "net": "GPIO_PE11",
+      "otherNet": "LIN_EN",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.086487,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 539,
+      "secondKind": "via",
+      "second": 136,
+      "net": "GPIO_PE11",
+      "otherNet": "GPIO_PE12",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 539,
+      "secondKind": "wire",
+      "second": 555,
+      "net": "GPIO_PE11",
+      "otherNet": "GPIO_PE12",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 540,
+      "secondKind": "via",
+      "second": 136,
+      "net": "GPIO_PE11",
+      "otherNet": "GPIO_PE12",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 540,
+      "secondKind": "wire",
+      "second": 555,
+      "net": "GPIO_PE11",
+      "otherNet": "GPIO_PE12",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.10409,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 545,
+      "secondKind": "via",
+      "second": 137,
+      "net": "GPIO_PE11",
+      "otherNet": "GPIO_PE13",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.121973,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 546,
+      "secondKind": "via",
+      "second": 137,
+      "net": "GPIO_PE11",
+      "otherNet": "GPIO_PE13",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.119355,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 547,
+      "secondKind": "via",
+      "second": 137,
+      "net": "GPIO_PE11",
+      "otherNet": "GPIO_PE13",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.068555,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 548,
+      "secondKind": "via",
+      "second": 137,
+      "net": "GPIO_PE11",
+      "otherNet": "GPIO_PE13",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.068555,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 550,
+      "secondKind": "via",
+      "second": 137,
+      "net": "GPIO_PE11",
+      "otherNet": "GPIO_PE13",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.017755,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 552,
+      "secondKind": "via",
+      "second": 136,
+      "net": "GPIO_PE11",
+      "otherNet": "GPIO_PE12",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.04368,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 553,
+      "secondKind": "via",
+      "second": 136,
+      "net": "GPIO_PE11",
+      "otherNet": "GPIO_PE12",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.029785,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 556,
+      "secondKind": "via",
+      "second": 134,
+      "net": "GPIO_PE13",
+      "otherNet": "GPIO_PE11",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.024384,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 571,
+      "secondKind": "via",
+      "second": 43,
+      "net": "GPIO_PE15",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 581,
+      "secondKind": "via",
+      "second": 64,
+      "net": "GPIO_PE7",
+      "otherNet": "GND",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 582,
+      "secondKind": "via",
+      "second": 51,
+      "net": "GPIO_PE7",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.000891,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 582,
+      "secondKind": "via",
+      "second": 69,
+      "net": "GPIO_PE7",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 583,
+      "secondKind": "via",
+      "second": 69,
+      "net": "GPIO_PE7",
+      "otherNet": "GND",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 588,
+      "secondKind": "via",
+      "second": 51,
+      "net": "GPIO_PE8",
+      "otherNet": "GND",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 590,
+      "secondKind": "via",
+      "second": 133,
+      "net": "GPIO_PE9",
+      "otherNet": "GPIO_PE11",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 619,
+      "secondKind": "via",
+      "second": 53,
+      "net": "I2C_SDA",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 619,
+      "secondKind": "via",
+      "second": 57,
+      "net": "I2C_SDA",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 623,
+      "secondKind": "via",
+      "second": 57,
+      "net": "JNTRST",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.041367,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 627,
+      "secondKind": "via",
+      "second": 57,
+      "net": "JNTRST",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.041367,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 629,
+      "secondKind": "via",
+      "second": 49,
+      "net": "JTDI",
+      "otherNet": "GND",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 630,
+      "secondKind": "via",
+      "second": 44,
+      "net": "JTDI",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 660,
+      "secondKind": "via",
+      "second": 43,
+      "net": "LIN_EN",
+      "otherNet": "GND",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 665,
+      "secondKind": "via",
+      "second": 50,
+      "net": "LIN_MASTER_JP",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 668,
+      "secondKind": "wire",
+      "second": 755,
+      "net": "LIN_PULLUP",
+      "otherNet": "SPI_MISO_MCU",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 668,
+      "secondKind": "wire",
+      "second": 754,
+      "net": "LIN_PULLUP",
+      "otherNet": "SPI_MISO_MCU",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 668,
+      "secondKind": "wire",
+      "second": 753,
+      "net": "LIN_PULLUP",
+      "otherNet": "SPI_MISO_MCU",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 670,
+      "secondKind": "wire",
+      "second": 755,
+      "net": "LIN_PULLUP",
+      "otherNet": "SPI_MISO_MCU",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 670,
+      "secondKind": "wire",
+      "second": 754,
+      "net": "LIN_PULLUP",
+      "otherNet": "SPI_MISO_MCU",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 675,
+      "secondKind": "via",
+      "second": 199,
+      "net": "LIN_RX",
+      "otherNet": "SPI_SCK_MCU",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 706,
+      "secondKind": "via",
+      "second": 58,
+      "net": "MCU_CON_TX",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 710,
+      "secondKind": "via",
+      "second": 55,
+      "net": "NRST",
+      "otherNet": "GND",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 732,
+      "secondKind": "via",
+      "second": 54,
+      "net": "SPI_CS1",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 732,
+      "secondKind": "via",
+      "second": 61,
+      "net": "SPI_CS1",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.056972,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 736,
+      "secondKind": "wire",
+      "second": 810,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.013386,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 736,
+      "secondKind": "wire",
+      "second": 809,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.013386,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 736,
+      "secondKind": "wire",
+      "second": 808,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 736,
+      "secondKind": "wire",
+      "second": 807,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 736,
+      "secondKind": "wire",
+      "second": 806,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 736,
+      "secondKind": "wire",
+      "second": 805,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 736,
+      "secondKind": "wire",
+      "second": 804,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 736,
+      "secondKind": "wire",
+      "second": 803,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 736,
+      "secondKind": "wire",
+      "second": 802,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 736,
+      "secondKind": "wire",
+      "second": 801,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 736,
+      "secondKind": "wire",
+      "second": 800,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 736,
+      "secondKind": "wire",
+      "second": 799,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 736,
+      "secondKind": "wire",
+      "second": 798,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 736,
+      "secondKind": "wire",
+      "second": 797,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 736,
+      "secondKind": "wire",
+      "second": 796,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 736,
+      "secondKind": "wire",
+      "second": 795,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.013386,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 736,
+      "secondKind": "wire",
+      "second": 794,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.013411,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 736,
+      "secondKind": "wire",
+      "second": 793,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.061646,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 736,
+      "secondKind": "wire",
+      "second": 792,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.061646,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 736,
+      "secondKind": "wire",
+      "second": 791,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.112446,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 736,
+      "secondKind": "wire",
+      "second": 790,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.112446,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "via",
+      "second": 196,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 836,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 841,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 842,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 843,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 844,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 845,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.099066,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 846,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.09906,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 847,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 848,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 849,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 850,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 851,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 852,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 853,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 854,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 855,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 856,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 857,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 858,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 859,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 860,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 837,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 838,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 839,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 840,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 861,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 862,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 863,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 864,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 737,
+      "secondKind": "wire",
+      "second": 865,
+      "net": "SPI_MISO",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 746,
+      "secondKind": "wire",
+      "second": 767,
+      "net": "SPI_MISO_MCU",
+      "otherNet": "SPI_MOSI_MCU",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 747,
+      "secondKind": "wire",
+      "second": 767,
+      "net": "SPI_MISO_MCU",
+      "otherNet": "SPI_MOSI_MCU",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 748,
+      "secondKind": "wire",
+      "second": 767,
+      "net": "SPI_MISO_MCU",
+      "otherNet": "SPI_MOSI_MCU",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 749,
+      "secondKind": "wire",
+      "second": 767,
+      "net": "SPI_MISO_MCU",
+      "otherNet": "SPI_MOSI_MCU",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.133262,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 750,
+      "secondKind": "wire",
+      "second": 767,
+      "net": "SPI_MISO_MCU",
+      "otherNet": "SPI_MOSI_MCU",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.133262,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 753,
+      "secondKind": "via",
+      "second": 171,
+      "net": "SPI_MISO_MCU",
+      "otherNet": "LIN_PULLUP",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 754,
+      "secondKind": "via",
+      "second": 171,
+      "net": "SPI_MISO_MCU",
+      "otherNet": "LIN_PULLUP",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 765,
+      "secondKind": "via",
+      "second": 197,
+      "net": "SPI_MOSI_MCU",
+      "otherNet": "SPI_SCK_MCU",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.114021,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 765,
+      "secondKind": "via",
+      "second": 198,
+      "net": "SPI_MOSI_MCU",
+      "otherNet": "SPI_SCK_MCU",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 765,
+      "secondKind": "wire",
+      "second": 905,
+      "net": "SPI_MOSI_MCU",
+      "otherNet": "SPI_SCK_MCU",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 765,
+      "secondKind": "wire",
+      "second": 906,
+      "net": "SPI_MOSI_MCU",
+      "otherNet": "SPI_SCK_MCU",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 767,
+      "secondKind": "wire",
+      "second": 903,
+      "net": "SPI_MOSI_MCU",
+      "otherNet": "SPI_SCK_MCU",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 767,
+      "secondKind": "wire",
+      "second": 902,
+      "net": "SPI_MOSI_MCU",
+      "otherNet": "SPI_SCK_MCU",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 767,
+      "secondKind": "wire",
+      "second": 901,
+      "net": "SPI_MOSI_MCU",
+      "otherNet": "SPI_SCK_MCU",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 767,
+      "secondKind": "wire",
+      "second": 900,
+      "net": "SPI_MOSI_MCU",
+      "otherNet": "SPI_SCK_MCU",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 767,
+      "secondKind": "via",
+      "second": 197,
+      "net": "SPI_MOSI_MCU",
+      "otherNet": "SPI_SCK_MCU",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 767,
+      "secondKind": "via",
+      "second": 198,
+      "net": "SPI_MOSI_MCU",
+      "otherNet": "SPI_SCK_MCU",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 903,
+      "secondKind": "via",
+      "second": 192,
+      "net": "SPI_SCK_MCU",
+      "otherNet": "SPI_MOSI_MCU",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.115632,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 903,
+      "secondKind": "via",
+      "second": 171,
+      "net": "SPI_SCK_MCU",
+      "otherNet": "LIN_PULLUP",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 904,
+      "secondKind": "via",
+      "second": 192,
+      "net": "SPI_SCK_MCU",
+      "otherNet": "SPI_MOSI_MCU",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 905,
+      "secondKind": "via",
+      "second": 192,
+      "net": "SPI_SCK_MCU",
+      "otherNet": "SPI_MOSI_MCU",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 906,
+      "secondKind": "via",
+      "second": 192,
+      "net": "SPI_SCK_MCU",
+      "otherNet": "SPI_MOSI_MCU",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 906,
+      "secondKind": "via",
+      "second": 171,
+      "net": "SPI_SCK_MCU",
+      "otherNet": "LIN_PULLUP",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 945,
+      "secondKind": "via",
+      "second": 133,
+      "net": "STATUS_LED",
+      "otherNet": "GPIO_PE11",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 946,
+      "secondKind": "via",
+      "second": 51,
+      "net": "STATUS_LED",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.015113,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 947,
+      "secondKind": "via",
+      "second": 51,
+      "net": "STATUS_LED",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.015113,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 952,
+      "secondKind": "via",
+      "second": 73,
+      "net": "SWCLK_TCK",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.113868,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 958,
+      "secondKind": "via",
+      "second": 58,
+      "net": "SWDIO_TMS",
+      "otherNet": "GND",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 978,
+      "secondKind": "via",
+      "second": 73,
+      "net": "SYS_FAULT_N",
+      "otherNet": "GND",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 988,
+      "secondKind": "via",
+      "second": 61,
+      "net": "UART_CTS_MCU",
+      "otherNet": "GND",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 989,
+      "secondKind": "via",
+      "second": 61,
+      "net": "UART_CTS_MCU",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1033,
+      "secondKind": "via",
+      "second": 54,
+      "net": "USB_ACTIVE",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1033,
+      "secondKind": "via",
+      "second": 61,
+      "net": "USB_ACTIVE",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1033,
+      "secondKind": "via",
+      "second": 66,
+      "net": "USB_ACTIVE",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1033,
+      "secondKind": "via",
+      "second": 246,
+      "net": "USB_ACTIVE",
+      "otherNet": "USB_RST_N",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1036,
+      "secondKind": "via",
+      "second": 65,
+      "net": "USB_ACTIVE",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.11656,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1092,
+      "secondKind": "wire",
+      "second": 1098,
+      "net": "USB_RST_N",
+      "otherNet": "USB_VBUS_SENSE",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.003633,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1093,
+      "secondKind": "wire",
+      "second": 1098,
+      "net": "USB_RST_N",
+      "otherNet": "USB_VBUS_SENSE",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1094,
+      "secondKind": "via",
+      "second": 32,
+      "net": "USB_RST_N",
+      "otherNet": "CP_TX",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1097,
+      "secondKind": "via",
+      "second": 32,
+      "net": "USB_RST_N",
+      "otherNet": "CP_TX",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1098,
+      "secondKind": "via",
+      "second": 65,
+      "net": "USB_VBUS_SENSE",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1105,
+      "secondKind": "via",
+      "second": 71,
+      "net": "USER_BTN",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.128473,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "via_drill_spacing",
+      "first": 13,
+      "second": 73,
+      "net": "BOOT0",
+      "otherNet": "GND",
+      "actualMm": 0.039797,
+      "requiredMm": 0.3
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "via",
+      "first": 13,
+      "secondKind": "via",
+      "second": 73,
+      "net": "BOOT0",
+      "otherNet": "GND",
+      "layers": [
+        1,
+        2,
+        15,
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "via_drill_spacing",
+      "first": 32,
+      "second": 247,
+      "net": "CP_TX",
+      "otherNet": "USB_RST_N",
+      "actualMm": 0.062052,
+      "requiredMm": 0.3
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "via",
+      "first": 32,
+      "secondKind": "via",
+      "second": 247,
+      "net": "CP_TX",
+      "otherNet": "USB_RST_N",
+      "layers": [
+        1,
+        2,
+        15,
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "via",
+      "first": 37,
+      "secondKind": "via",
+      "second": 48,
+      "net": "DUT_FAULT_N",
+      "otherNet": "GND",
+      "layers": [
+        1,
+        2,
+        15,
+        16
+      ],
+      "actualMm": 0.137163,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "via",
+      "first": 38,
+      "secondKind": "via",
+      "second": 63,
+      "net": "DUT_ILIM",
+      "otherNet": "GND",
+      "layers": [
+        1,
+        2,
+        15,
+        16
+      ],
+      "actualMm": 0.023721,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "via_drill_spacing",
+      "first": 40,
+      "second": 112,
+      "net": "GND",
+      "otherNet": "GPIO_PB2",
+      "actualMm": -0.104846,
+      "requiredMm": 0.3
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "via",
+      "first": 40,
+      "secondKind": "via",
+      "second": 112,
+      "net": "GND",
+      "otherNet": "GPIO_PB2",
+      "layers": [
+        1,
+        2,
+        15,
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "via_drill_spacing",
+      "first": 41,
+      "second": 104,
+      "net": "GND",
+      "otherNet": "GPIO_PA12",
+      "actualMm": 0.028918,
+      "requiredMm": 0.3
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "via",
+      "first": 41,
+      "secondKind": "via",
+      "second": 104,
+      "net": "GND",
+      "otherNet": "GPIO_PA12",
+      "layers": [
+        1,
+        2,
+        15,
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "via_drill_spacing",
+      "first": 46,
+      "second": 127,
+      "net": "GND",
+      "otherNet": "GPIO_PC9",
+      "actualMm": 0.295769,
+      "requiredMm": 0.3
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "via",
+      "first": 46,
+      "secondKind": "via",
+      "second": 127,
+      "net": "GND",
+      "otherNet": "GPIO_PC9",
+      "layers": [
+        1,
+        2,
+        15,
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "via",
+      "first": 58,
+      "secondKind": "via",
+      "second": 176,
+      "net": "GND",
+      "otherNet": "MCU_CON_TX",
+      "layers": [
+        1,
+        2,
+        15,
+        16
+      ],
+      "actualMm": 0.139399,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "via_drill_spacing",
+      "first": 59,
+      "second": 130,
+      "net": "GND",
+      "otherNet": "GPIO_PD7",
+      "actualMm": 0.292405,
+      "requiredMm": 0.3
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "via",
+      "first": 59,
+      "secondKind": "via",
+      "second": 130,
+      "net": "GND",
+      "otherNet": "GPIO_PD7",
+      "layers": [
+        1,
+        2,
+        15,
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "via_drill_spacing",
+      "first": 69,
+      "second": 151,
+      "net": "GND",
+      "otherNet": "GPIO_PE7",
+      "actualMm": -0.12576,
+      "requiredMm": 0.3
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "via",
+      "first": 69,
+      "secondKind": "via",
+      "second": 151,
+      "net": "GND",
+      "otherNet": "GPIO_PE7",
+      "layers": [
+        1,
+        2,
+        15,
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "via",
+      "first": 133,
+      "secondKind": "via",
+      "second": 155,
+      "net": "GPIO_PE11",
+      "otherNet": "GPIO_PE9",
+      "layers": [
+        1,
+        2,
+        15,
+        16
+      ],
+      "actualMm": 0.000286,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "via_drill_spacing",
+      "first": 135,
+      "second": 137,
+      "net": "GPIO_PE11",
+      "otherNet": "GPIO_PE13",
+      "actualMm": 0.296082,
+      "requiredMm": 0.3
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "via",
+      "first": 135,
+      "secondKind": "via",
+      "second": 137,
+      "net": "GPIO_PE11",
+      "otherNet": "GPIO_PE13",
+      "layers": [
+        1,
+        2,
+        15,
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "via",
+      "first": 172,
+      "secondKind": "via",
+      "second": 199,
+      "net": "LIN_RX",
+      "otherNet": "SPI_SCK_MCU",
+      "layers": [
+        1,
+        2,
+        15,
+        16
+      ],
+      "actualMm": 0.084018,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "copper_to_board_edge",
+      "kind": "via",
+      "identity": 185,
+      "net": "SPI_MISO"
+    },
+    {
+      "check": "copper_to_board_edge",
+      "kind": "via",
+      "identity": 191,
+      "net": "SPI_MOSI"
+    },
+    {
+      "check": "via_drill_spacing",
+      "first": 192,
+      "second": 197,
+      "net": "SPI_MOSI_MCU",
+      "otherNet": "SPI_SCK_MCU",
+      "actualMm": 0.191744,
+      "requiredMm": 0.3
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "via",
+      "first": 192,
+      "secondKind": "via",
+      "second": 197,
+      "net": "SPI_MOSI_MCU",
+      "otherNet": "SPI_SCK_MCU",
+      "layers": [
+        1,
+        2,
+        15,
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "via_drill_spacing",
+      "first": 192,
+      "second": 198,
+      "net": "SPI_MOSI_MCU",
+      "otherNet": "SPI_SCK_MCU",
+      "actualMm": -0.186212,
+      "requiredMm": 0.3
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "via",
+      "first": 192,
+      "secondKind": "via",
+      "second": 198,
+      "net": "SPI_MOSI_MCU",
+      "otherNet": "SPI_SCK_MCU",
+      "layers": [
+        1,
+        2,
+        15,
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    }
+  ],
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/revc-mature-native-ground-overlay/route.ses": "b779daa1081b261110d596cc5aae618e524b9284267bb98cf98200d90421ca7a",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "a6190e130266572054ff25608a985d975ba1705d9b3a52a109ba7ffa8e9d1838",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "9beda31dac69e0e356bc34c8cac6a46579bc360a42e49268a4f758ae96532eed",
+    "reports/revc-native-width-fixed-state.json": "aeaad4ac663d402575c81fb88d292b79110e343e69faa4e8eca9d50f37f644a5",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "835be5cc03f038ca72e8f7706f80acb9edcd360ffae40260d8ea98ccf2477d14"
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "mcu": "STM32G431VBT6",
+  "lcsc": "C529359",
+  "packagePins": {
+    "100": "VDD",
+    "99": "VSS",
+    "98": "PE1",
+    "97": "PE0",
+    "96": "PB9",
+    "95": "PB8-BOOT0",
+    "94": "PB7",
+    "93": "PB6",
+    "92": "PB5",
+    "91": "PB4",
+    "90": "PB3",
+    "89": "PD7",
+    "88": "PD6",
+    "87": "PD5",
+    "86": "PD4",
+    "85": "PD3",
+    "84": "PD2",
+    "83": "PD1",
+    "82": "PD0",
+    "81": "PC12",
+    "80": "PC11",
+    "79": "PC10",
+    "78": "PA15",
+    "77": "PA14",
+    "76": "PA13",
+    "75": "VDD",
+    "74": "VSS",
+    "73": "PA12",
+    "72": "PA11",
+    "71": "PA10",
+    "70": "PA9",
+    "69": "PA8",
+    "68": "PC9",
+    "67": "PC8",
+    "66": "PC7",
+    "65": "PC6",
+    "64": "VDD",
+    "63": "VSS",
+    "62": "PD15",
+    "61": "PD14",
+    "60": "PD13",
+    "59": "PD12",
+    "58": "PD11",
+    "57": "PD10",
+    "56": "PD9",
+    "55": "PD8",
+    "54": "PB15",
+    "53": "PB14",
+    "52": "PB13",
+    "51": "PB12",
+    "50": "PB11",
+    "49": "VDD",
+    "48": "VSS",
+    "47": "PB10",
+    "46": "PE15",
+    "45": "PE14",
+    "44": "PE13",
+    "43": "PE12",
+    "42": "PE11",
+    "41": "PE10",
+    "40": "PE9",
+    "39": "PE8",
+    "38": "PE7",
+    "37": "VDDA",
+    "36": "VREF+",
+    "35": "VSSA",
+    "34": "PB2",
+    "33": "PB1",
+    "32": "PB0",
+    "31": "PC5",
+    "30": "PC4",
+    "29": "PA7",
+    "28": "PA6",
+    "27": "PA5",
+    "26": "PA4",
+    "25": "PA3",
+    "24": "VDD",
+    "23": "VSS",
+    "22": "PA2",
+    "21": "PA1",
+    "20": "PA0",
+    "19": "PF2",
+    "18": "PC3",
+    "17": "PC2",
+    "16": "PC1",
+    "15": "PC0",
+    "14": "PG10-NRST",
+    "13": "PF1-OSC_OUT",
+    "12": "PF0-OSC_IN",
+    "11": "PF10",
+    "10": "PF9",
+    "9": "PC15-OSC32_OUT",
+    "8": "PC14-OSC32_IN",
+    "7": "PC13",
+    "6": "VBAT",
+    "5": "PE6",
+    "4": "PE5",
+    "3": "PE4",
+    "2": "PE3",
+    "1": "PE2"
+  },
+  "peripheralAssignments": [
+    {
+      "peripheral": "SPI1",
+      "af": 5,
+      "pins": {
+        "26": "SPI_CS0_MCU",
+        "27": "SPI_SCK_MCU",
+        "28": "SPI_MISO_MCU",
+        "29": "SPI_MOSI_MCU"
+      },
+      "sourcePages": [
+        60
+      ]
+    },
+    {
+      "peripheral": "USART1",
+      "af": 7,
+      "pins": {
+        "70": "MCU_CON_TX",
+        "71": "MCU_CON_RX"
+      },
+      "sourcePages": [
+        60
+      ]
+    },
+    {
+      "peripheral": "USART2",
+      "af": 7,
+      "pins": {
+        "85": "UART_CTS_MCU",
+        "86": "UART_RTS_MCU",
+        "87": "UART_TX_MCU",
+        "88": "UART_RX_MCU"
+      },
+      "sourcePages": [
+        64,
+        65
+      ]
+    },
+    {
+      "peripheral": "USART3 LIN",
+      "af": 7,
+      "pins": {
+        "55": "LIN_TX",
+        "56": "LIN_RX"
+      },
+      "sourcePages": [
+        65
+      ]
+    },
+    {
+      "peripheral": "FDCAN1",
+      "af": 9,
+      "pins": {
+        "82": "CAN_RX",
+        "83": "CAN_TX"
+      },
+      "sourcePages": [
+        64
+      ]
+    },
+    {
+      "peripheral": "I2C3",
+      "af": 8,
+      "pins": {
+        "67": "I2C_SCL",
+        "68": "I2C_SDA"
+      },
+      "sourcePages": [
+        63
+      ]
+    },
+    {
+      "peripheral": "SWD/JTAG",
+      "af": 0,
+      "pins": {
+        "76": "SWDIO_TMS",
+        "77": "SWCLK_TCK",
+        "78": "JTDI",
+        "90": "SWO_JTDO",
+        "91": "JNTRST"
+      },
+      "sourcePages": [
+        61,
+        62
+      ]
+    }
+  ],
+  "gpio": {
+    "65": "GPIO_PC6",
+    "66": "GPIO_PC7",
+    "93": "GPIO_PB6",
+    "94": "GPIO_PB7",
+    "1": "GPIO_PE2",
+    "2": "GPIO_PE3",
+    "3": "GPIO_PE4",
+    "4": "GPIO_PE5",
+    "5": "GPIO_PE6",
+    "7": "GPIO_PC13",
+    "8": "GPIO_PC14",
+    "9": "GPIO_PC15",
+    "10": "GPIO_PF9",
+    "11": "GPIO_PF10",
+    "13": "GPIO_PF1",
+    "15": "GPIO_PC0",
+    "16": "GPIO_PC1",
+    "17": "GPIO_PC2",
+    "18": "GPIO_PC3",
+    "19": "GPIO_PF2",
+    "20": "GPIO_PA0",
+    "21": "GPIO_PA1",
+    "22": "GPIO_PA2",
+    "25": "GPIO_PA3",
+    "30": "GPIO_PC4",
+    "31": "GPIO_PC5",
+    "32": "GPIO_PB0",
+    "33": "GPIO_PB1",
+    "34": "GPIO_PB2",
+    "38": "GPIO_PE7",
+    "39": "GPIO_PE8",
+    "40": "GPIO_PE9",
+    "41": "GPIO_PE10",
+    "42": "GPIO_PE11",
+    "43": "GPIO_PE12",
+    "44": "GPIO_PE13",
+    "45": "GPIO_PE14",
+    "46": "GPIO_PE15",
+    "47": "GPIO_PB10",
+    "50": "GPIO_PB11",
+    "51": "GPIO_PB12",
+    "52": "GPIO_PB13",
+    "53": "GPIO_PB14",
+    "54": "GPIO_PB15",
+    "72": "GPIO_PA11",
+    "73": "GPIO_PA12",
+    "79": "GPIO_PC10",
+    "80": "GPIO_PC11",
+    "81": "GPIO_PC12",
+    "84": "GPIO_PD2",
+    "89": "GPIO_PD7",
+    "96": "GPIO_PB9",
+    "97": "GPIO_PE0",
+    "98": "GPIO_PE1"
+  },
+  "i2cMigration": "PC8/PC9 AF8 I2C3; PB6/PB7 become GPIO",
+  "firmwareRequirements": [
+    "128 KiB Flash, 32 KiB SRAM",
+    "USART3 LIN mode",
+    "HSE bypass for oscillator module",
+    "Preserve SWD/JTAG and PB8 BOOT0"
+  ]
+}

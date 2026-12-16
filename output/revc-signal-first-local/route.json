@@ -1,0 +1,99 @@
+{
+  "results": [
+    {
+      "net": "JTDI",
+      "components": 2,
+      "message": "no path after 723 nodes"
+    },
+    {
+      "net": "USB_RST_N",
+      "components": 2,
+      "message": "no path after 157 nodes"
+    },
+    {
+      "net": "UART_TX_MCU",
+      "components": 2,
+      "message": "no path after 57626 nodes"
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "components": 2,
+      "message": "no path after 57627 nodes"
+    },
+    {
+      "net": "I2C_SCL",
+      "components": 2,
+      "message": "no path after 8949 nodes"
+    },
+    {
+      "net": "I2C_SDA",
+      "components": 2,
+      "message": "no path after 8946 nodes"
+    },
+    {
+      "net": "GPIO_PA11",
+      "components": 2,
+      "message": "no path after 183 nodes"
+    },
+    {
+      "net": "GPIO_PC7",
+      "components": 2,
+      "message": "no path after 154 nodes"
+    },
+    {
+      "net": "GPIO_PE15",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PE14",
+      "components": 2,
+      "message": "no path after 14375 nodes"
+    },
+    {
+      "net": "GPIO_PE10",
+      "components": 2,
+      "message": "no path after 343 nodes"
+    },
+    {
+      "net": "GPIO_PB2",
+      "components": 2,
+      "message": "no path after 122570 nodes"
+    },
+    {
+      "net": "GPIO_PB0",
+      "components": 2,
+      "message": "no path after 55026 nodes"
+    }
+  ],
+  "wires": 821,
+  "vias": 210,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/revc-signal-first-routed/route.ses",
+    "analysis": "output/revc-signal-first-routed/analysis/report.json",
+    "destination": "output/revc-signal-first-local/route.ses",
+    "negotiate": false,
+    "pitch": 0.05,
+    "net": [],
+    "iterations": 20,
+    "ripup_scope": "object",
+    "protect_repairs": true,
+    "release_seed_signals": false,
+    "native_rules_state": "reports/revc-completion-fanout-state.json"
+  },
+  "sourceHashes": {
+    "output/revc-signal-first-routed/route.ses": "06348ec0e559d5c9bef8ff7ba2caa7c652f0ccb1afa7179f71713b9d073de61e",
+    "output/revc-signal-first-routed/analysis/report.json": "336777332fff91d0d86361233f18f185c141c8b20af183c0ac99149b71de8535",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "58ad6aa70be22b541a196ca75cb3b192c75de6a965c13fbc73b9d0cbb932f173",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/board-geometry.json": "a6190e130266572054ff25608a985d975ba1705d9b3a52a109ba7ffa8e9d1838",
+    "design/revc-power-pours.json": "f71f9b948408f3273aa8f5405534a34b3f03813326bbdef1bd7912d5fdf557d6",
+    "reports/revc-completion-fanout-state.json": "606232ebb38545ac81cd1b9f7d8091fc6be52debb9cd09a13714f74fa09a509f",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "73695f9354b5bda291578ecd1c5aa2e455f583cc317ab85c7b8aaea6491a3bb5"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "5ecbd5067de6fb4691b9809b126ea6279729cabb62b017ed6445cf3a22d83259"
+}

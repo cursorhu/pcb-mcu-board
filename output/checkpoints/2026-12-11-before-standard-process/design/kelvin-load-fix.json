@@ -1,0 +1,92 @@
+{
+  "deleteLines": [
+    {
+      "id": "17abc3faf8b754d0",
+      "net": "+3V3"
+    },
+    {
+      "id": "833f7dd4cd99b6fa",
+      "net": "+3V3"
+    }
+  ],
+  "deleteVias": [
+    {
+      "id": "014f42713ba7d325",
+      "net": "+3V3"
+    }
+  ],
+  "vias": [
+    {
+      "name": "BUCK_OUTPUT_LOAD",
+      "net": "+3V3",
+      "xMm": -9.9,
+      "yMm": 26.5,
+      "diameterMil": 24,
+      "drillMil": 12
+    }
+  ],
+  "routes": [
+    {
+      "name": "buck-output-load-cap-first",
+      "net": "+3V3",
+      "layer": 1,
+      "widthMil": 24,
+      "path": [
+        "C23.1",
+        "BUCK_OUTPUT_LOAD"
+      ]
+    },
+    {
+      "name": "buck-output-load-bottom",
+      "net": "+3V3",
+      "layer": 2,
+      "widthMil": 16,
+      "path": [
+        [
+          -17.30502,
+          22.59076
+        ],
+        [
+          -17.3,
+          22.6
+        ],
+        [
+          -16.8,
+          23.1
+        ],
+        [
+          -15.9,
+          23.1
+        ],
+        [
+          -14.65,
+          24.35
+        ],
+        [
+          -14.6,
+          24.35
+        ],
+        [
+          -12.5,
+          26.45
+        ],
+        [
+          -9.95,
+          26.45
+        ],
+        [
+          -9.9,
+          26.5
+        ],
+        "BUCK_OUTPUT_LOAD"
+      ]
+    }
+  ],
+  "search": {
+    "pitchMm": 0.05,
+    "clearanceMm": 0.16256,
+    "edgeSamplingMarginMm": 0.04035533905932737,
+    "nodes": 149,
+    "corners": 8
+  }
+}

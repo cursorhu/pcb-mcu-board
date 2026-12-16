@@ -1,0 +1,5 @@
+{
+  "reason": "Three loaded clearance conflicts; superseded by clean salvage candidate",
+  "action": "SIGTERM router child; evidence retained",
+  "nativeImportPerformed": false
+}

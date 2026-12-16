@@ -1,0 +1,57 @@
+(session route
+  (base_design route)
+  (placement
+    (resolution mil 1000)
+    (component u1
+      (place u1 0 0 front 0)
+    )
+  )
+  (was_is
+  )
+  (routes 
+    (resolution mil 1000)
+    (parser
+      (host_cad "EasyEDA Pro")
+      (host_version "4.1.126")
+    )
+    (library_out 
+      (padstack via0
+        (shape
+          (circle TopLayer 24000 0 0)
+        )
+        (shape
+          (circle Inner1 24000 0 0)
+        )
+        (shape
+          (circle Inner2 24000 0 0)
+        )
+        (shape
+          (circle BottomLayer 24000 0 0)
+        )
+      )
+    )
+    (network_out
+      (net "SYS_FAULT_N"
+        (wire (path BottomLayer 6000 296400 766200 274300 788300) (type protect))
+        (wire (path BottomLayer 6000 274300 788300 274300 801200) (type protect))
+        (wire (path BottomLayer 6000 301200 801200 274300 801200) (type protect))
+        (wire (path Inner2 6000 951600 745400 937600 731400) (type protect))
+        (wire (path Inner2 6000 937600 731400 682700 731400) (type protect))
+        (wire (path Inner2 6000 682700 731400 626557 675257) (type protect))
+        (wire (path Inner2 6000 626557 675257 494543 675257) (type protect))
+        (wire (path Inner2 6000 494543 675257 427600 742200) (type protect))
+        (wire (path Inner2 6000 427600 742200 320400 742200) (type protect))
+        (wire (path Inner2 6000 320400 742200 296400 766200) (type protect))
+        (wire (path TopLayer 6000 1023600 1013800 1023600 971600) (type protect))
+        (wire (path TopLayer 6000 1023600 971600 958500 906500) (type protect))
+        (wire (path TopLayer 6000 958500 906500 958500 752300) (type protect))
+        (wire (path TopLayer 6000 958500 752300 951600 745400) (type protect))
+        (wire (path TopLayer 6000 285300 754400 296400 765500) (type protect))
+        (wire (path TopLayer 6000 296400 765500 296400 766200) (type protect))
+        (wire (path TopLayer 6000 285300 728400 285300 754400) (type protect))
+        (via via0 951600 745400 (type protect))
+        (via via0 296400 766200 (type protect))
+      )
+    )
+  )
+)

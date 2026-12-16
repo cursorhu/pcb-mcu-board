@@ -11,7 +11,13 @@ parser.add_argument('--native', default='reports/pcb-pad-audit.json')
 parser.add_argument('--out', default='reports/board-edge-pad-audit.json')
 arguments = parser.parse_args()
 
-floorplan = json.loads(Path('output/pcb-work/floorplan.json').read_text())
+geometry_path = Path('design/board-geometry.json')
+if geometry_path.exists():
+    geometry = json.loads(geometry_path.read_text())
+    half_x, half_y = geometry['width'] / .0508, geometry['height'] / .0508
+else:
+    floorplan = json.loads(Path('output/pcb-work/floorplan.json').read_text())
+    half_x, half_y = floorplan['board_half_x'], floorplan['board_half_y']
 source_path = Path('output/pcb-work/work/board.json') if arguments.moves else Path(arguments.native)
 raw = json.loads(source_path.read_text())
 if arguments.moves:
@@ -22,8 +28,6 @@ else:
     board = {'comps': [dict(des=part['ref'], x=part['x'], y=part['y'], rot=part['rotation'],
                            pins=[{**pin, 'n': pin['number']} for pin in part['pins']])
                        for part in raw['value']['parts']]}
-half_x = floorplan['board_half_x']
-half_y = floorplan['board_half_y']
 requested_moves = {}
 if arguments.moves:
     move_data = json.loads(Path(arguments.moves).read_text())

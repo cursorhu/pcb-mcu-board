@@ -1,0 +1,16 @@
+[
+  {
+    "id": "alps-skrpace010",
+    "url": "https://item.szlcsc.com/datasheet/SKRPACE010/151122.html",
+    "catalog_page": true,
+    "manufacturer": "ALPS ALPINE",
+    "mpn": "SKRPACE010",
+    "purpose": "Confirm compact tactile switch dimensions, terminal grouping and recommended land pattern",
+    "retrieved_at": "2026-12-11T04:07:41.752100+00:00",
+    "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20171113/C139797_15105612676371115729.pdf",
+    "status": "downloaded-and-pdf-validated",
+    "path": "docs/evidence/alps-skrpace010.pdf",
+    "sha256": "20b96ea8bf53e52e76fd81d8b985675137e8cd5e59ae57fb5840ae4eee746321",
+    "bytes": 665252
+  }
+]

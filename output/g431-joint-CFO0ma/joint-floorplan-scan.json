@@ -1,0 +1,91 @@
+{
+  "place": {
+    "U4": [
+      -3.8,
+      0.25,
+      180,
+      2
+    ],
+    "R15": [
+      -3.2,
+      -2.8,
+      0,
+      2
+    ],
+    "R16": [
+      -12.1,
+      -1.25,
+      0,
+      2
+    ],
+    "R32": [
+      -2.95,
+      -4.65,
+      90,
+      2
+    ],
+    "R33": [
+      -6.65,
+      -3.05,
+      0,
+      2
+    ],
+    "C3": [
+      -3.95,
+      3.5,
+      0,
+      2
+    ]
+  },
+  "drop": [
+    "MCU_CON_RX",
+    "MCU_CON_TX",
+    "CP_RX",
+    "CP_TX",
+    "SPI_CS1_MCU",
+    "UART_TX_MCU",
+    "GPIO_PC6",
+    "GPIO_PC7",
+    "USER_BTN",
+    "GPIO_PD7",
+    "GPIO_PB6"
+  ],
+  "release": [
+    "GND",
+    "+3V3",
+    "+5V_SYS",
+    "I2C_SDA",
+    "I2C_SCL",
+    "SPI_CS1",
+    "UART_TX",
+    "GPIO_PC12",
+    "GPIO_PC11",
+    "GPIO_PC10",
+    "GPIO_PD2",
+    "UART_RTS_MCU",
+    "UART_RX_MCU",
+    "UART_CTS_MCU",
+    "NRST",
+    "JTDI",
+    "SYS_FAULT_N",
+    "DUT_FAULT_N",
+    "DUT_EN",
+    "GPIO_PA11",
+    "GPIO_PA12",
+    "GPIO_PB12",
+    "GPIO_PB13",
+    "GPIO_PB14",
+    "GPIO_PB15",
+    "GPIO_PE15",
+    "SPI_MOSI",
+    "SPI_SCK",
+    "BOOT0",
+    "CAN_TX",
+    "STATUS_LED",
+    "GPIO_PE8",
+    "GPIO_PE11",
+    "GPIO_PE12",
+    "SPI_CS0",
+    "SWO_JTDO"
+  ]
+}

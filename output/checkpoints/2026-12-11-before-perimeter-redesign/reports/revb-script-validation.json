@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-10",
+  "pythonSyntaxFiles": 29,
+  "edaAsyncSyntaxFiles": 34,
+  "nodeModules": [
+    "scripts/eda-invoke.mjs",
+    "scripts/export-manufacturing.mjs"
+  ],
+  "gitDiffCheck": "passed",
+  "programmaticReview": "passed",
+  "fabricationReleaseGate": "pending_8_required_signoffs"
+}

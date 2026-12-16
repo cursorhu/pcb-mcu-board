@@ -1,0 +1,59 @@
+{
+  "options": {
+    "dsn": "output/g431-edge-width-corrected/route.dsn",
+    "session": "output/g431-no-ripup-completion/route.ses",
+    "destination": "output/g431-resume/route.dsn",
+    "drop_normal_net": [],
+    "release_signals": true,
+    "native_rules_state": "reports/g431-matched-native-state.json",
+    "mechanical_guards": false,
+    "restore_native_seed": "reports/g431-matched-native-state.json",
+    "replace_net": [
+      "USB_DP",
+      "USB_DM"
+    ]
+  },
+  "counts": {
+    "protect": {
+      "wires": 261,
+      "vias": 41
+    },
+    "normal": {
+      "wires": 417,
+      "vias": 145
+    }
+  },
+  "dropped": [],
+  "sourceHashes": {
+    "output/g431-edge-width-corrected/route.dsn": "89d6dc417218b7f8736d511dfb4750b83a43be1e2a8bc1c378efca5104e4e76a",
+    "output/g431-no-ripup-completion/route.ses": "7f0751db08508b20d91830532ce86e5bf319142941ef45065dc89fcd9a48c702",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/seed-revc-session-dsn.py": "335e75af89a4b18a07acf95b3f367cc0c6e12ec742bde317123457790d51f41b",
+    "reports/g431-matched-native-state.json": "833945fe555119238af2cbe9a73a75bde0236266cd8943ac74bfb8c7c25b9195"
+  },
+  "enforcedNativeMinimumWidthsMil": {
+    "+3V3": 5.999999999999999,
+    "VDDA_3V3": 8.0,
+    "VREF_3V3": 8.0,
+    "VBUS_USB": 8.0,
+    "+5V_SYS": 8.0,
+    "+5V_DUT": 8.0,
+    "LIN_VSUP": 8.0,
+    "CAN_H": 10.0,
+    "CAN_L": 10.0,
+    "LIN_12V_IN": 8.0,
+    "LIN_BUS": 10.0,
+    "LIN_PULLUP": 10.0,
+    "CAN_TERM": 10.0,
+    "BUCK_SW": 8.0
+  },
+  "mechanicalGuards": 0,
+  "restoredNativeSeed": {
+    "path": "reports/g431-matched-native-state.json",
+    "sha256": "833945fe555119238af2cbe9a73a75bde0236266cd8943ac74bfb8c7c25b9195",
+    "lines": 179,
+    "vias": 41
+  },
+  "sha256": "2a14dc208c9874bfc231468743126e44e750c526e7296d42e726a4df11b1fa9c",
+  "nativeImportPerformed": false,
+  "fabricationReleased": false
+}

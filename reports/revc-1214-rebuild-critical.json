@@ -1,0 +1,62 @@
+{
+  "options": {
+    "state": "reports/revc-1214-pc6-native-state.json",
+    "template": "output/revc-1214-pc6-transaction/overlay.ses",
+    "destination": "output/revc-1214-rebuild/critical.ses",
+    "replace_session": null,
+    "replace_net": [],
+    "select_net": [
+      "+3V3",
+      "+5V_DUT",
+      "+5V_SYS",
+      "BUCK_PG",
+      "BUCK_SW",
+      "CAN_H",
+      "CAN_L",
+      "CAN_RX",
+      "GND",
+      "HSE_CLK",
+      "HSE_SRC",
+      "LIN_12V_IN",
+      "LIN_BUS",
+      "LIN_VSUP",
+      "USB_3V3",
+      "USB_DM",
+      "USB_DP",
+      "VBUS_USB",
+      "VDDA_3V3",
+      "VREF_3V3"
+    ],
+    "copper_type": "protect"
+  },
+  "selectedNets": [
+    "+3V3",
+    "+5V_DUT",
+    "+5V_SYS",
+    "BUCK_PG",
+    "BUCK_SW",
+    "CAN_H",
+    "CAN_L",
+    "CAN_RX",
+    "GND",
+    "HSE_CLK",
+    "HSE_SRC",
+    "LIN_12V_IN",
+    "LIN_BUS",
+    "LIN_VSUP",
+    "USB_3V3",
+    "USB_DM",
+    "USB_DP",
+    "VBUS_USB",
+    "VDDA_3V3",
+    "VREF_3V3"
+  ],
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "reports/revc-1214-pc6-native-state.json": "d03b9b1a3e6579d245a95341fcba85e57dc01926839d647802973ebd3b4cad3e",
+    "output/revc-1214-pc6-transaction/overlay.ses": "880e3910638cf066fe42355a851b2bc7dded2cfada595dcc7d5c549d54fd62aa",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/native-revc-session.py": "468c635c2cf6794867c8d70b8f3758f07f0e12686e2861168205392dbf2aed63"
+  },
+  "sha256": "33e7895f9f33f02b75d298fdbe93a38148b3f04c1aa830eaa669ff66d3219837"
+}

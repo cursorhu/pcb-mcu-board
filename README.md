@@ -1,29 +1,15 @@
 # MCU 外设测试开发板
 
-## 交付目标
+四层 EasyEDA Pro 开发板，用于 UART、SPI、I²C、LIN 和 CAN 外设测试，集成 USB Type-C 供电、USB 转串口和 SWD/JTAG。
 
-四层 MCU 开发板，EasyEDA Pro 原生工程，覆盖 UART、SPI、I²C、LIN、CAN 外设测试，集成 USB Type-C 供电、USB 转串口和 SWD/JTAG 调试接口。
-
-## 当前进度
-
-工程阶段：五页原理图、102 个器件；逐脚网表审计与严格 ERC 通过。100×80mm 四层 PCB 已完成布线与双内层 GND 铺铜，原生 DRC 与未连线清零。Gerber、钻孔、BOM、CPL 和 iBOM 已导出为审查版。投板放行：待完成。
-
-原生工程：`output/easyeda-pro/mcu-peripheral-test-board/MCU Peripheral Test Board.eprj3`。
-电气计算：`python3 scripts/check-electrical-limits.py`；网表检查：`python3 scripts/audit-netlist.py`。
-PCB 检查：`python3 scripts/audit-pcb.py`；制造数据检查：`python3 scripts/audit-manufacturing.py`。
-
-完整刷新原生检查与审查导出：`bash scripts/refresh-review.sh`；复跑已存原生结果的离线审计：`bash scripts/check-review.sh`。
-投板门禁：`python3 scripts/audit-release.py --require-release`；当前返回未放行。工程和制造文件散列见 `output/review/candidate-manifest.json`。
-
-审查文件：`output/manufacturing-review/`。剩余放行项见 `docs/reviews/release-status.md`；人工视觉复核为必验项。
-人工交接与签署：`docs/reviews/human-review-handoff.md`、`docs/reviews/release-signoff.json`。
+**当前为 RevC：原理图已重绘，XH 接口已同步至 PCB，布线闭合，待生产放行。** 原生工程位于 `output/easyeda-pro/mcu-peripheral-test-board/MCU Peripheral Test Board.eprj3`，其中 PCB 文件沿用 `RevA` 文件名，不代表设计版本。
 
 | 内容 | 入口 |
 | --- | --- |
-| 用户要求与验收条件 | [docs/requirements.md](docs/requirements.md) |
-| 设计依据与证据 | [docs/evidence/README.md](docs/evidence/README.md) |
-| 工程决策 | [docs/design/decisions.md](docs/design/decisions.md) |
-| 放行检查 | [docs/reviews/release-checklist.md](docs/reviews/release-checklist.md) |
-| 本地设计技能 | [skills/easyeda-hardware-design/SKILL.md](skills/easyeda-hardware-design/SKILL.md) |
-| 会话交接记录 | [codex-context/README.md](codex-context/README.md) |
-
+| 各版本需求与验收条件 | [需求](docs/requirements.md) |
+| 最终实现与当前设计 | [电路](docs/design/architecture.md) · [PCB](docs/design/pcb-layout.md) |
+| 硬件入门与历次优化 | [从原理图到首板](docs/hardware-design-guide.md) |
+| 当前问题与下一步 | [投板状态](docs/reviews/release-status.md) |
+| 放行与首板测试 | [放行检查](docs/reviews/release-checklist.md) · [首板测试](docs/reviews/bringup-test-plan.md) |
+| 设计依据与工程交接 | [证据索引](docs/evidence/README.md) · [工程上下文](codex-context/README.md) |
+| 工具与可复用规则 | [EasyEDA 技能](skills/easyeda-hardware-design/SKILL.md) |

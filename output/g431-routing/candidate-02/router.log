@@ -1,0 +1,12 @@
+2026-12-14 10:56:12.624 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-14 10:56:12.625 INFO   Hardware: 24 CPU cores, 32742 MB RAM
+2026-12-14 10:56:12.883 INFO   [1920C8\9469F6] Loading board file 'route-polygon.dsn'...
+2026-12-14 10:56:12.988 INFO   Auto-detected differential pair: USB (USB_DP, USB_DM)
+2026-12-14 10:56:12.989 INFO   [1920C8\9469F6] Job '1920C8\9469F6' started at 2026-12-14T02:56:12.989096032Z.
+2026-12-14 10:56:13.018 INFO   [1920C8\9469F6] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-14 10:56:13.070 INFO   [1920C8\9469F6] Auto-routing stage started on board '070ad2b73b07fc6db3c3763ae982ce52' with baseline score 170.39 for 233 unrouted items.
+2026-12-14 10:56:42.641 INFO   [1920C8\9469F6] Auto-routing pass #1 on board '070ad2b73b07fc6db3c3763ae982ce52' was completed in 29.55 seconds with score 539.94 (108 unrouted and 0 violations).
+2026-12-14 10:56:53.983 INFO   [1920C8\9469F6] Auto-routing pass #2 on board 'b77bdda77f7422281de4253569de641d' was completed in 11.30 seconds with score 574.01 (100 unrouted and 0 violations).
+2026-12-14 10:57:09.198 INFO   [1920C8\9469F6] Auto-routing pass #3 on board '03085965f1545afc4c68ddf62d171ff9' was completed in 15.16 seconds with score 599.57 (94 unrouted and 0 violations).
+2026-12-14 10:57:22.645 INFO   [1920C8\9469F6] Auto-routing pass #4 on board 'beaaded5e40c6cbbc481f9522d86e63b' was completed in 13.40 seconds with score 637.91 (85 unrouted and 0 violations).
+2026-12-14 10:57:35.343 INFO   [1920C8\9469F6] Auto-routing pass #5 on board '6151b2eb2c1d1fe56a996bd6569a5f16' was completed in 12.66 seconds with score 654.95 (81 unrouted and 0 violations).

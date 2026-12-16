@@ -2,7 +2,7 @@ const args = __CLI__.args;
 const tab = await eda.dmt_EditorControl.openDocument('d8438260eac7ffc6');
 if (!await eda.dmt_EditorControl.waitForDocumentReady(tab, 30000)) throw new Error('PCB unavailable');
 const seedLines = await eda.pcb_PrimitiveLine.getAll();
-for (const net of args.skipNets ?? []) {
+for (const net of args.requiredSeedNets ?? args.skipNets ?? []) {
   if (!seedLines.some(line=>line.net===net && [1,2].includes(line.layer))) throw new Error(`Protected net has no seed copper: ${net}`);
 }
 const seedDrc = await eda.pcb_Drc.checkDetailed();
@@ -55,12 +55,13 @@ globalThis.Worker.prototype.postMessage = function(payload,...options) {
   return originalPostMessage.call(this,payload,...options);
 };
 try {
-  job = await eda.pcb_Document.startAutoRouting({optimization:2,existingPrimitiveMode:'keep',engineConfig:args});
+  const {requiredSeedNets, ...engineConfig} = args;
+  job = await eda.pcb_Document.startAutoRouting({optimization:2,existingPrimitiveMode:'keep',engineConfig});
   if (!job?.jobId) throw new Error('Router returned no job handle');
   const deadline = Date.now()+480000;
   while (Date.now()<deadline) {
     const status = await eda.pcb_Document.getAutoJobStatus(job.jobId);
-    if (['completed','failed','cancelled'].includes(status.state)) {
+    if (['completed','failed','canceled','cancelled'].includes(status.state)) {
       await eda.pcb_Document.save();
       return {jobId:job.jobId,status,layerOrderCorrection,log:await eda.pcb_Document.getAutoJobLog(job.jobId)};
     }

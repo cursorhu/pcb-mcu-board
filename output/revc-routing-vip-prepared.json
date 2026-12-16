@@ -1,0 +1,39 @@
+classes rewritten: 128, no barrier keepout, npth expanded: 2
+planes: GND@Inner1 (power), GND@Inner2 (power)
+{
+  "sourceExport": "output/revc-native-dsn.json",
+  "sourceSha256": "0151fd996aee85b4f5470ea9f5beb86d4746c2211576c0581ca496a0e22090c5",
+  "preparedSha256": "f55b196bd6bd059171ab0ce4eda771d0cbb343619f5081f490822b397c3f1903",
+  "preservedWiringSha256": "ab8b769a46e573fe9fd75041ecbe16c9be69e6210d3ea0d05bd7c530d68957ee",
+  "movableSignalPrimitiveCount": 0,
+  "protectedNets": [
+    "+3V3",
+    "+5V_DUT",
+    "+5V_SYS",
+    "BUCK_PG",
+    "BUCK_SW",
+    "CAN_H",
+    "CAN_L",
+    "GND",
+    "HSE_CLK",
+    "HSE_SRC",
+    "LIN_12V_IN",
+    "LIN_BUS",
+    "LIN_VSUP",
+    "USB_3V3",
+    "USB_DM",
+    "USB_DP",
+    "VBUS_USB",
+    "VDDA_3V3",
+    "VREF_3V3"
+  ],
+  "signalLayers": [
+    "TopLayer",
+    "BottomLayer"
+  ],
+  "groundPlaneLayers": [
+    "Inner1",
+    "Inner2"
+  ],
+  "preparedDsn": "output/revc-routing-vip/seed.dsn"
+}

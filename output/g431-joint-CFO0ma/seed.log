@@ -1,0 +1,37 @@
+{"net": "CP_RX", "sourcePins": ["U4.3"], "targetPins": ["U2.25"], "reachable": {"BottomLayer": {"count": 1770, "boundsMm": [-10.549999999999816, 7.250000000000373, -7.049999999999766, 10.300000000000416], "viaSites": 0}}}
+CP_RX 2 no path after 1770 nodes
+{"net": "GPIO_PB6", "sourcePins": ["U1.93"], "targetPins": ["J12.5"], "reachable": {"TopLayer": {"count": 2144, "boundsMm": [-6.59999999999976, -9.449999999999864, -1.5999999999996888, -6.599999999999824], "viaSites": 0}}}
+GPIO_PB6 2 no path after 2144 nodes
+{"net": "GPIO_PC6", "sourcePins": ["U1.65"], "targetPins": ["J11.24"], "reachable": {"TopLayer": {"count": 144, "boundsMm": [-6.6499999999997605, 3.0500000000003133, -5.699999999999747, 4.300000000000331], "viaSites": 0}}}
+GPIO_PC6 2 no path after 144 nodes
+{"net": "GPIO_PC7", "sourcePins": ["U1.66"], "targetPins": ["J11.27"], "reachable": {"TopLayer": {"count": 4422, "boundsMm": [-8.099999999999781, 2.8500000000003105, -2.749999999999705, 10.400000000000418], "viaSites": 61}, "Inner2": {"count": 5771, "boundsMm": [-7.049999999999766, 4.550000000000335, -1.8499999999996923, 14.750000000000476], "viaSites": 61}, "BottomLayer": {"count": 2007, "boundsMm": [-7.049999999999766, 8.850000000000396, -0.44999999999967244, 14.750000000000476], "viaSites": 61}}}
+GPIO_PC7 2 no path after 12200 nodes
+{"net": "GPIO_PD7", "sourcePins": ["U1.89"], "targetPins": ["J12.3"], "reachable": {"TopLayer": {"count": 2018, "boundsMm": [-6.59999999999976, -9.449999999999864, -3.8499999999997208, -4.999999999999801], "viaSites": 0}}}
+GPIO_PD7 2 no path after 2018 nodes
+{"net": "MCU_CON_RX", "sourcePins": ["U4.6"], "targetPins": ["U1.71"], "reachable": {"BottomLayer": {"count": 610, "boundsMm": [-12.89999999999985, 8.100000000000385, -10.649999999999817, 10.750000000000423], "viaSites": 0}}}
+MCU_CON_RX 2 no path after 610 nodes
+{"net": "MCU_CON_TX", "sourcePins": ["U1.70"], "targetPins": ["R15.1", "U4.5"], "reachable": {"TopLayer": {"count": 347, "boundsMm": [-8.74999999999979, 1.0000000000002842, -6.349999999999756, 2.80000000000031], "viaSites": 0}}}
+MCU_CON_TX 2 no path after 347 nodes
+{"net": "SPI_CS1_MCU", "sourcePins": ["U1.92"], "targetPins": ["R32.1"], "reachable": {"TopLayer": {"count": 2173, "boundsMm": [-6.59999999999976, -9.449999999999864, -1.5999999999996888, -6.599999999999824], "viaSites": 0}}}
+SPI_CS1_MCU 2 no path after 2173 nodes
+{"net": "SYS_EN", "sourcePins": ["R16.1"], "targetPins": ["JP1.2", "U5.3"], "reachable": {"TopLayer": {"count": 1015, "boundsMm": [-16.5499999999999, -1.049999999999745, -13.099999999999852, 2.7000623958883807e-13], "viaSites": 0}}}
+SYS_EN 2 no path after 1015 nodes
+{"net": "UART_TX_MCU", "sourcePins": ["U1.87"], "targetPins": ["R33.1"], "reachable": {"TopLayer": {"count": 627, "boundsMm": [-6.449999999999758, -6.9999999999998295, -4.399999999999729, -4.999999999999801], "viaSites": 0}}}
+UART_TX_MCU 2 no path after 627 nodes
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["R8.2", "SW3.1", "SW3.2"], "reachable": {"TopLayer": {"count": 365, "boundsMm": [-8.399999999999785, 1.0000000000002842, -6.349999999999756, 3.1500000000003148], "viaSites": 0}}}
+USER_BTN 2 no path after 365 nodes
+Traceback (most recent call last):
+  File "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-CFO0ma/complete-revc-session.py", line 525, in <module>
+    destination.with_suffix('.json').write_text(json.dumps(dict(results=results,wires=len(extra_wires),vias=len(extra_vias),pendingNets=queue_nets,ripCounts=dict(rip_counts),options=vars(arguments),sourceHashes={str(path):hashlib.sha256(path.read_bytes()).hexdigest() for path in source_paths},nativeImportPerformed=False,fabricationReleased=False,sha256=hashlib.sha256(result.encode()).hexdigest()),indent=2)+'\n')
+                                                                                                                                                                                                                                             ^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1021, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-CFO0ma/pcb_drill_geometry.py'
+
+real	0m13.642s
+user	0m13.477s
+sys	0m0.149s

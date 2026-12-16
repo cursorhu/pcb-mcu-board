@@ -1,0 +1,68 @@
+{
+  "results": [
+    {
+      "net": "SWO_JTDO",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 2,
+      "message": "no path after 7196 nodes"
+    },
+    {
+      "net": "I2C_SCL",
+      "components": 2,
+      "message": "ok"
+    }
+  ],
+  "wires": 1714,
+  "vias": 216,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/g431-close-1214/repair-GPIO_PB6/01/local-repair.ses",
+    "analysis": "output/g431-close-1214/repair-GPIO_PB6/01/repair/analysis/report.json",
+    "destination": "output/g431-close-1214/repair-GPIO_PB6/01/final.ses",
+    "negotiate": false,
+    "pitch": 0.045,
+    "net": [
+      "I2C_SCL",
+      "JNTRST",
+      "SWO_JTDO"
+    ],
+    "drop_normal_net": [],
+    "drop_net": [],
+    "iterations": 12,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": false,
+    "native_rules_state": "reports/g431-current-native-state.json",
+    "power_spec": "design/g431-power-pours.json",
+    "try_all_clusters": true,
+    "diagnostics": false,
+    "model": "reports/revc-board-model.json",
+    "ground_backbone": false,
+    "prune_orphans": true,
+    "signal_width_mm": 0.1397
+  },
+  "sourceHashes": {
+    "output/g431-close-1214/repair-GPIO_PB6/01/local-repair.ses": "4f008f12f951c2b0861d531db9f25576a44b30e0ce5391be1b6e3b8fd4c41571",
+    "output/g431-close-1214/repair-GPIO_PB6/01/repair/analysis/report.json": "6a4831e2737ced3d8d59e9cf2883c5eaad783c3c4e01def8a53e4b288be9ed5e",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "025140f2591aa5802cb4a4910b201ba69d3c124537cd26383bf0fccae26a177a",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/pcb_drill_geometry.py": "b20a067ef0869ea49daa29769ad3d405bcfb1a86c8775963da9c1ad3c7735d36",
+    "reports/revc-board-model.json": "e1a150843a66bc36a6a1d1cbb73e95efd9fedaa63558e192dd1773cc7894ee44",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "reports/g431-current-native-state.json": "7037977aef6a95258e17bad8da1e8b4f99b2f22f038a91d8cda29112a4c1d4bc",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "71e94798e1ed01f462b4c70d0e95db4948257dda140545f006e9bfe6c4b78275"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "b10ddcbec336e3bcc4dbf727553e501130cd10bb105729488c87201c3d8362d0"
+}

@@ -1,0 +1,55 @@
+{
+  "routes": [
+    {
+      "name": "C18-vbus",
+      "net": "VBUS_USB",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        [
+          -15.26,
+          2.38
+        ],
+        [
+          -15.32,
+          2.44
+        ],
+        [
+          -15.32,
+          2.74
+        ]
+      ]
+    },
+    {
+      "name": "C18-ground-stub",
+      "net": "GND",
+      "layer": 1,
+      "widthMil": 6,
+      "path": [
+        [
+          -13.85114,
+          3.03022
+        ],
+        [
+          -13.40114,
+          3.03022
+        ]
+      ]
+    },
+    {
+      "name": "C16-ground-extension",
+      "net": "GND",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        [
+          -14.69852026,
+          5.7984009
+        ],
+        "C16.2"
+      ]
+    }
+  ],
+  "vias": [],
+  "unit": "mm"
+}

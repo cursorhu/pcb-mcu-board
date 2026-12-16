@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"default\": \"freerouting\",\n  \"routers\": {\n    \"freerouting\": {\n      \"error\": \"The operation was aborted due to timeout\",\n      \"name\": \"freerouting\",\n      \"version\": \"2.6.0\",\n      \"path\": null,\n      \"source\": \"missing\",\n      \"dir\": \"/home/iauser/.local/share/easyeda-mcp/routers/freerouting-2.6.0\",\n      \"asset\": \"freerouting-cli-2.6.0-linux-x64.tar.gz\",\n      \"home\": \"https://github.com/freerouting/freerouting\",\n      \"license\": \"GPL-3.0\"\n    },\n    \"fastroute\": {\n      \"version\": \"0.1.16\",\n      \"path\": null,\n      \"source\": \"missing\",\n      \"downloaded\": false,\n      \"home\": \"https://github.com/parisxmas/fastroute\",\n      \"license\": \"GPL-3.0\"\n    }\n  }\n}"
+    }
+  ]
+}

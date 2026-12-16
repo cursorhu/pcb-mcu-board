@@ -8,7 +8,7 @@ for (const specification of __CLI__.args.pours) {
   const previous = existing.find(pour=>new RegExp(`^${specification.name}[0-9]*$`).test(pour.getState_PourName()));
   const pour = previous
     ? await eda.pcb_PrimitivePour.modify(previous.getState_PrimitiveId(),{complexPolygon:polygon,preserveSilos:false})
-    : await eda.pcb_PrimitivePour.create(specification.net,specification.layer,polygon,'solid',false,specification.name,0,6,true);
+    : await eda.pcb_PrimitivePour.create(specification.net,specification.layer,polygon,'solid',false,specification.name,specification.priority ?? 0,6,true);
   if (!pour) throw new Error(`Power pour creation failed: ${specification.name}`);
   made.push({id:pour.getState_PrimitiveId(),...specification});
 }

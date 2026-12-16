@@ -1,0 +1,5 @@
+{"net": "VBUS_USB", "sourcePins": ["R11.1"], "targetPins": ["C13.1", "C14.1", "J3.B4A9", "U2.7", "U3.5", "U5.1"], "reachable": {"TopLayer": {"count": 412, "boundsMm": [-5.780000000000381, 6.099999999999461, -3.920000000000421, 7.659999999999428], "viaSites": 0}}}
+VBUS_USB 4 ok
+{"net": "VBUS_USB", "sourcePins": ["R11.1"], "targetPins": ["C13.1", "C14.1", "C18.1", "J3.B4A9", "U2.7", "U3.5", "U5.1"], "reachable": {"TopLayer": {"count": 412, "boundsMm": [-5.780000000000381, 6.099999999999461, -3.920000000000421, 7.659999999999428], "viaSites": 0}}}
+{"net": "VBUS_USB", "sourcePins": ["J3.A4B9"], "targetPins": ["C13.1", "C14.1", "C18.1", "J3.B4A9", "U2.7", "U3.5", "U5.1"], "reachable": {"TopLayer": {"count": 283, "boundsMm": [-19.0400000000001, 10.479999999999368, -16.760000000000147, 11.439999999999348], "viaSites": 0}}}
+VBUS_USB 3 no path after 283 nodes

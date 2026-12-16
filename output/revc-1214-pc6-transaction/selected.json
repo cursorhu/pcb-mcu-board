@@ -1,0 +1,44 @@
+{
+  "options": {
+    "state": "reports/revc-2026-12-14-start-state.json",
+    "template": "output/revc-1214-pc6-transaction/overlay.ses",
+    "destination": "output/revc-1214-pc6-transaction/selected.ses",
+    "replace_session": "output/revc-1214-pc6-transaction/overlay.ses",
+    "replace_net": [
+      "GPIO_PC12",
+      "GPIO_PC6",
+      "GPIO_PC8",
+      "GPIO_PC9",
+      "MCU_CON_RX",
+      "MCU_CON_TX",
+      "USER_BTN"
+    ],
+    "select_net": [
+      "GPIO_PC12",
+      "GPIO_PC6",
+      "GPIO_PC8",
+      "GPIO_PC9",
+      "MCU_CON_RX",
+      "MCU_CON_TX",
+      "USER_BTN"
+    ],
+    "copper_type": "protect"
+  },
+  "selectedNets": [
+    "GPIO_PC12",
+    "GPIO_PC6",
+    "GPIO_PC8",
+    "GPIO_PC9",
+    "MCU_CON_RX",
+    "MCU_CON_TX",
+    "USER_BTN"
+  ],
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "reports/revc-2026-12-14-start-state.json": "775d068ec2f14c68ea29deacf4ab294f367699b6475354e8d4eab90c13c7711f",
+    "output/revc-1214-pc6-transaction/overlay.ses": "880e3910638cf066fe42355a851b2bc7dded2cfada595dcc7d5c549d54fd62aa",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/native-revc-session.py": "468c635c2cf6794867c8d70b8f3758f07f0e12686e2861168205392dbf2aed63"
+  },
+  "sha256": "fda3473f61826355f40381e925b52d5779e7ad4121b1a8314f54e4f0c114f2e9"
+}

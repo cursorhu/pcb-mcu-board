@@ -1,0 +1,65 @@
+{
+  "passed": false,
+  "session": "output/g431-fanout-rebuild-fEIyvL/u4-pack-0/merge-SYS_FAULT_N.ses",
+  "wires": 1631,
+  "vias": 218,
+  "issueCounts": {
+    "foreign_copper_clearance": 3
+  },
+  "issues": [
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1413,
+      "secondKind": "wire",
+      "second": 1495,
+      "net": "SYS_FAULT_N",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1413,
+      "secondKind": "via",
+      "second": 214,
+      "net": "SYS_FAULT_N",
+      "otherNet": "VBUS_USB",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1413,
+      "secondKind": "wire",
+      "second": 1609,
+      "net": "SYS_FAULT_N",
+      "otherNet": "VBUS_USB",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    }
+  ],
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/g431-fanout-rebuild-fEIyvL/u4-pack-0/merge-SYS_FAULT_N.ses": "c2e7df1478ca8874b95b4b6442b622808e114e464aafab50401aa3ec0a7b7bce",
+    "output/g431-fanout-rebuild-fEIyvL/u4-pack-0/model.json": "02af189262cf33d88396e65799fc00544ac54ecb402944a97f38a073ea634a25",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "8c8a850bab536a0dd4f9af9f45c2b4f39fcf3a33306a299a93daa488ce9f5cca",
+    "reports/g431-current-native-state.json": "6b79e19a0ae94a4e74e06fcf07cd7043964b5a437cfc7c61e1a1d01681b86228",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "62dbdf9698b25010deca3cdc26a9b0b2caa188005a2d5fe1db5944e4a58de08d"
+  }
+}

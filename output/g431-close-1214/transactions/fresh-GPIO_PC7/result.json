@@ -1,0 +1,57 @@
+{
+  "baseline": {
+    "GND": 18,
+    "VBUS_USB": 3,
+    "USB_ACTIVE": 1,
+    "USB_VBUS_SENSE": 2,
+    "USB_RST_N": 1,
+    "SPI_CS1_MCU": 1,
+    "UART_TX_MCU": 1,
+    "MCU_CON_RX": 1,
+    "GPIO_PC6": 1,
+    "GPIO_PC7": 1,
+    "GPIO_PD7": 1,
+    "GPIO_PB6": 1
+  },
+  "candidate": {
+    "GND": 76,
+    "VBUS_USB": 1,
+    "JTDI": 1,
+    "SWO_JTDO": 1,
+    "USB_CC1": 1,
+    "SYS_EN": 2,
+    "USB_VBUS_SENSE": 1,
+    "USB_RST_N": 1,
+    "MCU_CON_TX": 1,
+    "SYS_FAULT_N": 2,
+    "DUT_ILIM": 1,
+    "UART_RTS": 1,
+    "UART_RTS_MCU": 1,
+    "UART_CTS_MCU": 1,
+    "I2C_SCL": 1,
+    "I2C_SDA": 1,
+    "CP_RX": 1,
+    "CP_TX": 1,
+    "GPIO_PC11": 1,
+    "GPIO_PD2": 1
+  },
+  "steps": [
+    {
+      "nets": [
+        "GPIO_PC7"
+      ],
+      "session": "output/g431-close-1214/transactions/fresh-GPIO_PC7/01/route.ses",
+      "geometryPassed": false,
+      "blockingScopeChange": [
+        "GND",
+        "GPIO_PA11",
+        "GPIO_PC10",
+        "MCU_CON_TX",
+        "SYS_EN",
+        "USER_BTN"
+      ]
+    }
+  ],
+  "passed": false,
+  "nativeImportPerformed": false
+}

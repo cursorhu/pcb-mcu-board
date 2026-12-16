@@ -1,0 +1,65 @@
+{
+  "passed": false,
+  "session": "output/g431-edge-routing/candidate-01/route.ses",
+  "wires": 667,
+  "vias": 171,
+  "issueCounts": {
+    "track_width": 6
+  },
+  "issues": [
+    {
+      "check": "track_width",
+      "wire": 345,
+      "net": "LIN_PULLUP",
+      "actualMm": 0.15239999999999998,
+      "requiredMm": 0.254
+    },
+    {
+      "check": "track_width",
+      "wire": 346,
+      "net": "LIN_PULLUP",
+      "actualMm": 0.15239999999999998,
+      "requiredMm": 0.254
+    },
+    {
+      "check": "track_width",
+      "wire": 347,
+      "net": "LIN_PULLUP",
+      "actualMm": 0.15239999999999998,
+      "requiredMm": 0.254
+    },
+    {
+      "check": "track_width",
+      "wire": 348,
+      "net": "LIN_PULLUP",
+      "actualMm": 0.15239999999999998,
+      "requiredMm": 0.254
+    },
+    {
+      "check": "track_width",
+      "wire": 404,
+      "net": "CAN_TERM",
+      "actualMm": 0.15239999999999998,
+      "requiredMm": 0.254
+    },
+    {
+      "check": "track_width",
+      "wire": 405,
+      "net": "CAN_TERM",
+      "actualMm": 0.15239999999999998,
+      "requiredMm": 0.254
+    }
+  ],
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/g431-edge-routing/candidate-01/route.ses": "f088f0e5553ede0b14fb086a0fb5837c0a6f6523dba48ca01981523627e44ffe",
+    "reports/revc-board-model.json": "69c29878f55fdd6aa253c9a56d43f3b05ac5106b0ba7364a59c93196340aa2e6",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "6daf733500904116f30862cbecf17edaaeeea74761e39d6678969561ac66e0f0",
+    "reports/g431-header-edge-native-state.json": "b0e747ad799899bf2c708a9110f08b31f3dc83ac11ca873e2b14befb8fe7602a",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "6dbce950085865c253b38ed6f90ef9ace628700894dec4ac7a5a1fc9ac36aec2"
+  }
+}

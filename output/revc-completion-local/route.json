@@ -1,0 +1,62 @@
+{
+  "results": [
+    {
+      "net": "SPI_MOSI",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_TX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RX",
+      "components": 2,
+      "message": "no path after 627 nodes"
+    },
+    {
+      "net": "CAN_TX",
+      "components": 2,
+      "message": "no path after 596 nodes"
+    },
+    {
+      "net": "GPIO_PC5",
+      "components": 2,
+      "message": "no path after 1558 nodes"
+    }
+  ],
+  "wires": 755,
+  "vias": 173,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/revc-completion-authoritative-expanded-routed/route.ses",
+    "analysis": "output/revc-completion-authoritative-expanded-routed/analysis/report.json",
+    "destination": "output/revc-completion-local/route.ses",
+    "negotiate": false,
+    "pitch": 0.075,
+    "net": [
+      "CAN_TX",
+      "UART_TX_MCU",
+      "GPIO_PC5",
+      "SPI_MOSI",
+      "UART_RX"
+    ],
+    "iterations": 12,
+    "ripup_scope": "object",
+    "protect_repairs": false
+  },
+  "sourceHashes": {
+    "output/revc-completion-authoritative-expanded-routed/route.ses": "e01e3e531aa998dbbf93c458a9d6ac1ce4eafaa0481ed771daab1227c1759d6e",
+    "output/revc-completion-authoritative-expanded-routed/analysis/report.json": "04418ce095b03d01eb02c7c6c9a032aab01368642dd6d74692acbf457cf1102c",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "132486331fd7a5fa06131e30fb6ef12c3227db883ac3b902c46f93ea57664169",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/board-geometry.json": "a6190e130266572054ff25608a985d975ba1705d9b3a52a109ba7ffa8e9d1838",
+    "design/revc-power-pours.json": "f71f9b948408f3273aa8f5405534a34b3f03813326bbdef1bd7912d5fdf557d6",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "df83f64b112819767197536800a68f814cef4299da8a8829c409da3b14f4a32b"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "9e13a3baca3283a3b613daf11abe6e8521f249e20bc213e9713bad78b139d5cf"
+}

@@ -1,0 +1,37 @@
+{
+  "passed": false,
+  "session": "output/g431-fanout-rebuild-fEIyvL/usb12/seed.ses",
+  "wires": 1606,
+  "vias": 203,
+  "issueCounts": {
+    "foreign_copper_clearance": 1
+  },
+  "issues": [
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1500,
+      "secondKind": "via",
+      "second": 195,
+      "net": "USB_3V3",
+      "otherNet": "VBUS_USB",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.006807,
+      "requiredMm": 0.1524
+    }
+  ],
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/g431-fanout-rebuild-fEIyvL/usb12/seed.ses": "c284e8eb6c74f5623ef401714195274e0a210709c6f02a41cf692e0a10d64fd3",
+    "output/g431-fanout-rebuild-fEIyvL/usb12/model.json": "19646f07e3d882c9bf297eaf0de05d5ba69b47341495ff80f1d2c1f3213c0c4f",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "8c8a850bab536a0dd4f9af9f45c2b4f39fcf3a33306a299a93daa488ce9f5cca",
+    "reports/g431-current-native-state.json": "6b79e19a0ae94a4e74e06fcf07cd7043964b5a437cfc7c61e1a1d01681b86228",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "62dbdf9698b25010deca3cdc26a9b0b2caa188005a2d5fe1db5944e4a58de08d"
+  }
+}

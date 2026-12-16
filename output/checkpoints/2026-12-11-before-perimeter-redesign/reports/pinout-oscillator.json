@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"lcsc\": \"C6277872\",\n  \"name\": \"ASE-8.000MHZ-LC-T\",\n  \"manufacturer\": \"ABRACON\",\n  \"footprint\": \"SMD3225-4P\",\n  \"datasheet\": \"https://item.szlcsc.com/datasheet/ASE-8.000MHZ-LC-T/7224133.html\",\n  \"description\": \"频率:8MHz;工作电压:3.3V;工作电流:7mA;频率稳定度:±50ppm;\",\n  \"pinCount\": 4,\n  \"bbox\": {\n    \"minX\": -55,\n    \"maxX\": 55,\n    \"minY\": -5,\n    \"maxY\": 5\n  },\n  \"diodeHint\": null,\n  \"pins\": [\n    {\n      \"num\": \"1\",\n      \"name\": \"Tri/STBY\",\n      \"type\": \"Undefined\",\n      \"x\": -55,\n      \"y\": -5,\n      \"symRot\": 0\n    },\n    {\n      \"num\": \"2\",\n      \"name\": \"GND\",\n      \"type\": \"Undefined\",\n      \"x\": -55,\n      \"y\": 5,\n      \"symRot\": 0\n    },\n    {\n      \"num\": \"3\",\n      \"name\": \"OUT\",\n      \"type\": \"Undefined\",\n      \"x\": 55,\n      \"y\": 5,\n      \"symRot\": 180\n    },\n    {\n      \"num\": \"4\",\n      \"name\": \"VDD\",\n      \"type\": \"Undefined\",\n      \"x\": 55,\n      \"y\": -5,\n      \"symRot\": 180\n    }\n  ]\n}"
+    }
+  ]
+}

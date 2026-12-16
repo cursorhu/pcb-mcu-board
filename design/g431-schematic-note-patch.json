@@ -1,0 +1,18 @@
+{
+  "pages": [
+    {
+      "page": "88852289654435b6",
+      "replacements": {
+        "STM32G474VET6 | 3.3V logic | 8MHz HSE bypass": "STM32G431VBT6 | 3.3V logic | 8MHz HSE bypass",
+        "USART1 console; USART2 external; USART3 LIN; SPI1; I2C1; FDCAN1": "USART1 console; USART2 external; USART3 LIN; SPI1; I2C3 PC8/PC9 AF8; FDCAN1"
+      }
+    },
+    {
+      "page": "7fb9cbcac0222e84",
+      "replacements": {
+        "DUT supply is available at J4 only; external devices share board ground": "DUT 5V: J12.30, 100mA maximum; external devices share board ground",
+        "SPI master pins: SCK/MOSI/CS outputs, MISO input; UART TX/RTS outputs": "J11/J12 expose 54 GPIO; J13 groups UART/SPI/I2C; PC8/PC9 serve I2C3"
+      }
+    }
+  ]
+}

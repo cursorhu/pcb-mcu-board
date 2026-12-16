@@ -1,0 +1,28 @@
+{
+  "base": "output/revc-routing-standard-resume/mixed.dsn",
+  "session": "output/revc-routing-standard/route.ses",
+  "sourceSha256": "989ee50cd344b3bec79e59291cd224dd50e8c58ca5fb60e4b295a8da4f37e2ce",
+  "resultSha256": "956b020a1f979fd8f13eae761b865559c11fa527247ae99df65d21b7467f0aab",
+  "movableWires": 511,
+  "movableVias": 171,
+  "droppedNets": [
+    "GND"
+  ],
+  "rejectedVias": [
+    {
+      "net": "+3V3",
+      "padstack": "via0",
+      "x": 306.094,
+      "y": 663.717,
+      "type": null
+    },
+    {
+      "net": "NRST",
+      "padstack": "via0",
+      "x": 1023.465,
+      "y": 1212.69,
+      "type": null
+    }
+  ],
+  "fixedCopperPolicy": "Current native seed retained; only ordinary normal session copper appended"
+}

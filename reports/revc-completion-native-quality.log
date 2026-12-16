@@ -1,0 +1,11 @@
+{
+  "report": "reports/revc-completion-native-quality.json",
+  "metrics": {
+    "totalLengthMm": 264.874,
+    "segments": 199,
+    "vias": 51
+  },
+  "findings": 9,
+  "blockers": 1,
+  "qualityReviewClosed": false
+}

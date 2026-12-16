@@ -1,0 +1,29 @@
+{
+  "options": {
+    "state": "reports/revc-native-edge-via-refined-state.json",
+    "template": "output/revc-connectivity-integration/route.ses",
+    "destination": "output/revc-native-mechanical-nets/route.ses",
+    "replace_session": "output/revc-local-mechanical-repair-pb9/route.ses",
+    "replace_net": [
+      "SPI_MOSI",
+      "GPIO_PB9"
+    ],
+    "select_net": [
+      "SPI_MOSI",
+      "GPIO_PB9"
+    ]
+  },
+  "selectedNets": [
+    "GPIO_PB9",
+    "SPI_MOSI"
+  ],
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "reports/revc-native-edge-via-refined-state.json": "3542d571c15baafc1749fede177cdaa05649d5d89df8f1709407cb44d1887c34",
+    "output/revc-connectivity-integration/route.ses": "5e774322e16583d15d9eab33a938b70779aa7485ddb46e561787fccb1da075b1",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/native-revc-session.py": "a94fcdb9be62b31221af1c641c93b82245a0ecdd61f2587d7cfe56f088b8b4e4",
+    "output/revc-local-mechanical-repair-pb9/route.ses": "37ff9f8a3d9bfa2d5d158681ab28df28cd30cf9ad6c6022614739c75a37e9a8c"
+  },
+  "sha256": "38cf982013f44814486b0925f579136bffd096a076ef8f987b7e8d8af6dc3432"
+}

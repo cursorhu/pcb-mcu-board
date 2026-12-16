@@ -1,0 +1,24 @@
+{
+  "revision": "RevC",
+  "status": "g431_transformed_buck_loop_pours_pending_native_validation",
+  "pours": [
+    {
+      "name": "G431_BUCK_VIN",
+      "net": "+5V_SYS",
+      "layer": 2,
+      "x0": -5.900000003800001,
+      "x1": -0.30000000380000014,
+      "y0": 4.5500000061999994,
+      "y1": 7.0500000061999994
+    },
+    {
+      "name": "G431_BUCK_OUTPUT",
+      "net": "+3V3",
+      "layer": 2,
+      "x0": -16.1000000038,
+      "x1": -12.0000000038,
+      "y0": 4.150000006199999,
+      "y1": 6.8500000062
+    }
+  ]
+}

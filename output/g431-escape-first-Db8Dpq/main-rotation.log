@@ -1,0 +1,49 @@
+{
+  "boardSizeMm": [
+    48,
+    39
+  ],
+  "mcu": "STM32G431VBT6",
+  "actualRotation": 45,
+  "gpioCount": 54,
+  "scope": "Unrouted straight-line geometry only; both angles use the same MCU center, header positions and minimum squared-distance assignment method",
+  "scenarios": {
+    "0": {
+      "samePinAssignment": {
+        "totalAirwireMm": 809.912261,
+        "longestAirwireMm": 25.755783,
+        "squaredDistanceObjectiveMm2": 13308.039605,
+        "straightAirwireCrossings": 92
+      },
+      "optimizedAssignment": {
+        "totalAirwireMm": 684.409608,
+        "longestAirwireMm": 21.62922,
+        "squaredDistanceObjectiveMm2": 9449.720903,
+        "straightAirwireCrossings": 33
+      },
+      "optimizedPinChanges": 53
+    },
+    "45": {
+      "samePinAssignment": {
+        "totalAirwireMm": 665.7423,
+        "longestAirwireMm": 19.717538,
+        "squaredDistanceObjectiveMm2": 8790.935076,
+        "straightAirwireCrossings": 18
+      },
+      "optimizedAssignment": {
+        "totalAirwireMm": 665.637941,
+        "longestAirwireMm": 19.717538,
+        "squaredDistanceObjectiveMm2": 8790.935076,
+        "straightAirwireCrossings": 17
+      },
+      "optimizedPinChanges": 6
+    }
+  },
+  "optimized45Vs0LengthPercent": -2.7428,
+  "physicalRouteComparisonComplete": false,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "reports/revc-board-model.json": "689a2b697e6170f21f1057788d51e1565bdea85fb4d6fa2000a259e1451d2614",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-g431-rotation.py": "c8dea49c68cd111560494524c581d18dc711b3c5952a7b6d3b41c9c405120960"
+  }
+}

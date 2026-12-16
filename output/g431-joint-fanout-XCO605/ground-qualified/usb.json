@@ -1,0 +1,51 @@
+{
+  "revision": "RevC",
+  "passed": true,
+  "issues": [],
+  "positive": {
+    "totalTrackMm": 14.9024,
+    "endpointPathsMm": {
+      "J3.A6": 8.5584,
+      "J3.B6": 18.1037
+    },
+    "trackPrimitives": 17,
+    "vias": 2
+  },
+  "negative": {
+    "totalTrackMm": 14.8942,
+    "endpointPathsMm": {
+      "J3.A7": 8.5558,
+      "J3.B7": 18.0954
+    },
+    "trackPrimitives": 16,
+    "vias": 2
+  },
+  "paths": [
+    {
+      "orientation": "A",
+      "positiveLengthMm": 8.5584,
+      "negativeLengthMm": 8.5558,
+      "mismatchMm": 0.0026,
+      "passed": true
+    },
+    {
+      "orientation": "B",
+      "positiveLengthMm": 18.1037,
+      "negativeLengthMm": 18.0954,
+      "mismatchMm": 0.0083,
+      "passed": true
+    }
+  ],
+  "plannedOnly": false,
+  "nativeDrcVerified": true,
+  "endpointLengthMismatchMaxMm": 0.254,
+  "viaLengthModelMm": 1.6,
+  "scope": "Centerline shortest-path geometry including intersections, pad copper nodes and through-via transitions; impedance and coupled geometry require separate verification",
+  "couplingVerified": false,
+  "manufacturerImpedanceConfirmed": false,
+  "sourceHashes": {
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-fanout-XCO605/ground-qualified/state.json": "d10f47a1469d0639606356c8e6ea4e6c7389507ef19bacdf9af61f7990d28cff",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-fanout-XCO605/ground-qualified/model.json": "08c1e8ec843dbe08ae0bf3c3c7d05267d947afdbacc8b17a772b87eefa59c515",
+    "design/revc-critical-routes.json": "84fdaad7d1687154936c01fdf50f0bf55e81ba298bc8f36ad7a33fad1cd6c4f8"
+  }
+}

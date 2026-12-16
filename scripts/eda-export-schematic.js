@@ -1,4 +1,5 @@
 const tab = await eda.dmt_EditorControl.openDocument('88852289654435b6');
+await eda.dmt_EditorControl.activateDocument(tab);
 if (!await eda.dmt_EditorControl.waitForDocumentReady(tab,30000)) throw new Error('MCU sheet unavailable');
 await eda.sch_Document.waitForAllDocsConsistent();
 const netlist = await eda.sch_ManufactureData.getNetlistFile('mcu-board-netlist','EasyEDA');

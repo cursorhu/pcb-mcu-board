@@ -1,0 +1,48 @@
+2026-12-16 10:33:28.959 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-16 10:33:28.960 INFO   Hardware: 24 CPU cores, 32742 MB RAM
+2026-12-16 10:33:32.906 INFO   [A7D4D6\AD1414] Loading board file 'route.dsn'...
+2026-12-16 10:33:38.360 WARN   Power-plane validation failed:
+- Dedicated power layer 'Inner1' contains 67 signal wire(s)/trace(s).
+- Dedicated power layer 'Inner1' has overlapping conduction areas: Area (ID 1256, Net(s): [GND]) and Area (ID 1198, Net(s): [GND]) overlap.
+
+Proper Definition and Best Practices for Power Planes:
+1. What Belongs on a Power Plane:
+   - Solid Copper Pours: A single, uninterrupted sheet of copper assigned to one voltage (e.g., +3.3V).
+   - Split Planes: Multiple distinct voltage zones divided by thin isolation gaps (puzzle pieces).
+   - Vias and Anti-Pads: Plated holes passing through the board, surrounded by circular voids (anti-pads) to prevent shorting.
+   - Thermal Reliefs: Spoked connections for vias or pins that connect to the plane, facilitating soldering.
+2. Why Signal Wires/Traces are Banned:
+   - Destroyed Return Paths: High-speed signals on adjacent layers couple to the solid plane below/above as return paths. Crossing a trace gap detours return currents, causing severe EMI and signal integrity issues.
+   - Compromised Power Delivery: Power planes should provide the lowest impedance path. Routing traces chops up the copper, creating bottleneck restrictions and voltage drops.
+
+2026-12-16 10:33:38.360 INFO   Auto-detected differential pair: USB (USB_DP, USB_DM)
+2026-12-16 10:33:38.360 INFO   [A7D4D6\AD1414] Job 'A7D4D6\AD1414' started at 2026-12-16T02:33:38.360337097Z.
+2026-12-16 10:33:38.624 WARN   Design Warning: Board has 33 pre-existing clearance violation(s) in the loaded design (before routing):
+  - 18 unfixable violation(s) (cannot be resolved by Freerouting):
+      * 18 fixed trace/via clearance violations (first 5 shown):
+          - FixedVia#4003 [net GND] <-> D2.1 [net CAN_H]
+          - FixedVia#3993 [net GND] <-> FixedTrace#3450 [net CAN_L]
+          - FixedVia#3993 [net GND] <-> FixedTrace#2089 [net CAN_L]
+          - FixedVia#3990 [net GND] <-> FixedTrace#2700 [net LIN_BUS]
+          - FixedVia#3990 [net GND] <-> FixedTrace#2699 [net LIN_BUS]
+          ... and 13 more
+  - 15 potentially fixable violation(s) (involving unfixed traces/vias, first 5 shown):
+      - Trace#4953 [net CAN_TERM] <-> JP3.2 [net LIN_BUS]
+      - Trace#4323 [net GPIO_PA3] <-> JP3.2 [net LIN_BUS]
+      - Trace#4219 [net SPI_CS0] <-> ObstacleArea#1133
+      - Via#4084 [net SPI_MOSI] <-> FixedTrace#2089 [net CAN_L]
+      - Via#4084 [net SPI_MOSI] <-> FixedTrace#2088 [net CAN_L]
+      ... and 10 more
+Notice: Freerouting does not modify component placement, board outlines, or fixed items.
+Resolving these 18 unfixable violation(s) is the responsibility of the board author in their EDA tool (e.g. KiCad).
+2026-12-16 10:33:38.639 INFO   [A7D4D6\AD1414] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-16 10:33:39.169 INFO   [A7D4D6\AD1414] Auto-routing stage started on board 'dd8aedfb741b859d583bf92914938361' with baseline score 844.08 for 49 unrouted items.
+2026-12-16 10:34:11.666 INFO   [A7D4D6\AD1414] Auto-routing pass #1 on board 'dd8aedfb741b859d583bf92914938361' was completed in 32.33 seconds with score 891.89 (34 unrouted and 25 violations).
+2026-12-16 10:34:43.439 INFO   [A7D4D6\AD1414] Auto-routing pass #2 on board 'c2842902daadea6c31b6ebdcc86c3816' was completed in 31.51 seconds with score 895.06 (33 unrouted and 25 violations).
+2026-12-16 10:35:19.606 INFO   [A7D4D6\AD1414] Auto-routing pass #3 on board 'a99fe9aa50a3b2ccd59800e4e5210711' was completed in 35.89 seconds with score 882.36 (37 unrouted and 25 violations).
+2026-12-16 10:36:01.290 INFO   [A7D4D6\AD1414] Auto-routing pass #4 on board '35417f0e1c4c868d3a6e10b5b412e6ed' was completed in 41.40 seconds with score 879.28 (38 unrouted and 21 violations).
+2026-12-16 10:36:09.896 INFO   [A7D4D6\AD1414] Auto-routing pass #5 on board '084689ea8fece4d70612b5d0e9370200' was completed in 8.33 seconds with score 898.33 (32 unrouted and 21 violations).
+2026-12-16 10:36:10.389 INFO   [A7D4D6\AD1414] Auto-routing stage completed with timeout: started with 49 unrouted nets, completed in 151.63 seconds, final score: 898.33 (32 unrouted and 21 violations), using 0.00 total CPU seconds, 0.00 GB total allocated, and 1034.3 MB peak heap usage.
+2026-12-16 10:36:10.410 INFO   [A7D4D6\AD1414] Job 'A7D4D6\AD1414' finished with state: TIMED_OUT (elapsed: 2 minutes 32.05 seconds, finished at UTC: 2026-12-16T02:36:10.410486582Z).
+2026-12-16 10:36:10.421 INFO   Saving output file '/home/iauser/Documents/kane/pcb-mcu-board/output/revc-58x46/routed/route.ses' (SES)...
+2026-12-16 10:36:10.421 INFO   Successfully saved output file '/home/iauser/Documents/kane/pcb-mcu-board/output/revc-58x46/routed/route.ses' (220083 bytes).

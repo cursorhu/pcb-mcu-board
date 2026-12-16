@@ -1,0 +1,15 @@
+{"net": "USB_VBUS_SENSE", "sourcePins": ["U2.8"], "targetPins": ["R11.2", "R12.1"], "reachable": {"TopLayer": {"count": 2955, "boundsMm": [-11.489999999999952, 5.470000000000098, -6.764999999999933, 7.570000000000107], "viaSites": 0}}}
+{"net": "USB_VBUS_SENSE", "sourcePins": ["R12.1"], "targetPins": ["R11.2", "U2.8"], "reachable": {"TopLayer": {"count": 1790, "boundsMm": [-13.55499999999996, 2.635000000000087, -10.649999999999949, 4.210000000000093], "viaSites": 0}}}
+USB_VBUS_SENSE 3 no path after 1790 nodes
+{"net": "USB_RST_N", "sourcePins": ["U2.9"], "targetPins": ["R13.2"], "reachable": {"TopLayer": {"count": 2703, "boundsMm": [-10.85999999999995, 5.470000000000098, -6.764999999999933, 7.570000000000107], "viaSites": 0}}}
+USB_RST_N 2 no path after 2703 nodes
+{"net": "USB_ACTIVE", "sourcePins": ["U2.11"], "targetPins": ["JP1.1", "R14.1"], "reachable": {"TopLayer": {"count": 2673, "boundsMm": [-10.85999999999995, 5.470000000000098, -6.764999999999933, 7.570000000000107], "viaSites": 0}}}
+USB_ACTIVE 2 no path after 2673 nodes
+{"net": "VBUS_USB", "sourcePins": ["R11.1"], "targetPins": ["C13.1", "C14.1", "C18.1", "J3.B4A9", "J3.A4B9", "U2.7", "U3.5", "U5.1"], "reachable": {"TopLayer": {"count": 1288, "boundsMm": [-5.819999999999929, 6.065000000000101, -3.8949999999999214, 7.640000000000107], "viaSites": 0}}}
+VBUS_USB 2 no path after 1288 nodes
+{"net": "GPIO_PC7", "sourcePins": ["U1.66"], "targetPins": ["J11.27"], "reachable": {"TopLayer": {"count": 269, "boundsMm": [-7.009999999999934, 2.8450000000000877, -5.92499999999993, 3.895000000000092], "viaSites": 0}}}
+GPIO_PC7 2 no path after 269 nodes
+{"net": "GPIO_PC6", "sourcePins": ["U1.65"], "targetPins": ["J11.24"], "reachable": {"TopLayer": {"count": 1410, "boundsMm": [-6.694999999999933, 3.0550000000000885, -5.609999999999928, 6.940000000000104], "viaSites": 0}}}
+GPIO_PC6 2 no path after 1410 nodes
+{"net": "MCU_CON_RX", "sourcePins": ["U4.6"], "targetPins": ["U1.71"], "reachable": {"BottomLayer": {"count": 461, "boundsMm": [-11.664999999999953, 9.565000000000115, -10.614999999999949, 10.090000000000117], "viaSites": 0}}}
+MCU_CON_RX 2 no path after 461 nodes

@@ -1,0 +1,11 @@
+{
+  "report": "reports/revc-1214-start-quality.json",
+  "metrics": {
+    "totalLengthMm": 2807.044,
+    "segments": 3111,
+    "vias": 217
+  },
+  "findings": 109,
+  "blockers": 2,
+  "qualityReviewClosed": false
+}

@@ -1,0 +1,1 @@
+{"ok":false,"error":{"code":"EXECUTION_ERROR","message":"Created copper missing on readback: fanout-1 / 48dfc17950c5c5a6 / {\"name\":\"fanout-1\",\"id\":\"48dfc17950c5c5a6\",\"net\":\"CP_TX\",\"layer\":2,\"start\":[-315.9448897637796,409.6454645669292],\"end\":[-349.0158897637796,376.574464566929],\"widthMil\":6}","cause":{"name":"Error"}}}

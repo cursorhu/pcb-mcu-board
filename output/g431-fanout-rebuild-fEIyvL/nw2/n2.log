@@ -1,0 +1,27 @@
+MCU_CON_RX 2 ok
+{"net": "MCU_CON_TX", "sourcePins": ["U4.5"], "targetPins": ["U1.70", "R15.1"], "reachable": {"BottomLayer": {"count": 3101, "boundsMm": [-11.67499999999955, 8.215000000001034, -7.354999999999386, 13.255000000001225], "viaSites": 0}}}
+MCU_CON_TX 3 ok
+{"net": "MCU_CON_TX", "sourcePins": ["U4.5"], "targetPins": ["R15.1", "U1.70"], "reachable": {"BottomLayer": {"count": 3101, "boundsMm": [-11.67499999999955, 8.215000000001034, -7.354999999999386, 13.255000000001225], "viaSites": 0}}}
+MCU_CON_TX 2 no path after 3101 nodes
+USER_BTN 4 ok
+USER_BTN 3 ok
+USER_BTN 2 ok
+I2C_SCL 3 ok
+I2C_SCL 2 ok
+I2C_SDA 3 ok
+I2C_SDA 2 ok
+GPIO_PC6 2 octilinear simplification failed
+GPIO_PC7 2 ok
+{"net": "DUT_EN", "sourcePins": ["U1.59"], "targetPins": ["R21.1", "U7.3"], "reachable": {"TopLayer": {"count": 3947, "boundsMm": [-4.83499999999929, 2.500000000000817, -0.4699999999991249, 7.675000000001013], "viaSites": 0}}}
+DUT_EN 3 ok
+{"net": "DUT_EN", "sourcePins": ["U1.59"], "targetPins": ["R21.1", "U7.3"], "reachable": {"TopLayer": {"count": 3942, "boundsMm": [-4.83499999999929, 2.500000000000817, -0.4699999999991249, 7.675000000001013], "viaSites": 0}}}
+DUT_EN 2 no path after 3942 nodes
+{"net": "DUT_FAULT_N", "sourcePins": ["U1.60"], "targetPins": ["R22.1", "U7.4"], "reachable": {"TopLayer": {"count": 3609, "boundsMm": [-5.194999999999304, 2.500000000000817, -0.4699999999991249, 7.675000000001013], "viaSites": 0}}}
+DUT_FAULT_N 3 ok
+{"net": "DUT_FAULT_N", "sourcePins": ["U1.60"], "targetPins": ["R22.1", "U7.4"], "reachable": {"TopLayer": {"count": 3609, "boundsMm": [-5.194999999999304, 2.500000000000817, -0.4699999999991249, 7.675000000001013], "viaSites": 0}}}
+DUT_FAULT_N 2 no path after 3609 nodes
+GPIO_PA11 2 ok
+{"net": "+3V3", "sourcePins": ["U1.64"], "targetPins": ["C1.1", "C2.1", "C4.1", "C5.1", "C6.1", "C11.1", "C17.1", "C22.1", "C23.1", "C27.1", "J1.1", "L1.2", "R1.1", "R4.1", "R6.2", "R8.1", "R18.2", "R19.2", "R22.2", "R23.2", "R26.2", "R37.1", "R38.1", "R39.1", "U4.8", "U6.6", "U8.5", "Y1.1", "Y1.4", "R40.1", "J11.2", "J12.2", "SW2.1", "SW2.2", "U1.100", "U1.75", "U1.49", "U1.24", "U1.6", "C3.1"], "reachable": {"TopLayer": {"count": 820, "boundsMm": [-6.6349999999993585, 3.6700000000008615, -4.699999999999285, 7.090000000000991], "viaSites": 0}}}
++3V3 3 ok
+{"net": "+3V3", "sourcePins": ["U1.64"], "targetPins": ["C1.1", "C2.1", "C3.1", "C4.1", "C5.1", "C6.1", "C11.1", "C17.1", "C22.1", "C23.1", "C27.1", "J1.1", "L1.2", "R1.1", "R4.1", "R6.2", "R8.1", "R18.2", "R19.2", "R22.2", "R23.2", "R26.2", "R37.1", "R38.1", "R39.1", "U4.8", "U6.6", "U8.5", "Y1.1", "Y1.4", "R40.1", "J11.2", "J12.2", "SW2.1", "SW2.2", "U1.100", "U1.75", "U1.49", "U1.24", "U1.6"], "reachable": {"TopLayer": {"count": 820, "boundsMm": [-6.6349999999993585, 3.6700000000008615, -4.699999999999285, 7.090000000000991], "viaSites": 0}}}
++3V3 2 no path after 820 nodes

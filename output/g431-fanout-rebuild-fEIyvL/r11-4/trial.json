@@ -1,0 +1,138 @@
+{
+  "results": [
+    {
+      "net": "USB_RST_N",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USB_VBUS_SENSE",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "USB_VBUS_SENSE",
+      "components": 2,
+      "message": "no path after 4704 nodes"
+    },
+    {
+      "net": "VBUS_USB",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "VBUS_USB",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "VBUS_USB",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USB_3V3",
+      "components": 5,
+      "message": "ok"
+    },
+    {
+      "net": "USB_3V3",
+      "components": 4,
+      "message": "no path after 3414 nodes"
+    },
+    {
+      "net": "MCU_CON_TX",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "MCU_CON_TX",
+      "components": 2,
+      "message": "no path after 423 nodes"
+    },
+    {
+      "net": "MCU_CON_RX",
+      "components": 2,
+      "message": "no path after 800192 nodes"
+    },
+    {
+      "net": "USER_BTN",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "USER_BTN",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "USER_BTN",
+      "components": 2,
+      "message": "no path after 450 nodes"
+    }
+  ],
+  "wires": 1646,
+  "vias": 208,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/g431-fanout-rebuild-fEIyvL/r11-4/seed.ses",
+    "analysis": "output/g431-close-1214/analysis/report.json",
+    "destination": "output/g431-fanout-rebuild-fEIyvL/r11-4/trial.ses",
+    "negotiate": false,
+    "pitch": 0.045,
+    "net": [
+      "USB_RST_N",
+      "USB_ACTIVE",
+      "USB_VBUS_SENSE",
+      "VBUS_USB",
+      "USB_3V3",
+      "MCU_CON_TX",
+      "MCU_CON_RX",
+      "USER_BTN"
+    ],
+    "drop_normal_net": [],
+    "drop_net": [],
+    "iterations": 55,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": false,
+    "move_net": [],
+    "native_rules_state": "reports/g431-current-native-state.json",
+    "power_spec": "design/g431-power-pours.json",
+    "try_all_clusters": true,
+    "diagnostics": true,
+    "model": "output/g431-fanout-rebuild-fEIyvL/r11-4/model.json",
+    "ground_backbone": false,
+    "prune_orphans": false,
+    "signal_width_mm": 0.1397,
+    "grid_engine": "output/g431-fanout-rebuild-fEIyvL/grid.so",
+    "via_cost_mm": 2.5,
+    "move_window": null,
+    "connect_nearest": true
+  },
+  "sourceHashes": {
+    "output/g431-fanout-rebuild-fEIyvL/r11-4/seed.ses": "82c03ffe30665d75801765876e2c50fa73282f8225d92642c8c7ff2e4de73205",
+    "output/g431-close-1214/analysis/report.json": "0ae46c4b9e1464300ed4d27e735adfe2cc8084d2f359f68ee7b0c59d8f89c1ba",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "17472ec4dc10513e1e6988a28a7cae905d92d029d29b8fc694941c82cc07b698",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/pcb_drill_geometry.py": "b20a067ef0869ea49daa29769ad3d405bcfb1a86c8775963da9c1ad3c7735d36",
+    "output/g431-fanout-rebuild-fEIyvL/r11-4/model.json": "1eef71b4e5bb5fb3f98c1e824d357722c043aaa63da5193e21db12babcdd0fcb",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "reports/g431-current-native-state.json": "6b79e19a0ae94a4e74e06fcf07cd7043964b5a437cfc7c61e1a1d01681b86228",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "8c8a850bab536a0dd4f9af9f45c2b4f39fcf3a33306a299a93daa488ce9f5cca"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "0fd8585e9b1cc035d06947e7599a5d5b3ef258f71e89b13a63a5dcaf308299af"
+}

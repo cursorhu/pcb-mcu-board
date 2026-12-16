@@ -1,0 +1,13 @@
+SWO_JTDO 2 no path after 1630 nodes
+USB_ACTIVE 3 no path after 412 nodes
+USB_VBUS_SENSE 2 no path after 1733 nodes
+SPI_MOSI_MCU 2 no path after 6457 nodes
+I2C_SCL 2 no path after 1585 nodes
+I2C_SDA 2 no path after 1572 nodes
+GPIO_PD7 2 no path after 1604 nodes
+GPIO_PC11 2 no path after 679 nodes
+GPIO_PA12 2 no path after 565 nodes
+GPIO_PC7 2 no path after 561 nodes
+GPIO_PE12 2 no path after 5379 nodes
+GPIO_PE8 2 no path after 751 nodes
+GPIO_PC4 2 no path after 5075 nodes

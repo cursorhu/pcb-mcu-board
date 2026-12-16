@@ -1,0 +1,60 @@
+{
+  "revision": "RevC",
+  "passed": false,
+  "issues": [
+    {
+      "check": "usb_endpoint_length_mismatch",
+      "orientation": "A",
+      "mismatchMm": 2.3308
+    },
+    {
+      "check": "usb_endpoint_length_mismatch",
+      "orientation": "B",
+      "mismatchMm": 1.2471
+    }
+  ],
+  "positive": {
+    "totalTrackMm": 15.6456,
+    "endpointPathsMm": {
+      "J3.A6": 8.5565,
+      "J3.B6": 14.4213
+    },
+    "trackPrimitives": 16,
+    "vias": 2
+  },
+  "negative": {
+    "totalTrackMm": 9.9742,
+    "endpointPathsMm": {
+      "J3.A7": 6.2257,
+      "J3.B7": 13.1742
+    },
+    "trackPrimitives": 7,
+    "vias": 2
+  },
+  "paths": [
+    {
+      "orientation": "A",
+      "positiveLengthMm": 8.5565,
+      "negativeLengthMm": 6.2257,
+      "mismatchMm": 2.3308,
+      "passed": false
+    },
+    {
+      "orientation": "B",
+      "positiveLengthMm": 14.4213,
+      "negativeLengthMm": 13.1742,
+      "mismatchMm": 1.2471,
+      "passed": false
+    }
+  ],
+  "endpointLengthMismatchMaxMm": 0.254,
+  "viaLengthModelMm": 1.6,
+  "scope": "Centerline shortest-path geometry including intersections, pad copper nodes and through-via transitions; impedance and coupled geometry require separate verification",
+  "couplingVerified": false,
+  "manufacturerImpedanceConfirmed": false,
+  "sourceHashes": {
+    "reports/g431-balanced-usb-simulated-state.json": "ce8ace597e0c5fda4e40edf028ff2899b08c612f5451e01c39836e1419f6b394",
+    "reports/revc-board-model.json": "69c29878f55fdd6aa253c9a56d43f3b05ac5106b0ba7364a59c93196340aa2e6",
+    "design/g431-balanced-usb-candidate.json": "3cf62e8d3ebd17bd5bc82fc977c1214f5ca1fe69273d2ddba4d2506b74c7a973"
+  }
+}

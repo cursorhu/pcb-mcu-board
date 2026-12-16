@@ -1,0 +1,33 @@
+2026-12-11 13:39:02.804 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-11 13:39:02.805 INFO   Hardware: 24 CPU cores, 32742 MB RAM
+2026-12-11 13:39:03.064 INFO   [C60BAE\CC695E] Loading board file 'route.dsn'...
+2026-12-11 13:39:03.181 INFO   The board's own vias decide: router.autorouter.via_touching_pad = true.
+2026-12-11 13:39:03.192 INFO   Auto-detected differential pair: USB (USB_DP, USB_DM)
+2026-12-11 13:39:03.192 INFO   [C60BAE\CC695E] Job 'C60BAE\CC695E' started at 2026-12-11T05:39:03.192934482Z.
+2026-12-11 13:39:03.247 INFO   [C60BAE\CC695E] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-11 13:39:03.324 INFO   [C60BAE\CC695E] Auto-routing stage started on board 'cf5cd117bee46afe8fe38ec44654ee7c' with baseline score 174.65 for 231 unrouted items.
+2026-12-11 13:39:31.075 INFO   [C60BAE\CC695E] Auto-routing pass #1 on board 'cf5cd117bee46afe8fe38ec44654ee7c' was completed in 27.72 seconds with score 561.24 (103 unrouted and 0 violations).
+2026-12-11 13:39:50.817 INFO   [C60BAE\CC695E] Auto-routing pass #2 on board 'aa73ebdba6523aa55afbfe80505ae5af' was completed in 19.66 seconds with score 659.21 (80 unrouted and 0 violations).
+2026-12-11 13:40:11.695 INFO   [C60BAE\CC695E] Auto-routing pass #3 on board '9da1b2114e4a8444303a4a4e92f5f49d' was completed in 20.82 seconds with score 680.51 (75 unrouted and 0 violations).
+2026-12-11 13:40:35.081 INFO   [C60BAE\CC695E] Auto-routing pass #4 on board 'df556115c1a50b8b4ff92ee0d453a466' was completed in 23.32 seconds with score 701.81 (70 unrouted and 0 violations).
+2026-12-11 13:41:02.028 INFO   [C60BAE\CC695E] Auto-routing pass #5 on board 'ea0aa531b1f187fb736b1034c20b8598' was completed in 26.89 seconds with score 714.59 (67 unrouted and 0 violations).
+2026-12-11 13:41:32.328 INFO   [C60BAE\CC695E] Auto-routing pass #6 on board '90653d1b9309427d2c086c8259554131' was completed in 30.23 seconds with score 740.15 (61 unrouted and 0 violations).
+2026-12-11 13:41:58.166 INFO   [C60BAE\CC695E] Auto-routing pass #7 on board '642ef01b931c64a70b461a62daf6c524' was completed in 25.77 seconds with score 740.15 (61 unrouted and 0 violations).
+2026-12-11 13:42:23.560 INFO   [C60BAE\CC695E] Auto-routing pass #8 on board '9623d46f0ea6f078b0ee4d42f753531f' was completed in 25.33 seconds with score 778.49 (52 unrouted and 0 violations).
+2026-12-11 13:42:52.973 INFO   [C60BAE\CC695E] Auto-routing pass #9 on board '3d691b160313e26ee77ea29618cfe39a' was completed in 29.35 seconds with score 761.45 (56 unrouted and 0 violations).
+2026-12-11 13:43:18.108 INFO   [C60BAE\CC695E] Auto-routing pass #10 on board 'b3fec70fa07b316f7f74be2d289eaced' was completed in 25.07 seconds with score 769.97 (54 unrouted and 0 violations).
+2026-12-11 13:43:50.158 INFO   [C60BAE\CC695E] Auto-routing pass #11 on board '81a8a99fb2b7c195dcc98e2e1b163d72' was completed in 31.97 seconds with score 791.27 (49 unrouted and 0 violations).
+2026-12-11 13:44:20.500 INFO   [C60BAE\CC695E] Auto-routing pass #12 on board '1297fd3c0ea81ccb351e28093e2b36d2' was completed in 30.28 seconds with score 791.27 (49 unrouted and 0 violations).
+2026-12-11 13:44:37.288 INFO   [C60BAE\CC695E] Auto-routing pass #13 on board '1297fd3c0ea81ccb351e28093e2b36d2' was completed in 16.77 seconds with score 765.71 (55 unrouted and 0 violations).
+2026-12-11 13:44:58.703 INFO   [C60BAE\CC695E] Auto-routing pass #14 on board '1191ca14812b6a7c27524f88e44ad463' was completed in 21.36 seconds with score 799.79 (47 unrouted and 0 violations).
+2026-12-11 13:45:20.504 INFO   [C60BAE\CC695E] Auto-routing pass #15 on board 'd3f55bb0002a201f02f36a75baff78d5' was completed in 21.76 seconds with score 795.53 (48 unrouted and 0 violations).
+2026-12-11 13:45:46.662 INFO   [C60BAE\CC695E] Auto-routing pass #16 on board 'd3f55bb0002a201f02f36a75baff78d5' was completed in 26.11 seconds with score 799.79 (47 unrouted and 0 violations).
+2026-12-11 13:46:05.854 INFO   [C60BAE\CC695E] Auto-routing pass #17 on board 'd3f55bb0002a201f02f36a75baff78d5' was completed in 19.18 seconds with score 778.49 (52 unrouted and 0 violations).
+2026-12-11 13:46:28.120 INFO   [C60BAE\CC695E] Auto-routing pass #18 on board '0a7d44cd1a4c919bc18a63b1a044443b' was completed in 22.22 seconds with score 774.23 (53 unrouted and 0 violations).
+2026-12-11 13:46:55.125 INFO   [C60BAE\CC695E] Auto-routing pass #19 on board '7b3382b1518b4b2d5594cd50a67f0729' was completed in 26.96 seconds with score 782.75 (51 unrouted and 0 violations).
+2026-12-11 13:47:03.706 INFO   [C60BAE\CC695E] Auto-routing pass #20 on board 'd3f55bb0002a201f02f36a75baff78d5' was completed in 8.53 seconds with score 799.79 (47 unrouted and 0 violations).
+2026-12-11 13:47:03.813 INFO   [C60BAE\CC695E] Routing fallback skipped: the pass loop stopped at its cancelled with 47 unrouted, 0 new violations (0 total), score 799.79.
+2026-12-11 13:47:03.839 INFO   [C60BAE\CC695E] Auto-routing stage completed with timeout: started with 231 unrouted nets, completed in 480.57 seconds, final score: 799.79 (47 unrouted and 0 violations), using 0.00 total CPU seconds, 0.00 GB total allocated, and 929.1 MB peak heap usage.
+2026-12-11 13:47:03.848 INFO   [C60BAE\CC695E] Job 'C60BAE\CC695E' finished with state: TIMED_OUT (elapsed: 8 minutes 0.65 seconds, finished at UTC: 2026-12-11T05:47:03.848437548Z).
+2026-12-11 13:47:03.897 INFO   Saving output file '/home/iauser/Documents/kane/pcb-mcu-board/output/revc-routing-header-optimized/route.ses' (SES)...
+2026-12-11 13:47:03.897 INFO   Successfully saved output file '/home/iauser/Documents/kane/pcb-mcu-board/output/revc-routing-header-optimized/route.ses' (170883 bytes).

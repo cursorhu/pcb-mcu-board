@@ -1,0 +1,1 @@
+{"ok":false,"error":{"code":"EXECUTION_ERROR","message":"Created copper missing on readback: fanout-86 / 95886ef4936fd992 / {\"name\":\"fanout-86\",\"id\":\"95886ef4936fd992\",\"net\":\"GPIO_PD2\",\"layer\":16,\"start\":[-180.07888976377953,-166.61453543307096],\"end\":[-180.07888976377953,-277.4015354330709],\"widthMil\":5.5}","cause":{"name":"Error"}}}

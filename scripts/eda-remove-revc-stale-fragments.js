@@ -1,0 +1,14 @@
+const args = __CLI__.args;
+const tab = await eda.dmt_EditorControl.openDocument('d8438260eac7ffc6');
+if (!await eda.dmt_EditorControl.waitForDocumentReady(tab, 30000)) throw new Error('PCB unavailable');
+const projectId = (await eda.dmt_Project.getCurrentProjectInfo())?.uuid;
+if (projectId !== 'ad395ee9ae9d921754318377aadfd6fb2fd4b11ac6f386887febb6194c9d6bbe') throw new Error('Unexpected project');
+const listed = new Set((await eda.pcb_PrimitiveLine.getAll()).map(line => line.primitiveId));
+if (!args.fragments.length || args.fragments.some(line => listed.has(line.id) || Math.hypot(line.x1-line.x2, line.y1-line.y2) > .11)) throw new Error('Unexpected fragment state');
+const ids = args.fragments.map(line => line.id);
+const deleted = await eda.pcb_PrimitiveLine.delete(ids);
+if (!deleted) return {deleted, requested:ids.length};
+await eda.pcb_Document.save();
+const persist = await eda.sch_SourceDocument.waitForPersistReady({projectId, timeoutMs:60000});
+if (!persist.ok) throw new Error('Fragment cleanup persistence failed');
+return {deleted, requested:ids.length, persist};

@@ -1,0 +1,14 @@
+{
+  "base": "output/revc-routing-last/mixed.dsn",
+  "session": "output/revc-routing-last/clean.ses",
+  "sourceSha256": "e5023b5e39e1cd84083649875bf82d5f4c2a42d75cff9ee796f5c07a89d3bd0d",
+  "resultSha256": "f6469981650119b27a98130a74adff95470fc708c9cbde9b27116463f809b2f3",
+  "movableWires": 509,
+  "movableVias": 196,
+  "droppedNets": [
+    "GPIO_PE10",
+    "GPIO_PB1",
+    "GPIO_PC0"
+  ],
+  "fixedCopperPolicy": "Current native seed retained; only normal session copper appended"
+}

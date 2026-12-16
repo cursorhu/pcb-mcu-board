@@ -1,0 +1,14 @@
+const tab = await eda.dmt_EditorControl.openDocument('d8438260eac7ffc6');
+if (!await eda.dmt_EditorControl.waitForDocumentReady(tab, 30000)) throw new Error('PCB unavailable');
+const projectId = (await eda.dmt_Project.getCurrentProjectInfo())?.uuid;
+if (projectId !== 'ad395ee9ae9d921754318377aadfd6fb2fd4b11ac6f386887febb6194c9d6bbe') throw new Error('Unexpected project');
+const pours = (await eda.pcb_PrimitivePour.getAll()).filter(pour => pour.getState_Layer() === 2);
+const bottom = pours.find(pour => pour.getState_PourName() === 'G431_BOTTOM_GND' && pour.getState_Net() === 'GND');
+if (!bottom || pours.length !== 3 || !pours.some(pour => /^G431_BUCK_OUTPUT/.test(pour.getState_PourName()))) throw new Error('Bottom pour inventory changed');
+const priority = Math.max(...pours.map(pour => pour.getState_PourPriority())) + 1;
+if (!await eda.pcb_PrimitivePour.modify(bottom.getState_PrimitiveId(), {pourPriority:priority})) throw new Error('Ground pour ordering failed');
+await eda.pcb_PrimitivePour.rebuildAllCopperRegions();
+await eda.pcb_Document.save();
+const persist = await eda.sch_SourceDocument.waitForPersistReady({projectId, timeoutMs:60000});
+if (!persist.ok) throw new Error('Pour priority persistence failed');
+return {persist};

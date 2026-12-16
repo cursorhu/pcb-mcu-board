@@ -1,0 +1,5 @@
+SPI_MOSI 2 ok
+UART_TX_MCU 2 ok
+UART_RX 2 no path after 627 nodes
+CAN_TX 2 no path after 596 nodes
+GPIO_PC5 2 no path after 1558 nodes

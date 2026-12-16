@@ -1,0 +1,109 @@
+{
+  "deleteLines": [
+    {
+      "id": "8e4795552f988ff5",
+      "net": "MCU_CON_TX"
+    },
+    {
+      "id": "c73590b5909f59f2",
+      "net": "MCU_CON_TX"
+    },
+    {
+      "id": "aa14372de31a7f79",
+      "net": "SYS_FAULT_N"
+    },
+    {
+      "id": "ec6df74008ebc4b1",
+      "net": "SYS_FAULT_N"
+    },
+    {
+      "id": "99d2848a74e65772",
+      "net": "SYS_FAULT_N"
+    },
+    {
+      "id": "d2f7da029faccb1a",
+      "net": "SYS_FAULT_N"
+    },
+    {
+      "id": "32b185449143f3ab",
+      "net": "SYS_FAULT_N"
+    },
+    {
+      "id": "f5ca5d9551ac28ba",
+      "net": "SYS_FAULT_N"
+    },
+    {
+      "id": "34fec9678b802fb1",
+      "net": "SYS_FAULT_N"
+    },
+    {
+      "id": "6183942b20adb036",
+      "net": "USER_BTN"
+    },
+    {
+      "id": "5f60fd1ef2584c82",
+      "net": "USER_BTN"
+    },
+    {
+      "id": "b3ebc9f1d15f074f",
+      "net": "USER_BTN"
+    },
+    {
+      "id": "1f873acaef7c115f",
+      "net": "USER_BTN"
+    },
+    {
+      "id": "6b8b2d90677599e9",
+      "net": "USER_BTN"
+    },
+    {
+      "id": "82aa28f0ac1d7b16",
+      "net": "USER_BTN"
+    },
+    {
+      "id": "66ee749734378eea",
+      "net": "USER_BTN"
+    },
+    {
+      "id": "97ac89e376d65d81",
+      "net": "VBUS_USB"
+    },
+    {
+      "id": "60a092709a068ee0",
+      "net": "VBUS_USB"
+    },
+    {
+      "id": "03a87e2f07bb9831",
+      "net": "VBUS_USB"
+    },
+    {
+      "id": "2080320002e485ad",
+      "net": "VBUS_USB"
+    },
+    {
+      "id": "9641ccf67764235b",
+      "net": "GND"
+    },
+    {
+      "id": "211e078e920a366f",
+      "net": "GND"
+    },
+    {
+      "id": "754d825a02f96644",
+      "net": "GND"
+    },
+    {
+      "id": "a50a09d81f2ec145",
+      "net": "GND"
+    },
+    {
+      "id": "694818272622d081",
+      "net": "GND"
+    },
+    {
+      "id": "6da43654d9a1b6e5",
+      "net": "GND"
+    }
+  ],
+  "deleteVias": []
+}

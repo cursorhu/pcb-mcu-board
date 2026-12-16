@@ -1,0 +1,21 @@
+{
+  "drop": [
+    "VBUS_USB",
+    "USB_3V3"
+  ],
+  "fanout": {
+    "U2.6": {
+      "angle": 180,
+      "sides": [
+        1
+      ]
+    },
+    "U2.7": {
+      "angle": 180,
+      "sides": [
+        1
+      ]
+    }
+  },
+  "diagnose": true
+}

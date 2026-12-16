@@ -1,0 +1,72 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "case": "valid",
+      "exitCode": 0,
+      "issues": []
+    },
+    {
+      "case": "copper_outside",
+      "exitCode": 1,
+      "issues": [
+        {
+          "check": "header_edge_alignment",
+          "reference": "J13"
+        },
+        {
+          "check": "header_manufacturing_clearance",
+          "reference": "J13"
+        }
+      ]
+    },
+    {
+      "case": "asymmetric",
+      "exitCode": 1,
+      "issues": [
+        {
+          "check": "header_manufacturing_clearance",
+          "reference": "J12"
+        },
+        {
+          "check": "header_central_symmetry"
+        },
+        {
+          "check": "header_assembly_clearance",
+          "first": "R31",
+          "second": "J12",
+          "clearanceMm": 0.0
+        }
+      ]
+    },
+    {
+      "case": "button_collision",
+      "exitCode": 1,
+      "issues": [
+        {
+          "check": "header_assembly_clearance",
+          "first": "J11",
+          "second": "SW1",
+          "clearanceMm": 0.195946
+        },
+        {
+          "check": "header_assembly_clearance",
+          "first": "J11",
+          "second": "SW2",
+          "clearanceMm": 0.195946
+        },
+        {
+          "check": "header_assembly_clearance",
+          "first": "J11",
+          "second": "SW3",
+          "clearanceMm": 0.195946
+        }
+      ]
+    },
+    {
+      "case": "assignment_solver_against_exhaustive",
+      "passed": true,
+      "matrices": 3
+    }
+  ]
+}

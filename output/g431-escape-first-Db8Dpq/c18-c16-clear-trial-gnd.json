@@ -1,0 +1,21 @@
+{
+  "deleteLines": [
+    {
+      "id": "e83a346f3e8c0682",
+      "net": "GND"
+    },
+    {
+      "id": "87ec1d7d56a916b0",
+      "net": "GND"
+    },
+    {
+      "id": "1ecff6542961db63",
+      "net": "USB_3V3"
+    },
+    {
+      "id": "d9836b018176e672",
+      "net": "GND"
+    }
+  ],
+  "deleteVias": []
+}

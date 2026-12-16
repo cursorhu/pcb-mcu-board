@@ -1,0 +1,369 @@
+{
+  "session": "output/g431-clean-negotiated/01-GPIO_PB14/route.ses",
+  "analysis": "output/g431-clean-negotiated/01-GPIO_PB14/analysis/report.json",
+  "sha256": "917a3e4faf6b7f28d97134cf5093fc6c16910727c62d95f294f83724ab1df564",
+  "records": [
+    {
+      "net": "VBUS_USB",
+      "round": 1,
+      "accepted": false,
+      "status": "TIMEOUT"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "round": 1,
+      "accepted": false,
+      "previous": {
+        "segments": 1684,
+        "vias": 201,
+        "vias_signal": 174,
+        "vias_plane_fanout": 27,
+        "vias_stitch": 0,
+        "total_mm": 2660.7,
+        "per_layer_mm": {
+          "Bottom": 809.2,
+          "Inner2": 990.7,
+          "Top": 860.9
+        },
+        "unrouted": 57,
+        "dangling": 0,
+        "detour_p50": 1.27,
+        "detour_p90": 2.07,
+        "routed_peak": 2.58,
+        "routed_overflow": 92.28,
+        "vias_by_net_top": [
+          [
+            "GND",
+            27
+          ],
+          [
+            "DUT_EN",
+            10
+          ],
+          [
+            "+3V3",
+            8
+          ],
+          [
+            "+5V_SYS",
+            6
+          ],
+          [
+            "CAN_RX",
+            6
+          ],
+          [
+            "CAN_STB",
+            5
+          ],
+          [
+            "CAN_TX",
+            5
+          ],
+          [
+            "NRST",
+            5
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 1770,
+        "vias": 220,
+        "vias_signal": 193,
+        "vias_plane_fanout": 27,
+        "vias_stitch": 0,
+        "total_mm": 2724.3,
+        "per_layer_mm": {
+          "Bottom": 849.7,
+          "Inner2": 981.0,
+          "Top": 893.5
+        },
+        "unrouted": 60,
+        "dangling": 0,
+        "detour_p50": 1.27,
+        "detour_p90": 2.3,
+        "routed_peak": 2.58,
+        "routed_overflow": 102.77,
+        "vias_by_net_top": [
+          [
+            "GND",
+            27
+          ],
+          [
+            "DUT_EN",
+            10
+          ],
+          [
+            "+3V3",
+            8
+          ],
+          [
+            "SYS_FAULT_N",
+            7
+          ],
+          [
+            "+5V_SYS",
+            6
+          ],
+          [
+            "GPIO_PA11",
+            6
+          ],
+          [
+            "USER_BTN",
+            6
+          ],
+          [
+            "CAN_RX",
+            6
+          ]
+        ]
+      },
+      "audits": {
+        "geometry": true,
+        "vias": true
+      },
+      "trial": "output/g431-usb-signal-negotiated/01-USB_ACTIVE"
+    },
+    {
+      "net": "USB_VBUS_SENSE",
+      "round": 1,
+      "accepted": false,
+      "status": "TIMEOUT"
+    },
+    {
+      "net": "USB_RST_N",
+      "round": 1,
+      "accepted": false,
+      "previous": {
+        "segments": 1684,
+        "vias": 201,
+        "vias_signal": 174,
+        "vias_plane_fanout": 27,
+        "vias_stitch": 0,
+        "total_mm": 2660.7,
+        "per_layer_mm": {
+          "Bottom": 809.2,
+          "Inner2": 990.7,
+          "Top": 860.9
+        },
+        "unrouted": 57,
+        "dangling": 0,
+        "detour_p50": 1.27,
+        "detour_p90": 2.07,
+        "routed_peak": 2.58,
+        "routed_overflow": 92.28,
+        "vias_by_net_top": [
+          [
+            "GND",
+            27
+          ],
+          [
+            "DUT_EN",
+            10
+          ],
+          [
+            "+3V3",
+            8
+          ],
+          [
+            "+5V_SYS",
+            6
+          ],
+          [
+            "CAN_RX",
+            6
+          ],
+          [
+            "CAN_STB",
+            5
+          ],
+          [
+            "CAN_TX",
+            5
+          ],
+          [
+            "NRST",
+            5
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 1684,
+        "vias": 201,
+        "vias_signal": 174,
+        "vias_plane_fanout": 27,
+        "vias_stitch": 0,
+        "total_mm": 2660.7,
+        "per_layer_mm": {
+          "Bottom": 809.2,
+          "Inner2": 990.7,
+          "Top": 860.9
+        },
+        "unrouted": 57,
+        "dangling": 0,
+        "detour_p50": 1.27,
+        "detour_p90": 2.07,
+        "routed_peak": 2.58,
+        "routed_overflow": 92.28,
+        "vias_by_net_top": [
+          [
+            "GND",
+            27
+          ],
+          [
+            "DUT_EN",
+            10
+          ],
+          [
+            "+3V3",
+            8
+          ],
+          [
+            "+5V_SYS",
+            6
+          ],
+          [
+            "CAN_RX",
+            6
+          ],
+          [
+            "CAN_STB",
+            5
+          ],
+          [
+            "CAN_TX",
+            5
+          ],
+          [
+            "NRST",
+            5
+          ]
+        ]
+      },
+      "audits": {
+        "geometry": true,
+        "vias": true
+      },
+      "trial": "output/g431-usb-signal-negotiated/01-USB_RST_N"
+    },
+    {
+      "net": "MCU_CON_RX",
+      "round": 1,
+      "accepted": false,
+      "previous": {
+        "segments": 1684,
+        "vias": 201,
+        "vias_signal": 174,
+        "vias_plane_fanout": 27,
+        "vias_stitch": 0,
+        "total_mm": 2660.7,
+        "per_layer_mm": {
+          "Bottom": 809.2,
+          "Inner2": 990.7,
+          "Top": 860.9
+        },
+        "unrouted": 57,
+        "dangling": 0,
+        "detour_p50": 1.27,
+        "detour_p90": 2.07,
+        "routed_peak": 2.58,
+        "routed_overflow": 92.28,
+        "vias_by_net_top": [
+          [
+            "GND",
+            27
+          ],
+          [
+            "DUT_EN",
+            10
+          ],
+          [
+            "+3V3",
+            8
+          ],
+          [
+            "+5V_SYS",
+            6
+          ],
+          [
+            "CAN_RX",
+            6
+          ],
+          [
+            "CAN_STB",
+            5
+          ],
+          [
+            "CAN_TX",
+            5
+          ],
+          [
+            "NRST",
+            5
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 1776,
+        "vias": 244,
+        "vias_signal": 217,
+        "vias_plane_fanout": 27,
+        "vias_stitch": 0,
+        "total_mm": 2484.9,
+        "per_layer_mm": {
+          "Bottom": 821.7,
+          "Inner2": 852.6,
+          "Top": 810.6
+        },
+        "unrouted": 85,
+        "dangling": 1,
+        "detour_p50": 1.34,
+        "detour_p90": 2.51,
+        "routed_peak": 2.58,
+        "routed_overflow": 103.77,
+        "vias_by_net_top": [
+          [
+            "GND",
+            27
+          ],
+          [
+            "NRST",
+            12
+          ],
+          [
+            "DUT_EN",
+            10
+          ],
+          [
+            "+3V3",
+            8
+          ],
+          [
+            "BOOT0",
+            8
+          ],
+          [
+            "+5V_SYS",
+            6
+          ],
+          [
+            "CAN_STB",
+            6
+          ],
+          [
+            "CAN_TX",
+            6
+          ]
+        ]
+      },
+      "audits": {
+        "geometry": true,
+        "vias": true
+      },
+      "trial": "output/g431-usb-signal-negotiated/01-MCU_CON_RX"
+    }
+  ],
+  "nativeImportPerformed": false,
+  "fabricationReleased": false
+}

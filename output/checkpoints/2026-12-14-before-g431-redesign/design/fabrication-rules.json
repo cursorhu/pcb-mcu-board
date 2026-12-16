@@ -1,0 +1,22 @@
+{
+  "revision": "RevC",
+  "process": "standard four-layer FR4 with mechanically drilled plated through vias",
+  "copperLayers": [1, 15, 16, 2],
+  "viaDiameterMm": 0.6096,
+  "viaDrillMm": 0.3048,
+  "minimumViaAnnularRingMm": 0.15,
+  "minimumTrackWidthMm": 0.1397,
+  "minimumCopperClearanceMm": 0.1524,
+  "minimumViaHoleToSmdCopperMm": 0.10,
+  "minimumViaCopperToSmdCopperMm": 0.05,
+  "minimumCopperToBoardEdgeMm": 0.3,
+  "viaInPadAllowed": false,
+  "resinFillingAllowed": false,
+  "copperCappingAllowed": false,
+  "blindBuriedViasAllowed": false,
+  "microviasAllowed": false,
+  "viaSolderMask": "ordinary tenting where mask capability permits; no filling or capping",
+  "assembly": "standard double-sided SMT reflow followed by 2.54mm through-hole connector soldering",
+  "humanVisualReviewRequired": true,
+  "impedanceRelease": "fabricator confirms actual four-layer stack and USB differential geometry before fabrication"
+}

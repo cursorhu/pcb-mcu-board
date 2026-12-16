@@ -1,0 +1,2417 @@
+{
+  "revision": "RevC",
+  "candidate": "output/revc-routing-quality-polish/route.ses",
+  "reviewTriggers": {
+    "revision": "RevC",
+    "purpose": "Project engineering review triggers; manufacturer limits remain in fabrication-rules.json",
+    "minimumTrackWidthMm": 0.1397,
+    "shortSegmentReviewMm": 0.2,
+    "pointToPointDetourReviewRatio": 1.8,
+    "pointToPointViaReviewCount": 2,
+    "criticalReturnViaReviewDistanceMm": 2.0,
+    "referencePlaneGeometryReviewRequired": true,
+    "criticalNetPattern": "USB_D[PM]|SPI_SCK|SWCLK|OSC_|CAN_[HL]$",
+    "powerAndPlaneNets": [
+      "GND",
+      "+3V3",
+      "+5V_SYS",
+      "+5V_DUT",
+      "VBUS_USB",
+      "USB_3V3",
+      "VDDA_3V3",
+      "VREF_3V3",
+      "LIN_VSUP",
+      "LIN_12V_IN",
+      "BUCK_SW",
+      "BUCK_VOS"
+    ],
+    "nativeVerificationRequired": true,
+    "humanVisualReviewRequired": true,
+    "fabricatorStackupConfirmationRequired": true
+  },
+  "metrics": {
+    "totalLengthMm": 2330.976,
+    "segments": 2013,
+    "vias": 190
+  },
+  "analyzerMetrics": {
+    "placement": {
+      "components": 100,
+      "pads": 462,
+      "nets": 128,
+      "routing_nets": 127,
+      "airwires": 228,
+      "crossings": 756,
+      "mst_mm": 1839.4,
+      "rudy_peak": 1.78,
+      "rudy_overflow": 22.32
+    },
+    "routing": {
+      "segments": 2013,
+      "vias": 190,
+      "vias_signal": 134,
+      "vias_plane_fanout": 56,
+      "vias_stitch": 0,
+      "total_mm": 2331.0,
+      "per_layer_mm": {
+        "Bottom": 708.4,
+        "Inner2": 681.4,
+        "Top": 941.1
+      },
+      "unrouted": 32,
+      "dangling": 0,
+      "detour_p50": 1.24,
+      "detour_p90": 2.09,
+      "routed_peak": 1.49,
+      "routed_overflow": 54.8,
+      "vias_by_net_top": [
+        [
+          "GND",
+          56
+        ],
+        [
+          "+3V3",
+          12
+        ],
+        [
+          "NRST",
+          4
+        ],
+        [
+          "SWDIO_TMS",
+          4
+        ],
+        [
+          "SPI_MISO_MCU",
+          4
+        ],
+        [
+          "GPIO_PB1",
+          4
+        ],
+        [
+          "VBUS_USB",
+          3
+        ],
+        [
+          "+5V_SYS",
+          3
+        ]
+      ]
+    },
+    "semantic": {
+      "decaps": 28,
+      "decaps_far": 12,
+      "decap_dist_p50_mm": 2.82,
+      "decap_dist_max_mm": 7.93,
+      "crystals": 1,
+      "crystal_dist_max_mm": 3.06,
+      "diff_pairs": 2,
+      "diff_worst_skew_mm": 0.0
+    },
+    "global_route": {
+      "nets": 127,
+      "wire_mm": 2420.6,
+      "vias_signal": 75,
+      "vias_plane": 76,
+      "overflow": 0.45,
+      "overflow_fanout": 0.07,
+      "overflow_edges": 1,
+      "overflow_via_cells": 0,
+      "failed_nets": [],
+      "seconds": 0.245,
+      "iterations": 30,
+      "overflow_first_pass": 69.75,
+      "native": false,
+      "util_peak": 1.32,
+      "vias_by_net_top": [
+        [
+          "+3V3",
+          6
+        ],
+        [
+          "NRST",
+          3
+        ],
+        [
+          "CAN_H",
+          2
+        ],
+        [
+          "JNTRST",
+          2
+        ],
+        [
+          "LIN_VSUP",
+          2
+        ],
+        [
+          "USB_ACTIVE",
+          2
+        ],
+        [
+          "SYS_FAULT_N",
+          2
+        ],
+        [
+          "BUCK_SW",
+          2
+        ]
+      ]
+    },
+    "route_cost": {
+      "value": 357.2,
+      "parts": {
+        "gr_wire_mm": 121.0,
+        "crossings": 226.8,
+        "gr_overflow": 9.0,
+        "gr_overflow_fanout": 0.4
+      }
+    },
+    "si": {
+      "si_noref_mm": 86.3,
+      "si_noref_crit_mm": 5.9,
+      "si_split": 0,
+      "si_split_crit": 0,
+      "si_split_mm": 0.0,
+      "si_slot": 75,
+      "si_slot_crit": 2,
+      "si_powerref_crit_mm": 0.0,
+      "si_return_checked": 4,
+      "si_return_missing": 1,
+      "si_stubs": 0,
+      "si_stub_mm": 0,
+      "si_via_stubs": 5,
+      "si_diff_layer_mm": 9.8,
+      "si_diff_unpaired_vias": 2,
+      "si_diff_uncoupled_mid_mm": 0,
+      "critical_nets": 9
+    }
+  },
+  "findings": [
+    {
+      "severity": "review",
+      "check": "acute_two_segment_joint",
+      "net": "+3V3",
+      "joints": [
+        {
+          "layer": 2,
+          "positionMm": [
+            -12.601,
+            0.2997
+          ],
+          "insideAngleDegrees": 14.04
+        },
+        {
+          "layer": 2,
+          "positionMm": [
+            -7.0,
+            -3.1001
+          ],
+          "insideAngleDegrees": 26.57
+        },
+        {
+          "layer": 2,
+          "positionMm": [
+            14.4043,
+            4.3992
+          ],
+          "insideAngleDegrees": 35.25
+        },
+        {
+          "layer": 1,
+          "positionMm": [
+            7.9987,
+            3.4715
+          ],
+          "insideAngleDegrees": 6.55
+        },
+        {
+          "layer": 2,
+          "positionMm": [
+            5.4991,
+            -10.6905
+          ],
+          "insideAngleDegrees": 44.85
+        },
+        {
+          "layer": 1,
+          "positionMm": [
+            -1.1994,
+            7.2749
+          ],
+          "insideAngleDegrees": 1.16
+        },
+        {
+          "layer": 1,
+          "positionMm": [
+            7.7495,
+            3.5001
+          ],
+          "insideAngleDegrees": 6.54
+        }
+      ]
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "+3V3",
+      "count": 36
+    },
+    {
+      "severity": "review",
+      "check": "acute_two_segment_joint",
+      "net": "+5V_SYS",
+      "joints": [
+        {
+          "layer": 2,
+          "positionMm": [
+            -3.0506,
+            0.2489
+          ],
+          "insideAngleDegrees": 77.45
+        },
+        {
+          "layer": 2,
+          "positionMm": [
+            -3.0506,
+            -0.249
+          ],
+          "insideAngleDegrees": 64.97
+        },
+        {
+          "layer": 2,
+          "positionMm": [
+            1.0007,
+            -0.5004
+          ],
+          "insideAngleDegrees": 26.1
+        },
+        {
+          "layer": 2,
+          "positionMm": [
+            0.9999,
+            -0.4999
+          ],
+          "insideAngleDegrees": 56.31
+        }
+      ]
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "+5V_SYS",
+      "count": 1
+    },
+    {
+      "severity": "review",
+      "check": "acute_two_segment_joint",
+      "net": "BUCK_PG",
+      "joints": [
+        {
+          "layer": 2,
+          "positionMm": [
+            -4.9505,
+            0.7493
+          ],
+          "insideAngleDegrees": 2.02
+        }
+      ]
+    },
+    {
+      "severity": "review",
+      "check": "acute_two_segment_joint",
+      "net": "CAN_H",
+      "joints": [
+        {
+          "layer": 2,
+          "positionMm": [
+            21.9989,
+            5.9588
+          ],
+          "insideAngleDegrees": 83.76
+        },
+        {
+          "layer": 2,
+          "positionMm": [
+            19.751,
+            8.1991
+          ],
+          "insideAngleDegrees": 45.49
+        }
+      ]
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "CAN_H",
+      "count": 18
+    },
+    {
+      "severity": "review",
+      "check": "acute_two_segment_joint",
+      "net": "CAN_L",
+      "joints": [
+        {
+          "layer": 2,
+          "positionMm": [
+            21.8494,
+            8.4994
+          ],
+          "insideAngleDegrees": 45.24
+        },
+        {
+          "layer": 2,
+          "positionMm": [
+            19.751,
+            6.2992
+          ],
+          "insideAngleDegrees": 0.14
+        }
+      ]
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "CAN_L",
+      "count": 43
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_detour",
+      "net": "CP_RX",
+      "ratio": 1.961
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_detour",
+      "net": "CP_TX",
+      "ratio": 2.139
+    },
+    {
+      "severity": "review",
+      "check": "acute_two_segment_joint",
+      "net": "GND",
+      "joints": [
+        {
+          "layer": 1,
+          "positionMm": [
+            -12.3013,
+            9.9491
+          ],
+          "insideAngleDegrees": 30.93
+        },
+        {
+          "layer": 1,
+          "positionMm": [
+            -14.1301,
+            9.9009
+          ],
+          "insideAngleDegrees": 63.02
+        },
+        {
+          "layer": 2,
+          "positionMm": [
+            7.0002,
+            -4.5009
+          ],
+          "insideAngleDegrees": 63.44
+        },
+        {
+          "layer": 2,
+          "positionMm": [
+            9.7993,
+            -5.6998
+          ],
+          "insideAngleDegrees": 71.57
+        },
+        {
+          "layer": 2,
+          "positionMm": [
+            17.7495,
+            7.2491
+          ],
+          "insideAngleDegrees": 33.69
+        },
+        {
+          "layer": 2,
+          "positionMm": [
+            17.1602,
+            -4.7956
+          ],
+          "insideAngleDegrees": 32.91
+        },
+        {
+          "layer": 2,
+          "positionMm": [
+            -3.0506,
+            0.7493
+          ],
+          "insideAngleDegrees": 42.29
+        },
+        {
+          "layer": 2,
+          "positionMm": [
+            -4.95,
+            -0.7501
+          ],
+          "insideAngleDegrees": 45.0
+        },
+        {
+          "layer": 1,
+          "positionMm": [
+            9.4995,
+            4.699
+          ],
+          "insideAngleDegrees": 19.44
+        },
+        {
+          "layer": 2,
+          "positionMm": [
+            5.4991,
+            -8.9002
+          ],
+          "insideAngleDegrees": 75.96
+        },
+        {
+          "layer": 2,
+          "positionMm": [
+            -3.2995,
+            -7.5007
+          ],
+          "insideAngleDegrees": 33.69
+        },
+        {
+          "layer": 1,
+          "positionMm": [
+            9.4995,
+            -1.0008
+          ],
+          "insideAngleDegrees": 33.69
+        },
+        {
+          "layer": 1,
+          "positionMm": [
+            9.4995,
+            -5.6998
+          ],
+          "insideAngleDegrees": 36.02
+        },
+        {
+          "layer": 1,
+          "positionMm": [
+            -14.8997,
+            3.7998
+          ],
+          "insideAngleDegrees": 68.97
+        },
+        {
+          "layer": 2,
+          "positionMm": [
+            -12.6,
+            2.2999
+          ],
+          "insideAngleDegrees": 51.34
+        },
+        {
+          "layer": 2,
+          "positionMm": [
+            -4.0006,
+            -0.0
+          ],
+          "insideAngleDegrees": 45.29
+        }
+      ]
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "GND",
+      "count": 26
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "GPIO_PB1",
+      "count": 31
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_detour",
+      "net": "GPIO_PB1",
+      "ratio": 2.682
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_via_budget",
+      "net": "GPIO_PB1",
+      "vias": 4,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "GPIO_PC1",
+      "count": 1
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "GPIO_PC10",
+      "count": 2
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_detour",
+      "net": "GPIO_PC11",
+      "ratio": 2.04
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "GPIO_PC6",
+      "count": 1
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "GPIO_PC7",
+      "count": 1
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "GPIO_PD2",
+      "count": 3
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "GPIO_PE12",
+      "count": 1
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_via_budget",
+      "net": "GPIO_PE12",
+      "vias": 3,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "GPIO_PE15",
+      "count": 1
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "GPIO_PE9",
+      "count": 2
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "GPIO_PF1",
+      "count": 1
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "GPIO_PF2",
+      "count": 1
+    },
+    {
+      "severity": "review",
+      "check": "acute_two_segment_joint",
+      "net": "HSE_CLK",
+      "joints": [
+        {
+          "layer": 2,
+          "positionMm": [
+            0.1523,
+            -8.3008
+          ],
+          "insideAngleDegrees": 59.33
+        }
+      ]
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "HSE_CLK",
+      "count": 1
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_detour",
+      "net": "HSE_CLK",
+      "ratio": 2.078
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "HSE_SRC",
+      "count": 31
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "I2C_SCL",
+      "count": 1
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "JTDI",
+      "count": 13
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_detour",
+      "net": "JTDI",
+      "ratio": 2.385
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_via_budget",
+      "net": "JTDI",
+      "vias": 3,
+      "endpointLayerTransitionLowerBound": 1
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "LED_A",
+      "count": 1
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_detour",
+      "net": "LED_A",
+      "ratio": 2.771
+    },
+    {
+      "severity": "review",
+      "check": "acute_two_segment_joint",
+      "net": "LIN_BUS",
+      "joints": [
+        {
+          "layer": 2,
+          "positionMm": [
+            20.7009,
+            -2.3495
+          ],
+          "insideAngleDegrees": 30.95
+        },
+        {
+          "layer": 2,
+          "positionMm": [
+            17.1602,
+            -7.206
+          ],
+          "insideAngleDegrees": 28.79
+        }
+      ]
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "LIN_BUS",
+      "count": 64
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "LIN_MASTER_JP",
+      "count": 1
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "LIN_RX",
+      "count": 1
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "LIN_TX",
+      "count": 1
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "LIN_VSUP",
+      "count": 6
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "MCU_CON_TX",
+      "count": 1
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "NRST",
+      "count": 3
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_detour",
+      "net": "PWR_LED_A",
+      "ratio": 2.296
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "SPI_CS0_MCU",
+      "count": 1
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_detour",
+      "net": "SPI_MISO_MCU",
+      "ratio": 2.485
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_via_budget",
+      "net": "SPI_MISO_MCU",
+      "vias": 4,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "SPI_MOSI",
+      "count": 2
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_detour",
+      "net": "SPI_MOSI",
+      "ratio": 2.186
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "SPI_SCK",
+      "count": 1
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_detour",
+      "net": "SPI_SCK",
+      "ratio": 2.264
+    },
+    {
+      "severity": "review",
+      "check": "critical_transition_ground_distance",
+      "net": "SPI_SCK",
+      "positionMm": [
+        12.8153,
+        -0.9566
+      ],
+      "nearestGroundThroughContactMm": 3.546
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_via_budget",
+      "net": "STATUS_LED",
+      "vias": 3,
+      "endpointLayerTransitionLowerBound": 1
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_detour",
+      "net": "SWCLK_TCK",
+      "ratio": 1.859
+    },
+    {
+      "severity": "review",
+      "check": "critical_transition_ground_distance",
+      "net": "SWCLK_TCK",
+      "positionMm": [
+        -17.4361,
+        -7.5749
+      ],
+      "nearestGroundThroughContactMm": 4.352
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_via_budget",
+      "net": "SWDIO_TMS",
+      "vias": 4,
+      "endpointLayerTransitionLowerBound": 1
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "UART_CTS_MCU",
+      "count": 2
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "UART_RX_MCU",
+      "count": 1
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_detour",
+      "net": "UART_RX_MCU",
+      "ratio": 2.141
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "USB_3V3",
+      "count": 5
+    },
+    {
+      "severity": "review",
+      "check": "acute_two_segment_joint",
+      "net": "USB_DM",
+      "joints": [
+        {
+          "layer": 1,
+          "positionMm": [
+            -18.4252,
+            10.0507
+          ],
+          "insideAngleDegrees": 45.0
+        }
+      ]
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "USB_DM",
+      "count": 1
+    },
+    {
+      "severity": "review",
+      "check": "acute_two_segment_joint",
+      "net": "USB_DP",
+      "joints": [
+        {
+          "layer": 1,
+          "positionMm": [
+            -18.4501,
+            9.5501
+          ],
+          "insideAngleDegrees": 44.27
+        },
+        {
+          "layer": 1,
+          "positionMm": [
+            -14.1301,
+            10.8508
+          ],
+          "insideAngleDegrees": 2.2
+        }
+      ]
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "USB_DP",
+      "count": 15
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "USB_RST_N",
+      "count": 1
+    },
+    {
+      "severity": "review",
+      "check": "acute_two_segment_joint",
+      "net": "VBUS_USB",
+      "joints": [
+        {
+          "layer": 1,
+          "positionMm": [
+            -16.4288,
+            9.9009
+          ],
+          "insideAngleDegrees": 86.16
+        }
+      ]
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "VBUS_USB",
+      "count": 10
+    },
+    {
+      "severity": "review",
+      "check": "acute_two_segment_joint",
+      "net": "VDDA_3V3",
+      "joints": [
+        {
+          "layer": 1,
+          "positionMm": [
+            7.7495,
+            -2.4994
+          ],
+          "insideAngleDegrees": 48.24
+        }
+      ]
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "VDDA_3V3",
+      "count": 21
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "VREF_3V3",
+      "count": 32
+    },
+    {
+      "severity": "block",
+      "check": "candidate_unrouted",
+      "count": 32
+    },
+    {
+      "severity": "review",
+      "check": "si_noref_crit_mm",
+      "value": 5.9,
+      "geometryScope": "free-router model; verify against actual rebuilt native fills"
+    },
+    {
+      "severity": "review",
+      "check": "si_return_missing",
+      "value": 1,
+      "geometryScope": "free-router model; verify against actual rebuilt native fills"
+    },
+    {
+      "severity": "review",
+      "check": "si_diff_unpaired_vias",
+      "value": 2,
+      "geometryScope": "free-router model; verify against actual rebuilt native fills"
+    }
+  ],
+  "perNet": {
+    "+3V3": {
+      "lengthMm": 216.516,
+      "vias": 12,
+      "segments": 232,
+      "bends": 162,
+      "shortZigzagSegments": 36,
+      "layers": [
+        1,
+        2,
+        16
+      ]
+    },
+    "+5V_DUT": {
+      "lengthMm": 25.185,
+      "vias": 2,
+      "segments": 13,
+      "bends": 9,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2,
+        16
+      ]
+    },
+    "+5V_SYS": {
+      "lengthMm": 64.396,
+      "vias": 3,
+      "segments": 41,
+      "bends": 32,
+      "shortZigzagSegments": 1,
+      "layers": [
+        2
+      ]
+    },
+    "BOOT0": {
+      "lengthMm": 28.2985,
+      "vias": 3,
+      "segments": 19,
+      "bends": 12,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        16
+      ]
+    },
+    "BUCK_PG": {
+      "lengthMm": 3.2334,
+      "vias": 0,
+      "segments": 3,
+      "bends": 2,
+      "shortZigzagSegments": 0,
+      "layers": [
+        2
+      ],
+      "pointToPointCopperOverStraightRatio": 1.0,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "BUCK_SW": {
+      "lengthMm": 2.4513,
+      "vias": 0,
+      "segments": 3,
+      "bends": 2,
+      "shortZigzagSegments": 0,
+      "layers": [
+        2
+      ]
+    },
+    "CAN_H": {
+      "lengthMm": 23.9989,
+      "vias": 0,
+      "segments": 34,
+      "bends": 28,
+      "shortZigzagSegments": 18,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "CAN_L": {
+      "lengthMm": 24.3801,
+      "vias": 0,
+      "segments": 73,
+      "bends": 62,
+      "shortZigzagSegments": 43,
+      "layers": [
+        2
+      ]
+    },
+    "CAN_STB": {
+      "lengthMm": 10.8478,
+      "vias": 1,
+      "segments": 13,
+      "bends": 11,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "CAN_TERM": {
+      "lengthMm": 6.9329,
+      "vias": 0,
+      "segments": 6,
+      "bends": 5,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.547,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "CP_RX": {
+      "lengthMm": 13.9743,
+      "vias": 2,
+      "segments": 8,
+      "bends": 5,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.961,
+      "endpointLayerTransitionLowerBound": 1
+    },
+    "CP_TX": {
+      "lengthMm": 16.6617,
+      "vias": 2,
+      "segments": 12,
+      "bends": 9,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 2.139,
+      "endpointLayerTransitionLowerBound": 1
+    },
+    "DUT_EN": {
+      "lengthMm": 24.0381,
+      "vias": 1,
+      "segments": 19,
+      "bends": 15,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "DUT_FAULT_N": {
+      "lengthMm": 22.0765,
+      "vias": 2,
+      "segments": 12,
+      "bends": 8,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2,
+        16
+      ]
+    },
+    "DUT_ILIM": {
+      "lengthMm": 10.3244,
+      "vias": 2,
+      "segments": 8,
+      "bends": 5,
+      "shortZigzagSegments": 0,
+      "layers": [
+        2,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.625,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GND": {
+      "lengthMm": 110.3515,
+      "vias": 56,
+      "segments": 196,
+      "bends": 109,
+      "shortZigzagSegments": 26,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "GPIO_PA0": {
+      "lengthMm": 8.1501,
+      "vias": 0,
+      "segments": 6,
+      "bends": 5,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.11,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PA1": {
+      "lengthMm": 12.0601,
+      "vias": 1,
+      "segments": 5,
+      "bends": 2,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.29,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PA12": {
+      "lengthMm": 16.9363,
+      "vias": 1,
+      "segments": 9,
+      "bends": 7,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2
+      ],
+      "pointToPointCopperOverStraightRatio": 1.146,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PA2": {
+      "lengthMm": 10.9644,
+      "vias": 0,
+      "segments": 4,
+      "bends": 3,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.063,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PA3": {
+      "lengthMm": 11.6952,
+      "vias": 0,
+      "segments": 5,
+      "bends": 4,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.071,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PB0": {
+      "lengthMm": 14.5432,
+      "vias": 1,
+      "segments": 13,
+      "bends": 11,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2
+      ],
+      "pointToPointCopperOverStraightRatio": 1.311,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PB1": {
+      "lengthMm": 33.1611,
+      "vias": 4,
+      "segments": 45,
+      "bends": 41,
+      "shortZigzagSegments": 31,
+      "layers": [
+        1,
+        2,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 2.682,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PB10": {
+      "lengthMm": 22.4802,
+      "vias": 2,
+      "segments": 8,
+      "bends": 5,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.352,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PB11": {
+      "lengthMm": 19.0981,
+      "vias": 1,
+      "segments": 11,
+      "bends": 9,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.179,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PB12": {
+      "lengthMm": 15.6002,
+      "vias": 0,
+      "segments": 10,
+      "bends": 9,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.192,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PB13": {
+      "lengthMm": 15.6542,
+      "vias": 0,
+      "segments": 10,
+      "bends": 9,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.137,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PB14": {
+      "lengthMm": 16.4485,
+      "vias": 2,
+      "segments": 8,
+      "bends": 5,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.307,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PB15": {
+      "lengthMm": 15.9358,
+      "vias": 0,
+      "segments": 6,
+      "bends": 5,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.103,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PC0": {
+      "lengthMm": 6.4942,
+      "vias": 0,
+      "segments": 2,
+      "bends": 1,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.054,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PC1": {
+      "lengthMm": 9.139,
+      "vias": 0,
+      "segments": 4,
+      "bends": 3,
+      "shortZigzagSegments": 1,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.053,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PC10": {
+      "lengthMm": 22.0175,
+      "vias": 2,
+      "segments": 14,
+      "bends": 12,
+      "shortZigzagSegments": 2,
+      "layers": [
+        1,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.255,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PC11": {
+      "lengthMm": 39.1726,
+      "vias": 1,
+      "segments": 20,
+      "bends": 18,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 2.04,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PC12": {
+      "lengthMm": 6.7115,
+      "vias": 1,
+      "segments": 4,
+      "bends": 3,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 0.415,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PC13": {
+      "lengthMm": 10.5337,
+      "vias": 0,
+      "segments": 6,
+      "bends": 5,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.077,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PC14": {
+      "lengthMm": 9.6886,
+      "vias": 1,
+      "segments": 5,
+      "bends": 3,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.077,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PC15": {
+      "lengthMm": 7.3558,
+      "vias": 0,
+      "segments": 3,
+      "bends": 2,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.079,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PC2": {
+      "lengthMm": 6.5531,
+      "vias": 0,
+      "segments": 4,
+      "bends": 3,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.074,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PC3": {
+      "lengthMm": 7.1486,
+      "vias": 0,
+      "segments": 4,
+      "bends": 3,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.083,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PC4": {
+      "lengthMm": 17.4385,
+      "vias": 0,
+      "segments": 8,
+      "bends": 7,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.206,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PC6": {
+      "lengthMm": 14.1067,
+      "vias": 1,
+      "segments": 6,
+      "bends": 4,
+      "shortZigzagSegments": 1,
+      "layers": [
+        1,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.297,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PC7": {
+      "lengthMm": 15.1443,
+      "vias": 1,
+      "segments": 8,
+      "bends": 6,
+      "shortZigzagSegments": 1,
+      "layers": [
+        1,
+        2
+      ],
+      "pointToPointCopperOverStraightRatio": 1.155,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PC8": {
+      "lengthMm": 15.0979,
+      "vias": 0,
+      "segments": 10,
+      "bends": 9,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.093,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PC9": {
+      "lengthMm": 13.3581,
+      "vias": 1,
+      "segments": 9,
+      "bends": 7,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.182,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PD2": {
+      "lengthMm": 2.2851,
+      "vias": 1,
+      "segments": 8,
+      "bends": 5,
+      "shortZigzagSegments": 3,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 0.143,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PD7": {
+      "lengthMm": 1.9256,
+      "vias": 1,
+      "segments": 1,
+      "bends": 0,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 0.101,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PE0": {
+      "lengthMm": 14.1934,
+      "vias": 0,
+      "segments": 10,
+      "bends": 9,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.186,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PE1": {
+      "lengthMm": 14.5753,
+      "vias": 1,
+      "segments": 6,
+      "bends": 4,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.44,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PE10": {
+      "lengthMm": 12.4689,
+      "vias": 2,
+      "segments": 5,
+      "bends": 2,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 0.731,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PE12": {
+      "lengthMm": 19.3358,
+      "vias": 3,
+      "segments": 10,
+      "bends": 6,
+      "shortZigzagSegments": 1,
+      "layers": [
+        1,
+        2,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.246,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PE13": {
+      "lengthMm": 21.5887,
+      "vias": 2,
+      "segments": 10,
+      "bends": 7,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.229,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PE14": {
+      "lengthMm": 21.3389,
+      "vias": 1,
+      "segments": 7,
+      "bends": 5,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.252,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PE15": {
+      "lengthMm": 26.8346,
+      "vias": 0,
+      "segments": 20,
+      "bends": 19,
+      "shortZigzagSegments": 1,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.639,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PE2": {
+      "lengthMm": 13.7164,
+      "vias": 1,
+      "segments": 8,
+      "bends": 6,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.086,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PE3": {
+      "lengthMm": 12.5472,
+      "vias": 1,
+      "segments": 7,
+      "bends": 5,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.117,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PE4": {
+      "lengthMm": 14.082,
+      "vias": 0,
+      "segments": 7,
+      "bends": 6,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.402,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PE6": {
+      "lengthMm": 7.5795,
+      "vias": 0,
+      "segments": 3,
+      "bends": 2,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.071,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PE7": {
+      "lengthMm": 21.9773,
+      "vias": 1,
+      "segments": 7,
+      "bends": 5,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.131,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PE9": {
+      "lengthMm": 23.0828,
+      "vias": 1,
+      "segments": 12,
+      "bends": 10,
+      "shortZigzagSegments": 2,
+      "layers": [
+        1,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.253,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PF1": {
+      "lengthMm": 9.6363,
+      "vias": 0,
+      "segments": 8,
+      "bends": 7,
+      "shortZigzagSegments": 1,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.118,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PF10": {
+      "lengthMm": 6.7179,
+      "vias": 0,
+      "segments": 3,
+      "bends": 2,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.071,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PF2": {
+      "lengthMm": 10.5052,
+      "vias": 0,
+      "segments": 8,
+      "bends": 7,
+      "shortZigzagSegments": 1,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.185,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "GPIO_PF9": {
+      "lengthMm": 9.998,
+      "vias": 0,
+      "segments": 4,
+      "bends": 3,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.152,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "HSE_CLK": {
+      "lengthMm": 3.3046,
+      "vias": 1,
+      "segments": 11,
+      "bends": 7,
+      "shortZigzagSegments": 1,
+      "layers": [
+        1,
+        2
+      ],
+      "pointToPointCopperOverStraightRatio": 2.078,
+      "endpointLayerTransitionLowerBound": 1
+    },
+    "HSE_SRC": {
+      "lengthMm": 4.7076,
+      "vias": 0,
+      "segments": 38,
+      "bends": 35,
+      "shortZigzagSegments": 31,
+      "layers": [
+        2
+      ],
+      "pointToPointCopperOverStraightRatio": 1.091,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "I2C_SCL": {
+      "lengthMm": 29.4417,
+      "vias": 2,
+      "segments": 16,
+      "bends": 12,
+      "shortZigzagSegments": 1,
+      "layers": [
+        1,
+        16
+      ]
+    },
+    "I2C_SDA": {
+      "lengthMm": 22.5552,
+      "vias": 1,
+      "segments": 20,
+      "bends": 16,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "JNTRST": {
+      "lengthMm": 14.9985,
+      "vias": 2,
+      "segments": 8,
+      "bends": 4,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "JTDI": {
+      "lengthMm": 31.0863,
+      "vias": 3,
+      "segments": 25,
+      "bends": 22,
+      "shortZigzagSegments": 13,
+      "layers": [
+        1,
+        2,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 2.385,
+      "endpointLayerTransitionLowerBound": 1
+    },
+    "LED_A": {
+      "lengthMm": 2.2169,
+      "vias": 1,
+      "segments": 6,
+      "bends": 4,
+      "shortZigzagSegments": 1,
+      "layers": [
+        1,
+        2
+      ],
+      "pointToPointCopperOverStraightRatio": 2.771,
+      "endpointLayerTransitionLowerBound": 1
+    },
+    "LIN_12V_IN": {
+      "lengthMm": 6.3581,
+      "vias": 0,
+      "segments": 4,
+      "bends": 3,
+      "shortZigzagSegments": 0,
+      "layers": [
+        2
+      ]
+    },
+    "LIN_BUS": {
+      "lengthMm": 18.4685,
+      "vias": 0,
+      "segments": 80,
+      "bends": 74,
+      "shortZigzagSegments": 64,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "LIN_EN": {
+      "lengthMm": 7.773,
+      "vias": 2,
+      "segments": 11,
+      "bends": 7,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "LIN_MASTER_JP": {
+      "lengthMm": 13.3008,
+      "vias": 0,
+      "segments": 13,
+      "bends": 12,
+      "shortZigzagSegments": 1,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.49,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "LIN_PULLUP": {
+      "lengthMm": 6.4337,
+      "vias": 1,
+      "segments": 6,
+      "bends": 4,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2
+      ],
+      "pointToPointCopperOverStraightRatio": 1.181,
+      "endpointLayerTransitionLowerBound": 1
+    },
+    "LIN_RX": {
+      "lengthMm": 30.6381,
+      "vias": 2,
+      "segments": 22,
+      "bends": 17,
+      "shortZigzagSegments": 1,
+      "layers": [
+        1,
+        2,
+        16
+      ]
+    },
+    "LIN_TX": {
+      "lengthMm": 20.0098,
+      "vias": 1,
+      "segments": 19,
+      "bends": 16,
+      "shortZigzagSegments": 1,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "LIN_VSUP": {
+      "lengthMm": 29.5033,
+      "vias": 1,
+      "segments": 37,
+      "bends": 24,
+      "shortZigzagSegments": 6,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "MCU_CON_RX": {
+      "lengthMm": 4.0854,
+      "vias": 1,
+      "segments": 7,
+      "bends": 5,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2
+      ],
+      "pointToPointCopperOverStraightRatio": 1.621,
+      "endpointLayerTransitionLowerBound": 1
+    },
+    "MCU_CON_TX": {
+      "lengthMm": 18.0397,
+      "vias": 1,
+      "segments": 14,
+      "bends": 11,
+      "shortZigzagSegments": 1,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "NRST": {
+      "lengthMm": 30.3776,
+      "vias": 4,
+      "segments": 29,
+      "bends": 18,
+      "shortZigzagSegments": 3,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "PWR_LED_A": {
+      "lengthMm": 3.9053,
+      "vias": 1,
+      "segments": 7,
+      "bends": 5,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2
+      ],
+      "pointToPointCopperOverStraightRatio": 2.296,
+      "endpointLayerTransitionLowerBound": 1
+    },
+    "SPI_CS0": {
+      "lengthMm": 64.6817,
+      "vias": 0,
+      "segments": 20,
+      "bends": 19,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.479,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "SPI_CS0_MCU": {
+      "lengthMm": 14.563,
+      "vias": 2,
+      "segments": 7,
+      "bends": 4,
+      "shortZigzagSegments": 1,
+      "layers": [
+        1,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.085,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "SPI_CS1": {
+      "lengthMm": 14.0892,
+      "vias": 1,
+      "segments": 5,
+      "bends": 3,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.166,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "SPI_CS1_MCU": {
+      "lengthMm": 2.2036,
+      "vias": 0,
+      "segments": 3,
+      "bends": 2,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.071,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "SPI_MISO": {
+      "lengthMm": 62.5433,
+      "vias": 1,
+      "segments": 24,
+      "bends": 22,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2
+      ],
+      "pointToPointCopperOverStraightRatio": 1.543,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "SPI_MISO_MCU": {
+      "lengthMm": 23.7717,
+      "vias": 4,
+      "segments": 15,
+      "bends": 10,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 2.485,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "SPI_MOSI": {
+      "lengthMm": 73.5269,
+      "vias": 0,
+      "segments": 27,
+      "bends": 26,
+      "shortZigzagSegments": 2,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 2.186,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "SPI_MOSI_MCU": {
+      "lengthMm": 14.7201,
+      "vias": 2,
+      "segments": 10,
+      "bends": 7,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.389,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "SPI_SCK": {
+      "lengthMm": 81.685,
+      "vias": 1,
+      "segments": 23,
+      "bends": 21,
+      "shortZigzagSegments": 1,
+      "layers": [
+        1,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 2.264,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "SPI_SCK_MCU": {
+      "lengthMm": 8.6364,
+      "vias": 2,
+      "segments": 6,
+      "bends": 3,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.283,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "STATUS_LED": {
+      "lengthMm": 19.7822,
+      "vias": 3,
+      "segments": 11,
+      "bends": 7,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2
+      ],
+      "pointToPointCopperOverStraightRatio": 1.145,
+      "endpointLayerTransitionLowerBound": 1
+    },
+    "SWCLK_TCK": {
+      "lengthMm": 27.2256,
+      "vias": 2,
+      "segments": 10,
+      "bends": 7,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.859,
+      "endpointLayerTransitionLowerBound": 1
+    },
+    "SWDIO_TMS": {
+      "lengthMm": 22.044,
+      "vias": 4,
+      "segments": 10,
+      "bends": 6,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.399,
+      "endpointLayerTransitionLowerBound": 1
+    },
+    "SYS_EN": {
+      "lengthMm": 37.2984,
+      "vias": 2,
+      "segments": 29,
+      "bends": 26,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2,
+        16
+      ]
+    },
+    "SYS_ILIM": {
+      "lengthMm": 7.2362,
+      "vias": 1,
+      "segments": 9,
+      "bends": 7,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2
+      ],
+      "pointToPointCopperOverStraightRatio": 1.156,
+      "endpointLayerTransitionLowerBound": 1
+    },
+    "UART_CTS": {
+      "lengthMm": 4.0553,
+      "vias": 0,
+      "segments": 3,
+      "bends": 2,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.019,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "UART_CTS_MCU": {
+      "lengthMm": 14.688,
+      "vias": 2,
+      "segments": 11,
+      "bends": 8,
+      "shortZigzagSegments": 2,
+      "layers": [
+        1,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.214,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "UART_RX": {
+      "lengthMm": 10.9091,
+      "vias": 1,
+      "segments": 6,
+      "bends": 4,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.163,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "UART_RX_MCU": {
+      "lengthMm": 22.0742,
+      "vias": 2,
+      "segments": 11,
+      "bends": 8,
+      "shortZigzagSegments": 1,
+      "layers": [
+        1,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 2.141,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "UART_TX": {
+      "lengthMm": 10.5569,
+      "vias": 0,
+      "segments": 5,
+      "bends": 4,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ],
+      "pointToPointCopperOverStraightRatio": 1.121,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "USB_3V3": {
+      "lengthMm": 3.3595,
+      "vias": 0,
+      "segments": 14,
+      "bends": 9,
+      "shortZigzagSegments": 5,
+      "layers": [
+        1
+      ]
+    },
+    "USB_ACTIVE": {
+      "lengthMm": 47.1395,
+      "vias": 2,
+      "segments": 27,
+      "bends": 22,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2,
+        16
+      ]
+    },
+    "USB_CC1": {
+      "lengthMm": 10.9197,
+      "vias": 1,
+      "segments": 7,
+      "bends": 5,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2
+      ],
+      "pointToPointCopperOverStraightRatio": 1.184,
+      "endpointLayerTransitionLowerBound": 1
+    },
+    "USB_CC2": {
+      "lengthMm": 7.336,
+      "vias": 1,
+      "segments": 5,
+      "bends": 3,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2
+      ],
+      "pointToPointCopperOverStraightRatio": 1.435,
+      "endpointLayerTransitionLowerBound": 1
+    },
+    "USB_DM": {
+      "lengthMm": 11.7236,
+      "vias": 0,
+      "segments": 15,
+      "bends": 10,
+      "shortZigzagSegments": 1,
+      "layers": [
+        1
+      ]
+    },
+    "USB_DP": {
+      "lengthMm": 13.2273,
+      "vias": 2,
+      "segments": 45,
+      "bends": 31,
+      "shortZigzagSegments": 15,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "USB_RST_N": {
+      "lengthMm": 11.9811,
+      "vias": 2,
+      "segments": 9,
+      "bends": 6,
+      "shortZigzagSegments": 1,
+      "layers": [
+        1,
+        2,
+        16
+      ],
+      "pointToPointCopperOverStraightRatio": 1.745,
+      "endpointLayerTransitionLowerBound": 1
+    },
+    "USB_VBUS_SENSE": {
+      "lengthMm": 7.0113,
+      "vias": 0,
+      "segments": 10,
+      "bends": 7,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ]
+    },
+    "USER_BTN": {
+      "lengthMm": 23.185,
+      "vias": 2,
+      "segments": 20,
+      "bends": 15,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "VBUS_USB": {
+      "lengthMm": 43.0376,
+      "vias": 3,
+      "segments": 57,
+      "bends": 43,
+      "shortZigzagSegments": 10,
+      "layers": [
+        1,
+        2,
+        16
+      ]
+    },
+    "VDDA_3V3": {
+      "lengthMm": 17.6506,
+      "vias": 1,
+      "segments": 43,
+      "bends": 31,
+      "shortZigzagSegments": 21,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "VREF_3V3": {
+      "lengthMm": 20.1665,
+      "vias": 1,
+      "segments": 60,
+      "bends": 50,
+      "shortZigzagSegments": 32,
+      "layers": [
+        1,
+        2
+      ]
+    }
+  },
+  "pendingMandatoryChecks": [
+    "actual_reference_copper_continuity",
+    "usb_coupled_geometry_and_fabricator_impedance",
+    "critical_power_loop_and_kelvin_native_guards",
+    "native_full_connectivity_and_drc",
+    "via_drill_and_smd_clearance",
+    "human_visual_review"
+  ],
+  "geometricBlockersAbsent": false,
+  "qualityReviewClosed": false,
+  "fabricationReleased": false,
+  "measurementScope": "Copper-over-straight ratio applies only to two-pad nets, includes branches and ignores via barrel length. Transition lower bound excludes obstacles. Ground distance is a review trigger, not proof of return continuity. Short zigzags count only bends at both ends; collinear subdivisions excluded.",
+  "sourceHashes": {
+    "design/revc-routing-quality-policy.json": "b622affaccd66b22d70ee021343c2e4891d0c787423ba9fb79577f7ae8d6d890",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-routing-quality.py": "e29c1d3e1fcc6757f67ac1055d67e45a9f2860505acdce9b066b5a21defc5552",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "04598319a8108ae0745b185c6b7b990832c405bd85ecaa966a466a8888fc905c",
+    "output/revc-routing-quality-polish/route.ses": "408cff35c5be176079e744e44497ca2891aac8a267d593b3c543bb4ebc2648bf",
+    "output/revc-routing-quality-polish/analysis/report.json": "0f6cbada42f3096aafd69866a20c6aba6d5b36026b6dc6ea9d5fedcd5b546f00"
+  }
+}

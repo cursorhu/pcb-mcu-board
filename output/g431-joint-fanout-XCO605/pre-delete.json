@@ -1,0 +1,69 @@
+{
+  "deleteLines": [
+    {
+      "id": "8e4795552f988ff5",
+      "net": "MCU_CON_TX"
+    },
+    {
+      "id": "c73590b5909f59f2",
+      "net": "MCU_CON_TX"
+    },
+    {
+      "id": "872164f6bcba120f",
+      "net": "USB_3V3"
+    },
+    {
+      "id": "c074f22293a976f5",
+      "net": "USB_ACTIVE"
+    },
+    {
+      "id": "a712d4edfe53ace4",
+      "net": "USB_ACTIVE"
+    },
+    {
+      "id": "6d80b71184c67923",
+      "net": "USB_ACTIVE"
+    },
+    {
+      "id": "97ac89e376d65d81",
+      "net": "VBUS_USB"
+    },
+    {
+      "id": "60a092709a068ee0",
+      "net": "VBUS_USB"
+    },
+    {
+      "id": "03a87e2f07bb9831",
+      "net": "VBUS_USB"
+    },
+    {
+      "id": "2080320002e485ad",
+      "net": "VBUS_USB"
+    },
+    {
+      "id": "9641ccf67764235b",
+      "net": "GND"
+    },
+    {
+      "id": "211e078e920a366f",
+      "net": "GND"
+    },
+    {
+      "id": "754d825a02f96644",
+      "net": "GND"
+    },
+    {
+      "id": "a50a09d81f2ec145",
+      "net": "GND"
+    },
+    {
+      "id": "694818272622d081",
+      "net": "GND"
+    },
+    {
+      "id": "6da43654d9a1b6e5",
+      "net": "GND"
+    }
+  ],
+  "deleteVias": []
+}

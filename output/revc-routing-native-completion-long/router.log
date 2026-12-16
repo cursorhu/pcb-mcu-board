@@ -1,0 +1,49 @@
+2026-12-11 16:48:50.173 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-11 16:48:50.174 INFO   Hardware: 24 CPU cores, 32742 MB RAM
+2026-12-11 16:48:50.433 INFO   [FCCCFA\B9F14B] Loading board file 'route.dsn'...
+2026-12-11 16:48:50.561 WARN   Power-plane validation failed:
+- Dedicated power layer 'Inner2' contains 1 signal wire(s)/trace(s).
+
+Proper Definition and Best Practices for Power Planes:
+1. What Belongs on a Power Plane:
+   - Solid Copper Pours: A single, uninterrupted sheet of copper assigned to one voltage (e.g., +3.3V).
+   - Split Planes: Multiple distinct voltage zones divided by thin isolation gaps (puzzle pieces).
+   - Vias and Anti-Pads: Plated holes passing through the board, surrounded by circular voids (anti-pads) to prevent shorting.
+   - Thermal Reliefs: Spoked connections for vias or pins that connect to the plane, facilitating soldering.
+2. Why Signal Wires/Traces are Banned:
+   - Destroyed Return Paths: High-speed signals on adjacent layers couple to the solid plane below/above as return paths. Crossing a trace gap detours return currents, causing severe EMI and signal integrity issues.
+   - Compromised Power Delivery: Power planes should provide the lowest impedance path. Routing traces chops up the copper, creating bottleneck restrictions and voltage drops.
+
+2026-12-11 16:48:50.561 INFO   Auto-detected differential pair: USB (USB_DP, USB_DM)
+2026-12-11 16:48:50.562 INFO   [FCCCFA\B9F14B] Job 'FCCCFA\B9F14B' started at 2026-12-11T08:48:50.562301885Z.
+2026-12-11 16:48:50.601 INFO   [FCCCFA\B9F14B] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-11 16:48:50.664 INFO   [FCCCFA\B9F14B] Auto-routing stage started on board 'bd186cd0b4dab67ab9473ecbc8e7f0d9' with baseline score 182.59 for 228 unrouted items.
+2026-12-11 16:49:08.074 INFO   [FCCCFA\B9F14B] Auto-routing pass #1 on board 'bd186cd0b4dab67ab9473ecbc8e7f0d9' was completed in 17.39 seconds with score 532.91 (110 unrouted and 0 violations).
+2026-12-11 16:49:18.188 INFO   [FCCCFA\B9F14B] Auto-routing pass #2 on board 'de40522b77d6d1022392ef4656679b7b' was completed in 10.06 seconds with score 588.11 (97 unrouted and 0 violations).
+2026-12-11 16:49:34.203 INFO   [FCCCFA\B9F14B] Auto-routing pass #3 on board 'a6ff0dfa6f05df55b430298112e8c760' was completed in 15.97 seconds with score 626.33 (88 unrouted and 0 violations).
+2026-12-11 16:49:52.038 INFO   [FCCCFA\B9F14B] Auto-routing pass #4 on board '5769a5d0734ec2b464e0634eaed5b955' was completed in 17.78 seconds with score 639.07 (85 unrouted and 0 violations).
+2026-12-11 16:50:11.159 INFO   [FCCCFA\B9F14B] Auto-routing pass #5 on board 'bb79ce2af564ca2a42bec99ac36ce617' was completed in 19.08 seconds with score 647.56 (83 unrouted and 0 violations).
+2026-12-11 16:50:32.971 INFO   [FCCCFA\B9F14B] Auto-routing pass #6 on board '63a6c4ce62b77c98f5e26155ec22b5cf' was completed in 21.76 seconds with score 673.04 (77 unrouted and 0 violations).
+2026-12-11 16:50:55.140 INFO   [FCCCFA\B9F14B] Auto-routing pass #7 on board '0733ebd81149b24763c04f967a601e55' was completed in 22.12 seconds with score 677.28 (76 unrouted and 0 violations).
+2026-12-11 16:51:15.916 INFO   [FCCCFA\B9F14B] Auto-routing pass #8 on board '4cbb76a20d855ebf82b62004f072a2a5' was completed in 20.73 seconds with score 702.76 (70 unrouted and 0 violations).
+2026-12-11 16:51:35.316 INFO   [FCCCFA\B9F14B] Auto-routing pass #9 on board '6b9f84e33ae84588a3867b3fd7b36e85' was completed in 19.35 seconds with score 702.76 (70 unrouted and 0 violations).
+2026-12-11 16:52:01.699 INFO   [FCCCFA\B9F14B] Auto-routing pass #10 on board 'abd4fbf5e6e60e59523a4944b4bf7528' was completed in 26.34 seconds with score 702.76 (70 unrouted and 0 violations).
+2026-12-11 16:52:28.068 INFO   [FCCCFA\B9F14B] Auto-routing pass #11 on board 'c35b1a936eb6baeece2d08fde2e3c541' was completed in 26.32 seconds with score 719.75 (66 unrouted and 0 violations).
+2026-12-11 16:52:53.655 INFO   [FCCCFA\B9F14B] Auto-routing pass #12 on board 'd76ccba9a8a6f04e149c066fd61a54d4' was completed in 25.54 seconds with score 736.73 (62 unrouted and 0 violations).
+2026-12-11 16:53:17.732 INFO   [FCCCFA\B9F14B] Auto-routing pass #13 on board '2a87723e2ef0620c50799172b87271d8' was completed in 24.02 seconds with score 745.22 (60 unrouted and 0 violations).
+2026-12-11 16:53:40.333 INFO   [FCCCFA\B9F14B] Auto-routing pass #14 on board 'dd3afd54587b03392c3851a7cd35455a' was completed in 22.55 seconds with score 736.73 (62 unrouted and 0 violations).
+2026-12-11 16:54:07.942 INFO   [FCCCFA\B9F14B] Auto-routing pass #15 on board 'aa1369656c70b00fac2fa1013b0ccf9b' was completed in 27.56 seconds with score 723.99 (65 unrouted and 0 violations).
+2026-12-11 16:54:40.782 INFO   [FCCCFA\B9F14B] Auto-routing pass #16 on board 'dd3afd54587b03392c3851a7cd35455a' was completed in 32.79 seconds with score 745.22 (60 unrouted and 0 violations).
+2026-12-11 16:54:54.421 INFO   [FCCCFA\B9F14B] Auto-routing pass #17 on board 'dd3afd54587b03392c3851a7cd35455a' was completed in 13.63 seconds with score 753.72 (58 unrouted and 0 violations).
+2026-12-11 16:55:12.581 INFO   [FCCCFA\B9F14B] Auto-routing pass #18 on board '8481c0cbce910a0c361864023fdc8849' was completed in 18.12 seconds with score 740.98 (61 unrouted and 0 violations).
+2026-12-11 16:55:33.133 INFO   [FCCCFA\B9F14B] Auto-routing pass #19 on board '1b8c465c59062a4ef96838412c5961f3' was completed in 20.51 seconds with score 753.72 (58 unrouted and 0 violations).
+2026-12-11 16:55:55.692 INFO   [FCCCFA\B9F14B] Auto-routing pass #20 on board '8481c0cbce910a0c361864023fdc8849' was completed in 22.50 seconds with score 753.72 (58 unrouted and 0 violations).
+2026-12-11 16:56:12.851 INFO   [FCCCFA\B9F14B] Auto-routing pass #21 on board '8481c0cbce910a0c361864023fdc8849' was completed in 17.15 seconds with score 740.98 (61 unrouted and 0 violations).
+2026-12-11 16:56:34.982 INFO   [FCCCFA\B9F14B] Auto-routing pass #22 on board '1f3bf2922cc5dba1f32a8763fd7adad7' was completed in 22.09 seconds with score 749.47 (59 unrouted and 0 violations).
+2026-12-11 16:56:59.731 INFO   [FCCCFA\B9F14B] Auto-routing pass #23 on board '942ec42831cf0863e25ed3b322ca597b' was completed in 24.71 seconds with score 723.99 (65 unrouted and 0 violations).
+2026-12-11 16:57:26.148 INFO   [FCCCFA\B9F14B] Auto-routing pass #24 on board '8481c0cbce910a0c361864023fdc8849' was completed in 26.38 seconds with score 753.72 (58 unrouted and 0 violations).
+2026-12-11 16:57:44.340 INFO   [FCCCFA\B9F14B] Auto-routing pass #25 on board '8481c0cbce910a0c361864023fdc8849' was completed in 18.18 seconds with score 757.96 (57 unrouted and 0 violations).
+2026-12-11 16:58:11.398 INFO   [FCCCFA\B9F14B] Auto-routing pass #26 on board '7f8431e8c33b64c3525bde6c3e320884' was completed in 27.01 seconds with score 779.19 (52 unrouted and 0 violations).
+2026-12-11 16:58:35.331 INFO   [FCCCFA\B9F14B] Auto-routing pass #27 on board '0dd6ca33112bae965cc222fc888141f8' was completed in 23.88 seconds with score 766.45 (55 unrouted and 0 violations).
+2026-12-11 16:58:59.598 INFO   [FCCCFA\B9F14B] Auto-routing pass #28 on board '0dd6ca33112bae965cc222fc888141f8' was completed in 24.22 seconds with score 779.19 (52 unrouted and 0 violations).
+2026-12-11 16:59:16.973 INFO   [FCCCFA\B9F14B] Auto-routing pass #29 on board '0dd6ca33112bae965cc222fc888141f8' was completed in 17.36 seconds with score 740.98 (61 unrouted and 0 violations).

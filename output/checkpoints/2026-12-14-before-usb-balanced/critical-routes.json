@@ -1,0 +1,1504 @@
+{
+  "unit": "mm_for_waypoints_mil_for_width",
+  "routes": [
+    {
+      "name": "C15-GND",
+      "net": "GND",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "C15.2",
+        "C15-GND"
+      ]
+    },
+    {
+      "name": "C16-GND",
+      "net": "GND",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "C16.2",
+        "C16-GND"
+      ]
+    },
+    {
+      "name": "CP2102N-ground-escape",
+      "net": "GND",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "U2.1",
+        "CP2102N_EP_GND"
+      ]
+    },
+    {
+      "name": "CP2102N-unused-DCD",
+      "net": "GND",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "U2.1",
+        [
+          -10.95,
+          10.95
+        ],
+        "U2.29"
+      ]
+    },
+    {
+      "name": "CP2102N-ground-pad",
+      "net": "GND",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "U2.3",
+        [
+          -9.95,
+          9.95
+        ],
+        "U2.29"
+      ]
+    },
+    {
+      "name": "USB-ESD-power-escape",
+      "net": "VBUS_USB",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "U3.5",
+        "USB_ESD_VBUS"
+      ]
+    },
+    {
+      "name": "U3-GND",
+      "net": "GND",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "U3.2",
+        "U3-GND"
+      ]
+    },
+    {
+      "name": "USB-DP-ESD-flow",
+      "net": "USB_DP",
+      "layer": 1,
+      "widthMil": 5.5,
+      "path": [
+        "U3.4",
+        "U3.3"
+      ]
+    },
+    {
+      "name": "USB-DM-ESD-flow",
+      "net": "USB_DM",
+      "layer": 1,
+      "widthMil": 5.5,
+      "path": [
+        "U3.6",
+        "U3.1"
+      ]
+    },
+    {
+      "name": "USB-DP-bridge",
+      "net": "USB_DP",
+      "layer": 1,
+      "widthMil": 5.5,
+      "path": [
+        "U3.3",
+        [
+          -13.4,
+          10.85
+        ],
+        [
+          -12.6,
+          10.05
+        ],
+        [
+          -12.6,
+          9.45
+        ],
+        "U2.4"
+      ]
+    },
+    {
+      "name": "USB-DM-bridge",
+      "net": "USB_DM",
+      "layer": 1,
+      "widthMil": 5.5,
+      "path": [
+        "U3.1",
+        "U2.5"
+      ]
+    },
+    {
+      "name": "USB-DP-A6",
+      "net": "USB_DP",
+      "layer": 1,
+      "widthMil": 5.5,
+      "path": [
+        "J3.A6",
+        [
+          -16.9,
+          8.85
+        ],
+        [
+          -16.9,
+          10.25
+        ],
+        [
+          -16.3,
+          10.85
+        ],
+        "U3.4"
+      ]
+    },
+    {
+      "name": "USB-DP-B6",
+      "net": "USB_DP",
+      "layer": 1,
+      "widthMil": 5.5,
+      "path": [
+        "J3.B6",
+        [
+          -16.95,
+          7.85
+        ],
+        "USB_DP_B6"
+      ]
+    },
+    {
+      "name": "USB-DP-duplicate",
+      "net": "USB_DP",
+      "layer": 2,
+      "widthMil": 5.5,
+      "path": [
+        "USB_DP_B6",
+        [
+          -16.8,
+          7.7
+        ],
+        [
+          -16.8,
+          10.8
+        ],
+        [
+          -15.3,
+          10.8
+        ],
+        "USB_DP_FLOW"
+      ]
+    },
+    {
+      "name": "USB-DP-flow-via",
+      "net": "USB_DP",
+      "layer": 1,
+      "widthMil": 5.5,
+      "path": [
+        "USB_DP_FLOW",
+        [
+          -15.05,
+          10.85088
+        ]
+      ]
+    },
+    {
+      "name": "USB-DM-A7",
+      "net": "USB_DM",
+      "layer": 1,
+      "widthMil": 5.5,
+      "path": [
+        "J3.A7",
+        [
+          -16.6,
+          8.35
+        ],
+        "U3.6"
+      ]
+    },
+    {
+      "name": "USB-DM-duplicate",
+      "net": "USB_DM",
+      "layer": 1,
+      "widthMil": 5.5,
+      "path": [
+        "J3.B7",
+        [
+          -18.75,
+          9.35
+        ],
+        [
+          -18.75,
+          8.35
+        ],
+        "J3.A7"
+      ]
+    },
+    {
+      "name": "C8-GND",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "C8.2",
+        "C8-GND"
+      ]
+    },
+    {
+      "name": "C10-GND",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "C10.2",
+        "C10-GND"
+      ]
+    },
+    {
+      "name": "C27-GND",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "C27.2",
+        "C27-GND"
+      ]
+    },
+    {
+      "name": "C28-GND",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "C28.2",
+        "C28-GND"
+      ]
+    },
+    {
+      "name": "U8-GND",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "U8.2",
+        [
+          15.1,
+          7.9
+        ],
+        [
+          14.7,
+          7.9
+        ],
+        [
+          13.9,
+          8.7
+        ],
+        [
+          13.9,
+          9.65
+        ],
+        [
+          14.25,
+          10.0
+        ],
+        [
+          15.1,
+          10.0
+        ],
+        "U8-GND"
+      ]
+    },
+    {
+      "name": "U9-GND",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "U9.5",
+        "U9-GND"
+      ]
+    },
+    {
+      "name": "D2-GND",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "D2.3",
+        "D2-GND"
+      ]
+    },
+    {
+      "name": "D5-GND",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "D5.2",
+        "D5-GND"
+      ]
+    },
+    {
+      "name": "buck-input-local",
+      "net": "+5V_SYS",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "U6.2",
+        "C21.1"
+      ]
+    },
+    {
+      "name": "buck-enable",
+      "net": "+5V_SYS",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "U6.3",
+        "C21.1"
+      ]
+    },
+    {
+      "name": "buck-input-bulk",
+      "net": "+5V_SYS",
+      "layer": 2,
+      "widthMil": 16,
+      "path": [
+        "C21.1",
+        "C20.1"
+      ]
+    },
+    {
+      "name": "buck-switch",
+      "net": "BUCK_SW",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "U6.7",
+        "L1.1"
+      ]
+    },
+    {
+      "name": "buck-output-filter",
+      "net": "+3V3",
+      "layer": 2,
+      "widthMil": 24,
+      "path": [
+        "L1.2",
+        "C22.1"
+      ]
+    },
+    {
+      "name": "buck-output-bulk",
+      "net": "+3V3",
+      "layer": 2,
+      "widthMil": 24,
+      "path": [
+        "L1.2",
+        [
+          -14.7,
+          4.05
+        ],
+        [
+          -14.7,
+          -0.45
+        ],
+        [
+          -14.0,
+          -0.45
+        ],
+        [
+          -12.6,
+          -1.85
+        ],
+        [
+          -11.2,
+          -1.85
+        ],
+        [
+          -9.5,
+          -0.15
+        ],
+        "C23.1"
+      ]
+    },
+    {
+      "name": "buck-vos-kelvin",
+      "net": "+3V3",
+      "layer": 2,
+      "widthMil": 6,
+      "path": [
+        "U6.6",
+        [
+          -8.0,
+          5.5
+        ],
+        [
+          -8.0,
+          4.15
+        ],
+        "C23.1"
+      ]
+    },
+    {
+      "name": "buck-input-return",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "U6.1",
+        "C21.2"
+      ]
+    },
+    {
+      "name": "buck-bulk-return",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 16,
+      "path": [
+        "C21.2",
+        "C20.2"
+      ]
+    },
+    {
+      "name": "buck-agnd",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "U6.4",
+        [
+          -5.9,
+          5.0
+        ],
+        [
+          -6.5,
+          5.6
+        ],
+        "U6.9"
+      ]
+    },
+    {
+      "name": "buck-fb-ground",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "U6.5",
+        [
+          -7.1,
+          5.0
+        ],
+        [
+          -6.5,
+          5.6
+        ],
+        "U6.9"
+      ]
+    },
+    {
+      "name": "buck-power-good",
+      "net": "BUCK_PG",
+      "layer": 2,
+      "widthMil": 6,
+      "path": [
+        "U6.8",
+        "R19.1"
+      ]
+    },
+    {
+      "name": "VDD100-local-primary",
+      "net": "+3V3",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "U1.100",
+        [
+          -1.25,
+          -10.7
+        ],
+        [
+          -1.75,
+          -11.2
+        ],
+        [
+          -2.35,
+          -11.2
+        ],
+        [
+          -2.9,
+          -10.65
+        ],
+        "VDD100-local-VIA"
+      ]
+    },
+    {
+      "name": "VDD100-local-secondary",
+      "net": "+3V3",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "VDD100-local-VIA",
+        "C1.1"
+      ]
+    },
+    {
+      "name": "VDD75-local-primary",
+      "net": "+3V3",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "U1.75",
+        "VDD75-local-VIA"
+      ]
+    },
+    {
+      "name": "VDD75-local-secondary",
+      "net": "+3V3",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "VDD75-local-VIA",
+        "C2.1"
+      ]
+    },
+    {
+      "name": "VDD64-local-primary",
+      "net": "+3V3",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "U1.64",
+        [
+          -5.85,
+          4.15
+        ],
+        [
+          -5.35,
+          3.65
+        ],
+        [
+          -5.35,
+          2.85
+        ],
+        [
+          -5.7,
+          2.5
+        ],
+        "VDD64-local-VIA"
+      ]
+    },
+    {
+      "name": "VDD64-local-secondary",
+      "net": "+3V3",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "VDD64-local-VIA",
+        "C3.1"
+      ]
+    },
+    {
+      "name": "VDD49-local-primary",
+      "net": "+3V3",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "U1.49",
+        [
+          1.6,
+          8.35
+        ],
+        [
+          0.7,
+          7.45
+        ],
+        [
+          0.7,
+          6.4
+        ],
+        "VDD49-local-VIA"
+      ]
+    },
+    {
+      "name": "VDD49-local-secondary",
+      "net": "+3V3",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "VDD49-local-VIA",
+        "C4.1"
+      ]
+    },
+    {
+      "name": "VDD24-local-primary",
+      "net": "+3V3",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "U1.24",
+        [
+          9.35,
+          -2.6
+        ],
+        [
+          8.85,
+          -2.1
+        ],
+        [
+          7.6,
+          -2.1
+        ],
+        [
+          5.8,
+          -3.9
+        ],
+        "VDD24-local-VIA"
+      ]
+    },
+    {
+      "name": "VDD24-local-secondary",
+      "net": "+3V3",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "VDD24-local-VIA",
+        "C5.1"
+      ]
+    },
+    {
+      "name": "VDD6-local-primary",
+      "net": "+3V3",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "U1.6",
+        [
+          2.5,
+          -8.45
+        ],
+        [
+          1.9,
+          -8.45
+        ],
+        "VDD6-local-VIA"
+      ]
+    },
+    {
+      "name": "VDD6-local-secondary",
+      "net": "+3V3",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "VDD6-local-VIA",
+        "C6.1"
+      ]
+    },
+    {
+      "name": "VDDA-local-primary",
+      "net": "VDDA_3V3",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "U1.37",
+        "VDDA-local-VIA"
+      ]
+    },
+    {
+      "name": "VDDA-local-secondary",
+      "net": "VDDA_3V3",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "VDDA-local-VIA",
+        "C7.1"
+      ]
+    },
+    {
+      "name": "VREF-local-primary",
+      "net": "VREF_3V3",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "U1.36",
+        [
+          6.2,
+          3.75
+        ],
+        [
+          4.95,
+          2.5
+        ],
+        [
+          4.95,
+          0.8
+        ],
+        [
+          4.6,
+          0.45
+        ],
+        "VREF-local-VIA"
+      ]
+    },
+    {
+      "name": "VREF-local-secondary",
+      "net": "VREF_3V3",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "VREF-local-VIA",
+        "C9.1"
+      ]
+    },
+    {
+      "name": "VDDA-bulk",
+      "net": "VDDA_3V3",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "C7.1",
+        "C8.1"
+      ]
+    },
+    {
+      "name": "VREF-bulk",
+      "net": "VREF_3V3",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "C9.1",
+        [
+          4.6,
+          1.35
+        ],
+        [
+          5.35,
+          2.1
+        ],
+        [
+          6.55,
+          2.1
+        ],
+        "C10.1"
+      ]
+    },
+    {
+      "name": "VDDA-filter",
+      "net": "VDDA_3V3",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "R1.2",
+        "C8.1"
+      ]
+    },
+    {
+      "name": "VDDA-link",
+      "net": "VDDA_3V3",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "R2.1",
+        [
+          5.1,
+          6.5
+        ],
+        "C8.1"
+      ]
+    },
+    {
+      "name": "VREF-filter",
+      "net": "VREF_3V3",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "R2.2",
+        [
+          8.55,
+          6.9
+        ],
+        [
+          8.55,
+          4.1
+        ],
+        "C10.1"
+      ]
+    },
+    {
+      "name": "HSE-source",
+      "net": "HSE_SRC",
+      "layer": 2,
+      "widthMil": 6,
+      "path": [
+        "Y1.3",
+        [
+          1.95,
+          -5.4
+        ],
+        [
+          3.15,
+          -5.4
+        ],
+        [
+          5.1,
+          -7.35
+        ],
+        [
+          6.15,
+          -7.35
+        ],
+        "R3.1"
+      ]
+    },
+    {
+      "name": "HSE-clock-primary",
+      "net": "HSE_CLK",
+      "layer": 2,
+      "widthMil": 6,
+      "path": [
+        "R3.2",
+        [
+          5.05,
+          -6.25
+        ],
+        [
+          6.15,
+          -6.25
+        ],
+        [
+          7.2,
+          -7.3
+        ],
+        [
+          6.3,
+          -8.2
+        ],
+        [
+          5.7,
+          -8.2
+        ],
+        [
+          5.55,
+          -8.05
+        ],
+        "HSE-clock-VIA"
+      ]
+    },
+    {
+      "name": "HSE-clock-secondary",
+      "net": "HSE_CLK",
+      "layer": 1,
+      "widthMil": 6,
+      "path": [
+        "HSE-clock-VIA",
+        [
+          5.55,
+          -8.05
+        ],
+        [
+          5.6,
+          -8.0
+        ],
+        [
+          5.6,
+          -7.3
+        ],
+        [
+          5.15,
+          -6.85
+        ],
+        "U1.12"
+      ]
+    },
+    {
+      "name": "HSE-decoupling",
+      "net": "+3V3",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "Y1.4",
+        "C11.1"
+      ]
+    },
+    {
+      "name": "HSE-enable",
+      "net": "+3V3",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "Y1.1",
+        "Y1.4"
+      ]
+    },
+    {
+      "name": "CP2102N-decoupling",
+      "net": "USB_3V3",
+      "layer": 1,
+      "widthMil": 6,
+      "path": [
+        "U2.6",
+        [
+          -12.6,
+          8.45
+        ],
+        [
+          -12.6,
+          5.0
+        ],
+        "C15.1"
+      ]
+    },
+    {
+      "name": "CP2102N-input",
+      "net": "VBUS_USB",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "U2.7",
+        [
+          -11.85,
+          6.85
+        ],
+        [
+          -10.65,
+          5.65
+        ],
+        [
+          -10.3,
+          5.65
+        ],
+        [
+          -10.3,
+          2.3
+        ],
+        [
+          -15.2,
+          2.3
+        ],
+        "C14.1"
+      ]
+    },
+    {
+      "name": "CAN-VCC-decoupling",
+      "net": "+5V_SYS",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "U8.3",
+        "C26.1"
+      ]
+    },
+    {
+      "name": "CAN-VIO-decoupling",
+      "net": "+3V3",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "U8.5",
+        "C27.1"
+      ]
+    },
+    {
+      "name": "LIN-VSUP-decoupling",
+      "net": "LIN_VSUP",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "U9.7",
+        [
+          12.15,
+          -8.2
+        ],
+        [
+          12.15,
+          -7.75
+        ],
+        [
+          11.3,
+          -6.9
+        ],
+        [
+          9.1,
+          -6.9
+        ],
+        "C28.1"
+      ]
+    },
+    {
+      "name": "C1-GND",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "C1.2",
+        "C1-GND"
+      ]
+    },
+    {
+      "name": "C2-GND",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "C2.2",
+        "C2-GND"
+      ]
+    },
+    {
+      "name": "C3-GND",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "C3.2",
+        "C3-GND"
+      ]
+    },
+    {
+      "name": "C4-GND",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "C4.2",
+        "C4-GND"
+      ]
+    },
+    {
+      "name": "C5-GND",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "C5.2",
+        "C5-GND"
+      ]
+    },
+    {
+      "name": "C6-GND",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "C6.2",
+        "C6-GND"
+      ]
+    },
+    {
+      "name": "C7-GND",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "C7.2",
+        "C7-GND"
+      ]
+    },
+    {
+      "name": "C9-GND",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "C9.2",
+        "C9-GND"
+      ]
+    },
+    {
+      "name": "C11-GND",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "C11.2",
+        "C11-GND"
+      ]
+    },
+    {
+      "name": "C20-GND",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "C20.2",
+        "C20-GND"
+      ]
+    },
+    {
+      "name": "C21-GND",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "C21.2",
+        "C21-GND"
+      ]
+    },
+    {
+      "name": "C22-GND",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "C22.2",
+        "C22-GND"
+      ]
+    },
+    {
+      "name": "C23-GND",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "C23.2",
+        "C23-GND"
+      ]
+    },
+    {
+      "name": "C26-GND",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 8,
+      "path": [
+        "C26.2",
+        "C26-GND"
+      ]
+    },
+    {
+      "name": "SWCLK-return-ground",
+      "net": "GND",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "U1.74",
+        [
+          -9.35,
+          0.6
+        ],
+        [
+          -9.95,
+          1.2
+        ],
+        [
+          -10.35,
+          1.2
+        ],
+        "SWCLK_RETURN_GND"
+      ]
+    }
+  ],
+  "vias": [
+    {
+      "name": "C15-GND",
+      "net": "GND",
+      "xMm": -11.2998,
+      "yMm": 3.9997,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "C16-GND",
+      "net": "GND",
+      "xMm": -15.699,
+      "yMm": 4.7988,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "CP2102N_EP_GND",
+      "net": "GND",
+      "xMm": -12.05,
+      "yMm": 11.7,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "USB_ESD_VBUS",
+      "net": "VBUS_USB",
+      "xMm": -15.02,
+      "yMm": 9.5,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "U3-GND",
+      "net": "GND",
+      "xMm": -14.72,
+      "yMm": 10.3,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "USB_DP_B6",
+      "net": "USB_DP",
+      "xMm": -16.5,
+      "yMm": 7.4,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "USB_DP_FLOW",
+      "net": "USB_DP",
+      "xMm": -15.05,
+      "yMm": 11.05,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "C8-GND",
+      "net": "GND",
+      "xMm": 6.5508,
+      "yMm": 5.4508,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "C10-GND",
+      "net": "GND",
+      "xMm": 6.8003,
+      "yMm": 4.7498,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "C27-GND",
+      "net": "GND",
+      "xMm": 12.4998,
+      "yMm": 4.1966,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "C28-GND",
+      "net": "GND",
+      "xMm": 8.9002,
+      "yMm": -4.7998,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "U8-GND",
+      "net": "GND",
+      "xMm": 15.1003,
+      "yMm": 9.9842,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "U9-GND",
+      "net": "GND",
+      "xMm": 14.7041,
+      "yMm": -6.8042,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "D2-GND",
+      "net": "GND",
+      "xMm": 16.7488,
+      "yMm": 12.65,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "D5-GND",
+      "net": "GND",
+      "xMm": 16.7989,
+      "yMm": -3.8955,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "VDD100-local-VIA",
+      "net": "+3V3",
+      "xMm": -2.8983,
+      "yMm": -10.6317,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "VDD75-local-VIA",
+      "net": "+3V3",
+      "xMm": -9.332,
+      "yMm": -0.8009,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "VDD64-local-VIA",
+      "net": "+3V3",
+      "xMm": -5.7074,
+      "yMm": 2.5011,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "VDD49-local-VIA",
+      "net": "+3V3",
+      "xMm": 0.7061,
+      "yMm": 6.3847,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "VDD24-local-VIA",
+      "net": "+3V3",
+      "xMm": 5.7836,
+      "yMm": -3.909,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "VDD6-local-VIA",
+      "net": "+3V3",
+      "xMm": 1.5177,
+      "yMm": -8.8273,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "VDDA-local-VIA",
+      "net": "VDDA_3V3",
+      "xMm": 4.3078,
+      "yMm": 2.5011,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "VREF-local-VIA",
+      "net": "VREF_3V3",
+      "xMm": 4.6152,
+      "yMm": 0.4513,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "HSE-clock-VIA",
+      "net": "HSE_CLK",
+      "xMm": 5.5257,
+      "yMm": -8.0326,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "C1-GND",
+      "net": "GND",
+      "xMm": -0.3988,
+      "yMm": -8.7317,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "C2-GND",
+      "net": "GND",
+      "xMm": -7.3324,
+      "yMm": 0.9991,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "C3-GND",
+      "net": "GND",
+      "xMm": -4.1078,
+      "yMm": 4.3011,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "C4-GND",
+      "net": "GND",
+      "xMm": 2.6057,
+      "yMm": 8.7847,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "C5-GND",
+      "net": "GND",
+      "xMm": 5.7836,
+      "yMm": -0.8069,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "C6-GND",
+      "net": "GND",
+      "xMm": 3.3172,
+      "yMm": -7.0273,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "C7-GND",
+      "net": "GND",
+      "xMm": 7.2074,
+      "yMm": 5.6011,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "C9-GND",
+      "net": "GND",
+      "xMm": 6.8147,
+      "yMm": 1.5513,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "C11-GND",
+      "net": "GND",
+      "xMm": 3.7489,
+      "yMm": -9.8,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "C20-GND",
+      "net": "GND",
+      "xMm": -0.4011,
+      "yMm": 7.9492,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "C21-GND",
+      "net": "GND",
+      "xMm": -3.749,
+      "yMm": 7.8494,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "C22-GND",
+      "net": "GND",
+      "xMm": -14.0003,
+      "yMm": 8.1493,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "C23-GND",
+      "net": "GND",
+      "xMm": -11.9011,
+      "yMm": 3.7492,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "C26-GND",
+      "net": "GND",
+      "xMm": 17.3507,
+      "yMm": 8.2152,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "SWCLK_RETURN_GND",
+      "net": "GND",
+      "xMm": -10.3701,
+      "yMm": 1.1918,
+      "diameterMil": 24,
+      "drillMil": 12
+    }
+  ]
+}

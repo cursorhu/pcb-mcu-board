@@ -1,0 +1,15 @@
+{
+  "programmaticChecksPassed": false,
+  "counts": {
+    "tracks": 3120,
+    "vias": 220,
+    "pours": 4
+  },
+  "nativeDrcCounts": {
+    "No Connection": 27
+  },
+  "issues": [
+    "critical_copper_full_width_coverage",
+    "native_drc_zero"
+  ]
+}

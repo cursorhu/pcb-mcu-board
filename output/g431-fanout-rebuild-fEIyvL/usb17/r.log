@@ -1,0 +1,38 @@
+USB_3V3 6 ok
+USB_3V3 5 ok
+USB_3V3 4 ok
+USB_3V3 3 ok
+USB_3V3 2 ok
+VBUS_USB 5 ok
+VBUS_USB 4 ok
+VBUS_USB 3 ok
+VBUS_USB 2 ok
+USB_ACTIVE 3 ok
+USB_ACTIVE 2 ok
+USB_RST_N 2 ok
+USB_VBUS_SENSE 3 ok
+USB_VBUS_SENSE 2 ok
+{"net": "CP_RX", "sourcePins": ["U4.3"], "targetPins": ["U2.25"], "reachable": {"BottomLayer": {"count": 3039, "boundsMm": [-10.56000000000028, 7.259999999999437, -7.040000000000354, 10.299999999999372], "viaSites": 0}}}
+CP_RX 2 no path after 3039 nodes
+CP_TX 2 ok
++3V3 3 ok
++3V3 2 ok
+{"net": "SYS_EN", "sourcePins": ["R16.1"], "targetPins": ["JP1.2", "U5.3"], "reachable": {"TopLayer": {"count": 1444, "boundsMm": [-15.560000000000173, -1.060000000000386, -13.120000000000225, -0.020000000000408136], "viaSites": 0}}}
+SYS_EN 2 no path after 1444 nodes
+GPIO_PB12 2 ok
+GPIO_PE15 2 ok
+BOOT0 4 ok
+BOOT0 3 ok
+BOOT0 2 ok
+SYS_FAULT_N 2 ok
+{"net": "MCU_CON_RX", "sourcePins": ["U4.6"], "targetPins": ["U1.71"], "reachable": {"TopLayer": {"count": 334070, "boundsMm": [-23.6, -19.1, 23.599999999998992, 19.099999999999184], "viaSites": 67608}, "Inner2": {"count": 325211, "boundsMm": [-23.6, -19.1, 23.599999999998992, 19.099999999999184], "viaSites": 65320}, "BottomLayer": {"count": 322095, "boundsMm": [-23.6, -19.1, 23.599999999998992, 19.099999999999184], "viaSites": 61993}}}
+MCU_CON_RX 2 no path after 981376 nodes
+MCU_CON_TX 3 ok
+{"net": "MCU_CON_TX", "sourcePins": ["U1.70"], "targetPins": ["R15.1", "U4.5"], "reachable": {"TopLayer": {"count": 547, "boundsMm": [-8.720000000000319, 0.9799999999995705, -6.32000000000037, 2.779999999999532], "viaSites": 0}}}
+MCU_CON_TX 2 no path after 547 nodes
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["SW3.1", "SW3.2", "R8.2"], "reachable": {"TopLayer": {"count": 557, "boundsMm": [-8.360000000000326, 0.9799999999995705, -6.32000000000037, 3.1399999999995245], "viaSites": 0}}}
+USER_BTN 4 ok
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["R8.2", "SW3.1", "SW3.2"], "reachable": {"TopLayer": {"count": 557, "boundsMm": [-8.360000000000326, 0.9799999999995705, -6.32000000000037, 3.1399999999995245], "viaSites": 0}}}
+USER_BTN 3 ok
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["R8.2", "SW3.1", "SW3.2"], "reachable": {"TopLayer": {"count": 557, "boundsMm": [-8.360000000000326, 0.9799999999995705, -6.32000000000037, 3.1399999999995245], "viaSites": 0}}}
+USER_BTN 2 no path after 557 nodes

@@ -1,0 +1,2 @@
+{"net": "GPIO_PC7", "sourcePins": ["U1.66"], "targetPins": ["J11.27"], "reachable": {"TopLayer": {"count": 264, "boundsMm": [-7.009999999999934, 2.8450000000000877, -5.92499999999993, 3.895000000000092], "viaSites": 0}}}
+GPIO_PC7 2 no path after 264 nodes

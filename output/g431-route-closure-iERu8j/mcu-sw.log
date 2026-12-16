@@ -1,0 +1,40 @@
+{"net": "GPIO_PD7", "sourcePins": ["U1.89"], "targetPins": ["J12.3"], "reachable": {"TopLayer": {"count": 1217, "boundsMm": [-6.560000000000365, -9.440000000000207, -3.8000000000004235, -5.000000000000302], "viaSites": 0}}}
+{"net": "GPIO_PD7", "sourcePins": ["U1.89"], "targetPins": ["J12.3"], "reachable": {"TopLayer": {"count": 155547, "boundsMm": [-23.6, -19.1, 23.559999999998993, 19.059999999999185], "viaSites": 29318}, "Inner2": {"count": 166486, "boundsMm": [-23.6, -19.1, 23.559999999998993, 19.059999999999185], "viaSites": 29318}, "BottomLayer": {"count": 144724, "boundsMm": [-23.6, -19.1, 23.559999999998993, 19.059999999999185], "viaSites": 29318}}}
+GPIO_PD7 2 no path after 466757 nodes
+{"net": "UART_TX_MCU", "sourcePins": ["U1.87"], "targetPins": ["R33.1"], "reachable": {"TopLayer": {"count": 431, "boundsMm": [-6.440000000000367, -6.98000000000026, -4.400000000000411, -5.000000000000302], "viaSites": 0}}}
+UART_TX_MCU 2 ok
+ripup UART_TX_MCU ['UART_RTS_MCU']
+{"net": "SPI_CS1_MCU", "sourcePins": ["U1.92"], "targetPins": ["R32.1"], "reachable": {"TopLayer": {"count": 1322, "boundsMm": [-6.560000000000365, -9.440000000000207, -1.6400000000004695, -6.6200000000002674], "viaSites": 0}}}
+{"net": "SPI_CS1_MCU", "sourcePins": ["U1.92"], "targetPins": ["R32.1"], "reachable": {"TopLayer": {"count": 151972, "boundsMm": [-23.6, -19.1, 23.559999999998993, 19.059999999999185], "viaSites": 29318}, "Inner2": {"count": 166486, "boundsMm": [-23.6, -19.1, 23.559999999998993, 19.059999999999185], "viaSites": 29318}, "BottomLayer": {"count": 144724, "boundsMm": [-23.6, -19.1, 23.559999999998993, 19.059999999999185], "viaSites": 29318}}}
+SPI_CS1_MCU 2 no path after 463182 nodes
+{"net": "GPIO_PB6", "sourcePins": ["U1.93"], "targetPins": ["J12.5"], "reachable": {"TopLayer": {"count": 1313, "boundsMm": [-6.560000000000365, -9.440000000000207, -1.6400000000004695, -6.6200000000002674], "viaSites": 0}}}
+GPIO_PB6 2 ok
+ripup GPIO_PB6 ['JNTRST', 'UART_RX_MCU']
+{"net": "UART_RTS_MCU", "sourcePins": ["U1.86"], "targetPins": ["R35.1"], "reachable": {"TopLayer": {"count": 487, "boundsMm": [-7.160000000000352, -6.740000000000265, -4.400000000000411, -5.000000000000302], "viaSites": 0}}}
+UART_RTS_MCU 2 ok
+ripup UART_RTS_MCU ['BOOT0', 'JNTRST', 'SWO_JTDO', 'UART_CTS_MCU']
+{"net": "JNTRST", "sourcePins": ["R6.1"], "targetPins": ["J12.29", "U1.91"], "reachable": {"BottomLayer": {"count": 3551, "boundsMm": [-10.460000000000282, -7.880000000000241, -5.84000000000038, -1.1600000000003838], "viaSites": 0}}}
+{"net": "JNTRST", "sourcePins": ["R6.1"], "targetPins": ["J12.29", "U1.91"], "reachable": {"BottomLayer": {"count": 3551, "boundsMm": [-10.460000000000282, -7.880000000000241, -5.84000000000038, -1.1600000000003838], "viaSites": 0}}}
+JNTRST 2 no path after 3551 nodes
+{"net": "UART_RX_MCU", "sourcePins": ["U1.88"], "targetPins": ["R34.1"], "reachable": {"TopLayer": {"count": 493, "boundsMm": [-6.620000000000363, -8.060000000000237, -3.6200000000004273, -5.300000000000296], "viaSites": 0}}}
+{"net": "UART_RX_MCU", "sourcePins": ["U1.88"], "targetPins": ["R34.1"], "reachable": {"TopLayer": {"count": 146508, "boundsMm": [-23.6, -19.1, 23.559999999998993, 19.059999999999185], "viaSites": 28719}, "Inner2": {"count": 161432, "boundsMm": [-23.6, -19.1, 23.559999999998993, 19.059999999999185], "viaSites": 28719}, "BottomLayer": {"count": 140450, "boundsMm": [-23.6, -19.1, 23.559999999998993, 19.059999999999185], "viaSites": 28719}}}
+UART_RX_MCU 2 no path after 448390 nodes
+{"net": "SWO_JTDO", "sourcePins": ["U1.90"], "targetPins": ["J1.6"], "reachable": {"TopLayer": {"count": 482, "boundsMm": [-5.36000000000039, -7.940000000000239, -3.6200000000004273, -5.300000000000296], "viaSites": 0}}}
+SWO_JTDO 2 ok
+ripup SWO_JTDO ['GPIO_PB7', 'GPIO_PD2', 'JNTRST', 'UART_CTS_MCU']
+{"net": "BOOT0", "sourcePins": ["R5.1"], "targetPins": ["SW2.3", "SW2.4", "U1.95"], "reachable": {"TopLayer": {"count": 1659, "boundsMm": [-11.90000000000025, -11.000000000000174, -5.900000000000379, -8.36000000000023], "viaSites": 0}}}
+{"net": "BOOT0", "sourcePins": ["R5.1"], "targetPins": ["SW2.3", "SW2.4", "U1.95"], "reachable": {"TopLayer": {"count": 2708, "boundsMm": [-11.90000000000025, -11.000000000000174, -5.900000000000379, -7.4600000000002495], "viaSites": 0}}}
+BOOT0 2 no path after 2708 nodes
+UART_CTS_MCU 2 ok
+GPIO_PD2 2 ok
+{"net": "GPIO_PB7", "sourcePins": ["U1.94"], "targetPins": ["J12.8"], "reachable": {"TopLayer": {"count": 840, "boundsMm": [-5.960000000000377, -11.840000000000156, -2.660000000000448, -8.120000000000235], "viaSites": 0}}}
+GPIO_PB7 2 ok
+ripup GPIO_PB7 ['BOOT0', 'GPIO_PE1', 'JNTRST']
+{"net": "JNTRST", "sourcePins": ["U1.91"], "targetPins": ["J12.29"], "reachable": {"TopLayer": {"count": 103, "boundsMm": [-5.120000000000395, -8.240000000000233, -3.7400000000004248, -7.0400000000002585], "viaSites": 0}}}
+{"net": "JNTRST", "sourcePins": ["U1.91"], "targetPins": ["J12.29"], "reachable": {"TopLayer": {"count": 103, "boundsMm": [-5.120000000000395, -8.240000000000233, -3.7400000000004248, -7.0400000000002585], "viaSites": 0}}}
+{"net": "JNTRST", "sourcePins": ["R6.1"], "targetPins": ["J12.29"], "reachable": {"BottomLayer": {"count": 3551, "boundsMm": [-10.460000000000282, -7.880000000000241, -5.84000000000038, -1.1600000000003838], "viaSites": 0}}}
+{"net": "JNTRST", "sourcePins": ["R6.1"], "targetPins": ["J12.29"], "reachable": {"BottomLayer": {"count": 3551, "boundsMm": [-10.460000000000282, -7.880000000000241, -5.84000000000038, -1.1600000000003838], "viaSites": 0}}}
+JNTRST 3 no path after 3551 nodes
+{"net": "GPIO_PE1", "sourcePins": ["U1.98"], "targetPins": ["J12.9"], "reachable": {"TopLayer": {"count": 161, "boundsMm": [-2.420000000000453, -10.70000000000018, -0.8600000000004862, -8.84000000000022], "viaSites": 0}}}
+{"net": "GPIO_PE1", "sourcePins": ["U1.98"], "targetPins": ["J12.9"], "reachable": {"TopLayer": {"count": 161, "boundsMm": [-2.420000000000453, -10.70000000000018, -0.8600000000004862, -8.84000000000022], "viaSites": 0}}}
+GPIO_PE1 2 no path after 161 nodes

@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "checks": {
+    "layout": true,
+    "native_geometry": true,
+    "native_drills": true,
+    "native_usb": true,
+    "critical_copper_kelvin_and_power": true,
+    "session_from_unmodified_native_copper": true,
+    "native_drc": true,
+    "native_drc_connectivity": true,
+    "connectivity_improved_without_transferring_defects": true,
+    "all_connections_closed_if_required": true,
+    "rules_stackup_regions_and_pours_unchanged": true,
+    "only_scoped_copper_changes": true,
+    "only_scoped_placement_changes": true,
+    "pin_nets_unchanged": true,
+    "ground_only_inner1": true,
+    "usb_data_via_locations_unchanged": true,
+    "ordinary_through_vias": true,
+    "rebuild_and_save": true
+  },
+  "beforeRatlines": {
+    "USB_ACTIVE": 1,
+    "VBUS_USB": 1,
+    "USB_VBUS_SENSE": 2,
+    "USB_RST_N": 1,
+    "SPI_CS1_MCU": 1,
+    "UART_TX_MCU": 1,
+    "MCU_CON_RX": 1,
+    "GPIO_PC6": 1,
+    "GPIO_PC7": 1,
+    "GPIO_PD7": 1,
+    "GPIO_PB6": 1,
+    "GND": 4
+  },
+  "afterRatlines": {
+    "USB_ACTIVE": 1,
+    "VBUS_USB": 1,
+    "USB_VBUS_SENSE": 2,
+    "USB_RST_N": 1,
+    "SPI_CS1_MCU": 1,
+    "UART_TX_MCU": 1,
+    "MCU_CON_RX": 1,
+    "GPIO_PC6": 1,
+    "GPIO_PC7": 1,
+    "GPIO_PD7": 1,
+    "GPIO_PB6": 1,
+    "GND": 2
+  },
+  "nativeDrcCounts": {
+    "No Connection": 27
+  },
+  "changedNets": [
+    "+5V_DUT",
+    "GND",
+    "VBUS_USB"
+  ],
+  "moved": [],
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/revc-final-closure/ground-final-native/state.json": "7128d530fff4abb39278dd09fe62fedd88972490100c1915ff6a2153ba84da10",
+    "output/revc-final-closure/ground-final-native/model.json": "72c2911faeec082ce1680c4913597d28b8ef6869ef8e7c52605c2932f475ed93",
+    "output/revc-final-closure/ground-final-native/rats.json": "a804b4a944c212b4a35d0c57a72ded9fbdde7aeb6f299dc2baab4540dd1be65b",
+    "output/revc-final-closure/cap-return-final/state.json": "031036a298eb8370bb7686056a230cef7466d6607d907d40999889be495fb23e",
+    "output/revc-final-closure/cap-return-final/model.json": "fb63566126bae42b26b4c9e36a7489fa26a631e60e8062ab1b4b0b66d709967d",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "dc44008bf7ca5c8803b81b40ad59cd1db0bcb365e3c6840eb7eb2710b3c1a617",
+    "output/revc-final-closure/cap-return-final/rats.json": "f0b2152eb615305851a7c6fe5678b5a1ce083cab68a775c2f4a52c73501d87dc",
+    "output/revc-final-closure/cap-return-final/layout.json": "6cfe09e2dc8bbe7746c589ca6330e142a8292e734201ace7be5ffda46c0e2267",
+    "output/revc-final-closure/cap-return-final/native.ses": "b5e85caec49224f2031a8191146b384c051bc0a339ab0f116a24498d9ab2ed16",
+    "output/revc-final-closure/cap-return-final/geometry.json": "3b04d3cf2229dfcee7b363efe95b1b16c11db5154f9109eca85f9f5fec6635f1",
+    "output/revc-final-closure/cap-return-final/vias.json": "8bb213f65810ef901a0b33a13b2b15c09f1858c873861d2d6ccb0aefbdc74853",
+    "output/revc-final-closure/cap-return-final/usb.json": "26334e1632c8acc7094a09fabe25063befea4835331cb701564ad0f2eac8ae93",
+    "output/revc-final-closure/cap-return-final/routing.json": "4877e0b04093f42cce070c2aa42eab520db944294a35cff0cc4129695cbfe2fb",
+    "output/revc-final-closure/cap-return-final/native.json": "d7fd1f82f0d382269ab5b0bc9e4df8ab79bfa2fabc73700476c56d9fdbdc6722"
+  }
+}

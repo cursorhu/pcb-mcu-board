@@ -1,0 +1,120 @@
+{
+  "usbMainCorridorHasReference": true,
+  "mainCorridorUncoveredMm2": 0.0,
+  "mainTrunkWidthMm": 0.16891,
+  "mainTrunkGapMm": 0.32914590000000066,
+  "outerToInner1Mm": 0.09940000439999999,
+  "approximateMainTrunkDifferentialOhms": 90.88,
+  "targetOhms": 90,
+  "returnTransitions": [
+    {
+      "net": "USB_DM",
+      "xMm": -25.101100419999998,
+      "yMm": 9.7989009,
+      "distanceToDualPlaneReturnMm": 0.8886806260533601
+    },
+    {
+      "net": "USB_DM",
+      "xMm": -25.101100419999998,
+      "yMm": 8.2012409,
+      "distanceToDualPlaneReturnMm": 0.7951974575579174
+    },
+    {
+      "net": "USB_DP",
+      "xMm": -24.301000419999998,
+      "yMm": 7.401140900000001,
+      "distanceToDualPlaneReturnMm": 1.1264247956657278
+    },
+    {
+      "net": "USB_DP",
+      "xMm": -24.301000419999998,
+      "yMm": 9.1004009,
+      "distanceToDualPlaneReturnMm": 1.348999139695276
+    }
+  ],
+  "returnDistancePass": true,
+  "nonContinuousProjection": [
+    {
+      "net": "USB_DP",
+      "layer": 1,
+      "uncoveredCenterlineMm": 0.44194127520606585
+    },
+    {
+      "net": "USB_DM",
+      "layer": 1,
+      "uncoveredCenterlineMm": 0.012256573315283958
+    },
+    {
+      "net": "USB_DM",
+      "layer": 2,
+      "uncoveredCenterlineMm": 1.3257172901666632
+    },
+    {
+      "net": "USB_DM",
+      "layer": 1,
+      "uncoveredCenterlineMm": 0.6628976051839173
+    },
+    {
+      "net": "USB_DP",
+      "layer": 1,
+      "uncoveredCenterlineMm": 0.0349219672779455
+    },
+    {
+      "net": "USB_DP",
+      "layer": 1,
+      "uncoveredCenterlineMm": 0.6376007142405008
+    },
+    {
+      "net": "USB_DP",
+      "layer": 2,
+      "uncoveredCenterlineMm": 0.6197599999999994
+    },
+    {
+      "net": "USB_DP",
+      "layer": 2,
+      "uncoveredCenterlineMm": 0.4238680889144637
+    },
+    {
+      "net": "USB_DP",
+      "layer": 2,
+      "uncoveredCenterlineMm": 1.0998200000000002
+    },
+    {
+      "net": "USB_DP",
+      "layer": 2,
+      "uncoveredCenterlineMm": 0.423868088914465
+    },
+    {
+      "net": "USB_DP",
+      "layer": 2,
+      "uncoveredCenterlineMm": 0.6197599999999994
+    },
+    {
+      "net": "USB_DP",
+      "layer": 1,
+      "uncoveredCenterlineMm": 0.6627442049161217
+    },
+    {
+      "net": "USB_DM",
+      "layer": 1,
+      "uncoveredCenterlineMm": 0.1753628494297898
+    },
+    {
+      "net": "USB_DM",
+      "layer": 1,
+      "uncoveredCenterlineMm": 0.950000639999999
+    },
+    {
+      "net": "USB_DM",
+      "layer": 1,
+      "uncoveredCenterlineMm": 0.4622387137360307
+    }
+  ],
+  "manufacturerImpedanceConfirmed": false,
+  "scope": "Native fill projection and uncoated microstrip approximation only; connector launches, slots and mask require CAM and hardware verification.",
+  "sourceHashes": {
+    "output/revc-58x46/final-state.json": "eb1016ca57325730b5040689a9553bfe049aab871e820890179cb9c3f0a68540",
+    "output/revc-58x46/final-pours.json": "65c6617b2d548bb9c2572ededf967628437fe66c29ce3281ac8bdce1114635ca",
+    "design/revc-signal-integrity.json": "d287032a0f1d603eca44191818ebf6795509fdb4d9e09dbf25a9459063369c9b"
+  }
+}

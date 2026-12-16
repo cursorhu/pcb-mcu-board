@@ -1,0 +1,6 @@
+{
+  "viaKeepouts": 373,
+  "source": "output/revc-routing-fanout/resumed.dsn",
+  "destination": "output/revc-routing-fanout/route.dsn",
+  "sha256": "e4a6dd15e4ca1069b1a7a1ddf4323fb824b6efd836eef533825dfaf821b9f72c"
+}

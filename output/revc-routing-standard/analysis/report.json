@@ -1,0 +1,6787 @@
+{
+ "meta": {
+  "tool": "free-router",
+  "version": "0.1.0",
+  "phase": "P2-global-route",
+  "created": "2026-12-11T14:41:48",
+  "units": "mil (lengths in *_mm fields are mm)",
+  "inputs": {
+   "board": "output/pcb-work/work/board.json",
+   "tracks": "output/revc-routing-standard/route.ses",
+   "floorplan": "output/pcb-work/floorplan.json",
+   "dsn": "output/revc-routing-standard/route.dsn",
+   "sch": null
+  },
+  "config": {
+   "cell": 50.0,
+   "plane_factor": 0.35,
+   "rudy_thr": 0.6,
+   "routed_thr": 0.6,
+   "max_hotspots": 5,
+   "decap_max": 120.0,
+   "xtal_max": 250.0,
+   "detour_ratio": 1.8,
+   "detour_min_mm": 8.0,
+   "escape_depth": 150.0,
+   "escape_min_pads": 16,
+   "diff_skew_mm": 1.0,
+   "diff_skew_slow_mm": 10.0,
+   "diff_coupling_min": 0.6,
+   "whatif": false,
+   "engine": "proxy",
+   "gr_wrong_way": 2.5,
+   "gr_via_cost": 4.0,
+   "gr_iters": 30,
+   "gr_util_thr": 0.9,
+   "gr_verify_top": 2,
+   "plane_trace_min_mm": 30.0,
+   "bundle_max": 8,
+   "history_tol_mil": 20.0,
+   "si": true,
+   "si_cell_mil": 2.5,
+   "si_step_mil": 2.5,
+   "si_plane_clear_mil": null,
+   "si_min_gap_mil": 8.0,
+   "si_noref_min_mm": 0.5,
+   "si_return_via_mil": 100.0,
+   "si_return_cap_mil": 150.0,
+   "si_stub_mm": 3.0,
+   "si_stub_slow_mm": 25.0,
+   "si_breakout_mil": 100.0,
+   "si_diff_layer_mm": 1.0,
+   "si_critical": [],
+   "si_ignore": [],
+   "decap_owner": {
+    "C1": "U1.100",
+    "C2": "U1.75",
+    "C3": "U1.64",
+    "C4": "U1.49",
+    "C5": "U1.24",
+    "C6": "U1.6",
+    "C7": "U1.37",
+    "C8": "U1.37",
+    "C9": "U1.36",
+    "C10": "U1.36",
+    "C11": "Y1.4",
+    "C13": "J3.A4B9",
+    "C14": "U2.7",
+    "C15": "U2.6",
+    "C16": "U2.6",
+    "C17": "U4.8",
+    "C18": "U5.1",
+    "C19": "U5.6",
+    "C20": "U6.2",
+    "C21": "U6.2",
+    "C22": "U6.6",
+    "C23": "U6.6",
+    "C24": "U7.1",
+    "C25": "U7.6",
+    "C26": "U8.3",
+    "C27": "U8.5",
+    "C28": "U9.7",
+    "C29": "U9.7"
+   },
+   "decap_ignore": [
+    "C12"
+   ]
+  },
+  "board": {
+   "outline": [
+    -984.3,
+    -787.4,
+    984.3,
+    787.4
+   ],
+   "layers": [
+    "Top",
+    "Inner1",
+    "Inner2",
+    "Bottom"
+   ],
+   "planes": {
+    "GND": [
+     "Inner1",
+     "Inner2"
+    ]
+   },
+   "fixed": [
+    "C1",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C2",
+    "C20",
+    "C21",
+    "C22",
+    "C23",
+    "C24",
+    "C25",
+    "C26",
+    "C27",
+    "C28",
+    "C29",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7",
+    "J1",
+    "J11",
+    "J12",
+    "J13",
+    "J3",
+    "J5",
+    "J7",
+    "JP1",
+    "JP2",
+    "JP3",
+    "L1",
+    "R1",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R17",
+    "R18",
+    "R19",
+    "R2",
+    "R20",
+    "R21",
+    "R22",
+    "R23",
+    "R24",
+    "R25",
+    "R26",
+    "R27",
+    "R28",
+    "R29",
+    "R3",
+    "R30",
+    "R31",
+    "R32",
+    "R33",
+    "R34",
+    "R35",
+    "R36",
+    "R37",
+    "R38",
+    "R39",
+    "R4",
+    "R40",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "SW1",
+    "SW2",
+    "SW3",
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "U9",
+    "Y1"
+   ]
+  },
+  "timing_s": {
+   "placement_maps": 0.011,
+   "routing": 0.072,
+   "si": 0.119,
+   "congestion": 0.019,
+   "crossings": 0.0,
+   "escape": 0.001,
+   "semantic": 0.006,
+   "constraints": 0.0,
+   "bundle": 0.0,
+   "total": 0.228
+  },
+  "checks": [
+   "unrouted",
+   "dangling_copper",
+   "congestion",
+   "crossing",
+   "pin_escape",
+   "decap_loop",
+   "crystal",
+   "diffpair",
+   "detour",
+   "plane_net_traces",
+   "constraint",
+   "si_reference",
+   "si_return_path",
+   "si_stub",
+   "si_via_stub",
+   "si_diffpair"
+  ],
+  "engine": "proxy",
+  "has_schematic": false,
+  "history": {
+   "path": null,
+   "entries": 0
+  }
+ },
+ "metrics": {
+  "placement": {
+   "components": 100,
+   "pads": 462,
+   "nets": 128,
+   "routing_nets": 127,
+   "airwires": 228,
+   "crossings": 756,
+   "mst_mm": 1839.4,
+   "rudy_peak": 1.78,
+   "rudy_overflow": 22.32
+  },
+  "routing": {
+   "segments": 2302,
+   "vias": 242,
+   "vias_signal": 183,
+   "vias_plane_fanout": 59,
+   "vias_stitch": 0,
+   "total_mm": 2840.3,
+   "per_layer_mm": {
+    "Bottom": 867.3,
+    "Inner2": 921.3,
+    "Top": 1051.7
+   },
+   "unrouted": 8,
+   "dangling": 0,
+   "detour_p50": 1.28,
+   "detour_p90": 2.36,
+   "routed_peak": 2.05,
+   "routed_overflow": 87.55,
+   "vias_by_net_top": [
+    [
+     "GND",
+     59
+    ],
+    [
+     "+3V3",
+     12
+    ],
+    [
+     "MCU_CON_TX",
+     8
+    ],
+    [
+     "+5V_SYS",
+     7
+    ],
+    [
+     "SWDIO_TMS",
+     7
+    ],
+    [
+     "UART_TX_MCU",
+     6
+    ],
+    [
+     "CAN_TX",
+     5
+    ],
+    [
+     "NRST",
+     4
+    ]
+   ]
+  },
+  "semantic": {
+   "decaps": 28,
+   "decaps_far": 12,
+   "decap_dist_p50_mm": 2.82,
+   "decap_dist_max_mm": 7.93,
+   "crystals": 1,
+   "crystal_dist_max_mm": 3.06,
+   "diff_pairs": 2,
+   "diff_worst_skew_mm": 0.0
+  },
+  "si": {
+   "si_noref_mm": 171.0,
+   "si_noref_crit_mm": 13.3,
+   "si_split": 0,
+   "si_split_crit": 0,
+   "si_split_mm": 0.0,
+   "si_slot": 123,
+   "si_slot_crit": 7,
+   "si_powerref_crit_mm": 0.0,
+   "si_return_checked": 7,
+   "si_return_missing": 4,
+   "si_stubs": 0,
+   "si_stub_mm": 0,
+   "si_via_stubs": 5,
+   "si_diff_layer_mm": 9.2,
+   "si_diff_unpaired_vias": 2,
+   "si_diff_uncoupled_mid_mm": 0,
+   "critical_nets": 9
+  }
+ },
+ "issues": [
+  {
+   "kind": "unrouted",
+   "severity": 1.0,
+   "nets": [
+    "JTDI"
+   ],
+   "region": [
+    -455.1,
+    -168.2,
+    -355.1,
+    -68.2
+   ],
+   "blame": [
+    {
+     "ref": "J1",
+     "score": 0.5,
+     "why": "J1.8 not connected"
+    },
+    {
+     "ref": "U1",
+     "score": 0.5,
+     "why": "U1.78 not connected"
+    }
+   ],
+   "detail": {
+    "from": "J1.8",
+    "to": "U1.78",
+    "gap_mm": 13.03,
+    "isolated_pads": [
+     "U1.78"
+    ]
+   },
+   "suggestions": [],
+   "id": "UR1",
+   "key": "unrouted:JTDI"
+  },
+  {
+   "kind": "unrouted",
+   "severity": 1.0,
+   "nets": [
+    "SWCLK_TCK"
+   ],
+   "region": [
+    -505.1,
+    -158.3,
+    -405.1,
+    -58.3
+   ],
+   "blame": [
+    {
+     "ref": "J1",
+     "score": 0.5,
+     "why": "J1.4 not connected"
+    },
+    {
+     "ref": "U1",
+     "score": 0.5,
+     "why": "U1.77 not connected"
+    }
+   ],
+   "detail": {
+    "from": "J1.4",
+    "to": "U1.77",
+    "gap_mm": 14.64,
+    "isolated_pads": [
+     "U1.77"
+    ]
+   },
+   "suggestions": [],
+   "id": "UR2",
+   "key": "unrouted:SWCLK_TCK"
+  },
+  {
+   "kind": "unrouted",
+   "severity": 1.0,
+   "nets": [
+    "GPIO_PD2"
+   ],
+   "region": [
+    -402.6,
+    261.6,
+    -302.6,
+    361.6
+   ],
+   "blame": [
+    {
+     "ref": "U1",
+     "score": 0.5,
+     "why": "U1.84 not connected"
+    },
+    {
+     "ref": "J11",
+     "score": 0.5,
+     "why": "J11.24 not connected"
+    }
+   ],
+   "detail": {
+    "from": "U1.84",
+    "to": "J11.24",
+    "gap_mm": 16.01,
+    "isolated_pads": [
+     "J11.24"
+    ]
+   },
+   "suggestions": [],
+   "id": "UR3",
+   "key": "unrouted:GPIO_PD2"
+  },
+  {
+   "kind": "unrouted",
+   "severity": 1.0,
+   "nets": [
+    "GPIO_PC10"
+   ],
+   "region": [
+    -502.6,
+    360.8,
+    -402.6,
+    460.8
+   ],
+   "blame": [
+    {
+     "ref": "U1",
+     "score": 0.5,
+     "why": "U1.79 not connected"
+    },
+    {
+     "ref": "J11",
+     "score": 0.5,
+     "why": "J11.27 not connected"
+    }
+   ],
+   "detail": {
+    "from": "U1.79",
+    "to": "J11.27",
+    "gap_mm": 17.55,
+    "isolated_pads": [
+     "J11.27"
+    ]
+   },
+   "suggestions": [],
+   "id": "UR4",
+   "key": "unrouted:GPIO_PC10"
+  },
+  {
+   "kind": "unrouted",
+   "severity": 1.0,
+   "nets": [
+    "GPIO_PE9"
+   ],
+   "region": [
+    402.6,
+    241.9,
+    502.6,
+    341.9
+   ],
+   "blame": [
+    {
+     "ref": "U1",
+     "score": 0.5,
+     "why": "U1.40 not connected"
+    },
+    {
+     "ref": "J11",
+     "score": 0.5,
+     "why": "J11.4 not connected"
+    }
+   ],
+   "detail": {
+    "from": "U1.40",
+    "to": "J11.4",
+    "gap_mm": 18.42,
+    "isolated_pads": [
+     "J11.4"
+    ]
+   },
+   "suggestions": [],
+   "id": "UR5",
+   "key": "unrouted:GPIO_PE9"
+  },
+  {
+   "kind": "unrouted",
+   "severity": 1.0,
+   "nets": [
+    "GPIO_PE7"
+   ],
+   "region": [
+    102.6,
+    222.2,
+    202.6,
+    322.2
+   ],
+   "blame": [
+    {
+     "ref": "U1",
+     "score": 0.5,
+     "why": "U1.38 not connected"
+    },
+    {
+     "ref": "J11",
+     "score": 0.5,
+     "why": "J11.16 not connected"
+    }
+   ],
+   "detail": {
+    "from": "U1.38",
+    "to": "J11.16",
+    "gap_mm": 19.44,
+    "isolated_pads": [
+     "J11.16"
+    ]
+   },
+   "suggestions": [],
+   "id": "UR6",
+   "key": "unrouted:GPIO_PE7"
+  },
+  {
+   "kind": "unrouted",
+   "severity": 1.0,
+   "nets": [
+    "GPIO_PB1"
+   ],
+   "region": [
+    352.6,
+    -450.2,
+    452.6,
+    -350.2
+   ],
+   "blame": [
+    {
+     "ref": "U1",
+     "score": 0.5,
+     "why": "U1.33 not connected"
+    },
+    {
+     "ref": "J12",
+     "score": 0.5,
+     "why": "J12.26 not connected"
+    }
+   ],
+   "detail": {
+    "from": "U1.33",
+    "to": "J12.26",
+    "gap_mm": 12.36,
+    "isolated_pads": [
+     "J12.26"
+    ]
+   },
+   "suggestions": [],
+   "id": "UR7",
+   "key": "unrouted:GPIO_PB1"
+  },
+  {
+   "kind": "unrouted",
+   "severity": 1.0,
+   "nets": [
+    "GPIO_PB0"
+   ],
+   "region": [
+    302.6,
+    -460.1,
+    402.6,
+    -360.1
+   ],
+   "blame": [
+    {
+     "ref": "U1",
+     "score": 0.5,
+     "why": "U1.32 not connected"
+    },
+    {
+     "ref": "J12",
+     "score": 0.5,
+     "why": "J12.24 not connected"
+    }
+   ],
+   "detail": {
+    "from": "U1.32",
+    "to": "J12.24",
+    "gap_mm": 11.09,
+    "isolated_pads": [
+     "J12.24"
+    ]
+   },
+   "suggestions": [],
+   "id": "UR8",
+   "key": "unrouted:GPIO_PB0"
+  },
+  {
+   "kind": "congestion",
+   "severity": 1.0,
+   "region": [
+    -384.3,
+    -287.4,
+    565.7,
+    512.6
+   ],
+   "nets": [
+    "+3V3",
+    "GND",
+    "MCU_CON_RX",
+    "LIN_RX",
+    "MCU_CON_TX",
+    "NRST",
+    "SYS_FAULT_N",
+    "LIN_EN",
+    "DUT_FAULT_N",
+    "+5V_SYS"
+   ],
+   "blame": [
+    {
+     "ref": "U1",
+     "score": 0.291,
+     "fixed": true,
+     "why": "body covers 46% of region; nets through region: +3V3, GND, MCU_CON_RX, LIN_RX…"
+    },
+    {
+     "ref": "U4",
+     "score": 0.056,
+     "fixed": true,
+     "why": "body covers 3% of region; nets through region: +3V3, GND, MCU_CON_RX, MCU_CON_TX"
+    },
+    {
+     "ref": "U9",
+     "score": 0.04,
+     "fixed": true,
+     "why": "body covers 4% of region; nets through region: GND, LIN_RX, LIN_EN"
+    },
+    {
+     "ref": "U8",
+     "score": 0.034,
+     "fixed": true,
+     "why": "body covers 7% of region; nets through region: +3V3, GND, +5V_SYS"
+    },
+    {
+     "ref": "SW2",
+     "score": 0.026,
+     "fixed": true,
+     "why": "body covers 4% of region; nets through region: +3V3, BOOT0"
+    }
+   ],
+   "detail": {
+    "source": "routed",
+    "peak_util": 1.52,
+    "mean_util": 0.89,
+    "cells": 81,
+    "overflow": 23.55,
+    "nets_through": 56,
+    "vias_in_region": 74
+   },
+   "suggestions": [],
+   "id": "CG1",
+   "key": "congestion:routed:U1+U4"
+  },
+  {
+   "kind": "congestion",
+   "severity": 1.0,
+   "region": [
+    -834.3,
+    -537.4,
+    265.7,
+    -87.4
+   ],
+   "nets": [
+    "+3V3",
+    "I2C_SDA",
+    "JNTRST",
+    "NRST",
+    "+5V_SYS",
+    "UART_TX_MCU",
+    "UART_RTS",
+    "GND",
+    "SWO_JTDO",
+    "GPIO_PB9"
+   ],
+   "blame": [
+    {
+     "ref": "U1",
+     "score": 0.288,
+     "fixed": true,
+     "why": "body covers 41% of region; nets through region: +3V3, I2C_SDA, JNTRST, NRST…"
+    },
+    {
+     "ref": "J1",
+     "score": 0.094,
+     "fixed": true,
+     "why": "body covers 16% of region; nets through region: +3V3, NRST, GND, SWO_JTDO"
+    },
+    {
+     "ref": "J13",
+     "score": 0.074,
+     "fixed": true,
+     "why": "body covers 6% of region; nets through region: I2C_SDA, UART_RTS, GND, I2C_SCL"
+    },
+    {
+     "ref": "R38",
+     "score": 0.032,
+     "fixed": true,
+     "why": "body covers 1% of region; nets through region: +3V3, I2C_SDA"
+    },
+    {
+     "ref": "R6",
+     "score": 0.03,
+     "fixed": true,
+     "why": "body covers 1% of region; nets through region: +3V3, JNTRST"
+    }
+   ],
+   "detail": {
+    "source": "routed",
+    "peak_util": 1.51,
+    "mean_util": 0.95,
+    "cells": 54,
+    "overflow": 19.04,
+    "nets_through": 51,
+    "vias_in_region": 45
+   },
+   "suggestions": [],
+   "id": "CG2",
+   "key": "congestion:routed:J1+U1"
+  },
+  {
+   "kind": "congestion",
+   "severity": 1.0,
+   "region": [
+    -884.3,
+    -137.4,
+    -534.3,
+    162.6
+   ],
+   "nets": [
+    "+3V3",
+    "+5V_SYS",
+    "GND",
+    "MCU_CON_TX",
+    "SYS_FAULT_N",
+    "UART_CTS_MCU",
+    "SWDIO_TMS",
+    "GPIO_PB9",
+    "USB_ACTIVE",
+    "SPI_MOSI"
+   ],
+   "blame": [
+    {
+     "ref": "J13",
+     "score": 0.123,
+     "fixed": true,
+     "why": "body covers 23% of region; nets through region: GND, SPI_MOSI, SPI_SCK"
+    },
+    {
+     "ref": "U5",
+     "score": 0.111,
+     "fixed": true,
+     "why": "body covers 20% of region; nets through region: +5V_SYS, GND, SYS_FAULT_N"
+    },
+    {
+     "ref": "U1",
+     "score": 0.107,
+     "fixed": true,
+     "why": "nets through region: +3V3, GND, MCU_CON_TX, SYS_FAULT_N…"
+    },
+    {
+     "ref": "C19",
+     "score": 0.06,
+     "fixed": true,
+     "why": "body covers 12% of region; nets through region: +5V_SYS, GND"
+    },
+    {
+     "ref": "R15",
+     "score": 0.049,
+     "fixed": true,
+     "why": "body covers 6% of region; nets through region: GND, MCU_CON_TX"
+    }
+   ],
+   "detail": {
+    "source": "routed",
+    "peak_util": 2.05,
+    "mean_util": 1.1,
+    "cells": 16,
+    "overflow": 7.99,
+    "nets_through": 16,
+    "vias_in_region": 15
+   },
+   "suggestions": [],
+   "id": "CG3",
+   "key": "congestion:routed:J13+U5"
+  },
+  {
+   "kind": "congestion",
+   "severity": 1.0,
+   "region": [
+    -484.3,
+    -337.4,
+    -284.3,
+    212.6
+   ],
+   "nets": [
+    "+3V3",
+    "UART_RTS_MCU",
+    "JTDI",
+    "UART_RX_MCU",
+    "+5V_SYS",
+    "SWCLK_TCK",
+    "SWDIO_TMS",
+    "UART_CTS_MCU",
+    "BOOT0",
+    "SWO_JTDO"
+   ],
+   "blame": [
+    {
+     "ref": "U1",
+     "score": 0.262,
+     "fixed": true,
+     "why": "body covers 22% of region; nets through region: +3V3, UART_RTS_MCU, JTDI, UART_RX_MCU…"
+    },
+    {
+     "ref": "J1",
+     "score": 0.14,
+     "fixed": true,
+     "why": "body covers 12% of region; nets through region: +3V3, JTDI, SWCLK_TCK, SWDIO_TMS…"
+    },
+    {
+     "ref": "L1",
+     "score": 0.085,
+     "fixed": true,
+     "why": "body covers 23% of region; nets through region: +3V3"
+    },
+    {
+     "ref": "R35",
+     "score": 0.051,
+     "fixed": true,
+     "why": "body covers 6% of region; nets through region: UART_RTS_MCU"
+    },
+    {
+     "ref": "U4",
+     "score": 0.049,
+     "fixed": true,
+     "why": "body covers 13% of region; nets through region: +3V3"
+    }
+   ],
+   "detail": {
+    "source": "rudy",
+    "peak_util": 1.78,
+    "mean_util": 0.93,
+    "cells": 20,
+    "overflow": 6.54,
+    "nets_through": 41
+   },
+   "suggestions": [],
+   "id": "CG4",
+   "key": "congestion:rudy:J1+U1"
+  },
+  {
+   "kind": "crossing",
+   "severity": 1.0,
+   "nets": [
+    "GPIO_PA12",
+    "GPIO_PB10",
+    "GPIO_PB11",
+    "GPIO_PB14",
+    "GPIO_PB15",
+    "GPIO_PB2",
+    "GPIO_PC10",
+    "GPIO_PC11",
+    "GPIO_PC12",
+    "GPIO_PC6",
+    "GPIO_PC7",
+    "GPIO_PD2",
+    "GPIO_PD7",
+    "GPIO_PE10",
+    "GPIO_PE11",
+    "GPIO_PE12",
+    "GPIO_PE13",
+    "GPIO_PE14",
+    "GPIO_PE7",
+    "GPIO_PE8"
+   ],
+   "region": [
+    -700.0,
+    -157.5,
+    600.0,
+    723.2
+   ],
+   "blame": [
+    {
+     "ref": "J11",
+     "score": 0.5,
+     "why": "pin order vs U1: 22 twisted air-wire pairs"
+    },
+    {
+     "ref": "U1",
+     "score": 0.5,
+     "why": "pin order vs J11: 22 twisted air-wire pairs"
+    }
+   ],
+   "detail": {
+    "twisted_pairs": 22,
+    "bundle": [
+     "J11",
+     "U1"
+    ]
+   },
+   "suggestions": [],
+   "id": "XB1",
+   "key": "crossing:J11-U1"
+  },
+  {
+   "kind": "crossing",
+   "severity": 1.0,
+   "nets": [
+    "GPIO_PA0",
+    "GPIO_PA1",
+    "GPIO_PA2",
+    "GPIO_PA3",
+    "GPIO_PB0",
+    "GPIO_PB1",
+    "GPIO_PC14",
+    "GPIO_PC15",
+    "GPIO_PC3",
+    "GPIO_PC4",
+    "GPIO_PC5",
+    "GPIO_PE4",
+    "GPIO_PE5",
+    "GPIO_PF10",
+    "GPIO_PF2",
+    "GPIO_PF9",
+    "JNTRST"
+   ],
+   "region": [
+    -400.0,
+    -723.2,
+    700.0,
+    -137.8
+   ],
+   "blame": [
+    {
+     "ref": "J12",
+     "score": 0.5,
+     "why": "pin order vs U1: 18 twisted air-wire pairs"
+    },
+    {
+     "ref": "U1",
+     "score": 0.5,
+     "why": "pin order vs J12: 18 twisted air-wire pairs"
+    }
+   ],
+   "detail": {
+    "twisted_pairs": 18,
+    "bundle": [
+     "J12",
+     "U1"
+    ]
+   },
+   "suggestions": [],
+   "id": "XB2",
+   "key": "crossing:J12-U1"
+  },
+  {
+   "kind": "pin_escape",
+   "severity": 1.0,
+   "region": [
+    -246.0,
+    250.1,
+    246.0,
+    400.1
+   ],
+   "nets": [],
+   "blame": [
+    {
+     "ref": "SW1",
+     "score": 1.0,
+     "fixed": true,
+     "why": "unrelated part inside U1 N escape band"
+    }
+   ],
+   "detail": {
+    "part": "U1",
+    "side": "N",
+    "pins": 25,
+    "signal_escapes": 23,
+    "plane_pins": 2,
+    "blocked_frac": 0.42,
+    "pressure": 0.97,
+    "related_parts": [
+     "C2",
+     "C3",
+     "SW2"
+    ]
+   },
+   "suggestions": [],
+   "id": "PE1",
+   "key": "pin_escape:U1:N"
+  },
+  {
+   "kind": "pin_escape",
+   "severity": 1.0,
+   "region": [
+    328.8,
+    -324.8,
+    478.8,
+    167.3
+   ],
+   "nets": [],
+   "blame": [
+    {
+     "ref": "C29",
+     "score": 0.333,
+     "fixed": true,
+     "why": "unrelated part inside U1 E escape band"
+    },
+    {
+     "ref": "JP3",
+     "score": 0.333,
+     "fixed": true,
+     "why": "unrelated part inside U1 E escape band"
+    },
+    {
+     "ref": "R27",
+     "score": 0.333,
+     "fixed": true,
+     "why": "unrelated part inside U1 E escape band"
+    }
+   ],
+   "detail": {
+    "part": "U1",
+    "side": "E",
+    "pins": 25,
+    "signal_escapes": 23,
+    "plane_pins": 2,
+    "blocked_frac": 0.64,
+    "pressure": 1.57,
+    "related_parts": [
+     "C4",
+     "C7",
+     "C9",
+     "R28",
+     "R29"
+    ]
+   },
+   "suggestions": [],
+   "id": "PE2",
+   "key": "pin_escape:U1:E"
+  },
+  {
+   "kind": "pin_escape",
+   "severity": 1.0,
+   "region": [
+    -650.0,
+    437.8,
+    650.0,
+    587.8
+   ],
+   "nets": [],
+   "blame": [
+    {
+     "ref": "U2",
+     "score": 0.167,
+     "fixed": true,
+     "why": "unrelated part inside J11 S escape band"
+    },
+    {
+     "ref": "U3",
+     "score": 0.167,
+     "fixed": true,
+     "why": "unrelated part inside J11 S escape band"
+    },
+    {
+     "ref": "D7",
+     "score": 0.167,
+     "fixed": true,
+     "why": "unrelated part inside J11 S escape band"
+    },
+    {
+     "ref": "SW1",
+     "score": 0.167,
+     "fixed": true,
+     "why": "unrelated part inside J11 S escape band"
+    },
+    {
+     "ref": "SW2",
+     "score": 0.167,
+     "fixed": true,
+     "why": "unrelated part inside J11 S escape band"
+    },
+    {
+     "ref": "SW3",
+     "score": 0.167,
+     "fixed": true,
+     "why": "unrelated part inside J11 S escape band"
+    }
+   ],
+   "detail": {
+    "part": "J11",
+    "side": "S",
+    "pins": 13,
+    "signal_escapes": 13,
+    "plane_pins": 0,
+    "blocked_frac": 0.76,
+    "pressure": 0.5,
+    "related_parts": []
+   },
+   "suggestions": [],
+   "id": "PE3",
+   "key": "pin_escape:J11:S"
+  },
+  {
+   "kind": "congestion",
+   "severity": 0.993,
+   "region": [
+    -784.3,
+    62.6,
+    -384.3,
+    612.6
+   ],
+   "nets": [
+    "VBUS_USB",
+    "USB_3V3",
+    "CP_RX",
+    "GND",
+    "MCU_CON_TX",
+    "CP_TX",
+    "USB_RST_N",
+    "SWDIO_TMS",
+    "USB_DP",
+    "USB_ACTIVE"
+   ],
+   "blame": [
+    {
+     "ref": "U2",
+     "score": 0.219,
+     "fixed": true,
+     "why": "body covers 14% of region; nets through region: VBUS_USB, USB_3V3, CP_RX, GND…"
+    },
+    {
+     "ref": "U4",
+     "score": 0.106,
+     "fixed": true,
+     "why": "body covers 2% of region; nets through region: CP_RX, GND, MCU_CON_TX, CP_TX…"
+    },
+    {
+     "ref": "J3",
+     "score": 0.092,
+     "fixed": true,
+     "why": "body covers 15% of region; nets through region: VBUS_USB, GND, USB_DP"
+    },
+    {
+     "ref": "U3",
+     "score": 0.066,
+     "fixed": true,
+     "why": "body covers 9% of region; nets through region: VBUS_USB, GND, USB_DP"
+    },
+    {
+     "ref": "U1",
+     "score": 0.052,
+     "fixed": true,
+     "why": "nets through region: GND, MCU_CON_TX, SWDIO_TMS, MCU_CON_RX"
+    }
+   ],
+   "detail": {
+    "source": "routed",
+    "peak_util": 1.48,
+    "mean_util": 0.93,
+    "cells": 34,
+    "overflow": 11.08,
+    "nets_through": 21,
+    "vias_in_region": 32
+   },
+   "suggestions": [],
+   "id": "CG5",
+   "key": "congestion:routed:U2+U4"
+  },
+  {
+   "kind": "congestion",
+   "severity": 0.854,
+   "region": [
+    -734.3,
+    612.6,
+    -534.3,
+    762.6
+   ],
+   "nets": [
+    "GPIO_PC11",
+    "SPI_SCK",
+    "SPI_MOSI",
+    "MCU_CON_TX"
+   ],
+   "blame": [
+    {
+     "ref": "J11",
+     "score": 0.509,
+     "fixed": true,
+     "why": "body covers 100% of region; nets through region: GPIO_PC11"
+    },
+    {
+     "ref": "J13",
+     "score": 0.145,
+     "fixed": true,
+     "why": "nets through region: SPI_SCK, SPI_MOSI"
+    },
+    {
+     "ref": "U1",
+     "score": 0.14,
+     "fixed": true,
+     "why": "nets through region: GPIO_PC11, MCU_CON_TX"
+    },
+    {
+     "ref": "R28",
+     "score": 0.098,
+     "fixed": true,
+     "why": "nets through region: SPI_SCK"
+    },
+    {
+     "ref": "R29",
+     "score": 0.048,
+     "fixed": true,
+     "why": "nets through region: SPI_MOSI"
+    }
+   ],
+   "detail": {
+    "source": "routed",
+    "peak_util": 1.89,
+    "mean_util": 1.24,
+    "cells": 4,
+    "overflow": 2.56,
+    "nets_through": 4,
+    "vias_in_region": 2
+   },
+   "suggestions": [],
+   "id": "CG6",
+   "key": "congestion:routed:J11+J13"
+  },
+  {
+   "kind": "detour",
+   "severity": 0.7,
+   "nets": [
+    "+5V_SYS"
+   ],
+   "region": [
+    -683.1,
+    -401.6,
+    517.1,
+    462.6
+   ],
+   "blame": [
+    {
+     "ref": "C19",
+     "score": 0.111,
+     "why": "endpoint of +5V_SYS"
+    },
+    {
+     "ref": "C20",
+     "score": 0.111,
+     "why": "endpoint of +5V_SYS"
+    },
+    {
+     "ref": "C21",
+     "score": 0.111,
+     "why": "endpoint of +5V_SYS"
+    },
+    {
+     "ref": "C24",
+     "score": 0.111,
+     "why": "endpoint of +5V_SYS"
+    },
+    {
+     "ref": "C26",
+     "score": 0.111,
+     "why": "endpoint of +5V_SYS"
+    },
+    {
+     "ref": "U5",
+     "score": 0.111,
+     "why": "endpoint of +5V_SYS"
+    },
+    {
+     "ref": "U6",
+     "score": 0.111,
+     "why": "endpoint of +5V_SYS"
+    },
+    {
+     "ref": "U7",
+     "score": 0.111,
+     "why": "endpoint of +5V_SYS"
+    },
+    {
+     "ref": "U8",
+     "score": 0.111,
+     "why": "endpoint of +5V_SYS"
+    }
+   ],
+   "detail": {
+    "source": "routed",
+    "routed_mm": 119.7,
+    "ideal_mm": 51.1,
+    "ratio": 2.34
+   },
+   "suggestions": [],
+   "id": "DT1",
+   "key": "detour:routed:+5V_SYS"
+  },
+  {
+   "kind": "detour",
+   "severity": 0.7,
+   "nets": [
+    "SPI_SCK"
+   ],
+   "region": [
+    -916.1,
+    -68.9,
+    502.1,
+    13.8
+   ],
+   "blame": [
+    {
+     "ref": "J13",
+     "score": 0.5,
+     "why": "endpoint of SPI_SCK"
+    },
+    {
+     "ref": "R28",
+     "score": 0.5,
+     "why": "endpoint of SPI_SCK"
+    }
+   ],
+   "detail": {
+    "source": "routed",
+    "routed_mm": 88.9,
+    "ideal_mm": 36.1,
+    "ratio": 2.46
+   },
+   "suggestions": [],
+   "id": "DT2",
+   "key": "detour:routed:SPI_SCK"
+  },
+  {
+   "kind": "detour",
+   "severity": 0.7,
+   "nets": [
+    "MCU_CON_TX"
+   ],
+   "region": [
+    -699.0,
+    31.5,
+    -137.8,
+    226.4
+   ],
+   "blame": [
+    {
+     "ref": "R15",
+     "score": 0.333,
+     "why": "endpoint of MCU_CON_TX"
+    },
+    {
+     "ref": "U1",
+     "score": 0.333,
+     "why": "endpoint of MCU_CON_TX"
+    },
+    {
+     "ref": "U4",
+     "score": 0.333,
+     "why": "endpoint of MCU_CON_TX"
+    }
+   ],
+   "detail": {
+    "source": "routed",
+    "routed_mm": 58.1,
+    "ideal_mm": 15.2,
+    "ratio": 3.83
+   },
+   "suggestions": [],
+   "id": "DT3",
+   "key": "detour:routed:MCU_CON_TX"
+  },
+  {
+   "kind": "detour",
+   "severity": 0.7,
+   "nets": [
+    "UART_TX_MCU"
+   ],
+   "region": [
+    -580.7,
+    -187.1,
+    -305.1,
+    -59.1
+   ],
+   "blame": [
+    {
+     "ref": "R33",
+     "score": 0.5,
+     "why": "endpoint of UART_TX_MCU"
+    },
+    {
+     "ref": "U1",
+     "score": 0.5,
+     "why": "endpoint of UART_TX_MCU"
+    }
+   ],
+   "detail": {
+    "source": "routed",
+    "routed_mm": 38.7,
+    "ideal_mm": 7.7,
+    "ratio": 5.02
+   },
+   "suggestions": [],
+   "id": "DT4",
+   "key": "detour:routed:UART_TX_MCU"
+  },
+  {
+   "kind": "detour",
+   "severity": 0.7,
+   "nets": [
+    "MCU_CON_RX"
+   ],
+   "region": [
+    -248.1,
+    186.0,
+    -157.5,
+    226.4
+   ],
+   "blame": [
+    {
+     "ref": "U1",
+     "score": 0.5,
+     "why": "endpoint of MCU_CON_RX"
+    },
+    {
+     "ref": "U4",
+     "score": 0.5,
+     "why": "endpoint of MCU_CON_RX"
+    }
+   ],
+   "detail": {
+    "source": "routed",
+    "routed_mm": 33.0,
+    "ideal_mm": 2.5,
+    "ratio": 13.1
+   },
+   "suggestions": [],
+   "id": "DT5",
+   "key": "detour:routed:MCU_CON_RX"
+  },
+  {
+   "kind": "pin_escape",
+   "severity": 0.677,
+   "region": [
+    -478.8,
+    -324.8,
+    -328.8,
+    167.3
+   ],
+   "nets": [],
+   "blame": [
+    {
+     "ref": "R11",
+     "score": 0.333,
+     "fixed": true,
+     "why": "unrelated part inside U1 W escape band"
+    },
+    {
+     "ref": "R12",
+     "score": 0.333,
+     "fixed": true,
+     "why": "unrelated part inside U1 W escape band"
+    },
+    {
+     "ref": "R17",
+     "score": 0.333,
+     "fixed": true,
+     "why": "unrelated part inside U1 W escape band"
+    }
+   ],
+   "detail": {
+    "part": "U1",
+    "side": "W",
+    "pins": 25,
+    "signal_escapes": 24,
+    "plane_pins": 1,
+    "blocked_frac": 0.26,
+    "pressure": 0.79,
+    "related_parts": [
+     "R5",
+     "R32",
+     "R35"
+    ]
+   },
+   "suggestions": [],
+   "id": "PE4",
+   "key": "pin_escape:U1:W"
+  },
+  {
+   "kind": "si_return_path",
+   "severity": 0.6,
+   "nets": [
+    "SPI_SCK"
+   ],
+   "region": [
+    -682.9,
+    -77.6,
+    680.1,
+    805.2
+   ],
+   "blame": [],
+   "detail": {
+    "why": "SPI_SCK 的过孔 [-642.9, 755.4] 从 Inner2（参考 Inner1/GND）换到 Bottom（参考 Inner2/GND），100 mil 内没有回流过孔（最近 246 mil）；共 4 个过孔",
+    "class": "clock",
+    "critical": true,
+    "vias": [
+     {
+      "net": "SPI_SCK",
+      "at": [
+       -642.9,
+       755.4
+      ],
+      "layers": [
+       "Inner2",
+       "Bottom"
+      ],
+      "refs": [
+       "Inner1/GND",
+       "Inner2/GND"
+      ],
+      "plane_nets": [
+       "GND"
+      ],
+      "need": "via",
+      "nearest_mil": 246.4,
+      "limit_mil": 100.0,
+      "missing": true
+     },
+     {
+      "net": "SPI_SCK",
+      "at": [
+       555.9,
+       765.2
+      ],
+      "layers": [
+       "Inner2",
+       "Bottom"
+      ],
+      "refs": [
+       "Inner1/GND",
+       "Inner2/GND"
+      ],
+      "plane_nets": [
+       "GND"
+      ],
+      "need": "via",
+      "nearest_mil": 150.1,
+      "limit_mil": 100.0,
+      "missing": true
+     },
+     {
+      "net": "SPI_SCK",
+      "at": [
+       640.1,
+       -17.5
+      ],
+      "layers": [
+       "Inner2",
+       "Bottom"
+      ],
+      "refs": [
+       "Inner1/GND",
+       "Inner2/GND"
+      ],
+      "plane_nets": [
+       "GND"
+      ],
+      "need": "via",
+      "nearest_mil": 141.5,
+      "limit_mil": 100.0,
+      "missing": true
+     },
+     {
+      "net": "SPI_SCK",
+      "at": [
+       502.4,
+       -37.6
+      ],
+      "layers": [
+       "Top",
+       "Bottom"
+      ],
+      "refs": [
+       "Inner1/GND",
+       "Inner2/GND"
+      ],
+      "plane_nets": [
+       "GND"
+      ],
+      "need": "via",
+      "nearest_mil": 137.5,
+      "limit_mil": 100.0,
+      "missing": true
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "RP1",
+   "key": "si_return_path:SPI_SCK"
+  },
+  {
+   "kind": "detour",
+   "severity": 0.597,
+   "nets": [
+    "UART_CTS_MCU"
+   ],
+   "region": [
+    -600.3,
+    -393.7,
+    -305.1,
+    -19.7
+   ],
+   "blame": [
+    {
+     "ref": "R36",
+     "score": 0.5,
+     "why": "endpoint of UART_CTS_MCU"
+    },
+    {
+     "ref": "U1",
+     "score": 0.5,
+     "why": "endpoint of UART_CTS_MCU"
+    }
+   ],
+   "detail": {
+    "source": "routed",
+    "routed_mm": 35.0,
+    "ideal_mm": 12.1,
+    "ratio": 2.89
+   },
+   "suggestions": [],
+   "id": "DT6",
+   "key": "detour:routed:UART_CTS_MCU"
+  },
+  {
+   "kind": "detour",
+   "severity": 0.585,
+   "nets": [
+    "GPIO_PC4"
+   ],
+   "region": [
+    305.1,
+    -723.2,
+    600.0,
+    -236.2
+   ],
+   "blame": [
+    {
+     "ref": "J12",
+     "score": 0.5,
+     "why": "endpoint of GPIO_PC4"
+    },
+    {
+     "ref": "U1",
+     "score": 0.5,
+     "why": "endpoint of GPIO_PC4"
+    }
+   ],
+   "detail": {
+    "source": "routed",
+    "routed_mm": 39.1,
+    "ideal_mm": 14.5,
+    "ratio": 2.7
+   },
+   "suggestions": [],
+   "id": "DT7",
+   "key": "detour:routed:GPIO_PC4"
+  },
+  {
+   "kind": "detour",
+   "severity": 0.57,
+   "nets": [
+    "SPI_MOSI_MCU"
+   ],
+   "region": [
+    305.1,
+    -255.9,
+    442.8,
+    137.8
+   ],
+   "blame": [
+    {
+     "ref": "R29",
+     "score": 0.5,
+     "why": "endpoint of SPI_MOSI_MCU"
+    },
+    {
+     "ref": "U1",
+     "score": 0.5,
+     "why": "endpoint of SPI_MOSI_MCU"
+    }
+   ],
+   "detail": {
+    "source": "routed",
+    "routed_mm": 30.8,
+    "ideal_mm": 10.6,
+    "ratio": 2.91
+   },
+   "suggestions": [],
+   "id": "DT8",
+   "key": "detour:routed:SPI_MOSI_MCU"
+  },
+  {
+   "kind": "pin_escape",
+   "severity": 0.566,
+   "region": [
+    -650.0,
+    -587.8,
+    650.0,
+    -437.8
+   ],
+   "nets": [],
+   "blame": [
+    {
+     "ref": "C12",
+     "score": 0.25,
+     "fixed": true,
+     "why": "unrelated part inside J12 N escape band"
+    },
+    {
+     "ref": "D4",
+     "score": 0.25,
+     "fixed": true,
+     "why": "unrelated part inside J12 N escape band"
+    },
+    {
+     "ref": "JP1",
+     "score": 0.25,
+     "fixed": true,
+     "why": "unrelated part inside J12 N escape band"
+    },
+    {
+     "ref": "R34",
+     "score": 0.25,
+     "fixed": true,
+     "why": "unrelated part inside J12 N escape band"
+    }
+   ],
+   "detail": {
+    "part": "J12",
+    "side": "N",
+    "pins": 13,
+    "signal_escapes": 13,
+    "plane_pins": 0,
+    "blocked_frac": 0.38,
+    "pressure": 0.19,
+    "related_parts": []
+   },
+   "suggestions": [],
+   "id": "PE5",
+   "key": "pin_escape:J12:N"
+  },
+  {
+   "kind": "detour",
+   "severity": 0.544,
+   "nets": [
+    "UART_RX_MCU"
+   ],
+   "region": [
+    -462.6,
+    -452.9,
+    -305.1,
+    -78.7
+   ],
+   "blame": [
+    {
+     "ref": "R34",
+     "score": 0.5,
+     "why": "endpoint of UART_RX_MCU"
+    },
+    {
+     "ref": "U1",
+     "score": 0.5,
+     "why": "endpoint of UART_RX_MCU"
+    }
+   ],
+   "detail": {
+    "source": "routed",
+    "routed_mm": 29.3,
+    "ideal_mm": 10.3,
+    "ratio": 2.84
+   },
+   "suggestions": [],
+   "id": "DT9",
+   "key": "detour:routed:UART_RX_MCU"
+  },
+  {
+   "kind": "detour",
+   "severity": 0.508,
+   "nets": [
+    "CAN_TX"
+   ],
+   "region": [
+    -305.1,
+    19.7,
+    417.1,
+    378.0
+   ],
+   "blame": [
+    {
+     "ref": "U1",
+     "score": 0.5,
+     "why": "endpoint of CAN_TX"
+    },
+    {
+     "ref": "U8",
+     "score": 0.5,
+     "why": "endpoint of CAN_TX"
+    }
+   ],
+   "detail": {
+    "source": "routed",
+    "routed_mm": 45.6,
+    "ideal_mm": 20.5,
+    "ratio": 2.23
+   },
+   "suggestions": [],
+   "id": "DT10",
+   "key": "detour:routed:CAN_TX"
+  },
+  {
+   "kind": "detour",
+   "severity": 0.5,
+   "nets": [
+    "I2C_SDA"
+   ],
+   "region": [
+    -816.1,
+    -486.2,
+    -305.1,
+    -196.9
+   ],
+   "blame": [
+    {
+     "ref": "J13",
+     "score": 0.333,
+     "why": "endpoint of I2C_SDA"
+    },
+    {
+     "ref": "R38",
+     "score": 0.333,
+     "why": "endpoint of I2C_SDA"
+    },
+    {
+     "ref": "U1",
+     "score": 0.333,
+     "why": "endpoint of I2C_SDA"
+    }
+   ],
+   "detail": {
+    "source": "routed",
+    "routed_mm": 36.3,
+    "ideal_mm": 14.9,
+    "ratio": 2.43
+   },
+   "suggestions": [],
+   "id": "DT11",
+   "key": "detour:routed:I2C_SDA"
+  },
+  {
+   "kind": "crossing",
+   "severity": 0.5,
+   "nets": [
+    "+3V3",
+    "MCU_CON_RX",
+    "MCU_CON_TX"
+   ],
+   "region": [
+    -305.1,
+    -383.9,
+    305.1,
+    226.4
+   ],
+   "blame": [
+    {
+     "ref": "U1",
+     "score": 0.5,
+     "why": "pin order vs U4: 3 twisted air-wire pairs"
+    },
+    {
+     "ref": "U4",
+     "score": 0.5,
+     "why": "pin order vs U1: 3 twisted air-wire pairs"
+    }
+   ],
+   "detail": {
+    "twisted_pairs": 3,
+    "bundle": [
+     "U1",
+     "U4"
+    ]
+   },
+   "suggestions": [],
+   "id": "XB3",
+   "key": "crossing:U1-U4"
+  },
+  {
+   "kind": "detour",
+   "severity": 0.476,
+   "nets": [
+    "SPI_MOSI"
+   ],
+   "region": [
+    -816.1,
+    13.8,
+    502.1,
+    137.8
+   ],
+   "blame": [
+    {
+     "ref": "J13",
+     "score": 0.5,
+     "why": "endpoint of SPI_MOSI"
+    },
+    {
+     "ref": "R29",
+     "score": 0.5,
+     "why": "endpoint of SPI_MOSI"
+    }
+   ],
+   "detail": {
+    "source": "routed",
+    "routed_mm": 61.8,
+    "ideal_mm": 33.6,
+    "ratio": 1.84
+   },
+   "suggestions": [],
+   "id": "DT12",
+   "key": "detour:routed:SPI_MOSI"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.456,
+   "nets": [
+    "CAN_H"
+   ],
+   "region": [
+    463.4,
+    84.0,
+    851.0,
+    337.2
+   ],
+   "blame": [],
+   "detail": {
+    "why": "CAN_H 有 4.6 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [811.0, 248.0] mil（参考 Inner2）；3 处横跨缝隙",
+    "class": "slow_pair",
+    "critical": true,
+    "noref_mm": 4.61,
+    "split": 0,
+    "slot": 3,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 1.1,
+      "at": [
+       811.0,
+       248.0
+      ],
+      "nets": []
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.7,
+      "at": [
+       803.3,
+       297.2
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.7,
+      "at": [
+       743.2,
+       158.6
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.63,
+      "at": [
+       802.2,
+       217.6
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.62,
+      "at": [
+       802.4,
+       278.3
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.5,
+      "at": [
+       664.1,
+       126.0
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.37,
+      "at": [
+       503.4,
+       124.0
+      ],
+      "nets": [
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR1",
+   "key": "si_reference:CAN_H"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.364,
+   "nets": [
+    "CAN_L"
+   ],
+   "region": [
+    523.0,
+    202.1,
+    849.2,
+    390.4
+   ],
+   "blame": [],
+   "detail": {
+    "why": "CAN_L 有 5.8 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [563.0, 242.1] mil（参考 Inner2）；1 处横跨缝隙",
+    "class": "slow_pair",
+    "critical": true,
+    "noref_mm": 5.79,
+    "split": 0,
+    "slot": 1,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 1.84,
+      "at": [
+       563.0,
+       242.1
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 1.1,
+      "at": [
+       744.1,
+       322.8
+      ],
+      "nets": []
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.63,
+      "at": [
+       604.4,
+       283.5
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.62,
+      "at": [
+       674.5,
+       335.9
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.5,
+      "at": [
+       748.0,
+       287.4
+      ],
+      "nets": []
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.3,
+      "at": [
+       799.1,
+       350.4
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.29,
+      "at": [
+       809.2,
+       346.3
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.29,
+      "at": [
+       740.1,
+       305.2
+      ],
+      "nets": [
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR2",
+   "key": "si_reference:CAN_L"
+  },
+  {
+   "kind": "decap_loop",
+   "severity": 0.337,
+   "nets": [
+    "+3V3",
+    "+5V_SYS"
+   ],
+   "region": [
+    -204.7,
+    -44.1,
+    -94.5,
+    53.0
+   ],
+   "blame": [
+    {
+     "ref": "C22",
+     "score": 0.751,
+     "why": "7.7 mm from U6.6 (+3V3), copper path 14.3 mm/0 vias; owner by config"
+    },
+    {
+     "ref": "C20",
+     "score": 0.174,
+     "why": "4.1 mm from U6.2 (+5V_SYS), copper path 4.1 mm/0 vias; owner by config"
+    },
+    {
+     "ref": "C23",
+     "score": 0.075,
+     "why": "3.5 mm from U6.6 (+3V3), copper path 3.8 mm/0 vias; owner by config"
+    }
+   ],
+   "detail": {
+    "part": "U6",
+    "caps_far": 3,
+    "limit_mm": 3.05,
+    "owner_sources": {
+     "config": 3
+    },
+    "batch_gain": null
+   },
+   "suggestions": [],
+   "id": "DL1",
+   "key": "decap_loop:U6"
+  },
+  {
+   "kind": "crossing",
+   "severity": 0.333,
+   "nets": [
+    "USB_DM",
+    "USB_DP",
+    "VBUS_USB"
+   ],
+   "region": [
+    -725.4,
+    271.6,
+    -556.3,
+    460.6
+   ],
+   "blame": [
+    {
+     "ref": "J3",
+     "score": 0.5,
+     "why": "pin order vs U3: 2 twisted air-wire pairs"
+    },
+    {
+     "ref": "U3",
+     "score": 0.5,
+     "why": "pin order vs J3: 2 twisted air-wire pairs"
+    }
+   ],
+   "detail": {
+    "twisted_pairs": 2,
+    "bundle": [
+     "J3",
+     "U3"
+    ]
+   },
+   "suggestions": [],
+   "id": "XB4",
+   "key": "crossing:J3-U3"
+  },
+  {
+   "kind": "decap_loop",
+   "severity": 0.296,
+   "nets": [
+    "+5V_SYS",
+    "VBUS_USB"
+   ],
+   "region": [
+    -704.7,
+    -14.8,
+    -555.1,
+    126.2
+   ],
+   "blame": [
+    {
+     "ref": "C13",
+     "score": 0.782,
+     "why": "7.9 mm from U5.1 (VBUS_USB), copper path 21.6 mm/1 vias; owner by pcb"
+    },
+    {
+     "ref": "C19",
+     "score": 0.195,
+     "why": "4.3 mm from U5.6 (+5V_SYS), copper path 5.9 mm/0 vias; owner by config"
+    },
+    {
+     "ref": "C18",
+     "score": 0.023,
+     "why": "3.2 mm from U5.1 (VBUS_USB), copper path 4.2 mm/0 vias; owner by config"
+    }
+   ],
+   "detail": {
+    "part": "U5",
+    "caps_far": 3,
+    "limit_mm": 3.05,
+    "owner_sources": {
+     "pcb": 1,
+     "config": 2
+    },
+    "batch_gain": null,
+    "owner_guessed": [
+     "C13"
+    ],
+    "note": "owner of these caps guessed from PCB proximity (several ICs share the rail); give a schematic snapshot (work/sch.json) or analysis.decap_owner to make it reliable"
+   },
+   "suggestions": [],
+   "id": "DL2",
+   "key": "decap_loop:U5"
+  },
+  {
+   "kind": "pin_escape",
+   "severity": 0.285,
+   "region": [
+    -699.8,
+    228.8,
+    -549.8,
+    503.6
+   ],
+   "nets": [],
+   "blame": [
+    {
+     "ref": "C15",
+     "score": 1.0,
+     "fixed": true,
+     "why": "unrelated part inside J3 E escape band"
+    }
+   ],
+   "detail": {
+    "part": "J3",
+    "side": "E",
+    "pins": 12,
+    "signal_escapes": 8,
+    "plane_pins": 2,
+    "blocked_frac": 0.19,
+    "pressure": 0.43,
+    "related_parts": [
+     "U3"
+    ]
+   },
+   "suggestions": [],
+   "id": "PE6",
+   "key": "pin_escape:J3:E"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.273,
+   "nets": [
+    "HSE_SRC"
+   ],
+   "region": [
+    -36.9,
+    -497.8,
+    43.1,
+    -417.8
+   ],
+   "blame": [],
+   "detail": {
+    "why": "HSE_SRC 有 1.2 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [3.1, -457.8] mil（参考 Inner2）；1 处横跨缝隙",
+    "class": "clock",
+    "critical": true,
+    "noref_mm": 1.23,
+    "split": 0,
+    "slot": 1,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 1.23,
+      "at": [
+       3.1,
+       -457.8
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR3",
+   "key": "si_reference:HSE_SRC"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.25,
+   "nets": [
+    "CAN_RX"
+   ],
+   "region": [
+    -10.8,
+    163.6,
+    553.5,
+    370.0
+   ],
+   "blame": [],
+   "detail": {
+    "why": "CAN_RX 有 6.7 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [513.5, 330.0] mil（参考 Inner2）；4 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 6.66,
+    "split": 0,
+    "slot": 4,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 3.81,
+      "at": [
+       513.5,
+       330.0
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.89,
+      "at": [
+       195.4,
+       203.6
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.76,
+      "at": [
+       137.9,
+       203.6
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       29.2,
+       203.6
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       59.2,
+       203.6
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.31,
+      "at": [
+       249.4,
+       237.6
+      ],
+      "nets": [
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR4",
+   "key": "si_reference:CAN_RX"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.25,
+   "nets": [
+    "CAN_STB"
+   ],
+   "region": [
+    98.4,
+    210.0,
+    421.4,
+    316.9
+   ],
+   "blame": [],
+   "detail": {
+    "why": "CAN_STB 有 4.6 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [381.4, 250.0] mil（参考 Inner2）；5 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 4.64,
+    "split": 0,
+    "slot": 5,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 2.11,
+      "at": [
+       381.4,
+       250.0
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.88,
+      "at": [
+       195.6,
+       276.9
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.76,
+      "at": [
+       138.4,
+       276.9
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       326.1,
+       276.9
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       246.5,
+       276.9
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR5",
+   "key": "si_reference:CAN_STB"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.25,
+   "nets": [
+    "DUT_EN"
+   ],
+   "region": [
+    -37.2,
+    -512.4,
+    146.3,
+    -128.1
+   ],
+   "blame": [],
+   "detail": {
+    "why": "DUT_EN 有 7.6 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [65.7, -415.7] mil（参考 Inner2）；4 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 7.65,
+    "split": 0,
+    "slot": 4,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 2.1,
+      "at": [
+       65.7,
+       -415.7
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 1.62,
+      "at": [
+       85.2,
+       -168.1
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 1.05,
+      "at": [
+       3.5,
+       -361.0
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 1.0,
+      "at": [
+       2.8,
+       -293.2
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.72,
+      "at": [
+       65.4,
+       -209.1
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.58,
+      "at": [
+       86.9,
+       -464.3
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.57,
+      "at": [
+       106.3,
+       -472.4
+      ],
+      "nets": [
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR6",
+   "key": "si_reference:DUT_EN"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.25,
+   "nets": [
+    "GPIO_PB9"
+   ],
+   "region": [
+    -797.3,
+    -285.8,
+    -625.6,
+    592.4
+   ],
+   "blame": [],
+   "detail": {
+    "why": "GPIO_PB9 有 17.9 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-735.7, 270.8] mil（参考 Inner2）；5 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 17.9,
+    "split": 0,
+    "slot": 5,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 12.85,
+      "at": [
+       -735.7,
+       270.8
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 2.94,
+      "at": [
+       -708.1,
+       -113.7
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.75,
+      "at": [
+       -734.6,
+       -34.8
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.63,
+      "at": [
+       -757.3,
+       -12.1
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.37,
+      "at": [
+       -700.0,
+       552.4
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.36,
+      "at": [
+       -665.6,
+       -245.8
+      ],
+      "nets": [
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR7",
+   "key": "si_reference:GPIO_PB9"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.25,
+   "nets": [
+    "GPIO_PE11"
+   ],
+   "region": [
+    91.5,
+    357.8,
+    366.2,
+    569.0
+   ],
+   "blame": [],
+   "detail": {
+    "why": "GPIO_PE11 有 3.4 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [280.2, 397.8] mil（参考 Inner2）；6 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 3.4,
+    "split": 0,
+    "slot": 6,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.63,
+      "at": [
+       280.2,
+       397.8
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.63,
+      "at": [
+       131.5,
+       529.0
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.63,
+      "at": [
+       187.5,
+       473.0
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.63,
+      "at": [
+       245.2,
+       415.3
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       326.2,
+       397.8
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       149.9,
+       510.6
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR8",
+   "key": "si_reference:GPIO_PE11"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.25,
+   "nets": [
+    "LIN_TX"
+   ],
+   "region": [
+    159.5,
+    -86.5,
+    694.9,
+    270.8
+   ],
+   "blame": [],
+   "detail": {
+    "why": "LIN_TX 有 7.9 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [654.9, 9.6] mil（参考 Inner2）；8 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 7.94,
+    "split": 0,
+    "slot": 8,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 2.33,
+      "at": [
+       654.9,
+       9.6
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 1.57,
+      "at": [
+       601.9,
+       85.7
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.76,
+      "at": [
+       199.5,
+       168.4
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.63,
+      "at": [
+       428.9,
+       230.8
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.62,
+      "at": [
+       318.1,
+       89.9
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.57,
+      "at": [
+       640.9,
+       -46.5
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.57,
+      "at": [
+       441.7,
+       146.4
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       479.2,
+       104.7
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR9",
+   "key": "si_reference:LIN_TX"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.25,
+   "nets": [
+    "MCU_CON_TX"
+   ],
+   "region": [
+    -825.0,
+    246.6,
+    -164.1,
+    471.2
+   ],
+   "blame": [],
+   "detail": {
+    "why": "MCU_CON_TX 有 13.3 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-237.7, 286.6] mil（参考 Inner2）；4 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 13.33,
+    "split": 0,
+    "slot": 4,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 3.91,
+      "at": [
+       -237.7,
+       286.6
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 2.95,
+      "at": [
+       -276.5,
+       387.8
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 2.84,
+      "at": [
+       -785.0,
+       381.9
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 1.5,
+      "at": [
+       -527.7,
+       431.2
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 1.07,
+      "at": [
+       -389.5,
+       414.3
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.55,
+      "at": [
+       -204.1,
+       363.5
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.51,
+      "at": [
+       -440.5,
+       414.3
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR10",
+   "key": "si_reference:MCU_CON_TX"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.25,
+   "nets": [
+    "NRST"
+   ],
+   "region": [
+    -441.4,
+    -568.7,
+    -0.6,
+    -379.2
+   ],
+   "blame": [],
+   "detail": {
+    "why": "NRST 有 5.1 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-243.2, -515.0] mil（参考 Inner2）；5 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 5.07,
+    "split": 0,
+    "slot": 5,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 1.14,
+      "at": [
+       -243.2,
+       -515.0
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.81,
+      "at": [
+       -364.7,
+       -419.2
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.8,
+      "at": [
+       -319.4,
+       -434.9
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.68,
+      "at": [
+       -401.4,
+       -419.2
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.51,
+      "at": [
+       -268.4,
+       -491.7
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       -300.9,
+       -459.1
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       -148.4,
+       -528.7
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.25,
+      "at": [
+       -40.6,
+       -528.7
+      ],
+      "nets": [
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR11",
+   "key": "si_reference:NRST"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.25,
+   "nets": [
+    "SPI_MISO"
+   ],
+   "region": [
+    -910.4,
+    -618.7,
+    51.3,
+    -193.2
+   ],
+   "blame": [],
+   "detail": {
+    "why": "SPI_MISO 有 8.3 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-343.5, -578.7] mil（参考 Inner2）；11 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 8.3,
+    "split": 0,
+    "slot": 11,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 1.33,
+      "at": [
+       -343.5,
+       -578.7
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 1.15,
+      "at": [
+       -759.7,
+       -396.5
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.95,
+      "at": [
+       11.3,
+       -578.7
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.9,
+      "at": [
+       -822.3,
+       -330.3
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.7,
+      "at": [
+       -538.4,
+       -578.7
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.63,
+      "at": [
+       -422.2,
+       -578.7
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.63,
+      "at": [
+       -870.4,
+       -233.2
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.62,
+      "at": [
+       -731.8,
+       -441.4
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR12",
+   "key": "si_reference:SPI_MISO"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.25,
+   "nets": [
+    "STATUS_LED"
+   ],
+   "region": [
+    97.5,
+    296.2,
+    712.0,
+    464.7
+   ],
+   "blame": [],
+   "detail": {
+    "why": "STATUS_LED 有 4.3 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [194.9, 336.2] mil（参考 Inner2）；5 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 4.28,
+    "split": 0,
+    "slot": 5,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.89,
+      "at": [
+       194.9,
+       336.2
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.76,
+      "at": [
+       137.5,
+       336.2
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.57,
+      "at": [
+       576.5,
+       424.7
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       325.9,
+       336.2
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       246.0,
+       336.2
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       603.8,
+       424.7
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.38,
+      "at": [
+       359.5,
+       336.2
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.36,
+      "at": [
+       672.0,
+       393.7
+      ],
+      "nets": [
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR13",
+   "key": "si_reference:STATUS_LED"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.25,
+   "nets": [
+    "SYS_EN"
+   ],
+   "region": [
+    -632.1,
+    -460.8,
+    -491.0,
+    53.8
+   ],
+   "blame": [],
+   "detail": {
+    "why": "SYS_EN 有 4.7 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-548.7, -62.1] mil（参考 Inner2）；5 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 4.73,
+    "split": 0,
+    "slot": 5,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 1.18,
+      "at": [
+       -548.7,
+       -62.1
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 1.08,
+      "at": [
+       -531.0,
+       -312.6
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.78,
+      "at": [
+       -592.1,
+       13.8
+      ],
+      "nets": []
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.63,
+      "at": [
+       -531.0,
+       -238.9
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.63,
+      "at": [
+       -537.5,
+       -420.8
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       -534.9,
+       -119.6
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR14",
+   "key": "si_reference:SYS_EN"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.25,
+   "nets": [
+    "USB_ACTIVE"
+   ],
+   "region": [
+    -747.3,
+    -461.9,
+    -287.4,
+    401.9
+   ],
+   "blame": [],
+   "detail": {
+    "why": "USB_ACTIVE 有 4.4 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-632.3, 316.0] mil（参考 Inner2）；8 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 4.41,
+    "split": 0,
+    "slot": 8,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.63,
+      "at": [
+       -632.3,
+       316.0
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.62,
+      "at": [
+       -327.4,
+       310.9
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.57,
+      "at": [
+       -590.2,
+       356.2
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.56,
+      "at": [
+       -702.6,
+       -421.9
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       -440.2,
+       361.9
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       -505.2,
+       361.9
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       -707.3,
+       -327.1
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       -707.3,
+       -247.5
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR15",
+   "key": "si_reference:USB_ACTIVE"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.227,
+   "nets": [
+    "GPIO_PC4"
+   ],
+   "region": [
+    378.5,
+    -799.9,
+    458.5,
+    -719.9
+   ],
+   "blame": [],
+   "detail": {
+    "why": "GPIO_PC4 有 7.6 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [418.5, -759.9] mil（参考 Inner2）；1 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 7.58,
+    "split": 0,
+    "slot": 1,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 7.58,
+      "at": [
+       418.5,
+       -759.9
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR16",
+   "key": "si_reference:GPIO_PC4"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.205,
+   "nets": [
+    "DUT_ILIM"
+   ],
+   "region": [
+    108.1,
+    -477.7,
+    285.9,
+    -208.4
+   ],
+   "blame": [],
+   "detail": {
+    "why": "DUT_ILIM 有 2.2 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [148.1, -248.4] mil（参考 Inner2）；4 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 2.21,
+    "split": 0,
+    "slot": 4,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.61,
+      "at": [
+       148.1,
+       -248.4
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.55,
+      "at": [
+       193.4,
+       -377.9
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.54,
+      "at": [
+       159.5,
+       -372.5
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.5,
+      "at": [
+       245.9,
+       -437.7
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR17",
+   "key": "si_reference:DUT_ILIM"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.202,
+   "nets": [
+    "GPIO_PC6"
+   ],
+   "region": [
+    -118.5,
+    260.6,
+    61.5,
+    500.0
+   ],
+   "blame": [],
+   "detail": {
+    "why": "GPIO_PC6 有 3.6 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [21.5, 300.6] mil（参考 Inner2）；3 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 3.57,
+    "split": 0,
+    "slot": 3,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 2.18,
+      "at": [
+       21.5,
+       300.6
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.76,
+      "at": [
+       -52.1,
+       433.6
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.63,
+      "at": [
+       -78.5,
+       460.0
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR18",
+   "key": "si_reference:GPIO_PC6"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.2,
+   "nets": [
+    "SPI_SCK"
+   ],
+   "region": [
+    513.8,
+    -77.6,
+    593.8,
+    2.4
+   ],
+   "blame": [],
+   "detail": {
+    "why": "SPI_SCK 有 0.5 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [553.8, -37.6] mil（参考 Inner2）；1 处横跨缝隙",
+    "class": "clock",
+    "critical": true,
+    "noref_mm": 0.5,
+    "split": 0,
+    "slot": 1,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.5,
+      "at": [
+       553.8,
+       -37.6
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR19",
+   "key": "si_reference:SPI_SCK"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.194,
+   "nets": [
+    "SPI_CS0_MCU"
+   ],
+   "region": [
+    387.6,
+    -574.1,
+    589.5,
+    -484.3
+   ],
+   "blame": [],
+   "detail": {
+    "why": "SPI_CS0_MCU 有 6.3 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [549.5, -534.1] mil（参考 Inner2）；1 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 6.28,
+    "split": 0,
+    "slot": 1,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 5.25,
+      "at": [
+       549.5,
+       -534.1
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 1.02,
+      "at": [
+       427.6,
+       -524.3
+      ],
+      "nets": [
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR20",
+   "key": "si_reference:SPI_CS0_MCU"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.175,
+   "nets": [
+    "USER_BTN"
+   ],
+   "region": [
+    97.2,
+    255.9,
+    366.7,
+    345.3
+   ],
+   "blame": [],
+   "detail": {
+    "why": "USER_BTN 有 2.5 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [196.8, 295.9] mil（参考 Inner2）；3 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 2.5,
+    "split": 0,
+    "slot": 3,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.88,
+      "at": [
+       196.8,
+       295.9
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.76,
+      "at": [
+       137.2,
+       295.9
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       247.7,
+       295.9
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.42,
+      "at": [
+       326.7,
+       305.3
+      ],
+      "nets": [
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR21",
+   "key": "si_reference:USER_BTN"
+  },
+  {
+   "kind": "decap_loop",
+   "severity": 0.169,
+   "nets": [
+    "USB_3V3"
+   ],
+   "region": [
+    -518.9,
+    258.9,
+    -276.6,
+    485.2
+   ],
+   "blame": [
+    {
+     "ref": "C16",
+     "score": 1.0,
+     "why": "6.1 mm from U2.6 (USB_3V3), copper path 12.2 mm/3 vias; owner by config"
+    }
+   ],
+   "detail": {
+    "part": "U2",
+    "caps_far": 1,
+    "limit_mm": 3.05,
+    "owner_sources": {
+     "config": 1
+    },
+    "batch_gain": null
+   },
+   "suggestions": [],
+   "id": "DL3",
+   "key": "decap_loop:U2"
+  },
+  {
+   "kind": "plane_net_traces",
+   "severity": 0.166,
+   "nets": [
+    "GND"
+   ],
+   "region": [
+    -830.7,
+    -476.6,
+    698.8,
+    462.6
+   ],
+   "blame": [],
+   "detail": {
+    "trace_mm_by_layer": {
+     "Bottom": 28.7,
+     "Top": 21.1
+    },
+    "fanout_stub_mm": 58.3,
+    "vias": 59,
+    "plane_layers": [
+     "Inner1",
+     "Inner2"
+    ]
+   },
+   "suggestions": [
+    {
+     "action": "routing_setup",
+     "net": "GND",
+     "why": "GND has a pour on Inner1, Inner2 but 50 mm of it is routed as traces on Bottom, Top: declare the plane in the autorouter input (DSN plane / power layer) or exclude the net and fan out each SMD pad with a short stub + via to the pour"
+    }
+   ],
+   "id": "PT1",
+   "key": "plane_net_traces:GND"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.166,
+   "nets": [
+    "MCU_CON_RX"
+   ],
+   "region": [
+    -275.9,
+    149.9,
+    -107.2,
+    427.0
+   ],
+   "blame": [],
+   "detail": {
+    "why": "MCU_CON_RX 有 2.1 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-173.5, 359.0] mil（参考 Inner2）；3 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 2.14,
+    "split": 0,
+    "slot": 3,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.68,
+      "at": [
+       -173.5,
+       359.0
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.59,
+      "at": [
+       -235.9,
+       189.9
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.57,
+      "at": [
+       -201.5,
+       321.6
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.3,
+      "at": [
+       -147.2,
+       387.0
+      ],
+      "nets": [
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR22",
+   "key": "si_reference:MCU_CON_RX"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.156,
+   "nets": [
+    "GPIO_PE13"
+   ],
+   "region": [
+    110.5,
+    457.4,
+    226.9,
+    600.1
+   ],
+   "blame": [],
+   "detail": {
+    "why": "GPIO_PE13 有 1.8 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [150.5, 560.1] mil（参考 Inner2）；3 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 1.76,
+    "split": 0,
+    "slot": 3,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.7,
+      "at": [
+       150.5,
+       560.1
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.62,
+      "at": [
+       186.9,
+       497.4
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       160.0,
+       524.3
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR23",
+   "key": "si_reference:GPIO_PE13"
+  },
+  {
+   "kind": "si_via_stub",
+   "severity": 0.15,
+   "nets": [
+    "SPI_SCK"
+   ],
+   "region": [
+    -682.9,
+    -57.5,
+    680.1,
+    805.2
+   ],
+   "blame": [],
+   "detail": {
+    "why": "SPI_SCK 的过孔 [-642.9, 755.4] 只用到 Inner2–Bottom，多出 2 层孔壁是残桩；共 3 个（通孔板常见，影响小）",
+    "class": "clock",
+    "critical": true,
+    "vias": [
+     {
+      "net": "SPI_SCK",
+      "at": [
+       -642.9,
+       755.4
+      ],
+      "layers": [
+       "Inner2",
+       "Bottom"
+      ],
+      "stub_layers": 2
+     },
+     {
+      "net": "SPI_SCK",
+      "at": [
+       555.9,
+       765.2
+      ],
+      "layers": [
+       "Inner2",
+       "Bottom"
+      ],
+      "stub_layers": 2
+     },
+     {
+      "net": "SPI_SCK",
+      "at": [
+       640.1,
+       -17.5
+      ],
+      "layers": [
+       "Inner2",
+       "Bottom"
+      ],
+      "stub_layers": 2
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "VS1",
+   "key": "si_via_stub:SPI_SCK"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.143,
+   "nets": [
+    "UART_RX_MCU"
+   ],
+   "region": [
+    -531.8,
+    -597.2,
+    -279.9,
+    -494.1
+   ],
+   "blame": [],
+   "detail": {
+    "why": "UART_RX_MCU 有 2.7 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-319.9, -557.2] mil（参考 Inner2）；2 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 2.71,
+    "split": 0,
+    "slot": 2,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 1.32,
+      "at": [
+       -319.9,
+       -557.2
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.69,
+      "at": [
+       -491.8,
+       -534.1
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.69,
+      "at": [
+       -399.2,
+       -557.2
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR24",
+   "key": "si_reference:UART_RX_MCU"
+  },
+  {
+   "kind": "si_diffpair",
+   "severity": 0.138,
+   "nets": [
+    "CAN_H",
+    "CAN_L"
+   ],
+   "region": [
+    578.2,
+    111.1,
+    775.7,
+    343.1
+   ],
+   "blame": [],
+   "detail": {
+    "why": "差分对 CAN_H/CAN_L：P/N 走在不同层 7.2 mm（各层 P/N mm：Top 7.0/0.0，Bottom 17.0/24.4）",
+    "class": "slow_pair",
+    "critical": true,
+    "layer_mismatch_mm": 7.21,
+    "len_by_layer_mm": {
+     "Top": [
+      7.0,
+      0.0
+     ],
+     "Bottom": [
+      17.0,
+      24.4
+     ]
+    },
+    "unpaired_vias": [],
+    "uncoupled_mid_mm": 1.96
+   },
+   "suggestions": [],
+   "id": "SD1",
+   "key": "si_diffpair:CAN_H+CAN_L"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.134,
+   "nets": [
+    "LIN_RX"
+   ],
+   "region": [
+    431.3,
+    -224.0,
+    719.1,
+    -25.1
+   ],
+   "blame": [],
+   "detail": {
+    "why": "LIN_RX 有 3.9 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [504.4, -163.8] mil（参考 Inner2）；1 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 3.87,
+    "split": 0,
+    "slot": 1,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 1.45,
+      "at": [
+       504.4,
+       -163.8
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.99,
+      "at": [
+       471.3,
+       -138.3
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.69,
+      "at": [
+       570.5,
+       -184.0
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.42,
+      "at": [
+       671.5,
+       -85.1
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.32,
+      "at": [
+       679.1,
+       -65.1
+      ],
+      "nets": [
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR25",
+   "key": "si_reference:LIN_RX"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.127,
+   "nets": [
+    "I2C_SDA"
+   ],
+   "region": [
+    -512.9,
+    -532.5,
+    -209.8,
+    -180.6
+   ],
+   "blame": [],
+   "detail": {
+    "why": "I2C_SDA 有 2.1 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-249.8, -272.0] mil（参考 Inner2）；2 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 2.06,
+    "split": 0,
+    "slot": 2,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.94,
+      "at": [
+       -249.8,
+       -272.0
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.61,
+      "at": [
+       -472.9,
+       -492.5
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.5,
+      "at": [
+       -254.6,
+       -220.6
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR26",
+   "key": "si_reference:I2C_SDA"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.123,
+   "nets": [
+    "SWDIO_TMS"
+   ],
+   "region": [
+    -771.3,
+    -364.8,
+    -288.1,
+    301.7
+   ],
+   "blame": [],
+   "detail": {
+    "why": "SWDIO_TMS 有 1.9 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-328.1, 212.8] mil（参考 Inner2）；2 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 1.93,
+    "split": 0,
+    "slot": 2,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.63,
+      "at": [
+       -328.1,
+       212.8
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.5,
+      "at": [
+       -440.5,
+       261.7
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       -731.3,
+       -249.1
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.37,
+      "at": [
+       -728.3,
+       -324.8
+      ],
+      "nets": [
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR27",
+   "key": "si_reference:SWDIO_TMS"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.12,
+   "nets": [
+    "USB_CC2"
+   ],
+   "region": [
+    -848.4,
+    166.4,
+    -768.4,
+    246.4
+   ],
+   "blame": [],
+   "detail": {
+    "why": "USB_CC2 有 4.8 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-808.4, 206.4] mil（参考 Inner2）",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 4.8,
+    "split": 0,
+    "slot": 0,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 4.8,
+      "at": [
+       -808.4,
+       206.4
+      ],
+      "nets": [
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR28",
+   "key": "si_reference:USB_CC2"
+  },
+  {
+   "kind": "si_diffpair",
+   "severity": 0.12,
+   "nets": [
+    "USB_DP",
+    "USB_DM"
+   ],
+   "region": [
+    -713.2,
+    278.9,
+    -565.5,
+    471.1
+   ],
+   "blame": [],
+   "detail": {
+    "why": "差分对 USB_DP/USB_DM：P/N 走在不同层 2.0 mm（各层 P/N mm：Top 11.0/11.7，Bottom 3.3/0.0）；2 个换层过孔旁边没有另一条腿的过孔",
+    "class": "slow_pair",
+    "critical": true,
+    "layer_mismatch_mm": 2.01,
+    "len_by_layer_mm": {
+     "Top": [
+      11.0,
+      11.7
+     ],
+     "Bottom": [
+      3.3,
+      0.0
+     ]
+    },
+    "unpaired_vias": [
+     [
+      -605.5,
+      431.1,
+      "USB_DP"
+     ],
+     [
+      -673.2,
+      318.9,
+      "USB_DP"
+     ]
+    ],
+    "uncoupled_mid_mm": 0.0
+   },
+   "suggestions": [],
+   "id": "SD2",
+   "key": "si_diffpair:USB_DM+USB_DP"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.119,
+   "nets": [
+    "BUCK_PG"
+   ],
+   "region": [
+    -223.1,
+    8.6,
+    -113.0,
+    137.5
+   ],
+   "blame": [],
+   "detail": {
+    "why": "BUCK_PG 有 1.8 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-183.1, 48.6] mil（参考 Inner2）；2 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 1.77,
+    "split": 0,
+    "slot": 2,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.89,
+      "at": [
+       -183.1,
+       48.6
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.89,
+      "at": [
+       -153.0,
+       97.5
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR29",
+   "key": "si_reference:BUCK_PG"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.116,
+   "nets": [
+    "USB_DP"
+   ],
+   "region": [
+    -673.0,
+    345.6,
+    -593.0,
+    425.6
+   ],
+   "blame": [],
+   "detail": {
+    "why": "USB_DP 有 0.8 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-633.0, 385.6] mil（参考 Inner2）；1 处横跨缝隙",
+    "class": "slow_pair",
+    "critical": true,
+    "noref_mm": 0.82,
+    "split": 0,
+    "slot": 1,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.82,
+      "at": [
+       -633.0,
+       385.6
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR30",
+   "key": "si_reference:USB_DP"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.114,
+   "nets": [
+    "GPIO_PC7"
+   ],
+   "region": [
+    -283.0,
+    359.5,
+    -39.4,
+    714.8
+   ],
+   "blame": [],
+   "detail": {
+    "why": "GPIO_PC7 有 3.1 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-79.4, 399.5] mil（参考 Inner2）；1 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 3.06,
+    "split": 0,
+    "slot": 1,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 2.57,
+      "at": [
+       -79.4,
+       399.5
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.5,
+      "at": [
+       -243.0,
+       674.8
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR31",
+   "key": "si_reference:GPIO_PC7"
+  },
+  {
+   "kind": "decap_loop",
+   "severity": 0.112,
+   "nets": [
+    "+5V_DUT",
+    "+5V_SYS"
+   ],
+   "region": [
+    72.8,
+    -301.4,
+    222.4,
+    -160.4
+   ],
+   "blame": [
+    {
+     "ref": "C25",
+     "score": 0.77,
+     "why": "4.6 mm from U7.6 (+5V_DUT), copper path 8.0 mm/2 vias; owner by config"
+    },
+    {
+     "ref": "C24",
+     "score": 0.23,
+     "why": "3.5 mm from U7.1 (+5V_SYS), copper path 4.2 mm/0 vias; owner by config"
+    }
+   ],
+   "detail": {
+    "part": "U7",
+    "caps_far": 2,
+    "limit_mm": 3.05,
+    "owner_sources": {
+     "config": 2
+    },
+    "batch_gain": null
+   },
+   "suggestions": [],
+   "id": "DL4",
+   "key": "decap_loop:U7"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.111,
+   "nets": [
+    "CAN_TX"
+   ],
+   "region": [
+    21.8,
+    -115.2,
+    223.7,
+    -0.4
+   ],
+   "blame": [],
+   "detail": {
+    "why": "CAN_TX 有 1.4 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [111.4, -41.6] mil（参考 Inner2）；2 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 1.43,
+    "split": 0,
+    "slot": 2,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       111.4,
+       -41.6
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       151.0,
+       -41.6
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.31,
+      "at": [
+       61.8,
+       -75.2
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.25,
+      "at": [
+       183.7,
+       -40.4
+      ],
+      "nets": [
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR32",
+   "key": "si_reference:CAN_TX"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.108,
+   "nets": [
+    "UART_RX"
+   ],
+   "region": [
+    -835.2,
+    -406.9,
+    -719.5,
+    -291.2
+   ],
+   "blame": [],
+   "detail": {
+    "why": "UART_RX 有 1.3 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-759.5, -366.9] mil（参考 Inner2）；2 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 1.32,
+    "split": 0,
+    "slot": 2,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.69,
+      "at": [
+       -759.5,
+       -366.9
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.63,
+      "at": [
+       -795.2,
+       -331.2
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR33",
+   "key": "si_reference:UART_RX"
+  },
+  {
+   "kind": "si_via_stub",
+   "severity": 0.1,
+   "nets": [
+    "SPI_SCK_MCU"
+   ],
+   "region": [
+    334.7,
+    -418.0,
+    419.6,
+    -94.1
+   ],
+   "blame": [],
+   "detail": {
+    "why": "SPI_SCK_MCU 的过孔 [374.7, -378.0] 只用到 Top–Inner2，多出 1 层孔壁是残桩；共 2 个（通孔板常见，影响小）",
+    "class": "clock",
+    "critical": true,
+    "vias": [
+     {
+      "net": "SPI_SCK_MCU",
+      "at": [
+       374.7,
+       -378.0
+      ],
+      "layers": [
+       "Top",
+       "Inner2"
+      ],
+      "stub_layers": 1
+     },
+     {
+      "net": "SPI_SCK_MCU",
+      "at": [
+       379.6,
+       -134.1
+      ],
+      "layers": [
+       "Top",
+       "Inner2"
+      ],
+      "stub_layers": 1
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "VS2",
+   "key": "si_via_stub:SPI_SCK_MCU"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.098,
+   "nets": [
+    "CP_RX"
+   ],
+   "region": [
+    -545.6,
+    146.0,
+    -412.6,
+    226.0
+   ],
+   "blame": [],
+   "detail": {
+    "why": "CP_RX 有 0.9 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-505.6, 186.0] mil（参考 Inner2）；2 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 0.94,
+    "split": 0,
+    "slot": 2,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.5,
+      "at": [
+       -505.6,
+       186.0
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       -452.6,
+       186.0
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR34",
+   "key": "si_reference:CP_RX"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.09,
+   "nets": [
+    "USB_RST_N"
+   ],
+   "region": [
+    -474.2,
+    417.8,
+    -317.4,
+    518.5
+   ],
+   "blame": [],
+   "detail": {
+    "why": "USB_RST_N 有 2.1 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-357.4, 478.5] mil（参考 Inner2）；1 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 2.1,
+    "split": 0,
+    "slot": 1,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 1.11,
+      "at": [
+       -357.4,
+       478.5
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.99,
+      "at": [
+       -434.2,
+       457.8
+      ],
+      "nets": [
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR35",
+   "key": "si_reference:USB_RST_N"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.089,
+   "nets": [
+    "LIN_EN"
+   ],
+   "region": [
+    369.1,
+    -112.3,
+    514.6,
+    -5.7
+   ],
+   "blame": [],
+   "detail": {
+    "why": "LIN_EN 有 2.1 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [409.1, -45.7] mil（参考 Inner2）；1 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 2.07,
+    "split": 0,
+    "slot": 1,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 1.39,
+      "at": [
+       409.1,
+       -45.7
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.68,
+      "at": [
+       474.6,
+       -72.3
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR36",
+   "key": "si_reference:LIN_EN"
+  },
+  {
+   "kind": "decap_loop",
+   "severity": 0.08,
+   "nets": [
+    "LIN_VSUP"
+   ],
+   "region": [
+    428.1,
+    -361.4,
+    634.9,
+    -70.9
+   ],
+   "blame": [
+    {
+     "ref": "C29",
+     "score": 0.856,
+     "why": "4.3 mm from U9.7 (LIN_VSUP), copper path 13.6 mm/1 vias; owner by config"
+    },
+    {
+     "ref": "C28",
+     "score": 0.144,
+     "why": "3.3 mm from U9.7 (LIN_VSUP), copper path 3.9 mm/0 vias; owner by config"
+    }
+   ],
+   "detail": {
+    "part": "U9",
+    "caps_far": 2,
+    "limit_mm": 3.05,
+    "owner_sources": {
+     "config": 2
+    },
+    "batch_gain": null
+   },
+   "suggestions": [],
+   "id": "DL5",
+   "key": "decap_loop:U9"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.073,
+   "nets": [
+    "JNTRST"
+   ],
+   "region": [
+    -426.1,
+    -338.5,
+    -334.0,
+    -228.5
+   ],
+   "blame": [],
+   "detail": {
+    "why": "JNTRST 有 1.4 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-374.0, -268.5] mil（参考 Inner2）；1 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 1.42,
+    "split": 0,
+    "slot": 1,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.63,
+      "at": [
+       -374.0,
+       -268.5
+      ],
+      "nets": []
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.55,
+      "at": [
+       -386.1,
+       -298.5
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.24,
+      "at": [
+       -377.4,
+       -284.3
+      ],
+      "nets": [
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR37",
+   "key": "si_reference:JNTRST"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.062,
+   "nets": [
+    "LIN_PULLUP"
+   ],
+   "region": [
+    360.8,
+    -444.1,
+    440.8,
+    -364.1
+   ],
+   "blame": [],
+   "detail": {
+    "why": "LIN_PULLUP 有 2.5 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [400.8, -404.1] mil（参考 Inner2）",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 2.49,
+    "split": 0,
+    "slot": 0,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 2.49,
+      "at": [
+       400.8,
+       -404.1
+      ],
+      "nets": [
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR38",
+   "key": "si_reference:LIN_PULLUP"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.061,
+   "nets": [
+    "UART_RTS_MCU"
+   ],
+   "region": [
+    -520.1,
+    -270.4,
+    -440.1,
+    -97.4
+   ],
+   "blame": [],
+   "detail": {
+    "why": "UART_RTS_MCU 有 0.9 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-480.1, -137.4] mil（参考 Inner2）；1 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 0.94,
+    "split": 0,
+    "slot": 1,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.5,
+      "at": [
+       -480.1,
+       -137.4
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       -480.1,
+       -230.4
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR39",
+   "key": "si_reference:UART_RTS_MCU"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.056,
+   "nets": [
+    "UART_CTS_MCU"
+   ],
+   "region": [
+    -817.2,
+    -357.7,
+    -735.9,
+    -198.4
+   ],
+   "blame": [],
+   "detail": {
+    "why": "UART_CTS_MCU 有 0.8 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-777.2, -238.4] mil（参考 Inner2）；1 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 0.76,
+    "split": 0,
+    "slot": 1,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.44,
+      "at": [
+       -777.2,
+       -238.4
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.32,
+      "at": [
+       -775.9,
+       -317.7
+      ],
+      "nets": [
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR40",
+   "key": "si_reference:UART_CTS_MCU"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.055,
+   "nets": [
+    "GPIO_PA12"
+   ],
+   "region": [
+    -256.3,
+    457.2,
+    -176.3,
+    537.2
+   ],
+   "blame": [],
+   "detail": {
+    "why": "GPIO_PA12 有 0.7 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-216.3, 497.2] mil（参考 Inner2）；1 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 0.68,
+    "split": 0,
+    "slot": 1,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.68,
+      "at": [
+       -216.3,
+       497.2
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR41",
+   "key": "si_reference:GPIO_PA12"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.055,
+   "nets": [
+    "GPIO_PB14"
+   ],
+   "region": [
+    -91.6,
+    517.3,
+    -11.6,
+    597.3
+   ],
+   "blame": [],
+   "detail": {
+    "why": "GPIO_PB14 有 0.7 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-51.6, 557.3] mil（参考 Inner2）；1 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 0.7,
+    "split": 0,
+    "slot": 1,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.7,
+      "at": [
+       -51.6,
+       557.3
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR42",
+   "key": "si_reference:GPIO_PB14"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.055,
+   "nets": [
+    "GPIO_PE10"
+   ],
+   "region": [
+    514.5,
+    528.8,
+    594.5,
+    608.8
+   ],
+   "blame": [],
+   "detail": {
+    "why": "GPIO_PE10 有 0.7 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [554.5, 568.8] mil（参考 Inner2）；1 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 0.68,
+    "split": 0,
+    "slot": 1,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.68,
+      "at": [
+       554.5,
+       568.8
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR43",
+   "key": "si_reference:GPIO_PE10"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.055,
+   "nets": [
+    "LIN_BUS"
+   ],
+   "region": [
+    705.3,
+    -210.0,
+    785.3,
+    -130.0
+   ],
+   "blame": [],
+   "detail": {
+    "why": "LIN_BUS 有 0.7 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [745.3, -170.0] mil（参考 Inner2）；1 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 0.69,
+    "split": 0,
+    "slot": 1,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.69,
+      "at": [
+       745.3,
+       -170.0
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR44",
+   "key": "si_reference:LIN_BUS"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.055,
+   "nets": [
+    "USB_CC1"
+   ],
+   "region": [
+    -889.2,
+    302.3,
+    -809.2,
+    382.3
+   ],
+   "blame": [],
+   "detail": {
+    "why": "USB_CC1 有 0.7 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-849.2, 342.3] mil（参考 Inner2）；1 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 0.69,
+    "split": 0,
+    "slot": 1,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.69,
+      "at": [
+       -849.2,
+       342.3
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR45",
+   "key": "si_reference:USB_CC1"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.053,
+   "nets": [
+    "DUT_FAULT_N"
+   ],
+   "region": [
+    191.5,
+    -260.7,
+    271.5,
+    -180.7
+   ],
+   "blame": [],
+   "detail": {
+    "why": "DUT_FAULT_N 有 0.6 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [231.5, -220.7] mil（参考 Inner2）；1 处横跨缝隙",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 0.62,
+    "split": 0,
+    "slot": 1,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.62,
+      "at": [
+       231.5,
+       -220.7
+      ],
+      "nets": [
+       "GND",
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR46",
+   "key": "si_reference:DUT_FAULT_N"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.041,
+   "nets": [
+    "SWO_JTDO"
+   ],
+   "region": [
+    -595.1,
+    -356.6,
+    -188.3,
+    -128.8
+   ],
+   "blame": [],
+   "detail": {
+    "why": "SWO_JTDO 有 1.6 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-555.1, -316.6] mil（参考 Inner2）",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 1.63,
+    "split": 0,
+    "slot": 0,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.93,
+      "at": [
+       -555.1,
+       -316.6
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.38,
+      "at": [
+       -228.3,
+       -168.8
+      ],
+      "nets": [
+       "GND"
+      ]
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.32,
+      "at": [
+       -228.3,
+       -217.2
+      ],
+      "nets": [
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR47",
+   "key": "si_reference:SWO_JTDO"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.029,
+   "nets": [
+    "SYS_ILIM"
+   ],
+   "region": [
+    -707.7,
+    11.2,
+    -612.4,
+    98.3
+   ],
+   "blame": [],
+   "detail": {
+    "why": "SYS_ILIM 有 1.1 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-667.7, 51.2] mil（参考 Inner2）",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 1.14,
+    "split": 0,
+    "slot": 0,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.78,
+      "at": [
+       -667.7,
+       51.2
+      ],
+      "nets": []
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.36,
+      "at": [
+       -652.4,
+       58.3
+      ],
+      "nets": [
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR48",
+   "key": "si_reference:SYS_ILIM"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.027,
+   "nets": [
+    "PWR_LED_A"
+   ],
+   "region": [
+    637.4,
+    388.1,
+    778.3,
+    499.4
+   ],
+   "blame": [],
+   "detail": {
+    "why": "PWR_LED_A 有 1.1 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [738.3, 459.4] mil（参考 Inner2）",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 1.09,
+    "split": 0,
+    "slot": 0,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.66,
+      "at": [
+       738.3,
+       459.4
+      ],
+      "nets": []
+     },
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.43,
+      "at": [
+       677.4,
+       428.1
+      ],
+      "nets": [
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR49",
+   "key": "si_reference:PWR_LED_A"
+  },
+  {
+   "kind": "diffpair",
+   "severity": 0.022,
+   "nets": [
+    "USB_DP",
+    "USB_DM"
+   ],
+   "region": [
+    -725.4,
+    336.6,
+    -484.3,
+    427.2
+   ],
+   "blame": [
+    {
+     "ref": "J3",
+     "score": 0.333,
+     "why": "pair endpoint"
+    },
+    {
+     "ref": "U2",
+     "score": 0.333,
+     "why": "pair endpoint"
+    },
+    {
+     "ref": "U3",
+     "score": 0.333,
+     "why": "pair endpoint"
+    }
+   ],
+   "detail": {
+    "p": "USB_DP",
+    "n": "USB_DM",
+    "pads_p": 5,
+    "pads_n": 5,
+    "max_skew_mm": 10.0,
+    "slow_bus": true,
+    "speed": "fs",
+    "multidrop": true,
+    "placement_actionable": false,
+    "len_p": 14.36,
+    "len_n": 11.72,
+    "skew": 2.64,
+    "vias_p": 2,
+    "vias_n": 0,
+    "layers": [
+     "Bottom",
+     "Top"
+    ],
+    "coupling": 0.23,
+    "note": "all endpoints are fixed: a routing constraint, not a placement problem",
+    "problems": [
+     "only 23% of length is coupled",
+     "via count P/N 2/0"
+    ]
+   },
+   "suggestions": [],
+   "id": "DP1",
+   "key": "diffpair:USB_DM+USB_DP"
+  },
+  {
+   "kind": "si_reference",
+   "severity": 0.02,
+   "nets": [
+    "UART_TX_MCU"
+   ],
+   "region": [
+    -308.6,
+    -427.9,
+    -228.6,
+    -347.9
+   ],
+   "blame": [],
+   "detail": {
+    "why": "UART_TX_MCU 有 0.8 mm 走在参考平面的空洞或缝隙（反焊盘、被其他走线切开）上方，最长一段在 Bottom [-268.6, -387.9] mil（参考 Inner2）",
+    "class": "normal",
+    "critical": false,
+    "noref_mm": 0.81,
+    "split": 0,
+    "slot": 0,
+    "events": [
+     {
+      "kind": "void",
+      "layer": "Bottom",
+      "ref": "Inner2",
+      "len_mm": 0.81,
+      "at": [
+       -268.6,
+       -387.9
+      ],
+      "nets": [
+       "GND"
+      ]
+     }
+    ]
+   },
+   "suggestions": [],
+   "id": "SR50",
+   "key": "si_reference:UART_TX_MCU"
+  },
+  {
+   "kind": "diffpair",
+   "severity": 0.015,
+   "nets": [
+    "CAN_H",
+    "CAN_L"
+   ],
+   "region": [
+    467.1,
+    74.8,
+    866.1,
+    334.6
+   ],
+   "blame": [
+    {
+     "ref": "D2",
+     "score": 0.2,
+     "why": "pair endpoint"
+    },
+    {
+     "ref": "J5",
+     "score": 0.2,
+     "why": "pair endpoint"
+    },
+    {
+     "ref": "JP2",
+     "score": 0.2,
+     "why": "pair endpoint"
+    },
+    {
+     "ref": "R24",
+     "score": 0.2,
+     "why": "pair endpoint"
+    },
+    {
+     "ref": "U8",
+     "score": 0.2,
+     "why": "pair endpoint"
+    }
+   ],
+   "detail": {
+    "p": "CAN_H",
+    "n": "CAN_L",
+    "pads_p": 4,
+    "pads_n": 4,
+    "max_skew_mm": 10.0,
+    "slow_bus": true,
+    "speed": "slow",
+    "multidrop": true,
+    "placement_actionable": false,
+    "len_p": 24.0,
+    "len_n": 24.38,
+    "skew": 0.38,
+    "vias_p": 0,
+    "vias_n": 0,
+    "layers": [
+     "Bottom",
+     "Top"
+    ],
+    "coupling": 0.17,
+    "connector_pin_gap_mm": [
+     [
+      "J5",
+      2.54
+     ]
+    ],
+    "note": "all endpoints are fixed: a routing constraint, not a placement problem",
+    "problems": [
+     "only 17% of length is coupled"
+    ]
+   },
+   "suggestions": [],
+   "id": "DP2",
+   "key": "diffpair:CAN_H+CAN_L"
+  },
+  {
+   "kind": "decap_loop",
+   "severity": 0.005,
+   "nets": [
+    "+3V3"
+   ],
+   "region": [
+    -416.0,
+    103.2,
+    -224.5,
+    242.1
+   ],
+   "blame": [
+    {
+     "ref": "C17",
+     "score": 1.0,
+     "why": "3.1 mm from U4.8 (+3V3), copper path 4.6 mm/0 vias; owner by config"
+    }
+   ],
+   "detail": {
+    "part": "U4",
+    "caps_far": 1,
+    "limit_mm": 3.05,
+    "owner_sources": {
+     "config": 1
+    },
+    "batch_gain": null
+   },
+   "suggestions": [],
+   "id": "DL6",
+   "key": "decap_loop:U4"
+  }
+ ],
+ "rules_proposed": [
+  {
+   "id": "R1",
+   "type": "plane_fanout",
+   "net": "GND",
+   "layers": [
+    "Inner1",
+    "Inner2"
+   ],
+   "why": "connect by via to the pour, do not route as traces",
+   "issue": "PT1"
+  },
+  {
+   "id": "R2",
+   "type": "reserve_channel",
+   "region": [
+    -384.3,
+    -287.4,
+    565.7,
+    512.6
+   ],
+   "min_width_mil": 672,
+   "nets": [
+    "+3V3",
+    "GND",
+    "MCU_CON_RX",
+    "LIN_RX",
+    "MCU_CON_TX",
+    "NRST",
+    "SYS_FAULT_N",
+    "LIN_EN",
+    "DUT_FAULT_N",
+    "+5V_SYS"
+   ],
+   "why": "56 nets squeeze through a routed hotspot",
+   "issue": "CG1"
+  },
+  {
+   "id": "R3",
+   "type": "reserve_channel",
+   "region": [
+    -834.3,
+    -537.4,
+    265.7,
+    -87.4
+   ],
+   "min_width_mil": 612,
+   "nets": [
+    "+3V3",
+    "I2C_SDA",
+    "JNTRST",
+    "NRST",
+    "+5V_SYS",
+    "UART_TX_MCU",
+    "UART_RTS",
+    "GND",
+    "SWO_JTDO",
+    "GPIO_PB9"
+   ],
+   "why": "51 nets squeeze through a routed hotspot",
+   "issue": "CG2"
+  },
+  {
+   "id": "R4",
+   "type": "reserve_channel",
+   "region": [
+    -784.3,
+    62.6,
+    -384.3,
+    612.6
+   ],
+   "min_width_mil": 252,
+   "nets": [
+    "VBUS_USB",
+    "USB_3V3",
+    "CP_RX",
+    "GND",
+    "MCU_CON_TX",
+    "CP_TX",
+    "USB_RST_N",
+    "SWDIO_TMS",
+    "USB_DP",
+    "USB_ACTIVE"
+   ],
+   "why": "21 nets squeeze through a routed hotspot",
+   "issue": "CG5"
+  },
+  {
+   "id": "R5",
+   "type": "reserve_channel",
+   "region": [
+    -884.3,
+    -137.4,
+    -534.3,
+    162.6
+   ],
+   "min_width_mil": 192,
+   "nets": [
+    "+3V3",
+    "+5V_SYS",
+    "GND",
+    "MCU_CON_TX",
+    "SYS_FAULT_N",
+    "UART_CTS_MCU",
+    "SWDIO_TMS",
+    "GPIO_PB9",
+    "USB_ACTIVE",
+    "SPI_MOSI"
+   ],
+   "why": "16 nets squeeze through a routed hotspot",
+   "issue": "CG3"
+  },
+  {
+   "id": "R6",
+   "type": "reserve_channel",
+   "region": [
+    -734.3,
+    612.6,
+    -534.3,
+    762.6
+   ],
+   "min_width_mil": 48,
+   "nets": [
+    "GPIO_PC11",
+    "SPI_SCK",
+    "SPI_MOSI",
+    "MCU_CON_TX"
+   ],
+   "why": "4 nets squeeze through a routed hotspot",
+   "issue": "CG6"
+  },
+  {
+   "id": "R7",
+   "type": "reserve_channel",
+   "region": [
+    -484.3,
+    -337.4,
+    -284.3,
+    212.6
+   ],
+   "min_width_mil": 492,
+   "nets": [
+    "+3V3",
+    "UART_RTS_MCU",
+    "JTDI",
+    "UART_RX_MCU",
+    "+5V_SYS",
+    "SWCLK_TCK",
+    "SWDIO_TMS",
+    "UART_CTS_MCU",
+    "BOOT0",
+    "SWO_JTDO"
+   ],
+   "why": "41 nets squeeze through a rudy hotspot",
+   "issue": "CG4"
+  },
+  {
+   "id": "R8",
+   "type": "keepout",
+   "rect": [
+    -699.8,
+    228.8,
+    -549.8,
+    503.6
+   ],
+   "except_nets_of": "J3:E",
+   "anchor": [
+    -822.8,
+    366.1,
+    270.0
+   ],
+   "why": "keep J3 E pin-escape band free of unrelated parts",
+   "issue": "PE6"
+  },
+  {
+   "id": "R9",
+   "type": "keepout",
+   "rect": [
+    -478.8,
+    -324.8,
+    -328.8,
+    167.3
+   ],
+   "except_nets_of": "U1:W",
+   "anchor": [
+    0.0,
+    -78.7,
+    0.0
+   ],
+   "why": "keep U1 W pin-escape band free of unrelated parts",
+   "issue": "PE4"
+  },
+  {
+   "id": "R10",
+   "type": "keepout",
+   "rect": [
+    -246.0,
+    250.1,
+    246.0,
+    400.1
+   ],
+   "except_nets_of": "U1:N",
+   "anchor": [
+    0.0,
+    -78.7,
+    0.0
+   ],
+   "why": "keep U1 N pin-escape band free of unrelated parts",
+   "issue": "PE1"
+  },
+  {
+   "id": "R11",
+   "type": "keepout",
+   "rect": [
+    328.8,
+    -324.8,
+    478.8,
+    167.3
+   ],
+   "except_nets_of": "U1:E",
+   "anchor": [
+    0.0,
+    -78.7,
+    0.0
+   ],
+   "why": "keep U1 E pin-escape band free of unrelated parts",
+   "issue": "PE2"
+  },
+  {
+   "id": "R12",
+   "type": "keepout",
+   "rect": [
+    -650.0,
+    437.8,
+    650.0,
+    587.8
+   ],
+   "except_nets_of": "J11:S",
+   "anchor": [
+    0.0,
+    673.2,
+    180.0
+   ],
+   "why": "keep J11 S pin-escape band free of unrelated parts",
+   "issue": "PE3"
+  },
+  {
+   "id": "R13",
+   "type": "keepout",
+   "rect": [
+    -650.0,
+    -587.8,
+    650.0,
+    -437.8
+   ],
+   "except_nets_of": "J12:N",
+   "anchor": [
+    0.0,
+    -673.2,
+    0.0
+   ],
+   "why": "keep J12 N pin-escape band free of unrelated parts",
+   "issue": "PE5"
+  },
+  {
+   "id": "R14",
+   "type": "near",
+   "ref": "C13",
+   "pin": "U5.1",
+   "max_mil": 120.0,
+   "why": "decoupling for U5.1 (VBUS_USB)",
+   "issue": "DL2"
+  },
+  {
+   "id": "R15",
+   "type": "near",
+   "ref": "C19",
+   "pin": "U5.6",
+   "max_mil": 120.0,
+   "why": "decoupling for U5.6 (+5V_SYS)",
+   "issue": "DL2"
+  },
+  {
+   "id": "R16",
+   "type": "near",
+   "ref": "C18",
+   "pin": "U5.1",
+   "max_mil": 120.0,
+   "why": "decoupling for U5.1 (VBUS_USB)",
+   "issue": "DL2"
+  },
+  {
+   "id": "R17",
+   "type": "near",
+   "ref": "C16",
+   "pin": "U2.6",
+   "max_mil": 120.0,
+   "why": "decoupling for U2.6 (USB_3V3)",
+   "issue": "DL3"
+  },
+  {
+   "id": "R18",
+   "type": "near",
+   "ref": "C17",
+   "pin": "U4.8",
+   "max_mil": 120.0,
+   "why": "decoupling for U4.8 (+3V3)",
+   "issue": "DL6"
+  },
+  {
+   "id": "R19",
+   "type": "near",
+   "ref": "C22",
+   "pin": "U6.6",
+   "max_mil": 120.0,
+   "why": "decoupling for U6.6 (+3V3)",
+   "issue": "DL1"
+  },
+  {
+   "id": "R20",
+   "type": "near",
+   "ref": "C20",
+   "pin": "U6.2",
+   "max_mil": 120.0,
+   "why": "decoupling for U6.2 (+5V_SYS)",
+   "issue": "DL1"
+  },
+  {
+   "id": "R21",
+   "type": "near",
+   "ref": "C23",
+   "pin": "U6.6",
+   "max_mil": 120.0,
+   "why": "decoupling for U6.6 (+3V3)",
+   "issue": "DL1"
+  },
+  {
+   "id": "R22",
+   "type": "near",
+   "ref": "C25",
+   "pin": "U7.6",
+   "max_mil": 120.0,
+   "why": "decoupling for U7.6 (+5V_DUT)",
+   "issue": "DL4"
+  },
+  {
+   "id": "R23",
+   "type": "near",
+   "ref": "C24",
+   "pin": "U7.1",
+   "max_mil": 120.0,
+   "why": "decoupling for U7.1 (+5V_SYS)",
+   "issue": "DL4"
+  },
+  {
+   "id": "R24",
+   "type": "near",
+   "ref": "C29",
+   "pin": "U9.7",
+   "max_mil": 120.0,
+   "why": "decoupling for U9.7 (LIN_VSUP)",
+   "issue": "DL5"
+  },
+  {
+   "id": "R25",
+   "type": "near",
+   "ref": "C28",
+   "pin": "U9.7",
+   "max_mil": 120.0,
+   "why": "decoupling for U9.7 (LIN_VSUP)",
+   "issue": "DL5"
+  },
+  {
+   "id": "R26",
+   "type": "diff_pair",
+   "p": "CAN_H",
+   "n": "CAN_L",
+   "same_layer": true,
+   "max_skew_mm": 10.0,
+   "why": "only 17% of length is coupled",
+   "issue": "DP2"
+  },
+  {
+   "id": "R27",
+   "type": "diff_pair",
+   "p": "USB_DP",
+   "n": "USB_DM",
+   "same_layer": true,
+   "max_skew_mm": 10.0,
+   "why": "only 23% of length is coupled; via count P/N 2/0",
+   "issue": "DP1"
+  }
+ ],
+ "rules_already_accepted": [],
+ "constraints": {
+  "accepted": 0,
+  "placement": 0,
+  "routing_rules": [],
+  "warnings": []
+ },
+ "rejected_by_constraint": [],
+ "tabu": [],
+ "suggested_moves": [],
+ "bundle": {
+  "moves": [],
+  "detail": [],
+  "skipped": [],
+  "gain": null
+ }
+}

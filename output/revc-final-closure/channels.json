@@ -1,0 +1,142 @@
+{
+  "results": [
+    {
+      "net": "VBUS_USB",
+      "components": 2,
+      "message": "no non-regressive transaction"
+    },
+    {
+      "net": "USB_VBUS_SENSE",
+      "components": 3,
+      "message": "no non-regressive transaction"
+    },
+    {
+      "net": "USB_RST_N",
+      "components": 2,
+      "message": "no non-regressive transaction"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "components": 2,
+      "message": "no non-regressive transaction"
+    },
+    {
+      "net": "MCU_CON_RX",
+      "components": 2,
+      "message": "no non-regressive transaction"
+    },
+    {
+      "net": "GPIO_PC7",
+      "components": 2,
+      "message": "no non-regressive transaction"
+    },
+    {
+      "net": "GPIO_PC6",
+      "components": 2,
+      "message": "no non-regressive transaction"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 2,
+      "message": "no non-regressive transaction"
+    },
+    {
+      "net": "UART_TX_MCU",
+      "components": 2,
+      "message": "no non-regressive transaction"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 2,
+      "message": "no non-regressive transaction"
+    },
+    {
+      "net": "GPIO_PB6",
+      "components": 2,
+      "message": "no non-regressive transaction"
+    },
+    {
+      "net": "GND",
+      "components": 6,
+      "message": "transaction ok",
+      "restored": [
+        "I2C_SCL",
+        "SPI_CS0"
+      ]
+    },
+    {
+      "net": "GND",
+      "components": 5,
+      "message": "no non-regressive transaction"
+    }
+  ],
+  "wires": 1856,
+  "vias": 227,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/revc-final-closure/verified/native.ses",
+    "analysis": "output/g431-close-1214/analysis/report.json",
+    "destination": "output/revc-final-closure/channels.ses",
+    "negotiate": true,
+    "pitch": 0.04,
+    "net": [
+      "VBUS_USB",
+      "USB_VBUS_SENSE",
+      "USB_RST_N",
+      "USB_ACTIVE",
+      "MCU_CON_RX",
+      "GPIO_PC7",
+      "GPIO_PC6",
+      "SPI_CS1_MCU",
+      "UART_TX_MCU",
+      "GPIO_PD7",
+      "GPIO_PB6",
+      "GND"
+    ],
+    "drop_normal_net": [],
+    "drop_net": [],
+    "iterations": 24,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": true,
+    "move_net": [],
+    "lock_net": [],
+    "reserve_vias": false,
+    "native_rules_state": "output/revc-final-closure/verified/state.json",
+    "power_spec": "design/g431-power-pours.json",
+    "try_all_clusters": true,
+    "diagnostics": false,
+    "model": "output/revc-final-closure/verified/model.json",
+    "ground_backbone": true,
+    "ground_pours": "output/revc-final-closure/verified/pours.json",
+    "prune_orphans": true,
+    "signal_width_mm": 0.1524,
+    "grid_engine": "output/g431-joint-CFO0ma/grid.so",
+    "via_cost_mm": 1.55,
+    "move_window": [
+      -21.0,
+      -17.0,
+      13.5,
+      15.0
+    ],
+    "connect_nearest": false,
+    "congestion_memory": false,
+    "transactional": true,
+    "repair_depth": 1
+  },
+  "sourceHashes": {
+    "output/revc-final-closure/verified/native.ses": "15ff3660bc5206f4360acd8306bc0d40c1f2268e6a2969e284297ca55633c10d",
+    "output/g431-close-1214/analysis/report.json": "0ae46c4b9e1464300ed4d27e735adfe2cc8084d2f359f68ee7b0c59d8f89c1ba",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/revc-final-closure/complete-joint.py": "45936864f75a31c9318a16e02ec37bca2ee507e47920815df774b71750926d57",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/revc-final-closure/pcb_drill_geometry.py": "b20a067ef0869ea49daa29769ad3d405bcfb1a86c8775963da9c1ad3c7735d36",
+    "output/revc-final-closure/verified/model.json": "0726cddfc38bfc3d78bac759bee8e4166c87894276f70741ee9247f81bd4a943",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "output/revc-final-closure/verified/state.json": "752e21597b7414e19c540745acfde95c9385feca11a9f5292a4fba9c66e44659",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "1230a1a3fb61ee03f92fa15c0eab0a2bcb22bb9db01192907d2e375805a49e44"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "80a6b2cc227f1050ec483bdd4b6a95b216b7ac951f32cd91000fb26cf52c1286"
+}

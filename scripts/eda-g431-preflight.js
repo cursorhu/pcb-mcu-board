@@ -1,0 +1,10 @@
+const devices = await eda.lib_Device.getByLcscIds(['C529359']);
+const device = devices.find(item => item.supplierId === 'C529359' || item.otherProperty?.['Supplier Part'] === 'C529359');
+if (!device || device.name !== 'STM32G431VBT6') throw new Error('Exact G431 device unavailable');
+const symbol = await eda.lib_Symbol.getGeometry(device.symbolUuid, device.libraryUuid);
+const tab = await eda.dmt_EditorControl.openDocument('88852289654435b6');
+if (!await eda.dmt_EditorControl.waitForDocumentReady(tab, 30000)) throw new Error('MCU sheet unavailable');
+const component = (await eda.sch_PrimitiveComponent.getAll('part')).find(item => item.getState_Designator() === 'U1');
+const page = await eda.dmt_Schematic.getCurrentSchematicPageInfo();
+const current = await eda.sch_SourcePrimitiveComponent.get({projectId:'ad395ee9ae9d921754318377aadfd6fb2fd4b11ac6f386887febb6194c9d6bbe',schematicName:'MCU Peripheral Board',pageName:page.name,primitiveId:component.getState_PrimitiveId()});
+return {device,symbol,page,current};

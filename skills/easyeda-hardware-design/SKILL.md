@@ -26,11 +26,17 @@ description: 在本项目中通过 EasyEDA Pro、EasyEDA All-in-One MCP 和 free
 
 ## 经验积累
 
+MCU迁移及45°紧凑布局时，读取 [references/mcu-migration-and-rotation.md](references/mcu-migration-and-rotation.md)。
+
 原理图替换、自动连线与 ERC 复核时，读取 [references/schematic-verification.md](references/schematic-verification.md)。
 
 四层叠层、布局复核与布线准备时，读取 [references/pcb-stackup-layout.md](references/pcb-stackup-layout.md)。
 
+选择官方CLI、FreeRouting扩展及布线优化参数时，读取 [references/professional-routing-quality.md](references/professional-routing-quality.md)，并执行本地 `skills/easyeda-cli/SKILL.md` 的安装发现、doctor与渐进API查询流程。
+
 原生路由、关键铜保留、封装副本和制造导出时，读取 [references/native-routing-verification.md](references/native-routing-verification.md)。
+
+FreeRouting CLI网类参数、固定铜seed恢复与局部事务布线时，读取 [references/professional-routing-quality.md](references/professional-routing-quality.md)，并以当前状态报告区分原生、离线候选及制造放行证据。
 
 每个经过验证的操作经验记录触发条件、实测结果、适用范围和对应证据。项目参数保留在 `docs/design/`；跨步骤复用的操作规则纳入本技能。出现失败时保存最小复现与修复后的复测结果。
 

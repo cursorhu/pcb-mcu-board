@@ -1,0 +1,6928 @@
+(session route
+  (base_design route)
+  (placement
+    (resolution mil 1000)
+    (component u1
+      (place u1 0 0 front 0)
+    )
+  )
+  (was_is
+  )
+  (routes 
+    (resolution mil 1000)
+    (parser
+      (host_cad "EasyEDA Pro")
+      (host_version "4.1.126")
+    )
+    (library_out 
+      (padstack via0
+        (shape
+          (circle TopLayer 24000 0 0)
+        )
+        (shape
+          (circle Inner1 24000 0 0)
+        )
+        (shape
+          (circle Inner2 24000 0 0)
+        )
+        (shape
+          (circle BottomLayer 24000 0 0)
+        )
+      )
+    )
+    (network_out 
+      (net GND
+        (wire
+          (path TopLayer 6000
+            178307 921260
+            178307 925376
+            192156 939225
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1180016 734772
+            1180016 725234
+            1255650 649600
+            1289370 649600
+          )
+        )
+        (via via0 1180016 734772
+        )
+        (wire
+          (path BottomLayer 6000
+            594530 999020
+            579572 1013978
+            579572 1023924
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            704167 1122050
+            729079 1097138
+            809748 1097138
+            822850 1110240
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            234380 901570
+            234380 869974
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            883027 757870
+            887801 753096
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1092520 440950
+            1092520 472212
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            594530 922240
+            658584 922240
+            684174 947830
+            736170 947830
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1365140 879122
+            1348406 879122
+            1322018 905510
+            1289370 905510
+          )
+        )
+        (via via0 1365140 879122
+        )
+        (wire
+          (path TopLayer 6000
+            258820 1027550
+            298610 1027550
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            679270 1122050
+            704167 1122050
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1460630 1154530
+            1490317 1154530
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            679130 492120
+            711767 492120
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            429130 606460
+            429130 662717
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            153540 921260
+            178307 921260
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            511073 1047258
+            519690 1055875
+            519690 1122050
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            767710 1013780
+            767710 981143
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            381890 972440
+            406657 972440
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1163520 314960
+            1163520 288933
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1007880 375980
+            1007880 343343
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            620210 897640
+            620210 871613
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1617820 633860
+            1579573 633860
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            984250 1013780
+            984250 1046417
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            992130 1074800
+            992130 1048063
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1387930 767720
+            1387930 793747
+          )
+        )
+        (via via0 511073 1047258
+        )
+        (wire
+          (path BottomLayer 6000
+            407480 838580
+            438147 838580
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            488190 877950
+            452603 877950
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            440018 755659
+            461448 755659
+            462730 754377
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            462730 728350
+            462730 754377
+          )
+        )
+        (via via0 440018 755659
+        )
+        (wire
+          (path BottomLayer 6000
+            779355 972178
+            755007 947830
+            736170 947830
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            864170 757870
+            883027 757870
+          )
+        )
+        (via via0 887801 753096
+        )
+        (wire
+          (path TopLayer 8000
+            499950 1179100
+            500000 1179130
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            574800 1179130
+            594490 1159450
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            427950 1177200
+            427920 1177170
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1259850 610200
+            1259840 610240
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1620050 1027600
+            1620080 1027560
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1370050 563000
+            1370080 562990
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1451350 1165400
+            1451380 1165350
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1590750 464400
+            1590750 464370
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1683050 1072800
+            1683070 1072830
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1659850 598600
+            1659840 598620
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            864150 816900
+            864170 816930
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            864150 757900
+            864170 757870
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            789350 757900
+            789370 757870
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            826770 781500
+            826770 787400
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            677150 452800
+            677170 452760
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            822850 1074800
+            822840 1074800
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            992150 1074800
+            992130 1074800
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            1358250 972400
+            1358270 972440
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1200750 437000
+            1200790 437010
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            854350 492100
+            854330 492130
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            1358250 748000
+            1358270 748030
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            1358250 563000
+            1358270 562990
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            826750 350400
+            826770 350390
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            397650 937000
+            397640 937010
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1023650 846500
+            1023620 846460
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            935050 834600
+            935040 834650
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            488150 878000
+            488190 877950
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            629950 665400
+            629920 665350
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1503950 1250000
+            1503940 1250000
+          )
+          (type protect)
+        )
+        (via via0 357920 763676
+        )
+        (via via0 964891 1154530
+        )
+        (via via0 1260296 1154530
+        )
+        (via via0 1752527 1228350
+        )
+        (via via0 1114958 561020
+        )
+        (via via0 579572 1023924
+        )
+        (via via0 1170310 283677
+        )
+        (via via0 1289500 283922
+        )
+        (via via0 344620 787801
+        )
+        (via via0 234380 869974
+        )
+        (via via0 104460 878272
+        )
+        (via via0 298610 1027550
+        )
+        (via via0 298651 1279520
+        )
+        (via via0 523477 535477
+        )
+        (via via0 1633595 1149600
+        )
+        (via via0 1574188 624390
+        )
+        (via via0 963186 620080
+        )
+        (via via0 1092520 472212
+        )
+        (via via0 192156 939225
+        )
+        (via via0 610240 306207
+        )
+        (via via0 635103 860017
+        )
+        (via via0 1072151 284716
+        )
+        (via via0 1477001 1123281
+        )
+        (via via0 779355 972178
+        )
+        (via via0 1200623 1154530
+        )
+        (via via0 1676166 342520
+        )
+        (wire
+          (path TopLayer 6000
+            610240 336610
+            610240 306207
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            629950 708710
+            610310 728350
+            580840 728350
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1621690 342520
+            1676166 342520
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1295270 1154530
+            1260296 1154530
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1003940 620080
+            963186 620080
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            767710 981143
+            770390 981143
+            779355 972178
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1663390 1149600
+            1633595 1149600
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1078740 561020
+            1114958 561020
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            393700 662717
+            379130 662717
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            393700 708660
+            393700 662717
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            429130 662717
+            393700 662717
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            379130 662717
+            371913 662717
+            357920 676710
+            357920 763676
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            344620 818900
+            344620 787801
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            523477 535477
+            565137 535477
+            600530 570870
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            452603 877950
+            452603 853036
+            438147 838580
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            992130 1048063
+            990484 1046417
+            984250 1046417
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            720460 488240
+            715647 488240
+            711767 492120
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1358250 799180
+            1363683 793747
+            1387930 793747
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1163520 288933
+            1165054 288933
+            1170310 283677
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            104460 878272
+            104460 909450
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            379130 606460
+            379130 662717
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            523477 535477
+            529130 541130
+            529130 606460
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1574188 624390
+            1579573 629775
+            1579573 633860
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            413400 972430
+            406667 972430
+            406657 972440
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1072151 284716
+            1072151 309178
+            1037986 343343
+            1007880 343343
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1181100 403540
+            1181100 452780
+            1200750 472430
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1490317 1154530
+            1490317 1136597
+            1477001 1123281
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1289500 314960
+            1289500 283922
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1000000 1154530
+            964891 1154530
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            620210 871613
+            623507 871613
+            635103 860017
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1165360 1154530
+            1200623 1154530
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            258820 1279520
+            298651 1279520
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            862210 1023620
+            905530 1023620
+            992150 1110240
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1722400 1228350
+            1752527 1228350
+          )
+        )
+        (via via0 791340 968500
+          (type protect)
+        )
+        (via via0 1503950 1285430
+          (type protect)
+        )
+        (via via0 629950 708710
+          (type protect)
+        )
+        (via via0 488150 921310
+          (type protect)
+        )
+        (via via0 935050 870040
+          (type protect)
+        )
+        (via via0 1023650 889810
+          (type protect)
+        )
+        (via via0 413400 972430
+          (type protect)
+        )
+        (via via0 372050 1070830
+          (type protect)
+        )
+        (via via0 791320 358280
+          (type protect)
+        )
+        (via via0 1405500 570870
+          (type protect)
+        )
+        (via via0 1358250 799180
+          (type protect)
+        )
+        (via via0 854350 527540
+          (type protect)
+        )
+        (via via0 1200750 472430
+          (type protect)
+        )
+        (via via0 1362190 1003900
+          (type protect)
+        )
+        (via via0 992150 1110240
+          (type protect)
+        )
+        (via via0 822850 1110240
+          (type protect)
+        )
+        (via via0 720460 488240
+          (type protect)
+        )
+        (via via0 1663790 634040
+          (type protect)
+        )
+        (via via0 1683050 1108240
+          (type protect)
+        )
+        (via via0 1590750 519520
+          (type protect)
+        )
+        (via via0 1415920 1220520
+          (type protect)
+        )
+        (via via0 1393670 594500
+          (type protect)
+        )
+        (via via0 1620050 1063040
+          (type protect)
+        )
+        (via via0 1224420 618070
+          (type protect)
+        )
+        (via via0 1244100 767700
+          (type protect)
+        )
+        (via via0 391730 1188980
+          (type protect)
+        )
+        (via via0 464570 1236220
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            785430 968500
+            791340 968500
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            767720 986220
+            785430 968500
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            767750 1013800
+            767720 986220
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1503950 1250000
+            1503950 1285430
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            629950 665400
+            629950 708710
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            488150 878000
+            488150 921310
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            935050 834600
+            935050 870040
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1023650 846500
+            1023650 889810
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            397650 937000
+            413400 972430
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            372050 1035400
+            372050 1070830
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            826750 350400
+            791320 358280
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            1358250 563000
+            1405500 570870
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            1358250 748000
+            1358250 799180
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            854350 492100
+            854350 527540
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1200750 437000
+            1200750 472430
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            1358250 972400
+            1362190 1003900
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            992150 1074800
+            992150 1110240
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            822850 1074800
+            822850 1110240
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            677150 452800
+            720460 488240
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            826770 781500
+            826750 787400
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            803150 757870
+            826770 781500
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            789350 757900
+            803150 757870
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            850390 757870
+            826770 781500
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            864150 757900
+            850390 757870
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 16000
+            935050 834600
+            1023650 846500
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            864150 816900
+            935050 834600
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1659850 598600
+            1663790 634040
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1683050 1072800
+            1683050 1108240
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1590750 464400
+            1590750 519520
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1451350 1165400
+            1415920 1220520
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1370050 563000
+            1393670 594500
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1620050 1027600
+            1620050 1063040
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1259850 610200
+            1224420 618070
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1259850 736200
+            1244100 767700
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            427950 1177200
+            391730 1188980
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            574800 1179130
+            594450 1159400
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            574750 1179130
+            594450 1159400
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            535430 1218500
+            574750 1179130
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            499950 1179100
+            574750 1179130
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            499950 1218500
+            535430 1218500
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            499950 1218500
+            464570 1236220
+          )
+          (type protect)
+        )
+      )
+      (net +3V3
+        (wire
+          (path BottomLayer 8000
+            923107 1269279
+            1068758 1123628
+            1068758 1034230
+          )
+        )
+        (wire
+          (path Inner2 8000
+            323550 758536
+            322455 759631
+            322455 796844
+            358707 833096
+            367633 833096
+            374522 839985
+            458301 839985
+            564082 734204
+            564082 688334
+          )
+        )
+        (via via0 323550 758536
+        )
+        (wire
+          (path TopLayer 8000
+            323550 728350
+            323550 758536
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            268281 688217
+            292287 688217
+            323550 719480
+            323550 728350
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            344620 728350
+            323550 728350
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            564082 688334
+            581184 671232
+            582671 671232
+            582671.199624490628335922609752 671232.000033070488259153336343
+          )
+        )
+        (via via0 564082 688334
+        )
+        (wire
+          (path TopLayer 8000
+            472440 600530
+            472440 627985
+            521093 676638
+            552386 676638
+            564082 688334
+          )
+        )
+        (via via0 268281 688217
+        )
+        (wire
+          (path BottomLayer 8000
+            329130 606460
+            268281 667309
+            268281 688217
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            826750 295300
+            792258 295300
+            706457 381101
+            706457 385412
+            684075 407794
+            679764 407794
+            669819 417739
+            650688 417739
+            641327.161372299872935196950445 427099.838627700127064803049555
+          )
+        )
+        (wire
+          (path Inner2 8000
+            284250 164170
+            329703 118717
+            403182 118717
+            438797 154332
+            438797 239076
+            574487 374766
+            599126 374766
+            645670 421310
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            889593 925200
+            889593 938958
+            875899 952652
+            835234 952652
+            797044 914462
+            743948 914462
+            736170 922240
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            284250 164170
+            284250 183532
+            348242 247524
+            421242 247524
+            449921 276203
+            449921 384514
+            452760 387353
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            786538 1231061
+            775016 1231061
+            766907 1239170
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            870893 1239170
+            862784 1231061
+            786538 1231061
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            767329.073022161846827440204653 1074379.926829419125028601583549
+            767329 1074380
+            767329 1165649
+            775016 1173336
+            775016 1182645
+            786538 1194167
+            786538 1231061
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            822830 456690
+            834986 468846
+            1048572 468846
+            1067958 449460
+            1109595 449460
+            1124365 464230
+            1155115 464230
+            1185698 494813
+            1209795 494813
+            1222857 481751
+            1222857 459244
+            1200790 437177
+          )
+        )
+        (wire
+          (path Inner2 8000
+            1645191 874267
+            1565284 874267
+            1532294 841277
+            1532294 776764
+          )
+        )
+        (wire
+          (path Inner2 8000
+            1660617 972440
+            1645191 957014
+            1645191 874267
+          )
+        )
+        (wire
+          (path Inner2 8000
+            1645191 874267
+            1645191 837366
+            1655944 826613
+            1655944 735867
+            1696754 695057
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            832857 1023620
+            832857 1042239
+            854389 1063771
+            903647 1063771
+            950115 1110239
+          )
+        )
+        (wire
+          (path Inner2 8000
+            950115 1110239
+            923107 1137247
+            923107 1269279
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1200750 381900
+            1210917 381900
+            1262074 433057
+            1262074 451297
+            1260373 452998
+            1260373 462730
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            1358270 943087
+            1335763 943087
+            1297908 980942
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1297645 980942
+            1297908 980942
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1532294 776764
+            1450204 776764
+            1413827 813141
+            1413827 836610
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            915490 925200
+            959728 925200
+            1068758 1034230
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1232116 980942
+            1122046 980942
+            1068758 1034230
+          )
+        )
+        (wire
+          (path Inner2 8000
+            1660617 972440
+            1660617 1386997
+            1684250 1410630
+          )
+        )
+        (wire
+          (path Inner2 8000
+            1660617 972440
+            1663989 972440
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1620080 972440
+            1663989 972440
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1663390 669160
+            1663390 695057
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            901580 1239170
+            932267 1239170
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            937010 1102537
+            942413 1102537
+            950115 1110239
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1297645 980942
+            1232116 980942
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1259840 862377
+            1246082 862377
+            1232116 876343
+            1232116 980942
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1387930 836610
+            1362033 836610
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1362033 836610
+            1362033 850368
+            1340841 871560
+            1315323 871560
+            1301713 885170
+            1301713 964700
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1259840 836480
+            1259840 862377
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            610240 590680
+            610240 564783
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            622050 452760
+            596283 452760
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            610240 590680
+            610240 616577
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            452760 413250
+            452760 387353
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1287400 462730
+            1260373 462730
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            807090 1023620
+            832857 1023620
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            452760 413250
+            452760 439147
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            383860 472310
+            383860 446413
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            1200790 403540
+            1200790 437177
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            1358270 917320
+            1358270 943087
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1328740 964700
+            1301713 964700
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1387930 836610
+            1413827 836610
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            937010 1074800
+            937010 1102537
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            736220 1239170
+            766907 1239170
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            901580 1239170
+            870893 1239170
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            915490 925200
+            889593 925200
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            582680 799210
+            582680 880097
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            627950 618110
+            626417 616577
+            610240 616577
+          )
+        )
+        (wire
+          (path BottomLayer 24000
+            488150 799200
+            488190 799210
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 24000
+            582650 799200
+            582680 799210
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 6000
+            789350 777600
+            789370 777560
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 6000
+            708650 665400
+            708660 665350
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            679150 472400
+            679130 472440
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            748050 1013800
+            748030 1013780
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            767750 1074800
+            767720 1074800
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            964550 1013800
+            964570 1013780
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            937050 1074800
+            937010 1074800
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            1358250 917300
+            1358270 917320
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            1200750 403500
+            1200790 403540
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            846450 403500
+            846450 403540
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            799250 492100
+            799210 492130
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            921250 309100
+            921260 309050
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1620050 972400
+            1620080 972440
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1551350 960600
+            1551380 960630
+          )
+          (type protect)
+        )
+        (via via0 1696754 695057
+        )
+        (via via0 1663989 972440
+        )
+        (via via0 1532294 776764
+        )
+        (via via0 1297908 980942
+        )
+        (via via0 950115 1110239
+        )
+        (via via0 923107 1269279
+        )
+        (wire
+          (path BottomLayer 8000
+            1328740 1033330
+            1328740 964700
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            1289350 925200
+            1289370 925200
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1200750 366514
+            1200790 381890
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1663390 695057
+            1696754 695057
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            799250 460531
+            883781 376000
+            921250 376000
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            921250 376000
+            921260 375980
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            633860 437055
+            622050 452760
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            826750 295300
+            826770 295270
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            383860 446413
+            445494 446413
+            452760 439147
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            596283 452760
+            583085 465958
+            583085 551386
+            596482 564783
+            610240 564783
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            582680 880097
+            584617 882034
+            646816 882034
+            687022 922240
+            736170 922240
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1301713 964700
+            1301713 976874
+            1297645 980942
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1663250 1259840
+            1663250 1389630
+            1684250 1410630
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            932267 1239170
+            932267 1260119
+            923107 1269279
+          )
+        )
+        (via via0 799250 456670
+          (type protect)
+        )
+        (via via0 1200750 350410
+          (type protect)
+        )
+        (via via0 645670 421310
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1551350 960600
+            1620050 972400
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            921250 376000
+            921250 309100
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            921250 309100
+            826750 295300
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            799250 456670
+            799250 492100
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            822830 456690
+            799250 456670
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            846460 433070
+            822830 456690
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            846450 403500
+            846460 433070
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1200750 350410
+            1200750 381900
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            1200750 403500
+            1200750 350410
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            1289350 925200
+            1358250 917300
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            964570 1047240
+            937050 1074800
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            964550 1013800
+            964570 1047240
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            748030 1055120
+            767750 1074800
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            748050 1013800
+            748030 1055120
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            645670 421310
+            622050 452800
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            679150 472400
+            645670 421310
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 6000
+            767720 724410
+            708650 665400
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 6000
+            767720 777560
+            767720 724410
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 6000
+            789350 777600
+            767720 777560
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 24000
+            708660 659450
+            708650 665400
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 24000
+            667320 618110
+            708660 659450
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 24000
+            582680 618110
+            667320 618110
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 24000
+            582650 799200
+            582680 618110
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 24000
+            582650 799200
+            488150 799200
+          )
+          (type protect)
+        )
+      )
+      (net "VDDA_3V3"
+        (wire
+          (path TopLayer 8000
+            1289350 689000
+            1289370 688980
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            1358250 692900
+            1358270 692910
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1259850 895800
+            1259840 895800
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1127850 689000
+            1127820 688980
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1259850 681100
+            1259840 681100
+          )
+          (type protect)
+        )
+        (via via0 1409430 681090
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1238190 659450
+            1259850 681100
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1157480 659450
+            1238190 659450
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1127850 689000
+            1157480 659450
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1289370 710630
+            1259850 681100
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1289370 866140
+            1289370 710630
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1259850 895800
+            1289370 866140
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1409430 681090
+            1259850 681100
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            1358250 692900
+            1409430 681090
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            1289350 689000
+            1358250 692900
+          )
+          (type protect)
+        )
+      )
+      (net "VREF_3V3"
+        (wire
+          (path BottomLayer 6000
+            1289370 601945
+            1306674 601945
+            1306674.004482964283742556250962 601944.995519044512799822788433
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            1289350 669300
+            1289370 669290
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            1358250 618100
+            1358270 618110
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1259850 555100
+            1259840 555120
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1187150 689000
+            1187140 688980
+          )
+          (type protect)
+        )
+        (via via0 1413370 622040
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1289370 641730
+            1289370 584650
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1124020 641730
+            1289370 641730
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1100390 665350
+            1124020 641730
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1100390 718500
+            1100390 665350
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1157480 718500
+            1100390 718500
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1187150 689000
+            1157480 718500
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1326770 622050
+            1259850 555100
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1413370 622040
+            1326770 622050
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            1358250 618100
+            1413370 622040
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            1358270 629920
+            1358250 618100
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            1318900 669290
+            1358270 629920
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            1289350 669300
+            1318900 669290
+          )
+          (type protect)
+        )
+      )
+      (net NRST
+        (wire
+          (path Inner2 6000
+            220080 1466177
+            206117 1452214
+            206117 1393018
+            19552 1206453
+            19552 840854
+          )
+        )
+        (wire
+          (path Inner2 6000
+            440779 526459
+            464364 550044
+            464364 814832
+            452499 826697
+            433788 826697
+            389885 782794
+            389885 563538
+            275326 448979
+            258952 448979
+            250662 440689
+            127960 440689
+            110245 458404
+            110245 832291
+            101682 840854
+            19552 840854
+          )
+        )
+        (wire
+          (path Inner2 6000
+            19552 840854
+            16713 838015
+            16713 297024
+            89431 224306
+            137058 224306
+            222137 139227
+            222137 119056
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            222137 119056
+            402674 119056
+            434250 150632
+            434250 177136
+            471533 214419
+            736350 214419
+            745764 223833
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            220080 1466177
+            492213 1466177
+            528703 1429687
+            528703 1402715
+            580914 1350504
+            789394 1350504
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1000000 1239170
+            970313 1239170
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            789394 1350504
+            889282 1350504
+            970313 1269473
+            970313 1239170
+          )
+        )
+        (via via0 789394 1350504
+        )
+        (via via0 220080 1466177
+        )
+        (via via0 222137 119056
+        )
+        (wire
+          (path TopLayer 6000
+            961014 229179
+            1003940 272105
+            1003940 403540
+          )
+        )
+        (via via0 961014 229179
+        )
+        (wire
+          (path BottomLayer 6000
+            820570 221034
+            830240 211364
+            943199 211364
+            961014 229179
+          )
+        )
+        (via via0 820570 221034
+        )
+        (wire
+          (path Inner2 6000
+            745764 223833
+            817771 223833
+            820570 221034
+          )
+        )
+        (via via0 745764 223833
+        )
+        (wire
+          (path BottomLayer 6000
+            577134 396783
+            565267 396783
+            529130 432920
+          )
+        )
+        (via via0 577134 396783
+        )
+        (wire
+          (path TopLayer 6000
+            610240 391730
+            582187 391730
+            577134 396783
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1029687 1239170
+            1135673 1239170
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            529130 432920
+            529130 489177
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            446413 541210
+            446413 532093
+            440779 526459
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            529130 489177
+            478061 489177
+            440779 526459
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            472440 541210
+            446413 541210
+          )
+        )
+        (via via0 440779 526459
+        )
+        (wire
+          (path TopLayer 6000
+            1165360 1239170
+            1135673 1239170
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1000000 1239170
+            1029687 1239170
+          )
+        )
+      )
+      (net "VBUS_USB"
+        (wire
+          (path TopLayer 8000
+            534993 972440
+            534993 982406
+            488917 1028482
+            488917 1071557
+            496050 1078690
+          )
+        )
+        (wire
+          (path Inner2 8000
+            496050 1078690
+            413320 1161420
+            375980 1161420
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            560890 972440
+            534993 972440
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            258820 1059040
+            315471 1059040
+            319222 1062791
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            326770 972440
+            326770 1055243
+            319222 1062791
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            352537 972440
+            352537 899256
+            375813 875980
+          )
+        )
+        (via via0 319222 1062791
+        )
+        (wire
+          (path TopLayer 8000
+            98420 921260
+            124187 921260
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            352537 972440
+            352537 991675
+            439552 1078690
+            496050 1078690
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            326770 972440
+            352537 972440
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            407480 875980
+            375813 875980
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            337450 1177200
+            337440 1177170
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            499950 1100400
+            500000 1100390
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            464550 1122000
+            464570 1122050
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            202678 1073963
+            205018 1071622
+            220552 1071622
+            233134 1059040
+            258820 1059040
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            202678 1073963
+            124187 995472
+            124187 921260
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            202678 1073963
+            177950 1098690
+            177950 1204083
+            205023 1231156
+            214986 1231156
+            231860 1248030
+            258820 1248030
+          )
+        )
+        (via via0 496050 1078690
+          (type protect)
+        )
+        (via via0 375980 1161420
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            496050 1078690
+            464550 1122000
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            499950 1100400
+            496050 1078690
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 8000
+            337450 1177200
+            375980 1161420
+          )
+          (type protect)
+        )
+      )
+      (net "USB_3V3"
+        (wire
+          (path TopLayer 6000
+            379038 1100095
+            379038 1100094
+            435439 1043693
+            435439.086565087731539305955987 1043692.913474859240187292708506
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            379038 1100095
+            379038 1100096
+            390029 1100096
+            595053 1305120
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            619950 1305120
+            595053 1305120
+          )
+        )
+        (via via0 379038 1100095
+        )
+        (wire
+          (path TopLayer 6000
+            342520 937010
+            367287 937010
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            427170 1035430
+            402403 1035430
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            402403 1035430
+            402403 996893
+            367287 961777
+            367287 937010
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            499950 1120100
+            500000 1120080
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            427150 1035400
+            427170 1035430
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            470470 1078740
+            427150 1035400
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            470470 1120080
+            470470 1078740
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            499950 1120100
+            470470 1120080
+          )
+          (type protect)
+        )
+      )
+      (net "+5V_SYS"
+        (wire
+          (path Inner2 8000
+            269513 895092
+            278251 903830
+            278251 998256
+            276488 1000019
+            276488 1302159
+            334250 1359921
+            334250 1525001
+            365711 1556462
+            427780 1556462
+            432120 1552122
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1423053 1250000
+            1332355 1250000
+            1259411 1322944
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1448820 1250000
+            1423053 1250000
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            269513 895092
+            269513 913795
+            254135 929173
+            214753 929173
+            208048 922468
+            208048 733661
+            229347 712362
+            311258 712362
+            314960 708660
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            907729 587905
+            907729 587905
+            907729 587905
+            906325 589309
+            901192 589309
+            867816 622685
+            867816 640291
+            871377 643852
+            871377 698268
+            886569 713460
+            886569 720626
+            917525 751582
+            917525 779030
+            917524.990368597453095367782412 779030.359403389776599170645791
+          )
+        )
+        (wire
+          (path Inner2 8000
+            907729 587905
+            899199 579375
+            899199 299544
+            867811 268156
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            314960 708660
+            314960 672073
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            867811 269403
+            867744 269470
+            576159 269470
+            548007 297622
+            548007 306198
+            491481 362724
+            472790 362724
+            454153 381361
+            454153 484457
+            447252 491358
+            417264 491358
+            354130 554492
+            354130 658442
+            340499 672073
+            314960 672073
+          )
+        )
+        (via via0 432120 1552122
+        )
+        (wire
+          (path TopLayer 8000
+            1259411 1322944
+            1234250 1348105
+            1234250 1424911
+            1197173 1461988
+            1168587 1461988
+            1129703 1500872
+            1129703 1529728
+            1103348 1556083
+            436081 1556083
+            432120 1552122
+          )
+        )
+        (via via0 1259411 1322944
+        )
+        (wire
+          (path BottomLayer 8000
+            1092520 372947
+            1093325 372947
+            1130291 335981
+            1130291 293691
+            1099048 262448
+            1029637 262448
+            1017779 274306
+            872714 274306
+            867811 269403
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            269513 875980
+            269513 895092
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            301180 875980
+            269513 875980
+          )
+        )
+        (via via0 269513 895092
+        )
+        (wire
+          (path BottomLayer 8000
+            867811 268156
+            867811 269403
+          )
+        )
+        (via via0 867811 268156
+        )
+        (via via0 907729 587905
+        )
+        (wire
+          (path BottomLayer 8000
+            1092520 385830
+            1092520 372947
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1092520 385830
+            1092520 411597
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            864150 797200
+            864170 797240
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            864150 777600
+            864170 777560
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 16000
+            1023650 767700
+            1023620 767720
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 16000
+            935050 779500
+            935040 779530
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1448850 1250000
+            1448820 1250000
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1501350 1165400
+            1501380 1165350
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1092520 411597
+            1074000 411597
+            1064304 421293
+            1064304 509184
+            1078740 523620
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1501350 1165400
+            1448850 1250000
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 16000
+            935050 779500
+            1023650 767700
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            864150 777600
+            935050 779500
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            864150 797200
+            935050 779500
+          )
+          (type protect)
+        )
+      )
+      (net "+5V_DUT"
+        (wire
+          (path Inner2 8000
+            1684250 164170
+            1684250 193786
+            1516017 362019
+            1497087 362019
+            1461991 397115
+            1244005 397115
+            1150587 490533
+            1150587 499896
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            957493 531759
+            993420 495832
+            1146523 495832
+            1150587 499896
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1185040 523620
+            1153373 523620
+          )
+        )
+        (via via0 957493 531759
+        )
+        (via via0 1150587 499896
+        )
+        (wire
+          (path BottomLayer 8000
+            1150587 499896
+            1153373 502682
+            1153373 523620
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1003940 541340
+            967074 541340
+            957493 531759
+          )
+        )
+      )
+      (net "LIN_VSUP"
+        (wire
+          (path BottomLayer 8000
+            1528913 412666
+            1490750 450829
+            1490750 464370
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1799210 498040
+            1713836 412666
+            1528913 412666
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1494458 309686
+            1507716 309686
+            1528913 330883
+            1528913 412666
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1450200 307090
+            1486886 307090
+            1489482 309686
+            1494458 309686
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1494458 309686
+            1494458 304710
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            1492420 633860
+            1453173 633860
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1442075 596077
+            1442075 516905
+            1440920 515750
+          )
+        )
+        (via via0 1442075 596077
+        )
+        (wire
+          (path TopLayer 8000
+            1453173 633860
+            1453173 607175
+            1442075 596077
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1362200 446260
+            1362200 474187
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            1433430 342520
+            1483757 342520
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1490160 484250
+            1490750 464370
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1377950 515750
+            1370080 507870
+          )
+          (type protect)
+        )
+        (via via0 1494458 304710
+        )
+        (wire
+          (path BottomLayer 8000
+            1370080 507870
+            1370080 482067
+            1362200 474187
+          )
+        )
+        (wire
+          (path TopLayer 8000
+            1483757 342520
+            1483757 315411
+            1494458 304710
+          )
+        )
+        (wire
+          (path BottomLayer 8000
+            1377950 515750
+            1370050 507900
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1458660 515750
+            1377950 515750
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1490160 484250
+            1458660 515750
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1490160 464570
+            1490160 484250
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            1490750 464400
+            1490160 464570
+          )
+          (type protect)
+        )
+      )
+      (net "LED_A"
+        (wire
+          (path TopLayer 6000
+            1722450 1149600
+            1747217 1149600
+          )
+        )
+        (via via0 1752440 1179360
+        )
+        (wire
+          (path BottomLayer 6000
+            1722570 1181100
+            1750700 1181100
+            1752440 1179360
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1747217 1149600
+            1747217 1174137
+            1752440 1179360
+          )
+        )
+      )
+      (net "CAN_H"
+        (wire
+          (path TopLayer 10000
+            1850390 1022050
+            1803913 1022050
+          )
+        )
+        (wire
+          (path TopLayer 10000
+            1614170 925060
+            1706923 925060
+            1803913 1022050
+          )
+        )
+        (wire
+          (path BottomLayer 10000
+            1850350 1022000
+            1850390 1022050
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1761850 1110200
+            1761810 1110230
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1450790 960630
+            1451380 960630
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1450790 960630
+            1451350 960600
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1450790 940940
+            1450790 960630
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1482280 909450
+            1450790 940940
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1690940 909450
+            1482280 909450
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1797240 1015750
+            1690940 909450
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1797240 1074800
+            1797240 1015750
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1761850 1110200
+            1797240 1074800
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1850350 1022000
+            1761850 1110200
+          )
+          (type protect)
+        )
+      )
+      (net "CAN_L"
+        (wire
+          (path BottomLayer 10000
+            1834650 1137800
+            1850390 1122050
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1761850 1035400
+            1761810 1035430
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1501970 960630
+            1501380 960630
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1850390 1122050
+            1844465 1122025
+            1897235 1069255
+            1897235 918095
+            1841340 862200
+          )
+        )
+        (wire
+          (path BottomLayer 10000
+            1501970 960630
+            1501350 960600
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1501970 984250
+            1501970 960630
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1653540 1135830
+            1501970 984250
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1694880 1135830
+            1653540 1135830
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1726380 1104330
+            1726380 1070870
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1726380 1137800
+            1726380 1104330
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1726380 1104330
+            1694880 1135830
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1761850 1035400
+            1726380 1070870
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1834650 1137800
+            1726380 1137800
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1850350 1122000
+            1834650 1137800
+          )
+          (type protect)
+        )
+      )
+      (net "LIN_12V_IN"
+        (wire
+          (path BottomLayer 8000
+            1799210 399610
+            1706690 307090
+            1604920 307090
+          )
+        )
+      )
+      (net "LIN_BUS"
+        (wire
+          (path TopLayer 10000
+            1585430 826770
+            1590732 821468
+            1672632 821468
+            1799210 694890
+          )
+        )
+        (wire
+          (path BottomLayer 10000
+            1799250 694900
+            1799210 694890
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1659530 504020
+            1659840 503740
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1541340 464570
+            1540750 464370
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1541340 464570
+            1540750 464400
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1541340 509840
+            1541340 464570
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1578740 547240
+            1541340 509840
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1616140 547240
+            1578740 547240
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1659530 504020
+            1659450 503940
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1690940 535430
+            1659530 504020
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1659530 504020
+            1616140 547240
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1659850 503700
+            1659530 504020
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1659450 503940
+            1659850 503700
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1690940 586610
+            1690940 535430
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 10000
+            1799250 694900
+            1690940 586610
+          )
+          (type protect)
+        )
+      )
+      (net "LIN_PULLUP"
+        (wire
+          (path TopLayer 6000
+            1453100 449643
+            1412574 449643
+            1411055 448124
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1362200 344447
+            1411055 393302
+            1411055 448124
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1453100 511810
+            1453100 449643
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1362200 317520
+            1362200 344447
+          )
+        )
+        (via via0 1411055 448124
+        )
+      )
+      (net JTDI
+        (wire
+          (path TopLayer 6000
+            837444 639213
+            837444 832194
+            774146 895492
+            732132 895492
+            730330 893690
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            479130 432920
+            479130 376663
+          )
+        )
+        (wire
+          (path Inner2 6000
+            745483 451890
+            745483 436809
+            684440 375766
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            479130 376663
+            480027 375766
+            684440 375766
+          )
+        )
+        (via via0 837444 639213
+        )
+        (wire
+          (path BottomLayer 6000
+            745483 451890
+            745483 484953
+            794587 534057
+            812613 534057
+            837444 558888
+            837444 639213
+          )
+        )
+        (via via0 745483 451890
+        )
+        (via via0 684440 375766
+        )
+        (wire
+          (path TopLayer 6000
+            679150 905500
+            679130 905510
+          )
+          (type protect)
+        )
+        (via via0 730330 893690
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            718500 905510
+            730330 893690
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            679150 905500
+            718500 905510
+          )
+          (type protect)
+        )
+      )
+      (net "SWO_JTDO"
+        (wire
+          (path Inner2 6000
+            427611 365473
+            622579 560441
+            731243 560441
+            743554 572752
+            743554 591928
+            778088 626462
+            778088 656659
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            427611 365473
+            429130 366992
+            429130 432920
+          )
+        )
+        (via via0 427611 365473
+        )
+        (via via0 778088 656659
+        )
+        (wire
+          (path TopLayer 6000
+            679130 669290
+            738037 669290
+            750668 656659
+            778088 656659
+          )
+        )
+      )
+      (net "SWCLK_TCK"
+        (wire
+          (path TopLayer 6000
+            679130 925200
+            602108 925200
+            590550 913642
+            590550 881452
+            580134 871036
+            263443 871036
+            242956 891523
+            199458 891523
+            128947 821012
+            128947 784617
+            167444 746120
+            178775 746120
+            209543 715352
+            209543 676124
+          )
+        )
+        (wire
+          (path Inner2 6000
+            209543 676124
+            209543 556975
+            276318 490200
+            286608 490200
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            379130 489177
+            287631 489177
+            286608 490200
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            379130 432920
+            379130 489177
+          )
+        )
+        (via via0 209543 676124
+        )
+        (via via0 286608 490200
+        )
+        (wire
+          (path TopLayer 6000
+            679150 925200
+            679130 925200
+          )
+        )
+        (via via0 781520 937010
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            679150 925200
+            781520 937010
+          )
+          (type protect)
+        )
+      )
+      (net "SWDIO_TMS"
+        (wire
+          (path Inner2 6000
+            269324 526916
+            232282 563958
+            232282 688655
+            207156 713781
+            207156 856256
+            168423 894989
+            168423 1238067
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            351417 1300788
+            560894 1300788
+            562867 1302761
+          )
+        )
+        (wire
+          (path Inner2 6000
+            657886 1026770
+            562867 1121789
+            562867 1302761
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            679130 944880
+            711767 944880
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            657886 1026770
+            671428 1026770
+            711767 986431
+            711767 944880
+          )
+        )
+        (via via0 657886 1026770
+        )
+        (via via0 562867 1302761
+        )
+        (via via0 351417 1300788
+        )
+        (wire
+          (path BottomLayer 6000
+            168423 1238067
+            218165 1238067
+            280886 1300788
+            351417 1300788
+          )
+        )
+        (via via0 168423 1238067
+        )
+        (via via0 269324 526916
+        )
+        (wire
+          (path BottomLayer 6000
+            329130 432920
+            313197 432920
+            265064 481053
+            265064 522656
+            269324 526916
+          )
+        )
+      )
+      (net "USB_CC1"
+        (wire
+          (path BottomLayer 6000
+            45140 909450
+            70037 909450
+          )
+        )
+        (via via0 212703 1207348
+        )
+        (wire
+          (path TopLayer 6000
+            258820 1202750
+            217301 1202750
+            212703 1207348
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            70037 909450
+            70037 931358
+            111500 972821
+            111500 1106145
+            212703 1207348
+          )
+        )
+      )
+      (net "USB_DM"
+        (wire
+          (path TopLayer 5500
+            427950 1139800
+            427920 1139770
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            499950 1139800
+            500000 1139760
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            337450 1139800
+            337440 1139770
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            258850 1183100
+            258820 1183070
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            197010 1143700
+            258850 1143700
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            197010 1183100
+            197010 1143700
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            258850 1183100
+            197010 1183100
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            258850 1143700
+            337450 1139800
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            454720 1139800
+            499950 1139800
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            454720 1108860
+            454720 1139800
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            442910 1097050
+            454720 1108860
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            439760 1097050
+            442910 1097050
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            427950 1108860
+            439760 1097050
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            427950 1139800
+            427950 1108860
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            337450 1139800
+            427950 1139800
+          )
+          (type protect)
+        )
+      )
+      (net "USB_DP"
+        (wire
+          (path TopLayer 5500
+            438980 1214570
+            427920 1214570
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            499950 1159400
+            500000 1159450
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            258850 1163400
+            258820 1163380
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            326770 1214570
+            337440 1214570
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            258850 1124000
+            258820 1124010
+          )
+          (type protect)
+        )
+        (via via0 378740 1218500
+          (type protect)
+        )
+        (via via0 311020 1106300
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            378740 1218500
+            378740 1214600
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 5500
+            311020 1106300
+            378740 1218500
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            293310 1124020
+            311020 1106300
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            258850 1124000
+            293310 1124020
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            326770 1214570
+            337450 1214600
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            295280 1183070
+            326770 1214570
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            295280 1163390
+            295280 1183070
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            258850 1163400
+            295280 1163390
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            470470 1159450
+            499950 1159400
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            470470 1183070
+            470470 1159450
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            438980 1214570
+            470470 1183070
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            427950 1214600
+            438980 1214570
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 5500
+            337450 1214600
+            427950 1214600
+          )
+          (type protect)
+        )
+      )
+      (net "USB_CC2"
+        (wire
+          (path BottomLayer 6000
+            200043 1108307
+            171139 1079403
+            171139 905491
+            175060 901570
+          )
+        )
+        (via via0 200043 1108307
+        )
+        (wire
+          (path TopLayer 6000
+            258820 1084640
+            223710 1084640
+            200043 1108307
+          )
+        )
+      )
+      (net "SYS_EN"
+        (wire
+          (path Inner2 6000
+            443345 805587
+            404330 766572
+            404330 295280
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            407480 801180
+            438147 801180
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            443345 805587
+            442554 805587
+            438147 801180
+          )
+        )
+        (via via0 443345 805587
+        )
+        (wire
+          (path TopLayer 6000
+            403410 728350
+            403410 765652
+            443345 805587
+          )
+        )
+      )
+      (net "USB_ACTIVE"
+        (wire
+          (path BottomLayer 6000
+            136656 461746
+            187156 461746
+            304329 344573
+            304330 344573
+            304330 339727
+          )
+        )
+        (wire
+          (path Inner2 6000
+            684935 1072180
+            684935 1211186
+            542870 1353251
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            209000 1366177
+            529944 1366177
+            542870 1353251
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            619950 1122050
+            644847 1122050
+          )
+        )
+        (wire
+          (path Inner2 6000
+            676003 992431
+            684935 1001363
+            684935 1072180
+          )
+        )
+        (via via0 684935 1072180
+        )
+        (wire
+          (path BottomLayer 6000
+            644847 1122050
+            644847 1110379
+            683046 1072180
+            684935 1072180
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            304330 295280
+            304330 339727
+          )
+        )
+        (wire
+          (path Inner2 6000
+            209000 1366177
+            128782 1285959
+            128782 469620
+            136656 461746
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            676003 992431
+            648581 992431
+            594490 1046522
+            594490 1064960
+          )
+        )
+        (via via0 676003 992431
+        )
+        (via via0 542870 1353251
+        )
+        (via via0 209000 1366177
+        )
+        (via via0 136656 461746
+        )
+      )
+      (net "CAN_TERM"
+        (wire
+          (path TopLayer 6000
+            1696893 862200
+            1691592 867501
+            1622655 867501
+            1586116 904040
+            1586116 946212
+            1599387 959483
+            1614170 959483
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1741340 862200
+            1696893 862200
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1614170 984380
+            1614170 959483
+          )
+        )
+      )
+      (net "LIN_MASTER_JP"
+        (wire
+          (path TopLayer 6000
+            1678300 780193
+            1667129 791364
+            1619671 791364
+            1608500 780193
+            1565471 780193
+            1529877 815787
+            1529877 826770
+          )
+        )
+        (wire
+          (path Inner2 6000
+            1678300 780193
+            1718167 740326
+            1718167 487115
+            1680695 449643
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1485430 826770
+            1529877 826770
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1641380 449643
+            1680695 449643
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1641380 511810
+            1641380 449643
+          )
+        )
+        (via via0 1680695 449643
+        )
+        (via via0 1678300 780193
+        )
+      )
+      (net "BUCK_SW"
+        (wire
+          (path BottomLayer 8000
+            692950 799200
+            692910 799210
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            789350 797200
+            789370 797240
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 8000
+            789350 797200
+            692950 799200
+          )
+          (type protect)
+        )
+      )
+      (net "HSE_CLK"
+        (wire
+          (path BottomLayer 6000
+            990250 460600
+            990290 460630
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            964550 403500
+            964570 403540
+          )
+          (type protect)
+        )
+        (via via0 1023610 446810
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            964570 431100
+            964550 403500
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            980320 446850
+            964570 431100
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            1023610 446810
+            980320 446850
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 6000
+            990250 460600
+            1023610 446810
+          )
+          (type protect)
+        )
+      )
+      (net "HSE_SRC"
+        (wire
+          (path BottomLayer 6000
+            1005910 309060
+            1007880 309050
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 6000
+            930950 460600
+            930970 460630
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 6000
+            962600 429130
+            930950 460600
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 6000
+            962600 352360
+            962600 429130
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 6000
+            1005910 309060
+            962600 352360
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 6000
+            1007850 309100
+            1005910 309060
+          )
+          (type protect)
+        )
+      )
+      (net BOOT0
+        (wire
+          (path Inner2 6000
+            722537 581458
+            722537 726202
+            480087 968652
+            480087 1006176
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            764521 1203287
+            637989 1203287
+            568063 1133361
+            568063 1073852
+            500387 1006176
+            480087 1006176
+          )
+        )
+        (via via0 480087 1006176
+        )
+        (via via0 722537 581458
+        )
+        (wire
+          (path TopLayer 6000
+            679130 570860
+            711939 570860
+            722537 581458
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            898606 1183021
+            908304 1173323
+            908304 1104007
+            895841 1091544
+            877502 1091544
+            826229 1142817
+            826229 1160231
+            783173 1203287
+            764521 1203287
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            901580 1154530
+            871893 1154530
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            898606 1183021
+            882841 1183021
+            871893 1172073
+            871893 1154530
+          )
+        )
+        (via via0 898606 1183021
+        )
+        (via via0 764521 1203287
+        )
+        (wire
+          (path TopLayer 6000
+            736220 1154530
+            736220 1174986
+            764521 1203287
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            544495 570870
+            541210 570870
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            544495 570870
+            566107 570870
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            566107 570870
+            566107 582540
+            580476 596909
+            620444 596909
+            646493 570860
+            679130 570860
+          )
+        )
+      )
+      (net JNTRST
+        (wire
+          (path BottomLayer 6000
+            1684250 64170
+            1634696 113724
+            743686 113724
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            753192 631471
+            742828 631471
+            642717 531360
+            610240 531360
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            753192 631472
+            766468 618196
+            877058 618196
+            890334 631472
+          )
+        )
+        (wire
+          (path Inner2 6000
+            890334 631472
+            886181 627319
+            886181 400749
+            724747 239315
+            724747 215128
+            739752 200123
+            739753 200123
+            739753 117657
+            743686 113724
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            679130 649600
+            735064 649600
+            753192 631472
+          )
+        )
+        (via via0 753192 631471
+        )
+        (via via0 890334 631472
+        )
+        (via via0 743686 113724
+        )
+        (wire
+          (path TopLayer 6000
+            753192 631472
+            753192 631471
+          )
+        )
+      )
+      (net "STATUS_LED"
+        (wire
+          (path TopLayer 6000
+            1003940 1013780
+            1003940 1040351
+            1026032 1062443
+          )
+        )
+        (wire
+          (path Inner2 6000
+            1062916 1181146
+            1062916 1099327
+            1026032 1062443
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1201129 1187472
+            1069242 1187472
+            1062916 1181146
+          )
+        )
+        (wire
+          (path Inner2 6000
+            1578709 1253930
+            1578709 1294712
+            1539521 1333900
+            1493800 1333900
+            1477375 1317475
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1375004 1317475
+            1477375 1317475
+          )
+        )
+        (wire
+          (path Inner2 6000
+            1201129 1187472
+            1245001 1187472
+            1375004 1317475
+          )
+        )
+        (via via0 1026032 1062443
+        )
+        (via via0 1062916 1181146
+        )
+        (via via0 1201129 1187472
+        )
+        (via via0 1375004 1317475
+        )
+        (via via0 1477375 1317475
+        )
+        (via via0 1578709 1253930
+        )
+        (wire
+          (path BottomLayer 6000
+            1663250 1181100
+            1637702 1181100
+            1578709 1240093
+            1578709 1253930
+          )
+        )
+      )
+      (net "USER_BTN"
+        (wire
+          (path TopLayer 6000
+            1430943 1239170
+            1428387 1241726
+            1327513 1241726
+            1324957 1239170
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1460630 1239170
+            1460630 1229016
+            1418659 1187045
+            1418659 1092650
+            1418658 1092650
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1328740 1092650
+            1418658 1092650
+          )
+        )
+        (via via0 1418658 1092650
+        )
+        (wire
+          (path TopLayer 6000
+            1295270 1239170
+            1324957 1239170
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1460630 1239170
+            1430943 1239170
+          )
+        )
+      )
+      (net "USB_VBUS_SENSE"
+        (wire
+          (path TopLayer 6000
+            560890 897640
+            560890 923667
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            595313 972440
+            595313 958090
+            560890 923667
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            535440 1037243
+            574175 998508
+            580727 998508
+            595313 983922
+            595313 972440
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            620210 972440
+            595313 972440
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            535440 1064960
+            535440 1037243
+          )
+        )
+      )
+      (net "MCU_CON_TX"
+        (wire
+          (path Inner2 6000
+            442222 961824
+            300969 820571
+            249013 820571
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            594829 1047787
+            567645 1047787
+            513311 993453
+            497320 993453
+            465691 961824
+            442222 961824
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            736170 999020
+            687403 1047787
+            594829 1047787
+          )
+        )
+        (via via0 442222 961824
+        )
+        (wire
+          (path TopLayer 6000
+            249013 820571
+            258732 820571
+            260403 818900
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            285300 818900
+            260403 818900
+          )
+        )
+        (via via0 249013 820571
+        )
+      )
+      (net "SYS_ILIM"
+        (wire
+          (path Inner2 6000
+            264693 639483
+            247264 656912
+            247264 696922
+            260077 709735
+            260077 786131
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            260077 786131
+            270513 796567
+            270513 838580
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            496623 728350
+            496623 715902
+            477041 696320
+            321530 696320
+            264693 639483
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            301180 838580
+            270513 838580
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            521520 728350
+            496623 728350
+          )
+        )
+        (via via0 260077 786131
+        )
+        (via via0 264693 639483
+        )
+      )
+      (net "SYS_FAULT_N"
+        (wire
+          (path TopLayer 6000
+            260403 728350
+            253946 734807
+            238811 734807
+            238811 734808
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            238811 734808
+            301180 797177
+            301180 801180
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            285300 728350
+            260403 728350
+          )
+        )
+        (via via0 238811 734808
+        )
+      )
+      (net "BUCK_PG"
+        (wire
+          (path BottomLayer 6000
+            856150 925200
+            856170 925200
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 6000
+            789350 816900
+            789370 816930
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 6000
+            789350 816900
+            856150 925200
+          )
+          (type protect)
+        )
+      )
+      (net "DUT_ILIM"
+        (wire
+          (path BottomLayer 6000
+            1230180 314960
+            1230180 340987
+          )
+        )
+        (wire
+          (path Inner2 6000
+            1240057 442177
+            1240057 515045
+            1224773 530329
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1224773 530329
+            1215707 539395
+            1215707 561020
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1185040 561020
+            1215707 561020
+          )
+        )
+        (via via0 1224773 530329
+        )
+        (via via0 1240057 442177
+        )
+        (wire
+          (path TopLayer 6000
+            1252491 374396
+            1240057 386830
+            1240057 442177
+          )
+        )
+        (via via0 1252491 374396
+        )
+        (wire
+          (path BottomLayer 6000
+            1230180 340987
+            1252491 363298
+            1252491 374396
+          )
+        )
+      )
+      (net "DUT_EN"
+        (wire
+          (path BottomLayer 6000
+            1109407 598420
+            1109407 637655
+            1077717 669345
+            1077717 747284
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1062990 1013780
+            1062990 762011
+            1077717 747284
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1048073 598420
+            1048073 371087
+            1104200 314960
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1078740 598420
+            1109407 598420
+          )
+        )
+        (via via0 1077717 747284
+        )
+        (wire
+          (path BottomLayer 6000
+            1078740 598420
+            1048073 598420
+          )
+        )
+      )
+      (net "DUT_FAULT_N"
+        (wire
+          (path TopLayer 6000
+            1043310 981143
+            1044966 979487
+            1044966 601288
+            1116002 530252
+            1123676 530252
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1124313 530252
+            1124313 496206
+            1142120 478399
+            1173251 478399
+            1188558 493706
+            1302308 493706
+            1313446 482568
+            1313446 442683
+            1299070 428307
+            1287400 428307
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1123676 530252
+            1124313 530252
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1124313 530252
+            1148524 554463
+            1148524 570810
+            1176134 598420
+            1185040 598420
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1043310 1013780
+            1043310 981143
+          )
+        )
+        (via via0 1123676 530252
+        )
+        (wire
+          (path BottomLayer 6000
+            1287400 403410
+            1287400 428307
+          )
+        )
+      )
+      (net "CAN_STB"
+        (wire
+          (path TopLayer 6000
+            1082680 1013780
+            1082680 927900
+            1186973 823607
+            1207699 823607
+          )
+        )
+        (wire
+          (path Inner2 6000
+            1391519 1010538
+            1391519 1003479
+            1211647 823607
+            1207699 823607
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1391519 1010538
+            1391519 970491
+            1401380 960630
+          )
+        )
+        (via via0 1391519 1010538
+        )
+        (via via0 1207699 823607
+        )
+        (wire
+          (path BottomLayer 6000
+            1328740 905380
+            1328740 930277
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1328740 930277
+            1371027 930277
+            1401380 960630
+          )
+        )
+      )
+      (net "LIN_EN"
+        (wire
+          (path BottomLayer 6000
+            1488299.500000000000000000000000 702775.500000000000000000000000
+            1553752 768228
+            1553752 786118
+            1535880 803990
+            1535880 859972
+            1524634 871218
+            1484777 871218
+            1428575 927420
+            1428575 986716
+            1412536 1002755
+            1412536 1019467
+            1396751 1035252
+            1380039 1035252
+            1350532 1064759
+            1249472 1064759
+            1159756 1154475
+            1095283 1154475
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1488299.500000000000000000000000 702775.500000000000000000000000
+            1490750 700325
+            1490750 677370
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1353507 767720
+            1353507 756050
+            1371983 737574
+            1453501 737574
+            1488299.500000000000000000000000 702775.500000000000000000000000
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1102360 1013780
+            1102360 1147398
+            1095283 1154475
+          )
+        )
+        (via via0 1095283 1154475
+        )
+        (wire
+          (path BottomLayer 6000
+            1328610 767720
+            1353507 767720
+          )
+        )
+      )
+      (net "LIN_TX"
+        (wire
+          (path Inner2 6000
+            1569547 726263
+            1611842 683968
+            1611842 510222
+            1592178 490558
+            1324963 490558
+            1296543 518978
+            1296543 575716
+            1170521 701738
+            1166333 701738
+            1123521 744550
+            1123521 917062
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1141730 1013780
+            1141730 935271
+            1123521 917062
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1569547 726263
+            1590750 705060
+            1590750 677370
+          )
+        )
+        (via via0 1569547 726263
+        )
+        (via via0 1123521 917062
+        )
+        (wire
+          (path BottomLayer 6000
+            1303713 836610
+            1303713 746537
+            1324694 725556
+            1448469 725556
+            1460958 713067
+            1460958 651328
+            1482324 629962
+            1549576 629962
+            1590750 671136
+            1590750 677370
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1328610 836610
+            1303713 836610
+          )
+        )
+      )
+      (net "SPI_SCK_MCU"
+        (wire
+          (path Inner2 6000
+            1433117 242008
+            1410535 264590
+            1395393 264590
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1361811 375098
+            1328809 342096
+            1328809 296064
+            1360283 264590
+            1395393 264590
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1427030 718500
+            1451927 718500
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1289370 492120
+            1322007 492120
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1361811 375098
+            1361811 452316
+            1322007 492120
+          )
+        )
+        (via via0 1361811 375098
+        )
+        (via via0 1395393 264590
+        )
+        (via via0 1433117 242008
+        )
+        (wire
+          (path BottomLayer 6000
+            1553514 273684
+            1553514 270999
+            1516930 234415
+            1440710 234415
+            1433117 242008
+          )
+        )
+        (via via0 1553514 273684
+        )
+        (wire
+          (path TopLayer 6000
+            1451927 718500
+            1451927 706830
+            1479769 678988
+            1523343 678988
+            1540166 662165
+            1540166 611694
+            1554017 597843
+            1554017 274187
+            1553514 273684
+          )
+        )
+      )
+      (net "SPI_MOSI"
+        (wire
+          (path BottomLayer 6000
+            168110 801180
+            150147 819143
+            150147 1089862
+            340056 1279771
+            360123 1279771
+            424783 1344431
+            518633 1344431
+            531720 1331344
+            778832 1331344
+            781168 1329008
+            826308 1329008
+            841731 1344431
+            1498707 1344431
+            1530256 1312882
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1511247 925200
+            1530256 944209
+            1530256 1312882
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1486350 925200
+            1511247 925200
+          )
+        )
+        (via via0 1530256 1312882
+        )
+      )
+      (net "SPI_MOSI_MCU"
+        (wire
+          (path TopLayer 6000
+            1427030 925200
+            1427030 899173
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1427030 899173
+            1414615 899173
+            1410197 894755
+          )
+        )
+        (wire
+          (path Inner2 6000
+            1503126 560284
+            1503126 587337
+            1440390 650073
+            1440390 864562
+            1410197 894755
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1289370 531490
+            1256733 531490
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1538493 222214
+            1483215 222214
+            1419822 285607
+            1380194 285607
+            1261074 404727
+            1261074 450883
+            1256733 455224
+            1256733 531490
+          )
+        )
+        (via via0 1538493 222214
+        )
+        (wire
+          (path Inner2 6000
+            1506896 340003
+            1529020 317879
+            1529020 231687
+            1538493 222214
+          )
+        )
+        (via via0 1506896 340003
+        )
+        (wire
+          (path TopLayer 6000
+            1503126 560284
+            1522533 540877
+            1522533 355640
+            1506896 340003
+          )
+        )
+        (via via0 1503126 560284
+        )
+        (via via0 1410197 894755
+        )
+      )
+      (net "SPI_MISO"
+        (wire
+          (path BottomLayer 6000
+            68110 701180
+            28687 661757
+            28687 385085
+            73654 340118
+            84816 340118
+            107048 317886
+            107048 306931
+            155390 258589
+            256306 258589
+            264120 250775
+            653354 250775
+            659032 256453
+            831869 256453
+            841371 246951
+            890823 246951
+            905161 261289
+            1012387 261289
+            1030103 243573
+            1404960 243573
+            1424411 263024
+            1485081 263024
+            1600631 378574
+            1711128 378574
+          )
+        )
+        (via via0 1711128 378574
+        )
+        (wire
+          (path TopLayer 6000
+            1663520 718500
+            1663520 666095
+            1711128 618487
+            1711128 378574
+          )
+        )
+      )
+      (net "SPI_MISO_MCU"
+        (wire
+          (path TopLayer 6000
+            1289370 511810
+            1333439 511810
+          )
+        )
+        (wire
+          (path Inner2 6000
+            1333439 511810
+            1517290 511810
+            1587168 581688
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1604200 718500
+            1553171 667471
+            1553171 615685
+            1587168 581688
+          )
+        )
+        (via via0 1333439 511810
+        )
+        (via via0 1587168 581688
+        )
+      )
+      (net "SPI_CS0"
+        (wire
+          (path TopLayer 6000
+            1830840 229883
+            1715127 114170
+            1670743 114170
+            1634250 77677
+            1634250 50894
+            1602307 18951
+            366254 18951
+            339797 45408
+            339797 88069
+            311223 116643
+            268541 116643
+            126379 258805
+            55373 258805
+            28746 285432
+            28746 516986
+            68940 557180
+            80032 557180
+            108309 585457
+            108309 641379
+            168110 701180
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1830840 255910
+            1830840 229883
+          )
+        )
+      )
+      (net "SPI_CS0_MCU"
+        (wire
+          (path TopLayer 6000
+            1771520 255910
+            1746623 255910
+          )
+        )
+        (wire
+          (path Inner2 6000
+            1507965 255910
+            1500850 263025
+            1432856 263025
+            1322007 373874
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1507965 255910
+            1511208 252667
+            1743380 252667
+            1746623 255910
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1322007 373874
+            1322007 472440
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1289370 472440
+            1322007 472440
+          )
+        )
+        (via via0 1322007 373874
+        )
+        (via via0 1507965 255910
+        )
+      )
+      (net "SPI_CS1"
+        (wire
+          (path BottomLayer 6000
+            299615 545946
+            297629 547932
+            121358 547932
+            68110 601180
+          )
+        )
+        (via via0 299615 545946
+        )
+        (wire
+          (path TopLayer 6000
+            541210 649610
+            541210 623359
+            487211 569360
+            323029 569360
+            299615 545946
+          )
+        )
+      )
+      (net "SPI_CS1_MCU"
+        (wire
+          (path TopLayer 6000
+            600530 649610
+            625427 649610
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            679130 629920
+            645117 629920
+            625427 649610
+          )
+        )
+      )
+      (net "UART_TX"
+        (wire
+          (path TopLayer 6000
+            403540 634683
+            355578 634683
+            272732 551837
+            118767 551837
+            68110 501180
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            403540 659580
+            403540 634683
+          )
+        )
+      )
+      (net "UART_TX_MCU"
+        (wire
+          (path TopLayer 6000
+            403540 600260
+            502689 699409
+            538633 699409
+            551180 711956
+            551180 745098
+            560731 754649
+            613736 754649
+            640035 728350
+            679130 728350
+          )
+        )
+      )
+      (net "UART_RX"
+        (wire
+          (path BottomLayer 6000
+            168110 501180
+            168110 497787
+            258952 406945
+            274083 406945
+            340321 340707
+            482362 340707
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            521650 393830
+            521650 368933
+          )
+        )
+        (via via0 482362 340707
+        )
+        (wire
+          (path TopLayer 6000
+            521650 368933
+            509723 368933
+            482362 341572
+            482362 340707
+          )
+        )
+      )
+      (net "UART_RX_MCU"
+        (wire
+          (path Inner2 6000
+            781687 706858
+            799152 689393
+            799152 580680
+            786841 568369
+            786841 523558
+            570024 306741
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            679130 708660
+            779885 708660
+            781687 706858
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            521650 334510
+            521650 309613
+          )
+        )
+        (via via0 781687 706858
+        )
+        (via via0 570024 306741
+        )
+        (wire
+          (path TopLayer 6000
+            521650 309613
+            567152 309613
+            570024 306741
+          )
+        )
+      )
+      (net "UART_CTS"
+        (wire
+          (path TopLayer 6000
+            324670 393700
+            299773 393700
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            168110 401180
+            188714 380576
+            286649 380576
+            299773 393700
+          )
+        )
+      )
+      (net "UART_CTS_MCU"
+        (wire
+          (path TopLayer 6000
+            383990 393700
+            359093 393700
+          )
+        )
+        (wire
+          (path Inner2 6000
+            921215 559274
+            921215 274196
+            888909 241890
+            888909 222440
+            929883 181466
+            929883 92562
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            447207 120856
+            448346 119717
+            491669 119717
+            534250 77136
+            534250 50633
+            565166 19717
+            902664 19717
+            929883 46936
+            929883 92562
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            921215 559274
+            862415 559274
+          )
+        )
+        (wire
+          (path Inner2 6000
+            799983 734768
+            862415 672336
+            862415 559274
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            799983 734768
+            767031 767720
+            679130 767720
+          )
+        )
+        (via via0 799983 734768
+        )
+        (via via0 862415 559274
+        )
+        (via via0 921215 559274
+        )
+        (via via0 929883 92562
+        )
+        (via via0 447207 120856
+        )
+        (wire
+          (path TopLayer 6000
+            329120 193268
+            329120 156099
+            365502 119717
+            446068 119717
+            447207 120856
+          )
+        )
+        (via via0 329120 193268
+        )
+        (wire
+          (path BottomLayer 6000
+            247599 237573
+            284815 237573
+            329120 193268
+          )
+        )
+        (via via0 247599 237573
+        )
+        (wire
+          (path TopLayer 6000
+            359093 393700
+            359093 382030
+            334709 357646
+            282394 357646
+            247599 322851
+            247599 237573
+          )
+        )
+      )
+      (net "I2C_SCL"
+        (wire
+          (path TopLayer 6000
+            68110 301180
+            118111 351181
+            118111 406248
+            167208 455345
+            281548 455345
+            357833 531630
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            679130 610230
+            683392 614492
+            736221 614492
+            759356 591357
+            773678 591357
+          )
+        )
+        (wire
+          (path Inner2 6000
+            68110 301180
+            107433 340503
+            183948 340503
+            259882 264569
+            259882 255497
+            265159 250220
+            422203 250220
+            448783 276800
+            448783 357460
+            639747 548424
+            736221 548424
+            773678 585881
+            773678 591357
+          )
+        )
+        (via via0 773678 591357
+        )
+        (wire
+          (path TopLayer 6000
+            383860 531630
+            357833 531630
+          )
+        )
+      )
+      (net "I2C_SDA"
+        (wire
+          (path Inner2 6000
+            168110 301180
+            168110 287340
+            238894 216556
+            348410 216556
+            351424 219570
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            807857 559663
+            774055 559663
+            731243 602475
+            713832 602475
+            701907 590550
+            679130 590550
+          )
+        )
+        (wire
+          (path Inner2 6000
+            807857 559663
+            807857 504399
+            777825 474367
+            777825 409988
+            812451 375362
+            812451 349593
+            698294 235436
+            697339 235436
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            351424 219570
+            367290 235436
+            697339 235436
+          )
+        )
+        (via via0 697339 235436
+        )
+        (via via0 807857 559663
+        )
+        (wire
+          (path Inner2 6000
+            562611 441094
+            553027 441094
+            461345 349412
+            461345 315574
+            472542 304377
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            452760 472570
+            484236 441094
+            562611 441094
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            472542 304377
+            472542 280414
+            411698 219570
+            351424 219570
+          )
+        )
+        (via via0 351424 219570
+        )
+        (via via0 472542 304377
+        )
+        (via via0 562611 441094
+        )
+      )
+      (net "LIN_RX"
+        (wire
+          (path Inner2 6000
+            1109146 962690
+            1158999 912837
+            1158999 726067
+            1171311 713755
+            1190892 713755
+            1365380 539267
+            1511832 539267
+            1532682 560117
+            1532682 579493
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1532682 579493
+            1515777 579493
+            1440750 654520
+            1440750 677370
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1663390 728480
+            1635072 700162
+            1635072 655521
+            1582923 603372
+            1556561 603372
+            1532682 579493
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1122050 1013780
+            1122050 975594
+            1109146 962690
+          )
+        )
+        (via via0 1109146 962690
+        )
+        (via via0 1532682 579493
+        )
+      )
+      (net "GPIO_PE1"
+        (wire
+          (path TopLayer 6000
+            646493 511810
+            646493 492309
+            571984 417800
+            568429 417800
+            556117 405488
+            556117 388078
+            570277 373918
+            570278 373918
+            570278 339239
+          )
+        )
+        (wire
+          (path Inner2 6000
+            570278 339239
+            484250 253211
+            484250 164170
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            679130 511810
+            646493 511810
+          )
+        )
+        (via via0 570278 339239
+        )
+      )
+      (net "GPIO_PE0"
+        (wire
+          (path TopLayer 6000
+            711767 531490
+            741857 501400
+            741857 477986
+            663423 399552
+            663423 329453
+            559937 225967
+            446047 225967
+            384250 164170
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            679130 531490
+            711767 531490
+          )
+        )
+      )
+      (net "GPIO_PB9"
+        (wire
+          (path TopLayer 6000
+            284250 1410630
+            271564 1423316
+            218429 1423316
+            206118 1411005
+            206118 1393024
+            18964 1205870
+            18964 776820
+            43087 752697
+          )
+        )
+        (wire
+          (path Inner2 6000
+            267657 427962
+            201921 362226
+            151932 362226
+            110263 403895
+            110263 414855
+            78998 446120
+            68097 446120
+            29172 485045
+            29172 738782
+            43087 752697
+          )
+        )
+        (via via0 43087 752697
+        )
+        (via via0 267657 427962
+        )
+        (wire
+          (path TopLayer 6000
+            679130 551180
+            627762 551180
+            610582 534000
+            596457 534000
+            585472 523015
+            585472 490587
+            570650 475765
+            518155 475765
+            495815 498105
+            351577 498105
+            281434 427962
+            267657 427962
+          )
+        )
+      )
+      (net "GPIO_PD7"
+        (wire
+          (path Inner2 6000
+            755174 681877
+            755174 770638
+            398697 1127115
+            380061 1127115
+            354783 1152393
+            354783 1235053
+            484250 1364520
+            484250 1410630
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            679130 688980
+            748071 688980
+            755174 681877
+          )
+        )
+        (via via0 755174 681877
+        )
+      )
+      (net "GPIO_PD2"
+        (wire
+          (path Inner2 6000
+            502777 1322879
+            550155 1275501
+            550155 1023032
+            746417 826770
+            750020 826770
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            584250 1410630
+            570263 1410630
+            502777 1343144
+            502777 1322879
+          )
+        )
+        (via via0 502777 1322879
+        )
+        (wire
+          (path TopLayer 6000
+            679150 787400
+            679130 787400
+          )
+          (type protect)
+        )
+        (via via0 750020 826770
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            710630 787400
+            750020 826770
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            679150 787400
+            710630 787400
+          )
+          (type protect)
+        )
+      )
+      (net "CAN_TX"
+        (wire
+          (path TopLayer 6000
+            679130 807090
+            474986 807090
+            434132 847944
+            185746 847944
+          )
+        )
+        (wire
+          (path Inner2 6000
+            167806 1294942
+            147405 1274541
+            147405 886285
+            185746 847944
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            167806 1294942
+            167806 1354757
+            215348 1402299
+            227134 1402299
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            721821 1283439
+            729051 1290669
+            1267251 1290669
+            1392570 1165350
+            1401380 1165350
+          )
+        )
+        (via via0 721821 1283439
+        )
+        (wire
+          (path Inner2 6000
+            619311 1458904
+            635160 1443055
+            635160 1370100
+            721821 1283439
+          )
+        )
+        (via via0 619311 1458904
+        )
+        (wire
+          (path TopLayer 6000
+            285129 1341937
+            478424 1341937
+            528703 1392216
+            528703 1418018
+            569589 1458904
+            619311 1458904
+          )
+        )
+        (via via0 285129 1341937
+        )
+        (wire
+          (path Inner2 6000
+            227134 1402299
+            285129 1344304
+            285129 1341937
+          )
+        )
+        (via via0 227134 1402299
+        )
+        (via via0 167806 1294942
+        )
+        (via via0 185746 847944
+        )
+      )
+      (net "CAN_RX"
+        (wire
+          (path TopLayer 6000
+            679150 826800
+            679130 826770
+          )
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 6000
+            1551350 1165400
+            1551380 1165350
+          )
+          (type protect)
+        )
+        (via via0 1551350 1216580
+          (type protect)
+        )
+        (via via0 777560 842520
+          (type protect)
+        )
+        (wire
+          (path BottomLayer 6000
+            1551350 1216580
+            1551350 1165400
+          )
+          (type protect)
+        )
+        (wire
+          (path Inner2 6000
+            777560 842520
+            1551350 1216580
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            769690 850390
+            777560 842520
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            740160 850390
+            769690 850390
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            716540 826770
+            740160 850390
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            679150 826800
+            716540 826770
+          )
+          (type protect)
+        )
+      )
+      (net "GPIO_PC10"
+        (wire
+          (path Inner2 6000
+            384250 1510630
+            431170 1463710
+            494677 1463710
+            530177 1428210
+            530177 1395715
+            752884 1173008
+            752884 886876
+            765770 873990
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            679150 885800
+            679130 885830
+          )
+          (type protect)
+        )
+        (via via0 765770 873990
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            761810 870080
+            765770 873990
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            720470 870080
+            761810 870080
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            704720 885830
+            720470 870080
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            679150 885800
+            704720 885830
+          )
+          (type protect)
+        )
+      )
+      (net "GPIO_PA12"
+        (wire
+          (path Inner2 6000
+            484250 1510630
+            529456 1555836
+            602146 1555836
+            628703 1529279
+            628703 1503020
+            671093 1460630
+            697346 1460630
+            734250 1423726
+            734250 1356787
+            796626 1294411
+            796626 1172661
+            784195 1160230
+            784195 1128503
+            793877 1118821
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            787400 1046417
+            793877 1052894
+            793877 1118821
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            787400 1013780
+            787400 1046417
+          )
+        )
+        (via via0 793877 1118821
+        )
+      )
+      (net "GPIO_PC9"
+        (wire
+          (path Inner2 6000
+            684250 1410630
+            684250 1351822
+            775570 1260502
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            887038 1112582
+            887038 1149034
+            775570 1260502
+          )
+        )
+        (via via0 775570 1260502
+        )
+        (via via0 887038 1112582
+        )
+        (wire
+          (path TopLayer 6000
+            885820 1013780
+            885820 1111364
+            887038 1112582
+          )
+        )
+      )
+      (net "GPIO_PC8"
+        (wire
+          (path TopLayer 6000
+            684250 1510630
+            731522 1463358
+            731522 1378654
+            780688 1329488
+            892851 1329488
+            945334 1277005
+            945334 1183876
+            931416 1169958
+            931416 1130817
+            908055 1107456
+            908055 1048962
+            905510 1046417
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            905510 1013780
+            905510 1046417
+          )
+        )
+      )
+      (net "GPIO_PB15"
+        (wire
+          (path Inner2 6000
+            1087362 1216883
+            1032744 1271501
+            1032744 1460630
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1032744 1460630
+            934250 1460630
+            884250 1510630
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1161420 1013780
+            1161420 1046417
+          )
+        )
+        (via via0 1032744 1460630
+        )
+        (via via0 1087362 1216883
+        )
+        (wire
+          (path TopLayer 6000
+            1161420 1046417
+            1116958 1090879
+            1116958 1187287
+            1087362 1216883
+          )
+        )
+      )
+      (net "GPIO_PB14"
+        (wire
+          (path Inner2 6000
+            1179012 1060417
+            1179012 1100600
+            1083746 1195866
+            1078657 1195866
+            884250 1390273
+            884250 1410630
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1181100 1013780
+            1181100 1058329
+            1179012 1060417
+          )
+        )
+        (via via0 1179012 1060417
+        )
+      )
+      (net "GPIO_PB13"
+        (wire
+          (path TopLayer 6000
+            984250 1510630
+            984250 1479402
+            1034249 1429403
+            1034250 1429403
+            1034250 1397598
+            1155822 1276026
+            1175756 1276026
+            1205513 1246269
+            1205513 1217489
+            1222167 1200835
+            1222167 1138292
+            1200790 1116915
+            1200790 1013780
+          )
+        )
+      )
+      (net "GPIO_PB12"
+        (wire
+          (path TopLayer 6000
+            1084250 1510630
+            1139466 1455414
+            1139466 1343541
+            1248257 1234750
+            1248257 1216551
+            1234187 1202481
+            1234187 1060134
+            1220470 1046417
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1220470 1013780
+            1220470 1046417
+          )
+        )
+      )
+      (net "GPIO_PB11"
+        (wire
+          (path TopLayer 6000
+            1289370 944880
+            1256733 944880
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1407302 1055741
+            1444745 1055741
+            1528708 1139704
+            1528708 1278125
+            1551836 1301253
+            1551836 1371414
+            1539547 1383703
+            1539547 1465927
+            1584250 1510630
+          )
+        )
+        (via via0 1407302 1055741
+        )
+        (wire
+          (path TopLayer 6000
+            1256733 944880
+            1256733 969899
+            1342575 1055741
+            1407302 1055741
+          )
+        )
+      )
+      (net "GPIO_PE15"
+        (wire
+          (path TopLayer 6000
+            1289370 866140
+            1342734 866140
+            1350806 858068
+            1405987 858068
+            1456690 908771
+            1456690 1021568
+            1502945 1067823
+            1502945 1244274
+            1450182 1297037
+            1434360 1297037
+            1331300 1400097
+            1331300 1463580
+            1284250 1510630
+          )
+        )
+      )
+      (net "GPIO_PE14"
+        (wire
+          (path TopLayer 6000
+            1289370 846460
+            1256733 846460
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1337400 1146351
+            1244639 1053590
+            1244639 858554
+            1256733 846460
+          )
+        )
+        (wire
+          (path Inner2 6000
+            1384250 1510630
+            1428985 1465895
+            1428985 1322091
+            1337400 1230506
+            1337400 1146351
+          )
+        )
+        (via via0 1337400 1146351
+        )
+      )
+      (net "GPIO_PE12"
+        (wire
+          (path TopLayer 6000
+            1384250 1410630
+            1451053 1343827
+            1529153 1343827
+            1557692 1315288
+            1557692 1245225
+            1572393 1230524
+            1572393 965567
+            1478486 871660
+            1446257 871660
+            1420334 845737
+            1374851 845737
+            1336204 807090
+            1289370 807090
+          )
+        )
+      )
+      (net "GPIO_PE9"
+        (wire
+          (path Inner2 6000
+            1222420 744060
+            1222420 776031
+            1600033 1153644
+            1600033 1394847
+            1584250 1410630
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1289350 748000
+            1289370 748030
+          )
+          (type protect)
+        )
+        (via via0 1222420 744060
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            1289350 748000
+            1222420 744060
+          )
+          (type protect)
+        )
+      )
+      (net "GPIO_PE8"
+        (wire
+          (path TopLayer 6000
+            1628376 770347
+            1606436 748407
+            1411284 748407
+            1385652 722775
+            1329047 722775
+            1323472 728350
+            1289370 728350
+          )
+        )
+        (wire
+          (path Inner2 6000
+            1284250 1410630
+            1334250 1460630
+            1334250 1524192
+            1365201 1555143
+            1503052 1555143
+            1534250 1523945
+            1534250 1497123
+            1566763 1464610
+            1693226 1464610
+            1729112 1428724
+            1729112 989644
+            1667208 927740
+            1667208 846485
+          )
+        )
+        (via via0 1628376 770347
+        )
+        (wire
+          (path BottomLayer 6000
+            1667208 846485
+            1667208 809179
+            1628376 770347
+          )
+        )
+        (via via0 1667208 846485
+        )
+      )
+      (net "GPIO_PE7"
+        (wire
+          (path Inner2 6000
+            984250 1410630
+            984250 1442479
+            1023663 1481892
+            1041653 1481892
+            1062915 1460630
+            1097757 1460630
+            1128811 1429576
+            1128811 1370588
+            1120347 1362124
+            1120347 1344714
+            1134249 1330812
+            1134250 1330812
+            1134250 1318474
+            1226529 1226195
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1448684 1095247
+            1423029 1120902
+            1331822 1120902
+            1226529 1226195
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1448684 1095247
+            1448684 1047295
+            1435371 1033982
+          )
+        )
+        (wire
+          (path Inner2 6000
+            1226360 708700
+            1201116 733944
+            1201116 786414
+            1435371 1020669
+            1435371 1033982
+          )
+        )
+        (via via0 1435371 1033982
+        )
+        (via via0 1448684 1095247
+        )
+        (via via0 1226529 1226195
+        )
+        (wire
+          (path TopLayer 6000
+            1289350 708700
+            1289370 708660
+          )
+          (type protect)
+        )
+        (via via0 1226360 708700
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            1289350 708700
+            1226360 708700
+          )
+          (type protect)
+        )
+      )
+      (net "GPIO_PB2"
+        (wire
+          (path Inner2 6000
+            1501397 399938
+            1661058 399938
+            1730572 469452
+            1730572 784088
+            1696778 817882
+            1696778 905561
+            1774065 982848
+            1774065 1400767
+            1753697 1421135
+            1753697 1552676
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1184250 1410630
+            1239797 1466177
+            1403072 1466177
+            1434250 1497355
+            1434250 1524140
+            1465193 1555083
+            1751290 1555083
+            1753697 1552676
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1289370 629920
+            1322007 629920
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1322007 629920
+            1322007 552717
+            1341316 533408
+            1342380 533408
+            1388438 487350
+            1388438 441005
+            1429505 399938
+            1501397 399938
+          )
+        )
+        (via via0 1753697 1552676
+        )
+        (via via0 1501397 399938
+        )
+      )
+      (net "GPIO_PB1"
+        (wire
+          (path Inner2 6000
+            1143680 610200
+            1134291 610200
+            1093841 569750
+            1093841 519553
+            1231474 381920
+            1231474 365691
+            1243785 353380
+            1274112 353380
+            1386934 240558
+            1404846 240558
+            1404846 240557
+            1481233 164170
+            1484250 164170
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1289350 610200
+            1289370 610230
+          )
+          (type protect)
+        )
+        (via via0 1143680 610200
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            1175200 641730
+            1143680 610200
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            1234250 641730
+            1175200 641730
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            1253940 622050
+            1234250 641730
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            1253940 610240
+            1253940 622050
+          )
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            1289350 610200
+            1253940 610240
+          )
+          (type protect)
+        )
+      )
+      (net "GPIO_PB0"
+        (wire
+          (path BottomLayer 6000
+            1003681 240272
+            1035330 208623
+            1120969 208623
+            1129964 199628
+            1147375 199628
+            1156370 208623
+            1339797 208623
+            1384250 164170
+          )
+        )
+        (wire
+          (path Inner2 6000
+            1003681 240272
+            1001724 242229
+            1001724 498754
+            1134194 631224
+            1177766 631224
+            1226360 582630
+          )
+        )
+        (via via0 1003681 240272
+        )
+        (wire
+          (path TopLayer 6000
+            1289350 590500
+            1289370 590550
+          )
+          (type protect)
+        )
+        (via via0 1226360 582630
+          (type protect)
+        )
+        (wire
+          (path TopLayer 6000
+            1289350 590500
+            1226360 582630
+          )
+          (type protect)
+        )
+      )
+      (net "GPIO_PC5"
+        (wire
+          (path BottomLayer 6000
+            1138669 220645
+            1510340 220645
+            1566815 164170
+            1584250 164170
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1084777 628482
+            1151764 561495
+            1242765 561495
+            1252130 570860
+            1289370 570860
+          )
+        )
+        (wire
+          (path Inner2 6000
+            1138669 220645
+            1137164 219140
+            995032 219140
+            982558 231614
+            982558 526263
+            1084777 628482
+          )
+        )
+        (via via0 1084777 628482
+        )
+        (via via0 1138669 220645
+        )
+      )
+      (net "GPIO_PA3"
+        (wire
+          (path TopLayer 6000
+            1220470 370903
+            1237994 353379
+            1258392 353379
+            1434250 177521
+            1434250 114170
+            1484250 64170
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1220470 403540
+            1220470 370903
+          )
+        )
+      )
+      (net "GPIO_PA2"
+        (wire
+          (path TopLayer 6000
+            1384250 64170
+            1338536 109884
+            1338536 179557
+            1161420 356673
+            1161420 403540
+          )
+        )
+      )
+      (net "GPIO_PA1"
+        (wire
+          (path Inner2 6000
+            1141731 441741
+            1219457 364015
+            1219457 360713
+            1239765 340405
+            1239765 108655
+            1284250 64170
+          )
+        )
+        (via via0 1141731 441741
+        )
+        (wire
+          (path TopLayer 6000
+            1141730 403540
+            1141730 441741
+            1141731 441741
+          )
+        )
+      )
+      (net "GPIO_PA0"
+        (wire
+          (path TopLayer 6000
+            1122050 403540
+            1122050 370903
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1284250 164170
+            1191364 257056
+            1166925 257056
+            1148395 275586
+            1148395 344558
+            1122050 370903
+          )
+        )
+      )
+      (net "GPIO_PF2"
+        (wire
+          (path TopLayer 6000
+            1102360 403540
+            1102360 370903
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1184250 64170
+            1229172 109092
+            1229172 182601
+            1166734 245039
+            1161468 245039
+            1136164 270343
+            1136164 337099
+            1102360 370903
+          )
+        )
+      )
+      (net "GPIO_PC3"
+        (wire
+          (path TopLayer 6000
+            1082680 403540
+            1082680 313061
+            1117652 278089
+            1117652 211940
+            1165422 164170
+            1184250 164170
+          )
+        )
+      )
+      (net "GPIO_PC2"
+        (wire
+          (path TopLayer 6000
+            1062990 403540
+            1062990 305277
+            1051134 293421
+            1051134 197286
+            1084250 164170
+          )
+        )
+      )
+      (net "GPIO_PC1"
+        (wire
+          (path TopLayer 6000
+            1043310 403540
+            1043310 370903
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1043310 370903
+            1039117 366710
+            1039117 109303
+            1084250 64170
+          )
+        )
+      )
+      (net "GPIO_PC0"
+        (wire
+          (path TopLayer 6000
+            1023620 403540
+            1023620 370903
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            984250 164170
+            1024698 204618
+            1024698 369825
+            1023620 370903
+          )
+        )
+      )
+      (net "GPIO_PF1"
+        (wire
+          (path TopLayer 6000
+            984250 64170
+            984250 80693
+            939470 125473
+            939470 240577
+            984250 285357
+            984250 403540
+          )
+        )
+      )
+      (net "GPIO_PF10"
+        (wire
+          (path TopLayer 6000
+            884250 164170
+            888827 168747
+            888827 286147
+            944880 342200
+            944880 403540
+          )
+        )
+      )
+      (net "GPIO_PF9"
+        (wire
+          (path TopLayer 6000
+            884250 64170
+            839230 109190
+            839230 209971
+            841586 212327
+            841586 271653
+            925190 355257
+            925190 403540
+          )
+        )
+      )
+      (net "GPIO_PC15"
+        (wire
+          (path TopLayer 6000
+            784250 164170
+            784250 232588
+            905510 353848
+            905510 403540
+          )
+        )
+      )
+      (net "GPIO_PC14"
+        (wire
+          (path Inner2 6000
+            784250 64170
+            836755 116675
+            836755 207496
+            841586 212327
+            841586 320014
+            875556 353984
+          )
+        )
+        (via via0 875556 353984
+        )
+        (wire
+          (path TopLayer 6000
+            885820 403540
+            885820 364248
+            875556 353984
+          )
+        )
+      )
+      (net "GPIO_PC13"
+        (wire
+          (path TopLayer 6000
+            684250 64170
+            684250 84010
+            739781 139541
+            739781 188127
+            766781 215127
+            766781 236358
+            850205 319782
+            850205 358355
+            866140 374290
+            866140 403540
+          )
+        )
+      )
+      (net "GPIO_PE6"
+        (wire
+          (path TopLayer 6000
+            826770 403540
+            826770 334561
+            684250 192041
+            684250 164170
+          )
+        )
+      )
+      (net "GPIO_PE5"
+        (wire
+          (path TopLayer 6000
+            807080 403540
+            807080 380370
+            812483 374967
+            812483 349430
+            719506 256453
+            676533 256453
+            584250 164170
+          )
+        )
+      )
+      (net "GPIO_PE4"
+        (wire
+          (path BottomLayer 6000
+            910007 232810
+            838517 232810
+            829276 242051
+            798633 242051
+            734250 177668
+            734250 150939
+            691934 108623
+            628703 108623
+            584250 64170
+          )
+        )
+        (wire
+          (path Inner2 6000
+            957333 492599
+            957333 280136
+            910007 232810
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            787400 403540
+            787400 436177
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            957333 492599
+            805308 492599
+            778193 465484
+            778193 445384
+            787400 436177
+          )
+        )
+        (via via0 957333 492599
+        )
+        (via via0 910007 232810
+        )
+      )
+      (net "GPIO_PE3"
+        (wire
+          (path Inner2 6000
+            761010 358255
+            632760 230005
+            632760 149172
+            597758 114170
+            534250 114170
+            484250 64170
+          )
+        )
+        (via via0 761010 358255
+        )
+        (wire
+          (path TopLayer 6000
+            767710 403540
+            767710 364955
+            761010 358255
+          )
+        )
+      )
+      (net "GPIO_PE2"
+        (wire
+          (path Inner2 6000
+            384250 64170
+            420243 64170
+            470243 114170
+            497119 114170
+            533796 150847
+            533796 179090
+            704849 350143
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            748030 403540
+            748030 393324
+            704849 350143
+          )
+        )
+        (via via0 704849 350143
+        )
+      )
+      (net "CP_TX"
+        (wire
+          (path TopLayer 6000
+            574810 1281657
+            371664 1281657
+            348507 1258500
+          )
+        )
+        (wire
+          (path Inner2 6000
+            453678 989613
+            440431 1002860
+            409458 1002860
+            342601 1069717
+            342601 1252594
+            348507 1258500
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            574810 1253940
+            574810 1281657
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            506025 972436
+            530631 947830
+            594530 947830
+          )
+        )
+        (via via0 506025 972436
+        )
+        (wire
+          (path TopLayer 6000
+            453678 989613
+            470855 972436
+            506025 972436
+          )
+        )
+        (via via0 453678 989613
+        )
+        (via via0 348507 1258500
+        )
+      )
+      (net "PWR_LED_A"
+        (wire
+          (path BottomLayer 6000
+            1722570 1259840
+            1697673 1259840
+          )
+        )
+        (wire
+          (path TopLayer 6000
+            1663430 1228340
+            1638663 1228340
+          )
+        )
+        (via via0 1633701 1215488
+        )
+        (wire
+          (path TopLayer 6000
+            1638663 1228340
+            1638663 1220450
+            1633701 1215488
+          )
+        )
+        (wire
+          (path BottomLayer 6000
+            1697673 1259840
+            1697673 1248170
+            1664991 1215488
+            1633701 1215488
+          )
+        )
+      )
+    )
+  )
+)

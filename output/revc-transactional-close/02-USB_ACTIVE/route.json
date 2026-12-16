@@ -1,0 +1,39 @@
+{
+  "results": [
+    {
+      "net": "USB_ACTIVE",
+      "components": 3,
+      "message": "no path after 110 nodes"
+    }
+  ],
+  "wires": 841,
+  "vias": 218,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/revc-transactional-close/01-GPIO_PC1/route.ses",
+    "analysis": "output/revc-transactional-close/01-GPIO_PC1/analysis/report.json",
+    "destination": "output/revc-transactional-close/02-USB_ACTIVE/route.ses",
+    "negotiate": true,
+    "pitch": 0.05,
+    "net": [
+      "USB_ACTIVE"
+    ],
+    "iterations": 25,
+    "ripup_scope": "object",
+    "protect_repairs": true,
+    "release_seed_signals": false
+  },
+  "sourceHashes": {
+    "output/revc-transactional-close/01-GPIO_PC1/route.ses": "5e774322e16583d15d9eab33a938b70779aa7485ddb46e561787fccb1da075b1",
+    "output/revc-transactional-close/01-GPIO_PC1/analysis/report.json": "27742e7d9769635ea5800b5a886366e7d3e351ea2fbb4e2c676d47564658859b",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "2219820a9806b526650c71b163b1de63e7fb5fdbe926a295bee29ee922db6df6",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/board-geometry.json": "a6190e130266572054ff25608a985d975ba1705d9b3a52a109ba7ffa8e9d1838",
+    "design/revc-power-pours.json": "f71f9b948408f3273aa8f5405534a34b3f03813326bbdef1bd7912d5fdf557d6",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "7ccfe156ed3ebd65179b99ecb6820022beba029778223e7b8c43bce8b4840469"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "5e774322e16583d15d9eab33a938b70779aa7485ddb46e561787fccb1da075b1"
+}

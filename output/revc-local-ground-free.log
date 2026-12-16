@@ -1,0 +1,14 @@
+JTDI 2 no path after 723 nodes
+USB_RST_N 2 no path after 157 nodes
+UART_TX_MCU 2 no path after 70608 nodes
+UART_RTS_MCU 2 no path after 70609 nodes
+I2C_SCL 2 no path after 9234 nodes
+I2C_SDA 2 no path after 9231 nodes
+GPIO_PA11 2 no path after 322 nodes
+GPIO_PC7 2 no path after 154 nodes
+GPIO_PE14 2 ok
+GPIO_PE10 2 no path after 343 nodes
+GPIO_PB2 2 ok
+GPIO_PB0 2 no path after 68175 nodes
+CAN_TERM 2 no path after 380 nodes
+LIN_PULLUP 2 no path after 9832 nodes

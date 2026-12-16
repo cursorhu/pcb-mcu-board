@@ -1,0 +1,44 @@
+{
+  "passed": false,
+  "session": "output/revc-signal-first-routed/route.ses",
+  "viaCount": 209,
+  "issues": [
+    {
+      "check": "via_to_smd_clearance",
+      "via": 13,
+      "net": "GND",
+      "pad": "R15.2",
+      "copperToPadMm": 0.0194,
+      "holeToPadMm": 0.1718
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 14,
+      "net": "GND",
+      "pad": "R16.2",
+      "copperToPadMm": 0.02574,
+      "holeToPadMm": 0.17814
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 208,
+      "net": "PWR_LED_A",
+      "pad": "R40.2",
+      "copperToPadMm": 0.01472,
+      "holeToPadMm": 0.16712
+    }
+  ],
+  "minimumClearance": {
+    "via": 208,
+    "net": "PWR_LED_A",
+    "pad": "R40.2",
+    "copperToPadMm": 0.01472,
+    "holeToPadMm": 0.16712
+  },
+  "drillMapping": "via0 requires 24mil copper / 12mil drill; actual native imported dimensions remain mandatory",
+  "sourceHashes": {
+    "output/revc-signal-first-routed/route.ses": "06348ec0e559d5c9bef8ff7ba2caa7c652f0ccb1afa7179f71713b9d073de61e",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37"
+  }
+}

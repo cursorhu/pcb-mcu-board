@@ -1,0 +1,98 @@
+{
+  "passed": true,
+  "checkedPins": 100,
+  "gpioCount": 54,
+  "samePackagePinNames": true,
+  "libraryDatasheetDifferences": [],
+  "datasheetSha256": "cabefb21b47dc4c12494b3d9283e3ed1b83925036a65194580b8ebe68adeb71e",
+  "source": "ST DS12589 Rev2, Table12 package pins and Table13 alternate functions",
+  "selectedPart": "STM32G431VBT6",
+  "peripheralAssignments": [
+    {
+      "peripheral": "SPI1",
+      "af": 5,
+      "pins": {
+        "26": "SPI_CS0_MCU",
+        "27": "SPI_SCK_MCU",
+        "28": "SPI_MISO_MCU",
+        "29": "SPI_MOSI_MCU"
+      },
+      "sourcePages": [
+        60
+      ]
+    },
+    {
+      "peripheral": "USART1",
+      "af": 7,
+      "pins": {
+        "70": "MCU_CON_TX",
+        "71": "MCU_CON_RX"
+      },
+      "sourcePages": [
+        60
+      ]
+    },
+    {
+      "peripheral": "USART2",
+      "af": 7,
+      "pins": {
+        "85": "UART_CTS_MCU",
+        "86": "UART_RTS_MCU",
+        "87": "UART_TX_MCU",
+        "88": "UART_RX_MCU"
+      },
+      "sourcePages": [
+        64,
+        65
+      ]
+    },
+    {
+      "peripheral": "USART3 LIN",
+      "af": 7,
+      "pins": {
+        "55": "LIN_TX",
+        "56": "LIN_RX"
+      },
+      "sourcePages": [
+        65
+      ]
+    },
+    {
+      "peripheral": "FDCAN1",
+      "af": 9,
+      "pins": {
+        "82": "CAN_RX",
+        "83": "CAN_TX"
+      },
+      "sourcePages": [
+        64
+      ]
+    },
+    {
+      "peripheral": "I2C3",
+      "af": 8,
+      "pins": {
+        "67": "I2C_SCL",
+        "68": "I2C_SDA"
+      },
+      "sourcePages": [
+        63
+      ]
+    },
+    {
+      "peripheral": "SWD/JTAG",
+      "af": 0,
+      "pins": {
+        "76": "SWDIO_TMS",
+        "77": "SWCLK_TCK",
+        "78": "JTDI",
+        "90": "SWO_JTDO",
+        "91": "JNTRST"
+      },
+      "sourcePages": [
+        61,
+        62
+      ]
+    }
+  ]
+}

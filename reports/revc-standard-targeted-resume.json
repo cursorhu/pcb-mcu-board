@@ -1,0 +1,61 @@
+{
+  "base": "output/revc-routing-standard-resume/mixed.dsn",
+  "session": "output/revc-routing-standard/route.ses",
+  "sourceSha256": "989ee50cd344b3bec79e59291cd224dd50e8c58ca5fb60e4b295a8da4f37e2ce",
+  "resultSha256": "58f8f7f5e29334e56d28d410f36e40c0d0b818d557a719f7985e91d981f61193",
+  "movableWires": 592,
+  "movableVias": 199,
+  "droppedNets": [],
+  "rejectedVias": [
+    {
+      "net": "GND",
+      "padstack": "via0",
+      "x": 357.92,
+      "y": 672.381,
+      "type": null
+    },
+    {
+      "net": "GND",
+      "padstack": "via0",
+      "x": 574.712,
+      "y": 544.843,
+      "type": null
+    },
+    {
+      "net": "GND",
+      "padstack": "via0",
+      "x": 970.313,
+      "y": 1176.788,
+      "type": null
+    },
+    {
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1195.047,
+      "y": 1177.775,
+      "type": null
+    },
+    {
+      "net": "GND",
+      "padstack": "via0",
+      "x": 885.0840000000001,
+      "y": 746.813,
+      "type": null
+    },
+    {
+      "net": "+3V3",
+      "padstack": "via0",
+      "x": 306.094,
+      "y": 663.717,
+      "type": null
+    },
+    {
+      "net": "NRST",
+      "padstack": "via0",
+      "x": 1023.465,
+      "y": 1212.69,
+      "type": null
+    }
+  ],
+  "fixedCopperPolicy": "Current native seed retained; only ordinary normal session copper appended"
+}

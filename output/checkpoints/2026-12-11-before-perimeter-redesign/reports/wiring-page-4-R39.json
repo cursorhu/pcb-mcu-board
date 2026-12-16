@@ -1,0 +1,1 @@
+{"ok":true,"value":{"page":"69a845838e77b41d","pageName":"P4","pins":[{"ref":"R39","pin":"2","net":"LIN_RX","x":550,"y":-720,"endpointX":550,"endpointY":-740},{"ref":"R39","pin":"1","net":"+3V3","x":550,"y":-680,"endpointX":550,"endpointY":-660}]},"logs":[],"durationMs":1181}

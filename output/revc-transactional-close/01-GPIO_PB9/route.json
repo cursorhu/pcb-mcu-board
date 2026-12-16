@@ -1,0 +1,70 @@
+{
+  "results": [
+    {
+      "net": "GPIO_PB9",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_MOSI",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SWDIO_TMS",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 2,
+      "message": "ok"
+    }
+  ],
+  "wires": 831,
+  "vias": 209,
+  "pendingNets": [],
+  "ripCounts": {
+    "UART_CTS_MCU": 1,
+    "SPI_MOSI": 1,
+    "UART_RX_MCU": 1,
+    "SWDIO_TMS": 1,
+    "JNTRST": 1
+  },
+  "options": {
+    "session": "output/revc-via-repaired-refined/route.ses",
+    "analysis": "output/revc-via-repaired-refined/analysis/report.json",
+    "destination": "output/revc-transactional-close/01-GPIO_PB9/route.ses",
+    "negotiate": true,
+    "pitch": 0.05,
+    "net": [
+      "GPIO_PB9"
+    ],
+    "iterations": 25,
+    "ripup_scope": "object",
+    "protect_repairs": true,
+    "release_seed_signals": false
+  },
+  "sourceHashes": {
+    "output/revc-via-repaired-refined/route.ses": "d7b43b02f1861d6863ab80f965b868930b64a56e882c49fe22c52c96a4179faa",
+    "output/revc-via-repaired-refined/analysis/report.json": "1ba1d8d2c3b85722bd7d906de48c5e971852b47f7127b95319a91672fd88c62d",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "2219820a9806b526650c71b163b1de63e7fb5fdbe926a295bee29ee922db6df6",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/board-geometry.json": "a6190e130266572054ff25608a985d975ba1705d9b3a52a109ba7ffa8e9d1838",
+    "design/revc-power-pours.json": "f71f9b948408f3273aa8f5405534a34b3f03813326bbdef1bd7912d5fdf557d6",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "0ed20815ad6919e32d6ccebc07f34a47c54e12924a8032c33ad8b2991b63c91b"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "6d03528d3b8912c0b2ef24f70442090b8915eedb0890a54f4458bf7e4445fc2a"
+}

@@ -1,0 +1,106 @@
+{"net": "USB_ACTIVE", "sourcePins": ["U2.11"], "targetPins": ["JP1.1", "R14.1"], "reachable": {"TopLayer": {"count": 1191, "boundsMm": [-10.79999999999982, 5.500000000000348, -6.799999999999763, 7.550000000000377], "viaSites": 0}}}
+USB_ACTIVE 2 ok
+ripup USB_ACTIVE ['USER_BTN']
+{"net": "USB_RST_N", "sourcePins": ["U2.9"], "targetPins": ["R13.2"], "reachable": {"TopLayer": {"count": 729, "boundsMm": [-10.79999999999982, 5.500000000000348, -7.3499999999997705, 7.500000000000377], "viaSites": 0}}}
+USB_RST_N 2 ok
+ripup USB_RST_N ['CP_RX', 'CP_TX', 'USB_ACTIVE', 'USER_BTN']
+{"net": "USB_VBUS_SENSE", "sourcePins": ["U2.8"], "targetPins": ["R11.2", "R12.1"], "reachable": {"TopLayer": {"count": 1681, "boundsMm": [-11.49999999999983, 4.4000000000003325, -5.599999999999746, 7.550000000000377], "viaSites": 0}}}
+USB_VBUS_SENSE 3 ok
+ripup USB_VBUS_SENSE ['USB_RST_N']
+{"net": "USB_VBUS_SENSE", "sourcePins": ["R12.1"], "targetPins": ["R11.2", "U2.8"], "reachable": {"TopLayer": {"count": 884, "boundsMm": [-13.549999999999859, 2.6500000000003077, -10.649999999999817, 4.20000000000033], "viaSites": 0}}}
+{"net": "USB_VBUS_SENSE", "sourcePins": ["R12.1"], "targetPins": ["R11.2", "U2.8"], "reachable": {"TopLayer": {"count": 884, "boundsMm": [-13.549999999999859, 2.6500000000003077, -10.649999999999817, 4.20000000000033], "viaSites": 0}}}
+USB_VBUS_SENSE 2 no path after 884 nodes
+{"net": "VBUS_USB", "sourcePins": ["R11.1"], "targetPins": ["C13.1", "C14.1", "C18.1", "J3.B4A9", "J3.A4B9", "U2.7", "U3.5", "U5.1"], "reachable": {"TopLayer": {"count": 608, "boundsMm": [-5.7999999999997485, 6.050000000000356, -3.8999999999997215, 7.650000000000379], "viaSites": 0}}}
+{"net": "VBUS_USB", "sourcePins": ["R11.1"], "targetPins": ["C13.1", "C14.1", "C18.1", "J3.B4A9", "J3.A4B9", "U2.7", "U3.5", "U5.1"], "reachable": {"TopLayer": {"count": 608, "boundsMm": [-5.7999999999997485, 6.050000000000356, -3.8999999999997215, 7.650000000000379], "viaSites": 0}}}
+VBUS_USB 2 no path after 608 nodes
+{"net": "CP_TX", "sourcePins": ["U2.26"], "targetPins": ["U4.2"], "reachable": {"TopLayer": {"count": 200832, "boundsMm": [-23.6, -19.1, 23.60000000000067, 19.10000000000054], "viaSites": 39335}, "Inner2": {"count": 235283, "boundsMm": [-23.6, -19.1, 23.60000000000067, 19.10000000000054], "viaSites": 40144}, "BottomLayer": {"count": 189483, "boundsMm": [-23.6, -19.1, 23.60000000000067, 19.10000000000054], "viaSites": 39826}}}
+CP_TX 2 ok
+ripup CP_TX ['USB_RST_N']
+CP_RX 2 ok
+{"net": "MCU_CON_RX", "sourcePins": ["U4.6"], "targetPins": ["U1.71"], "reachable": {"BottomLayer": {"count": 198, "boundsMm": [-11.649999999999832, 9.600000000000406, -10.649999999999817, 10.050000000000413], "viaSites": 0}}}
+MCU_CON_RX 2 ok
+ripup MCU_CON_RX ['CP_RX', 'CP_TX', 'MCU_CON_TX', 'USB_RST_N', 'USB_VBUS_SENSE', 'USER_BTN']
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["R8.2", "SW3.1", "SW3.2"], "reachable": {"TopLayer": {"count": 390, "boundsMm": [-8.449999999999786, 1.0000000000002842, -6.349999999999756, 3.800000000000324], "viaSites": 0}}}
+USER_BTN 2 ok
+ripup USER_BTN ['MCU_CON_RX']
+{"net": "USB_ACTIVE", "sourcePins": ["U2.11"], "targetPins": ["JP1.1", "R14.1"], "reachable": {"TopLayer": {"count": 1758, "boundsMm": [-10.79999999999982, 4.550000000000335, -6.799999999999763, 7.550000000000377], "viaSites": 0}}}
+USB_ACTIVE 3 ok
+ripup USB_ACTIVE ['MCU_CON_RX', 'USER_BTN']
+{"net": "USB_ACTIVE", "sourcePins": ["R14.1"], "targetPins": ["JP1.1", "U2.11"], "reachable": {"BottomLayer": {"count": 397, "boundsMm": [-6.349999999999756, 10.300000000000416, -4.649999999999732, 11.350000000000431], "viaSites": 0}}}
+USB_ACTIVE 2 ok
+ripup USB_ACTIVE ['MCU_CON_RX']
+{"net": "USB_RST_N", "sourcePins": ["U2.9"], "targetPins": ["R13.2"], "reachable": {"TopLayer": {"count": 2567, "boundsMm": [-10.79999999999982, 2.050000000000299, -5.599999999999746, 7.500000000000377], "viaSites": 0}}}
+USB_RST_N 2 ok
+ripup USB_RST_N ['MCU_CON_RX', 'USB_ACTIVE', 'USER_BTN']
+{"net": "USB_VBUS_SENSE", "sourcePins": ["U2.8"], "targetPins": ["R11.2", "R12.1"], "reachable": {"TopLayer": {"count": 2576, "boundsMm": [-11.49999999999983, 2.050000000000299, -5.599999999999746, 7.550000000000377], "viaSites": 0}}}
+USB_VBUS_SENSE 3 ok
+ripup USB_VBUS_SENSE ['USB_RST_N']
+{"net": "USB_VBUS_SENSE", "sourcePins": ["R12.1"], "targetPins": ["R11.2", "U2.8"], "reachable": {"TopLayer": {"count": 884, "boundsMm": [-13.549999999999859, 2.6500000000003077, -10.649999999999817, 4.20000000000033], "viaSites": 0}}}
+{"net": "USB_VBUS_SENSE", "sourcePins": ["R12.1"], "targetPins": ["R11.2", "U2.8"], "reachable": {"TopLayer": {"count": 884, "boundsMm": [-13.549999999999859, 2.6500000000003077, -10.649999999999817, 4.20000000000033], "viaSites": 0}}}
+USB_VBUS_SENSE 2 no path after 884 nodes
+MCU_CON_TX 4 ok
+MCU_CON_TX 3 ok
+MCU_CON_TX 2 ok
+{"net": "CP_RX", "sourcePins": ["U4.3"], "targetPins": ["U2.25"], "reachable": {"BottomLayer": {"count": 2815, "boundsMm": [-11.099999999999824, 9.500000000000405, -6.299999999999756, 13.250000000000462], "viaSites": 0}}}
+CP_RX 2 ok
+ripup CP_RX ['USB_RST_N']
+{"net": "CP_TX", "sourcePins": ["U2.26"], "targetPins": ["U4.2"], "reachable": {"TopLayer": {"count": 200715, "boundsMm": [-23.6, -19.1, 23.60000000000067, 19.10000000000054], "viaSites": 39335}, "Inner2": {"count": 235299, "boundsMm": [-23.6, -19.1, 23.60000000000067, 19.10000000000054], "viaSites": 40144}, "BottomLayer": {"count": 189483, "boundsMm": [-23.6, -19.1, 23.60000000000067, 19.10000000000054], "viaSites": 39826}}}
+CP_TX 2 ok
+ripup CP_TX ['CP_RX']
+{"net": "MCU_CON_RX", "sourcePins": ["U4.6"], "targetPins": ["U1.71"], "reachable": {"BottomLayer": {"count": 206, "boundsMm": [-11.649999999999832, 9.600000000000406, -10.599999999999817, 10.100000000000414], "viaSites": 0}}}
+MCU_CON_RX 2 ok
+ripup MCU_CON_RX ['CP_TX', 'MCU_CON_TX', 'USB_RST_N', 'USB_VBUS_SENSE']
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["R8.2", "SW3.1", "SW3.2"], "reachable": {"TopLayer": {"count": 368, "boundsMm": [-8.449999999999786, 1.0000000000002842, -6.349999999999756, 3.250000000000316], "viaSites": 0}}}
+USER_BTN 2 ok
+ripup USER_BTN ['MCU_CON_RX']
+{"net": "USB_ACTIVE", "sourcePins": ["U2.11"], "targetPins": ["JP1.1", "R14.1"], "reachable": {"TopLayer": {"count": 1758, "boundsMm": [-10.79999999999982, 4.550000000000335, -6.799999999999763, 7.550000000000377], "viaSites": 0}}}
+USB_ACTIVE 3 ok
+ripup USB_ACTIVE ['MCU_CON_RX', 'USER_BTN']
+{"net": "USB_ACTIVE", "sourcePins": ["R14.1"], "targetPins": ["JP1.1", "U2.11"], "reachable": {"BottomLayer": {"count": 450, "boundsMm": [-6.6499999999997605, 10.250000000000416, -4.649999999999732, 11.500000000000433], "viaSites": 0}}}
+USB_ACTIVE 2 new via drill spacing check failed
+{"net": "USB_RST_N", "sourcePins": ["U2.9"], "targetPins": ["R13.2"], "reachable": {"TopLayer": {"count": 2567, "boundsMm": [-10.79999999999982, 2.050000000000299, -5.599999999999746, 7.500000000000377], "viaSites": 0}}}
+USB_RST_N 2 ok
+ripup USB_RST_N ['MCU_CON_RX', 'USB_ACTIVE', 'USER_BTN']
+{"net": "CP_RX", "sourcePins": ["U4.3"], "targetPins": ["U2.25"], "reachable": {"BottomLayer": {"count": 372, "boundsMm": [-8.04999999999978, 9.500000000000405, -6.299999999999756, 10.750000000000423], "viaSites": 0}}}
+CP_RX 2 ok
+ripup CP_RX ['CP_TX']
+MCU_CON_TX 4 ok
+MCU_CON_TX 3 ok
+MCU_CON_TX 2 ok
+{"net": "USB_VBUS_SENSE", "sourcePins": ["U2.8"], "targetPins": ["R11.2", "R12.1"], "reachable": {"TopLayer": {"count": 2173, "boundsMm": [-11.49999999999983, 2.750000000000309, -5.599999999999746, 7.550000000000377], "viaSites": 0}}}
+USB_VBUS_SENSE 3 ok
+ripup USB_VBUS_SENSE ['USB_RST_N']
+{"net": "USB_VBUS_SENSE", "sourcePins": ["R12.1"], "targetPins": ["R11.2", "U2.8"], "reachable": {"TopLayer": {"count": 884, "boundsMm": [-13.549999999999859, 2.6500000000003077, -10.649999999999817, 4.20000000000033], "viaSites": 0}}}
+{"net": "USB_VBUS_SENSE", "sourcePins": ["R12.1"], "targetPins": ["R11.2", "U2.8"], "reachable": {"TopLayer": {"count": 884, "boundsMm": [-13.549999999999859, 2.6500000000003077, -10.649999999999817, 4.20000000000033], "viaSites": 0}}}
+USB_VBUS_SENSE 2 no path after 884 nodes
+{"net": "CP_TX", "sourcePins": ["U2.26"], "targetPins": ["U4.2"], "reachable": {"TopLayer": {"count": 200804, "boundsMm": [-23.6, -19.1, 23.60000000000067, 19.10000000000054], "viaSites": 39335}, "Inner2": {"count": 235299, "boundsMm": [-23.6, -19.1, 23.60000000000067, 19.10000000000054], "viaSites": 40144}, "BottomLayer": {"count": 189483, "boundsMm": [-23.6, -19.1, 23.60000000000067, 19.10000000000054], "viaSites": 39826}}}
+CP_TX 2 ok
+ripup CP_TX ['CP_RX', 'USB_RST_N']
+{"net": "MCU_CON_RX", "sourcePins": ["U4.6"], "targetPins": ["U1.71"], "reachable": {"BottomLayer": {"count": 206, "boundsMm": [-11.649999999999832, 9.600000000000406, -10.599999999999817, 10.100000000000414], "viaSites": 0}}}
+MCU_CON_RX 2 ok
+ripup MCU_CON_RX ['CP_TX', 'MCU_CON_TX', 'USB_RST_N', 'USB_VBUS_SENSE']
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["R8.2", "SW3.1", "SW3.2"], "reachable": {"TopLayer": {"count": 368, "boundsMm": [-8.449999999999786, 1.0000000000002842, -6.349999999999756, 3.250000000000316], "viaSites": 0}}}
+USER_BTN 2 ok
+ripup USER_BTN ['MCU_CON_RX']
+Traceback (most recent call last):
+  File "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py", line 513, in <module>
+    destination.with_suffix('.json').write_text(json.dumps(dict(results=results,wires=len(extra_wires),vias=len(extra_vias),pendingNets=queue_nets,ripCounts=dict(rip_counts),options=vars(arguments),sourceHashes={str(path):hashlib.sha256(path.read_bytes()).hexdigest() for path in source_paths},nativeImportPerformed=False,fabricationReleased=False,sha256=hashlib.sha256(result.encode()).hexdigest()),indent=2)+'\n')
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/usr/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type PosixPath is not JSON serializable

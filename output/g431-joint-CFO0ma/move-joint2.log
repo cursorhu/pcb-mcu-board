@@ -1,0 +1,2 @@
+Assembly overlaps: [('U4', 'R15', 0.3815)]
+Copper conflicts: [('CAN_TX', 'bc17fa8d1098dde9', ['R15.2']), ('CAN_TX', '641856c0f9533821', ['R15.2'])]

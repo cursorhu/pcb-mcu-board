@@ -1,0 +1,171 @@
+{
+  "results": [
+    {
+      "net": "SWO_JTDO",
+      "components": 2,
+      "message": "no path after 809 nodes"
+    },
+    {
+      "net": "SWCLK_TCK",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "components": 3,
+      "message": "no path after 110 nodes"
+    },
+    {
+      "net": "USER_BTN",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "USER_BTN",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USB_VBUS_SENSE",
+      "components": 2,
+      "message": "no path after 428 nodes"
+    },
+    {
+      "net": "MCU_CON_TX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "LIN_EN",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_SCK_MCU",
+      "components": 2,
+      "message": "no path after 2941 nodes"
+    },
+    {
+      "net": "SPI_MOSI_MCU",
+      "components": 2,
+      "message": "no path after 1305 nodes"
+    },
+    {
+      "net": "SPI_MISO",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_TX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "I2C_SCL",
+      "components": 2,
+      "message": "no path after 404 nodes"
+    },
+    {
+      "net": "I2C_SDA",
+      "components": 2,
+      "message": "no path after 401 nodes"
+    },
+    {
+      "net": "GPIO_PB9",
+      "components": 2,
+      "message": "no path after 369 nodes"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 2,
+      "message": "no path after 805 nodes"
+    },
+    {
+      "net": "CAN_TX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC12",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC11",
+      "components": 2,
+      "message": "no path after 168 nodes"
+    },
+    {
+      "net": "GPIO_PA12",
+      "components": 2,
+      "message": "no path after 156 nodes"
+    },
+    {
+      "net": "GPIO_PC7",
+      "components": 2,
+      "message": "no path after 2771 nodes"
+    },
+    {
+      "net": "GPIO_PC6",
+      "components": 2,
+      "message": "no path after 2765 nodes"
+    },
+    {
+      "net": "GPIO_PE14",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PE13",
+      "components": 2,
+      "message": "no path after 147 nodes"
+    },
+    {
+      "net": "GPIO_PE9",
+      "components": 2,
+      "message": "no path after 103187 nodes"
+    },
+    {
+      "net": "GPIO_PE8",
+      "components": 2,
+      "message": "no path after 1813 nodes"
+    },
+    {
+      "net": "GPIO_PC4",
+      "components": 2,
+      "message": "no path after 1243 nodes"
+    },
+    {
+      "net": "GPIO_PC1",
+      "components": 2,
+      "message": "no path after 213 nodes"
+    }
+  ],
+  "wires": 802,
+  "vias": 196,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/revc-completion-wide-layer-routed/route.ses",
+    "analysis": "output/revc-completion-wide-layer-routed/analysis/report.json",
+    "destination": "output/revc-wide-layer-local/route.ses",
+    "negotiate": false,
+    "pitch": 0.05,
+    "net": [],
+    "iterations": 55,
+    "ripup_scope": "object",
+    "protect_repairs": false
+  },
+  "sourceHashes": {
+    "output/revc-completion-wide-layer-routed/route.ses": "da227555199a430347cd0fc121e22891dae7911951aa818cfc185093b965bee4",
+    "output/revc-completion-wide-layer-routed/analysis/report.json": "2502df0abcce72b9b851a43de06221eb91b3c3d78f6d72358188494c451716e3",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "132486331fd7a5fa06131e30fb6ef12c3227db883ac3b902c46f93ea57664169",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/board-geometry.json": "a6190e130266572054ff25608a985d975ba1705d9b3a52a109ba7ffa8e9d1838",
+    "design/revc-power-pours.json": "f71f9b948408f3273aa8f5405534a34b3f03813326bbdef1bd7912d5fdf557d6",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "df83f64b112819767197536800a68f814cef4299da8a8829c409da3b14f4a32b"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "ebb74ada6f9e726619f10d56e20cecf32c689defebe83436b91a8846c0c69506"
+}

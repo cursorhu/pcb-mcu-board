@@ -1,0 +1,54 @@
+{
+  "results": [
+    {
+      "net": "USB_3V3",
+      "components": 3,
+      "message": "no path after 147681 nodes"
+    },
+    {
+      "net": "USB_VBUS_SENSE",
+      "components": 2,
+      "message": "no path after 28 nodes"
+    },
+    {
+      "net": "UART_TX_MCU",
+      "components": 2,
+      "message": "no path after 217 nodes"
+    },
+    {
+      "net": "UART_RX",
+      "components": 2,
+      "message": "no path after 483 nodes"
+    },
+    {
+      "net": "GPIO_PD2",
+      "components": 2,
+      "message": "no path after 3867 nodes"
+    },
+    {
+      "net": "CAN_RX",
+      "components": 2,
+      "message": "no path after 90 nodes"
+    },
+    {
+      "net": "MCU_CON_RX",
+      "components": 2,
+      "message": "no path after 3900 nodes"
+    },
+    {
+      "net": "GPIO_PE10",
+      "components": 2,
+      "message": "no path after 95 nodes"
+    },
+    {
+      "net": "GPIO_PC5",
+      "components": 2,
+      "message": "no path after 424 nodes"
+    }
+  ],
+  "wires": 1227,
+  "vias": 212,
+  "pendingNets": [],
+  "ripCounts": {},
+  "sha256": "ee0cd6d0e13cba6cd0f8d3ec84f68242ac936420b16aa747c8afce62c8909953"
+}

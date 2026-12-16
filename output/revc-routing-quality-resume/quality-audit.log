@@ -1,0 +1,11 @@
+{
+  "report": "reports/revc-quality-resume-quality.json",
+  "metrics": {
+    "totalLengthMm": 2911.118,
+    "segments": 2210,
+    "vias": 212
+  },
+  "findings": 86,
+  "blockers": 1,
+  "qualityReviewClosed": false
+}

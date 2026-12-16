@@ -1,0 +1,3 @@
+{"net": "USB_ACTIVE", "sourcePins": ["U2.11"], "targetPins": ["JP1.1", "R14.1"], "reachable": {"TopLayer": {"count": 1636, "boundsMm": [-10.79999999999982, 3.7000000000003226, -6.799999999999763, 7.550000000000377], "viaSites": 0}}}
+USB_ACTIVE 2 ok
+ripup USB_ACTIVE ['CP_TX', 'GPIO_PC11', 'SYS_FAULT_N', 'USER_BTN']

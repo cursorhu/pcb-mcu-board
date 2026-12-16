@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"lcsc\": \"C55266\",\n  \"name\": \"TPS2553DBVR\",\n  \"manufacturer\": \"TI(德州仪器)\",\n  \"footprint\": \"SOT-23-6\",\n  \"datasheet\": \"https://www.ti.com/cn/lit/ds/symlink/tps2553.pdf\",\n  \"description\": \"类型:高侧开关;通道数:1;输入控制逻辑:高电平有效;工作电压:2.5V~6.5V;最大连续电流:1.5A;导通电阻:85mΩ;\",\n  \"pinCount\": 6,\n  \"bbox\": {\n    \"minX\": -50,\n    \"maxX\": 50,\n    \"minY\": -10,\n    \"maxY\": 10\n  },\n  \"diodeHint\": null,\n  \"pins\": [\n    {\n      \"num\": \"1\",\n      \"name\": \"IN\",\n      \"type\": \"Undefined\",\n      \"x\": -50,\n      \"y\": -10,\n      \"symRot\": 0\n    },\n    {\n      \"num\": \"2\",\n      \"name\": \"GND\",\n      \"type\": \"Undefined\",\n      \"x\": -50,\n      \"y\": 0,\n      \"symRot\": 0\n    },\n    {\n      \"num\": \"3\",\n      \"name\": \"EN\",\n      \"type\": \"Undefined\",\n      \"x\": -50,\n      \"y\": 10,\n      \"symRot\": 0\n    },\n    {\n      \"num\": \"4\",\n      \"name\": \"/FAULT\",\n      \"type\": \"Undefined\",\n      \"x\": 50,\n      \"y\": 10,\n      \"symRot\": 180\n    },\n    {\n      \"num\": \"5\",\n      \"name\": \"ILIM\",\n      \"type\": \"Undefined\",\n      \"x\": 50,\n      \"y\": 0,\n      \"symRot\": 180\n    },\n    {\n      \"num\": \"6\",\n      \"name\": \"OUT\",\n      \"type\": \"Undefined\",\n      \"x\": 50,\n      \"y\": -10,\n      \"symRot\": 180\n    }\n  ]\n}"
+    }
+  ]
+}

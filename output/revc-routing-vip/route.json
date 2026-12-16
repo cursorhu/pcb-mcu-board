@@ -1,0 +1,9 @@
+{
+  "base": "output/revc-routing-vip/mixed.dsn",
+  "session": "output/revc-routing-mixed-layer/route.ses",
+  "sourceSha256": "0b42e8cb7609fc0d573375b776d926729a5cb75a88800e925669c983569bfdee",
+  "resultSha256": "ee44f2c364fa88133e06a60bbdf1f152bdebd31fb4063a38f478be995db570ba",
+  "movableWires": 500,
+  "movableVias": 181,
+  "fixedCopperPolicy": "Current native seed retained; only normal session copper appended"
+}

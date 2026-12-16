@@ -1,0 +1,11 @@
+2026-12-11 12:45:29.478 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-11 12:45:29.479 INFO   Hardware: 24 CPU cores, 32742 MB RAM
+2026-12-11 12:45:29.736 INFO   [60E992\BE7864] Loading board file 'route.dsn'...
+2026-12-11 12:45:29.831 INFO   The board's own vias decide: router.autorouter.via_touching_pad = true.
+2026-12-11 12:45:29.840 INFO   Auto-detected differential pair: USB (USB_DP, USB_DM)
+2026-12-11 12:45:29.841 INFO   [60E992\BE7864] Job '60E992\BE7864' started at 2026-12-11T04:45:29.841344460Z.
+2026-12-11 12:45:29.882 INFO   [60E992\BE7864] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-11 12:45:29.938 INFO   [60E992\BE7864] Auto-routing stage started on board '9d45d935b33b0320218248ccfa65bfba' with baseline score 123.54 for 255 unrouted items.
+2026-12-11 12:46:02.578 INFO   [60E992\BE7864] Auto-routing pass #1 on board '9d45d935b33b0320218248ccfa65bfba' was completed in 32.62 seconds with score 548.46 (106 unrouted and 0 violations).
+2026-12-11 12:46:23.933 INFO   [60E992\BE7864] Auto-routing pass #2 on board 'f281d8989f76c09cdce2b03d16a04e82' was completed in 21.30 seconds with score 569.76 (101 unrouted and 0 violations).
+2026-12-11 12:46:51.095 INFO   [60E992\BE7864] Auto-routing pass #3 on board '03c5889e12df959e875e6220e424bbb1' was completed in 27.11 seconds with score 625.13 (88 unrouted and 0 violations).

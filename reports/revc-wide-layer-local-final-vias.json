@@ -1,0 +1,100 @@
+{
+  "passed": false,
+  "session": "output/revc-wide-layer-local-final/route.ses",
+  "viaCount": 197,
+  "issues": [
+    {
+      "check": "via_to_smd_clearance",
+      "via": 17,
+      "net": "GND",
+      "pad": "R5.2",
+      "copperToPadMm": 0.03253,
+      "holeToPadMm": 0.18493
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 19,
+      "net": "GND",
+      "pad": "R10.2",
+      "copperToPadMm": 0.03731,
+      "holeToPadMm": 0.18971
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 20,
+      "net": "GND",
+      "pad": "R15.2",
+      "copperToPadMm": 0.01814,
+      "holeToPadMm": 0.17054
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 21,
+      "net": "GND",
+      "pad": "R16.2",
+      "copperToPadMm": 0.02376,
+      "holeToPadMm": 0.17616
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 27,
+      "net": "GND",
+      "pad": "U7.2",
+      "copperToPadMm": 0.04415,
+      "holeToPadMm": 0.19655
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 28,
+      "net": "GND",
+      "pad": "Y1.2",
+      "copperToPadMm": 0.04549,
+      "holeToPadMm": 0.19789
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 32,
+      "net": "GND",
+      "pad": "U8.2",
+      "copperToPadMm": 0.00876,
+      "holeToPadMm": 0.16116
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 117,
+      "net": "SYS_ILIM",
+      "pad": "R17.1",
+      "copperToPadMm": 0.0215,
+      "holeToPadMm": 0.1739
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 125,
+      "net": "DUT_FAULT_N",
+      "pad": "R22.1",
+      "copperToPadMm": 0.03868,
+      "holeToPadMm": 0.19108
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 184,
+      "net": "PWR_LED_A",
+      "pad": "R40.2",
+      "copperToPadMm": 0.01472,
+      "holeToPadMm": 0.16712
+    }
+  ],
+  "minimumClearance": {
+    "via": 32,
+    "net": "GND",
+    "pad": "U8.2",
+    "copperToPadMm": 0.00876,
+    "holeToPadMm": 0.16116
+  },
+  "drillMapping": "via0 requires 24mil copper / 12mil drill; actual native imported dimensions remain mandatory",
+  "sourceHashes": {
+    "output/revc-wide-layer-local-final/route.ses": "1cfa5ed79da760ccdbd25e936b6f2ba9e4b295fab4ac5fda3ac8d86cbf3ba31f",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "options": {
+    "state": "reports/g431-current-native-state.json",
+    "template": "output/g431-slot-resolved/route.ses",
+    "destination": "output/g431-close-1214/critical-only.ses",
+    "replace_session": null,
+    "replace_net": [],
+    "select_net": [
+      "USB_DP",
+      "USB_DM",
+      "USB_3V3",
+      "HSE_CLK",
+      "HSE_SRC",
+      "BUCK_SW",
+      "BUCK_PG",
+      "+3V3",
+      "+5V_SYS",
+      "VDDA_3V3",
+      "VREF_3V3",
+      "CAN_H",
+      "CAN_L",
+      "LIN_BUS"
+    ],
+    "copper_type": "protect"
+  },
+  "selectedNets": [
+    "+3V3",
+    "+5V_SYS",
+    "BUCK_PG",
+    "BUCK_SW",
+    "CAN_H",
+    "CAN_L",
+    "HSE_CLK",
+    "HSE_SRC",
+    "LIN_BUS",
+    "USB_3V3",
+    "USB_DM",
+    "USB_DP",
+    "VDDA_3V3",
+    "VREF_3V3"
+  ],
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "reports/g431-current-native-state.json": "7037977aef6a95258e17bad8da1e8b4f99b2f22f038a91d8cda29112a4c1d4bc",
+    "output/g431-slot-resolved/route.ses": "9e28619c69d9523e0915ade6c521fb5e1509fe49926d01ea31c27f7d8f519d64",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/native-revc-session.py": "9b0212bc3a0bef749aa4c01e0862aa9d6a1ce99c8e8e0910ada7e5ee47bf6832"
+  },
+  "sha256": "958faba2b564e9efb605b31280c6415368f7159099146284608151c31e75b3e0"
+}

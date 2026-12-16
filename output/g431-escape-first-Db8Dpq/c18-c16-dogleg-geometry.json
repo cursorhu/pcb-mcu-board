@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "session": "output/g431-escape-first-Db8Dpq/c18-c16-dogleg.ses",
+  "wires": 1733,
+  "vias": 210,
+  "issueCounts": {},
+  "issues": [],
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/g431-escape-first-Db8Dpq/c18-c16-dogleg.ses": "189e0aaf1d4aae2c3d25df124ff61db3277c0fbaad88e32bb6cfbbdfd5607bbb",
+    "output/g431-escape-first-Db8Dpq/c18-c16-trial-model.json": "39907b73ddec838d7c0980096d0da69496ce8c4a1c8c42ad0f051a33bf350ebc",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "output/g431-escape-first-Db8Dpq/c18-c16-trial/pcb/MCU Peripheral Board RevA.epcb2": "9e1e1ede2ee2b0bd28f47dc1ea941e9a785a1a5d5eac8e3b54e63667c7ddb944",
+    "output/g431-escape-first-Db8Dpq/c18-c16-dogleg-state.json": "576715fb9981642e6c078f49ca6ee85deb4b7e319acafbbf44ab326a492861ee",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "62dbdf9698b25010deca3cdc26a9b0b2caa188005a2d5fe1db5944e4a58de08d"
+  }
+}

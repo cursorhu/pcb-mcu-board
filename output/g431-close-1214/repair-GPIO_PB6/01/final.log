@@ -1,0 +1,4 @@
+SWO_JTDO 2 ok
+JNTRST 3 ok
+JNTRST 2 no path after 7196 nodes
+I2C_SCL 2 ok

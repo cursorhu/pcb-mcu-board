@@ -1,0 +1,8 @@
+{
+  "viaKeepouts": 373,
+  "source": "output/revc-58x46/mixed.dsn",
+  "destination": "output/revc-58x46/route.dsn",
+  "padEnvelopeExpansionMm": -0.10239999999999999,
+  "clearancePolicy": "Compensated router keepout clearance; independent via and native audits remain mandatory",
+  "sha256": "bb78a54081a49509dd3b3d6ef9e3dc589aa7cceecc566e76b3853f57f677ab69"
+}

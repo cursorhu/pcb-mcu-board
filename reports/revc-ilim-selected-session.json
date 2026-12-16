@@ -1,0 +1,27 @@
+{
+  "options": {
+    "state": "output/revc-ilim-reserved/state.json",
+    "template": "output/revc-native-clean-spacing/route.ses",
+    "destination": "output/revc-ilim-reserved-rerouted/selected.ses",
+    "replace_session": "output/revc-ilim-reserved-rerouted/route.ses",
+    "replace_net": [
+      "SYS_FAULT_N"
+    ],
+    "select_net": [
+      "SYS_FAULT_N"
+    ],
+    "copper_type": "protect"
+  },
+  "selectedNets": [
+    "SYS_FAULT_N"
+  ],
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/revc-ilim-reserved/state.json": "1a5de4603469d3f9170f4e785168dded3450fd2db42d7cf03a1fce6c9ed75c21",
+    "output/revc-native-clean-spacing/route.ses": "6938870f468b7a836b7093777e9b5ad84410c326823b104bb79216900b632083",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/native-revc-session.py": "468c635c2cf6794867c8d70b8f3758f07f0e12686e2861168205392dbf2aed63",
+    "output/revc-ilim-reserved-rerouted/route.ses": "ad1fed9df36c0aa604b6c9ff0ffa0aba41782a2553308fef49af7c0bf4873b04"
+  },
+  "sha256": "d2e96a8825defd916c623e5046720887e9795d032bc545e6909fc6702a7cbdcb"
+}

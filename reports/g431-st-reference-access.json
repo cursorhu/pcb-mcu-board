@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-14",
+  "reference": "ST NUCLEO-G431RB / MB1367",
+  "availableEvidence": [
+    "docs/evidence/st-um2505.pdf",
+    "docs/evidence/st-an5093.pdf",
+    "docs/evidence/stm32g431-cost-candidate.pdf"
+  ],
+  "downloads": [
+    {
+      "file": "mb1367-g431rb-c04_schematic.pdf.log",
+      "status": "http_error",
+      "log": "output/g431-reference-fetch/mb1367-g431rb-c04_schematic.pdf.log",
+      "http": 567
+    },
+    {
+      "file": "mb1367-g431rb-c04_board_design_project.zip.log",
+      "status": "http_error",
+      "log": "output/g431-reference-fetch/mb1367-g431rb-c04_board_design_project.zip.log",
+      "http": 567
+    }
+  ],
+  "referenceCadRetrieved": false
+}

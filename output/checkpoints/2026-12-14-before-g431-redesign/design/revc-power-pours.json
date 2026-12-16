@@ -1,0 +1,24 @@
+{
+  "revision": "RevC",
+  "status": "native_applied_real_fill_verified_physical_drc_clear_routing_incomplete",
+  "pours": [
+    {
+      "name": "REVC_BUCK_VIN",
+      "net": "+5V_SYS",
+      "layer": 2,
+      "x0": -3.4,
+      "x1": 2.2,
+      "y0": -1.2,
+      "y1": 1.3
+    },
+    {
+      "name": "REVC_BUCK_OUTPUT",
+      "net": "+3V3",
+      "layer": 2,
+      "x0": -13.6,
+      "x1": -9.5,
+      "y0": -1.6,
+      "y1": 1.1
+    }
+  ]
+}

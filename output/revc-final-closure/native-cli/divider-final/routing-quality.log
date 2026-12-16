@@ -1,0 +1,11 @@
+{
+  "report": "output/revc-final-closure/native-cli/divider-final/routing-quality.json",
+  "metrics": {
+    "totalLengthMm": 3077.996,
+    "segments": 1932,
+    "vias": 235
+  },
+  "findings": 69,
+  "blockers": 1,
+  "qualityReviewClosed": false
+}

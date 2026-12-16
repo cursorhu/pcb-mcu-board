@@ -1,0 +1,1002 @@
+{
+  "revision": "RevC",
+  "programmaticChecksPassed": false,
+  "checks": {
+    "critical_copper_full_width_coverage": {
+      "passed": true,
+      "details": []
+    },
+    "native_drc_zero": {
+      "passed": false,
+      "details": {
+        "No Connection": 33
+      }
+    },
+    "inner_layer_policy": {
+      "passed": true,
+      "details": {
+        "policy": "mixed",
+        "innerTrackCount": 443,
+        "violations": []
+      }
+    },
+    "four_layer_order": {
+      "passed": true,
+      "details": [
+        1,
+        15,
+        16,
+        2
+      ]
+    },
+    "two_filled_ground_planes": {
+      "passed": true,
+      "details": [
+        {
+          "id": "d98fb5e6b8e703ec",
+          "name": "G431_TOP_GND",
+          "net": "GND",
+          "layer": 1,
+          "fillCount": 99
+        },
+        {
+          "id": "3cf568ade89eaaa6",
+          "name": "G431_BUCK_OUTPUT",
+          "net": "+3V3",
+          "layer": 2,
+          "fillCount": 3
+        },
+        {
+          "id": "9db207f40fe4e928",
+          "name": "G431_BUCK_VIN",
+          "net": "+5V_SYS",
+          "layer": 2,
+          "fillCount": 4
+        },
+        {
+          "id": "76f0c7d6d1c2e162",
+          "name": "AUTO_GND_L16",
+          "net": "GND",
+          "layer": 16,
+          "fillCount": 65
+        },
+        {
+          "id": "0f9359ba7df1ce9c",
+          "name": "AUTO_GND_L15",
+          "net": "GND",
+          "layer": 15,
+          "fillCount": 34
+        },
+        {
+          "id": "5826e264320a6b02",
+          "name": "G431_BOTTOM_GND",
+          "net": "GND",
+          "layer": 2,
+          "fillCount": 130
+        }
+      ]
+    },
+    "local_power_pours_filled": {
+      "passed": true,
+      "details": []
+    },
+    "no_via_holes_near_smd_pads": {
+      "passed": true,
+      "details": []
+    },
+    "via_copper_clear_of_smd_pads": {
+      "passed": true,
+      "details": []
+    },
+    "standard_through_via_dimensions": {
+      "passed": true,
+      "details": []
+    },
+    "kelvin_sense_route_present": {
+      "passed": true,
+      "details": 3
+    },
+    "kelvin_no_load_taps": {
+      "passed": true,
+      "details": []
+    },
+    "kelvin_power_pour_separation": {
+      "passed": true,
+      "details": []
+    }
+  },
+  "issues": [
+    "native_drc_zero"
+  ],
+  "supersededRoutes": [
+    "C16-GND",
+    "USB-DM-B7"
+  ],
+  "counts": {
+    "tracks": 1855,
+    "vias": 226,
+    "pours": 6
+  },
+  "nativeDrcCounts": {
+    "No Connection": 33
+  },
+  "netMetrics": {
+    "+3V3": {
+      "lengthMm": 214.9737,
+      "tracks": 177,
+      "vias": 8,
+      "non45Tracks": 9,
+      "segmentsBelowPoint2Mm": 25
+    },
+    "+5V_DUT": {
+      "lengthMm": 29.2516,
+      "tracks": 9,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "+5V_SYS": {
+      "lengthMm": 75.7689,
+      "tracks": 59,
+      "vias": 6,
+      "non45Tracks": 4,
+      "segmentsBelowPoint2Mm": 13
+    },
+    "BOOT0": {
+      "lengthMm": 30.6874,
+      "tracks": 18,
+      "vias": 2,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 3
+    },
+    "BUCK_PG": {
+      "lengthMm": 3.232,
+      "tracks": 1,
+      "vias": 0,
+      "non45Tracks": 1,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "BUCK_SW": {
+      "lengthMm": 2.4516,
+      "tracks": 1,
+      "vias": 0,
+      "non45Tracks": 1,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "CAN_H": {
+      "lengthMm": 22.5412,
+      "tracks": 16,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "CAN_L": {
+      "lengthMm": 21.968,
+      "tracks": 12,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "CAN_RX": {
+      "lengthMm": 42.3854,
+      "tracks": 25,
+      "vias": 6,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 5
+    },
+    "CAN_STB": {
+      "lengthMm": 43.5644,
+      "tracks": 23,
+      "vias": 5,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 3
+    },
+    "CAN_TERM": {
+      "lengthMm": 4.093,
+      "tracks": 3,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "CAN_TX": {
+      "lengthMm": 41.1643,
+      "tracks": 23,
+      "vias": 5,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 5
+    },
+    "CP_RX": {
+      "lengthMm": 5.2225,
+      "tracks": 9,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "CP_TX": {
+      "lengthMm": 13.159,
+      "tracks": 17,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 2
+    },
+    "DUT_EN": {
+      "lengthMm": 65.594,
+      "tracks": 50,
+      "vias": 10,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 9
+    },
+    "DUT_FAULT_N": {
+      "lengthMm": 32.5507,
+      "tracks": 26,
+      "vias": 2,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 4
+    },
+    "DUT_ILIM": {
+      "lengthMm": 6.4649,
+      "tracks": 9,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GND": {
+      "lengthMm": 307.6693,
+      "tracks": 235,
+      "vias": 41,
+      "non45Tracks": 18,
+      "segmentsBelowPoint2Mm": 31
+    },
+    "GPIO_PA0": {
+      "lengthMm": 25.5122,
+      "tracks": 13,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PA1": {
+      "lengthMm": 15.3923,
+      "tracks": 9,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 2
+    },
+    "GPIO_PA11": {
+      "lengthMm": 26.9325,
+      "tracks": 12,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "GPIO_PA12": {
+      "lengthMm": 24.3764,
+      "tracks": 11,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 2
+    },
+    "GPIO_PA2": {
+      "lengthMm": 22.2658,
+      "tracks": 8,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "GPIO_PA3": {
+      "lengthMm": 22.936,
+      "tracks": 7,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PB0": {
+      "lengthMm": 17.8607,
+      "tracks": 9,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "GPIO_PB1": {
+      "lengthMm": 16.3248,
+      "tracks": 5,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PB10": {
+      "lengthMm": 14.8804,
+      "tracks": 10,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PB11": {
+      "lengthMm": 10.3133,
+      "tracks": 8,
+      "vias": 2,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PB12": {
+      "lengthMm": 17.2809,
+      "tracks": 17,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 2
+    },
+    "GPIO_PB13": {
+      "lengthMm": 13.1599,
+      "tracks": 12,
+      "vias": 2,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "GPIO_PB14": {
+      "lengthMm": 12.8838,
+      "tracks": 11,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 2
+    },
+    "GPIO_PB15": {
+      "lengthMm": 15.6685,
+      "tracks": 10,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "GPIO_PB2": {
+      "lengthMm": 12.8247,
+      "tracks": 5,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "GPIO_PB7": {
+      "lengthMm": 11.539,
+      "tracks": 5,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 3
+    },
+    "GPIO_PB9": {
+      "lengthMm": 12.0406,
+      "tracks": 6,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "GPIO_PC0": {
+      "lengthMm": 19.6258,
+      "tracks": 9,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "GPIO_PC1": {
+      "lengthMm": 10.5385,
+      "tracks": 5,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "GPIO_PC10": {
+      "lengthMm": 30.2681,
+      "tracks": 10,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PC11": {
+      "lengthMm": 23.5067,
+      "tracks": 10,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "GPIO_PC12": {
+      "lengthMm": 16.8582,
+      "tracks": 9,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 2
+    },
+    "GPIO_PC13": {
+      "lengthMm": 11.2529,
+      "tracks": 4,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PC14": {
+      "lengthMm": 13.9972,
+      "tracks": 6,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PC15": {
+      "lengthMm": 8.3629,
+      "tracks": 3,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PC2": {
+      "lengthMm": 11.5765,
+      "tracks": 3,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PC3": {
+      "lengthMm": 15.8964,
+      "tracks": 8,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PC4": {
+      "lengthMm": 35.9503,
+      "tracks": 16,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 3
+    },
+    "GPIO_PC5": {
+      "lengthMm": 14.6356,
+      "tracks": 9,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PD2": {
+      "lengthMm": 17.6094,
+      "tracks": 6,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PE0": {
+      "lengthMm": 8.0683,
+      "tracks": 5,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PE1": {
+      "lengthMm": 14.2972,
+      "tracks": 8,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PE10": {
+      "lengthMm": 12.2487,
+      "tracks": 6,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PE11": {
+      "lengthMm": 11.1274,
+      "tracks": 13,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 2
+    },
+    "GPIO_PE12": {
+      "lengthMm": 13.1943,
+      "tracks": 5,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PE13": {
+      "lengthMm": 14.8522,
+      "tracks": 5,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PE14": {
+      "lengthMm": 11.1846,
+      "tracks": 6,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PE15": {
+      "lengthMm": 12.4684,
+      "tracks": 8,
+      "vias": 2,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PE2": {
+      "lengthMm": 10.1967,
+      "tracks": 4,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PE3": {
+      "lengthMm": 9.0481,
+      "tracks": 3,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PE4": {
+      "lengthMm": 10.4968,
+      "tracks": 7,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PE5": {
+      "lengthMm": 8.4517,
+      "tracks": 6,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PE6": {
+      "lengthMm": 9.9641,
+      "tracks": 5,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PE7": {
+      "lengthMm": 15.1743,
+      "tracks": 8,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PE8": {
+      "lengthMm": 14.2548,
+      "tracks": 7,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "GPIO_PE9": {
+      "lengthMm": 15.0495,
+      "tracks": 5,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PF1": {
+      "lengthMm": 12.2364,
+      "tracks": 5,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PF10": {
+      "lengthMm": 12.3967,
+      "tracks": 4,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PF2": {
+      "lengthMm": 13.7212,
+      "tracks": 4,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "GPIO_PF9": {
+      "lengthMm": 11.5011,
+      "tracks": 5,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "HSE_CLK": {
+      "lengthMm": 6.1958,
+      "tracks": 12,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 5
+    },
+    "HSE_SRC": {
+      "lengthMm": 5.093,
+      "tracks": 6,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 3
+    },
+    "I2C_SCL": {
+      "lengthMm": 54.8914,
+      "tracks": 26,
+      "vias": 3,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 2
+    },
+    "I2C_SDA": {
+      "lengthMm": 32.4589,
+      "tracks": 12,
+      "vias": 2,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "JNTRST": {
+      "lengthMm": 40.6783,
+      "tracks": 20,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 2
+    },
+    "JTDI": {
+      "lengthMm": 20.6279,
+      "tracks": 13,
+      "vias": 4,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 2
+    },
+    "LED_A": {
+      "lengthMm": 7.8976,
+      "tracks": 7,
+      "vias": 2,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "LIN_12V_IN": {
+      "lengthMm": 6.4429,
+      "tracks": 5,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "LIN_BUS": {
+      "lengthMm": 18.3919,
+      "tracks": 10,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "LIN_EN": {
+      "lengthMm": 20.0919,
+      "tracks": 13,
+      "vias": 2,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "LIN_MASTER_JP": {
+      "lengthMm": 9.398,
+      "tracks": 4,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "LIN_PULLUP": {
+      "lengthMm": 4.184,
+      "tracks": 4,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "LIN_RX": {
+      "lengthMm": 18.1109,
+      "tracks": 11,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "LIN_TX": {
+      "lengthMm": 42.5375,
+      "tracks": 31,
+      "vias": 2,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "LIN_VSUP": {
+      "lengthMm": 33.1243,
+      "tracks": 24,
+      "vias": 1,
+      "non45Tracks": 1,
+      "segmentsBelowPoint2Mm": 4
+    },
+    "MCU_CON_TX": {
+      "lengthMm": 39.532,
+      "tracks": 33,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "NRST": {
+      "lengthMm": 134.6149,
+      "tracks": 76,
+      "vias": 15,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 4
+    },
+    "PWR_LED_A": {
+      "lengthMm": 2.551,
+      "tracks": 4,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "SPI_CS0": {
+      "lengthMm": 59.5668,
+      "tracks": 22,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 2
+    },
+    "SPI_CS0_MCU": {
+      "lengthMm": 22.4162,
+      "tracks": 10,
+      "vias": 4,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "SPI_CS1": {
+      "lengthMm": 12.6185,
+      "tracks": 12,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "SPI_MISO": {
+      "lengthMm": 72.3458,
+      "tracks": 17,
+      "vias": 3,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "SPI_MISO_MCU": {
+      "lengthMm": 3.5756,
+      "tracks": 3,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "SPI_MOSI": {
+      "lengthMm": 76.9966,
+      "tracks": 17,
+      "vias": 5,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 3
+    },
+    "SPI_MOSI_MCU": {
+      "lengthMm": 4.3598,
+      "tracks": 2,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "SPI_SCK": {
+      "lengthMm": 72.2424,
+      "tracks": 19,
+      "vias": 3,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 3
+    },
+    "SPI_SCK_MCU": {
+      "lengthMm": 5.0946,
+      "tracks": 6,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "STATUS_LED": {
+      "lengthMm": 32.7255,
+      "tracks": 11,
+      "vias": 4,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "SWCLK_TCK": {
+      "lengthMm": 9.8291,
+      "tracks": 8,
+      "vias": 2,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "SWDIO_TMS": {
+      "lengthMm": 18.1085,
+      "tracks": 14,
+      "vias": 3,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "SWO_JTDO": {
+      "lengthMm": 22.8784,
+      "tracks": 16,
+      "vias": 2,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "SYS_EN": {
+      "lengthMm": 25.1013,
+      "tracks": 18,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 3
+    },
+    "SYS_FAULT_N": {
+      "lengthMm": 41.4873,
+      "tracks": 30,
+      "vias": 4,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 3
+    },
+    "SYS_ILIM": {
+      "lengthMm": 15.7936,
+      "tracks": 8,
+      "vias": 2,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "UART_CTS": {
+      "lengthMm": 5.6196,
+      "tracks": 6,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "UART_CTS_MCU": {
+      "lengthMm": 36.7162,
+      "tracks": 22,
+      "vias": 4,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 3
+    },
+    "UART_RTS": {
+      "lengthMm": 22.586,
+      "tracks": 11,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "UART_RTS_MCU": {
+      "lengthMm": 3.6974,
+      "tracks": 5,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "UART_RX": {
+      "lengthMm": 10.2385,
+      "tracks": 9,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "UART_RX_MCU": {
+      "lengthMm": 8.798,
+      "tracks": 8,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "UART_TX": {
+      "lengthMm": 10.762,
+      "tracks": 6,
+      "vias": 0,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "USB_3V3": {
+      "lengthMm": 20.1219,
+      "tracks": 12,
+      "vias": 2,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 3
+    },
+    "USB_ACTIVE": {
+      "lengthMm": 51.3611,
+      "tracks": 24,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "USB_CC1": {
+      "lengthMm": 11.9618,
+      "tracks": 13,
+      "vias": 1,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "USB_CC2": {
+      "lengthMm": 9.4657,
+      "tracks": 7,
+      "vias": 2,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "USB_DM": {
+      "lengthMm": 14.8942,
+      "tracks": 16,
+      "vias": 2,
+      "non45Tracks": 1,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "USB_DP": {
+      "lengthMm": 14.9024,
+      "tracks": 17,
+      "vias": 2,
+      "non45Tracks": 1,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "USER_BTN": {
+      "lengthMm": 33.7386,
+      "tracks": 26,
+      "vias": 4,
+      "non45Tracks": 0,
+      "segmentsBelowPoint2Mm": 1
+    },
+    "VBUS_USB": {
+      "lengthMm": 39.8692,
+      "tracks": 41,
+      "vias": 5,
+      "non45Tracks": 1,
+      "segmentsBelowPoint2Mm": 5
+    },
+    "VDDA_3V3": {
+      "lengthMm": 11.4134,
+      "tracks": 6,
+      "vias": 1,
+      "non45Tracks": 3,
+      "segmentsBelowPoint2Mm": 0
+    },
+    "VREF_3V3": {
+      "lengthMm": 14.3909,
+      "tracks": 14,
+      "vias": 1,
+      "non45Tracks": 1,
+      "segmentsBelowPoint2Mm": 4
+    }
+  },
+  "sourceHashes": {
+    "output/revc-final-closure/verified/state.json": "752e21597b7414e19c540745acfde95c9385feca11a9f5292a4fba9c66e44659",
+    "output/revc-final-closure/verified/model.json": "0726cddfc38bfc3d78bac759bee8e4166c87894276f70741ee9247f81bd4a943",
+    "reports/g431-matched-critical-applied.json": "ab8675f46f4ad45b9424d81b27b7c5449db4308255195fc3a6837b7758acac28",
+    "reports/g431-c18-c16-escape-applied.json": "197215bfccdcf7658473f9c95bd224c6d0cf076d52aecf82fd5cfdb8ecabd48e",
+    "reports/g431-closure-ground-bridges-applied.json": "16ec2fcdfd446e921eb69a49f078460ef693fe9db90691ea77f8c326d7d26253",
+    "reports/g431-j3-escape-applied.json": "e5ee29f6ab6f22c3a3bb15a1857980d19227e299b6f6e639989feb7d465048ef",
+    "reports/g431-r12-r15-bridge-applied.json": "ef14afce634d2c71d87afe219260593f843135bf918561129a761d1362d2ac81",
+    "reports/g431-r20-ground-fanout-applied.json": "3c1cb3ebcb00c6f95cc87dd45219217d6c2535b5554be97c3d5c4e6584dcf3b2",
+    "output/g431-u1-ground-fanout/add-receipt.json": "2d613fbb51fbeba6f2c50ca90f71e6529bf04c522d876bfcd1a272f47c0ff88e",
+    "design/g431-matched-critical-final.json": "946fd046f8a078cdec53c22ba9afc69492d0a4e4854fe983e51785e445e59438",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37"
+  },
+  "fabricationProcess": {
+    "revision": "RevC",
+    "process": "standard four-layer FR4 with mechanically drilled plated through vias",
+    "copperLayers": [
+      1,
+      15,
+      16,
+      2
+    ],
+    "viaDiameterMm": 0.6096,
+    "viaDrillMm": 0.3048,
+    "minimumViaAnnularRingMm": 0.15,
+    "minimumTrackWidthMm": 0.1397,
+    "minimumCopperClearanceMm": 0.1524,
+    "minimumViaHoleToSmdCopperMm": 0.1,
+    "minimumViaCopperToSmdCopperMm": 0.05,
+    "minimumCopperToBoardEdgeMm": 0.3,
+    "viaInPadAllowed": false,
+    "resinFillingAllowed": false,
+    "copperCappingAllowed": false,
+    "blindBuriedViasAllowed": false,
+    "microviasAllowed": false,
+    "viaSolderMask": "ordinary tenting where mask capability permits; no filling or capping",
+    "assembly": "standard double-sided SMT reflow followed by 2.54mm through-hole connector soldering",
+    "humanVisualReviewRequired": true,
+    "impedanceRelease": "fabricator confirms actual four-layer stack and USB differential geometry before fabrication"
+  },
+  "humanVisualReview": "pending_required_before_fabrication",
+  "fabricationReleased": false,
+  "scope": "Native routing, critical copper coverage and Kelvin branch geometry; length matching, coupled routing, impedance and assembly remain separate gates"
+}

@@ -1,0 +1,67 @@
+{
+  "sourceExport": "reports/g431-current-dsn-export.json",
+  "sourceSha256": "329d191e60550f9b78074318d37627e42daaa927574548a586e4efb30a60bd78",
+  "nativeRulesState": "reports/g431-current-native-state.json",
+  "nativeRulesStateSha256": "7037977aef6a95258e17bad8da1e8b4f99b2f22f038a91d8cda29112a4c1d4bc",
+  "nativeWidthAdjustments": [
+    {
+      "net": "VDDA_3V3",
+      "previousMil": 6,
+      "requiredMil": 8.0,
+      "nativeRule": "MCU_ANALOG8"
+    },
+    {
+      "net": "VREF_3V3",
+      "previousMil": 6,
+      "requiredMil": 8.0,
+      "nativeRule": "MCU_ANALOG8"
+    },
+    {
+      "net": "LIN_PULLUP",
+      "previousMil": 6,
+      "requiredMil": 10.0,
+      "nativeRule": "MCU_BUS10"
+    },
+    {
+      "net": "CAN_TERM",
+      "previousMil": 6,
+      "requiredMil": 10.0,
+      "nativeRule": "MCU_BUS10"
+    }
+  ],
+  "preparedSha256": "738978fe0562f2f6298e5ac2ce2dbed2153bbadf991f60d28180f141a8824700",
+  "preservedWiringSha256": "451725061eaa9b71e787ce7830d939a1bace909e5f18a885afc27d3d2ae86eb9",
+  "movableSignalPrimitiveCount": 0,
+  "movableByNet": {},
+  "protectedNets": [
+    "+3V3",
+    "+5V_DUT",
+    "+5V_SYS",
+    "BUCK_PG",
+    "BUCK_SW",
+    "CAN_H",
+    "CAN_L",
+    "CAN_RX",
+    "GND",
+    "HSE_CLK",
+    "HSE_SRC",
+    "LIN_12V_IN",
+    "LIN_BUS",
+    "LIN_VSUP",
+    "USB_DM",
+    "USB_DP",
+    "VBUS_USB",
+    "VDDA_3V3",
+    "VREF_3V3"
+  ],
+  "releaseExistingSignals": false,
+  "signalLayers": [
+    "TopLayer",
+    "BottomLayer"
+  ],
+  "groundPlaneLayers": [
+    "Inner1",
+    "Inner2"
+  ],
+  "preparedDsn": "output/g431-close-1214/exact-prepared.dsn"
+}

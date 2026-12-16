@@ -1,0 +1,46 @@
+{
+  "issues": [
+    {
+      "kind": "unrouted",
+      "nets": [
+        "USB_ACTIVE"
+      ]
+    },
+    {
+      "kind": "unrouted",
+      "nets": [
+        "USB_RST_N"
+      ]
+    },
+    {
+      "kind": "unrouted",
+      "nets": [
+        "SPI_CS1_MCU"
+      ]
+    },
+    {
+      "kind": "unrouted",
+      "nets": [
+        "UART_TX_MCU"
+      ]
+    },
+    {
+      "kind": "unrouted",
+      "nets": [
+        "MCU_CON_RX"
+      ]
+    },
+    {
+      "kind": "unrouted",
+      "nets": [
+        "GPIO_PC7"
+      ]
+    },
+    {
+      "kind": "unrouted",
+      "nets": [
+        "GPIO_PD7"
+      ]
+    }
+  ]
+}

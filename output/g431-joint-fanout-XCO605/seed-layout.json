@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-14",
+  "revision": "RevC",
+  "passed": false,
+  "issues": [
+    {
+      "check": "component_body_and_pad_envelope",
+      "first": "C15",
+      "second": "R12",
+      "intersectionMm2": 2.467
+    },
+    {
+      "check": "component_body_and_pad_envelope",
+      "first": "C15",
+      "second": "R13",
+      "intersectionMm2": 0.7598
+    },
+    {
+      "check": "component_body_and_pad_envelope",
+      "first": "C16",
+      "second": "R11",
+      "intersectionMm2": 0.8756
+    },
+    {
+      "check": "component_body_and_pad_envelope",
+      "first": "R11",
+      "second": "R12",
+      "intersectionMm2": 0.2978
+    },
+    {
+      "check": "component_body_and_pad_envelope",
+      "first": "R11",
+      "second": "U2",
+      "intersectionMm2": 0.995
+    },
+    {
+      "check": "component_body_and_pad_envelope",
+      "first": "R12",
+      "second": "R13",
+      "intersectionMm2": 0.5074
+    },
+    {
+      "check": "component_body_and_pad_envelope",
+      "first": "R12",
+      "second": "U2",
+      "intersectionMm2": 0.2745
+    },
+    {
+      "check": "component_body_and_pad_envelope",
+      "first": "R13",
+      "second": "R14",
+      "intersectionMm2": 0.5658
+    },
+    {
+      "check": "component_body_and_pad_envelope",
+      "first": "R13",
+      "second": "R15",
+      "intersectionMm2": 0.3575
+    },
+    {
+      "check": "component_body_and_pad_envelope",
+      "first": "R13",
+      "second": "U2",
+      "intersectionMm2": 0.2745
+    },
+    {
+      "check": "component_body_and_pad_envelope",
+      "first": "R14",
+      "second": "R15",
+      "intersectionMm2": 0.5866
+    },
+    {
+      "check": "component_body_and_pad_envelope",
+      "first": "R14",
+      "second": "U2",
+      "intersectionMm2": 0.2745
+    },
+    {
+      "check": "component_body_and_pad_envelope",
+      "first": "R15",
+      "second": "U1",
+      "intersectionMm2": 0.3254
+    },
+    {
+      "check": "native_placement_drc",
+      "count": 10
+    }
+  ],
+  "checkedComponents": 100,
+  "checkedPins": 462,
+  "boardSizeMm": [
+    48,
+    39
+  ],
+  "headerArrangement": "two centrally symmetric 2x15 GPIO headers and one left-edge 2x6 peripheral header",
+  "headers": {
+    "J11": {
+      "xMm": 0.0,
+      "yMm": 16.56,
+      "rotation": 180,
+      "pins": 30
+    },
+    "J12": {
+      "xMm": 0.0,
+      "yMm": -16.56,
+      "rotation": 0,
+      "pins": 30
+    },
+    "J13": {
+      "xMm": -21.17,
+      "yMm": -5.9,
+      "rotation": -90.00000000000001,
+      "pins": 12
+    }
+  },
+  "gpioCount": 54,
+  "canLinPorts": [
+    "J5",
+    "J7"
+  ],
+  "buttonRowY": 12.04999876,
+  "minimumPadCopperEdge": {
+    "reference": "J3",
+    "pin": "2",
+    "clearanceMm": 0.3259
+  },
+  "nativeDrcCounts": {
+    "Safe Spacing": 10,
+    "No Connection": 53
+  },
+  "componentEnvelopeOverlaps": [
+    {
+      "first": "C15",
+      "second": "R12",
+      "intersectionMm2": 2.467
+    },
+    {
+      "first": "C15",
+      "second": "R13",
+      "intersectionMm2": 0.7598
+    },
+    {
+      "first": "C16",
+      "second": "R11",
+      "intersectionMm2": 0.8756
+    },
+    {
+      "first": "R11",
+      "second": "R12",
+      "intersectionMm2": 0.2978
+    },
+    {
+      "first": "R11",
+      "second": "U2",
+      "intersectionMm2": 0.995
+    },
+    {
+      "first": "R12",
+      "second": "R13",
+      "intersectionMm2": 0.5074
+    },
+    {
+      "first": "R12",
+      "second": "U2",
+      "intersectionMm2": 0.2745
+    },
+    {
+      "first": "R13",
+      "second": "R14",
+      "intersectionMm2": 0.5658
+    },
+    {
+      "first": "R13",
+      "second": "R15",
+      "intersectionMm2": 0.3575
+    },
+    {
+      "first": "R13",
+      "second": "U2",
+      "intersectionMm2": 0.2745
+    },
+    {
+      "first": "R14",
+      "second": "R15",
+      "intersectionMm2": 0.5866
+    },
+    {
+      "first": "R14",
+      "second": "U2",
+      "intersectionMm2": 0.2745
+    },
+    {
+      "first": "R15",
+      "second": "U1",
+      "intersectionMm2": 0.3254
+    }
+  ],
+  "routingCompleted": false,
+  "humanVisualReview": "pending_required_before_fabrication",
+  "sourceHashes": {
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-fanout-XCO605/model.json": "7ce41cd842423a34bc2afebcf3bc5f3c7466bf36fd3752ab50f73149fe8281e2",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-fanout-XCO605/trial/pcb/MCU Peripheral Board RevA.epcb2": "ba3a49402f9c6372d1aef187ad1c67025d35fa7cef7917168135b9463673ac36",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-fanout-XCO605/seed-state.json": "31e7653312d70c0f7e8b0fd564106d56aa914203ec637be14d6a080ea36b71ca",
+    "design/board-design.json": "4ea02f35ca0d0c0e4907835d6647028fda67064bec88eafbe9a229decbf6f59f"
+  }
+}

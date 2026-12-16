@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "checks": {
+    "layout": true,
+    "native_geometry": true,
+    "native_drills": true,
+    "native_usb": true,
+    "critical_copper_kelvin_and_power": true,
+    "session_from_unmodified_native_copper": true,
+    "native_drc": true,
+    "native_drc_connectivity": true,
+    "connectivity_improved_without_transferring_defects": true,
+    "all_connections_closed_if_required": true,
+    "rules_stackup_and_regions_unchanged": true,
+    "only_scoped_copper_changes": true,
+    "only_scoped_placement_changes": true,
+    "pin_nets_unchanged": true,
+    "ground_only_inner1": true,
+    "ordinary_through_vias": true,
+    "rebuild_and_save": true
+  },
+  "beforeRatlines": {
+    "USB_ACTIVE": 1,
+    "VBUS_USB": 3,
+    "USB_VBUS_SENSE": 2,
+    "USB_RST_N": 1,
+    "SPI_CS1_MCU": 1,
+    "UART_TX_MCU": 1,
+    "MCU_CON_RX": 1,
+    "GPIO_PC6": 1,
+    "GPIO_PC7": 1,
+    "GPIO_PD7": 1,
+    "GPIO_PB6": 1,
+    "GND": 13
+  },
+  "afterRatlines": {
+    "USB_ACTIVE": 1,
+    "VBUS_USB": 1,
+    "USB_VBUS_SENSE": 2,
+    "USB_RST_N": 1,
+    "SPI_CS1_MCU": 1,
+    "UART_TX_MCU": 1,
+    "MCU_CON_RX": 1,
+    "GPIO_PC6": 1,
+    "GPIO_PC7": 1,
+    "GPIO_PD7": 1,
+    "GPIO_PB6": 1,
+    "GND": 13
+  },
+  "nativeDrcCounts": {
+    "No Connection": 44
+  },
+  "changedNets": [
+    "GND",
+    "USB_3V3",
+    "USB_CC1",
+    "USB_DM",
+    "VBUS_USB"
+  ],
+  "moved": [
+    "C16",
+    "C18"
+  ],
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/g431-escape-first-Db8Dpq/baseline-state.json": "c07ae49071b440be02fb97a9cb8ec3d7e21675cd177cef5a81b13df05778c2cd",
+    "output/g431-escape-first-Db8Dpq/baseline-model.json": "f5ca3689d215c88bec28a9c4e55d33079f9e3e38722dbbef2b0bf2ec46f13224",
+    "output/g431-escape-first-Db8Dpq/baseline-rats.json": "d824062fbd2da1849c8211fcc56daa8b276f12245f879a526fba94e741228413",
+    "output/g431-escape-first-Db8Dpq/c18-c16-dogleg-state.json": "576715fb9981642e6c078f49ca6ee85deb4b7e319acafbbf44ab326a492861ee",
+    "output/g431-escape-first-Db8Dpq/c18-c16-trial-model.json": "39907b73ddec838d7c0980096d0da69496ce8c4a1c8c42ad0f051a33bf350ebc",
+    "output/g431-escape-first-Db8Dpq/c18-c16-trial/pcb/MCU Peripheral Board RevA.epcb2": "9e1e1ede2ee2b0bd28f47dc1ea941e9a785a1a5d5eac8e3b54e63667c7ddb944",
+    "output/g431-escape-first-Db8Dpq/c18-c16-dogleg-rats.json": "48ecf591f54b828a8b364f71ad3bdb485f14f31376e6ebedfc80ff6d94db3ca3",
+    "output/g431-escape-first-Db8Dpq/c18-c16-dogleg-layout.json": "4a8a78b200148c6d10a50c58711b30f23d1e4a81a1f8d5e141e68ba126c6b6c5",
+    "output/g431-escape-first-Db8Dpq/c18-c16-dogleg.ses": "189e0aaf1d4aae2c3d25df124ff61db3277c0fbaad88e32bb6cfbbdfd5607bbb",
+    "output/g431-escape-first-Db8Dpq/c18-c16-dogleg-geometry.json": "dfdd872bbe0831bb391e482dffe2c136b47efa19719bcb45b30758fdec5de3ad",
+    "output/g431-escape-first-Db8Dpq/c18-c16-dogleg-vias.json": "6a41b21b049c5ee08293ab330b3aa27e974b07128c75d302ba28d2d7c65698ad",
+    "output/g431-escape-first-Db8Dpq/c18-c16-dogleg-usb.json": "0c2151706de2c0c52f5a95a50927067317ba5732465c14b9c81a50621cf9eee1",
+    "output/g431-escape-first-Db8Dpq/c18-c16-dogleg-routing.json": "d43bba9c2aebb29ebb4b323867bd9b0da95b69bcf619e5a88aa56b589b8e6430",
+    "output/g431-escape-first-Db8Dpq/c18-c16-dogleg.json": "87d0e81026e9dcebe65166eb3b78320665b05b7be333ef3296f1b51b2103bc98"
+  }
+}

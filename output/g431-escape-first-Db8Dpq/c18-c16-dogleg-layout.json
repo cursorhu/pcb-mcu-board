@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-14",
+  "revision": "RevC",
+  "passed": true,
+  "issues": [],
+  "checkedComponents": 100,
+  "checkedPins": 462,
+  "boardSizeMm": [
+    48,
+    39
+  ],
+  "headerArrangement": "two centrally symmetric 2x15 GPIO headers and one left-edge 2x6 peripheral header",
+  "headers": {
+    "J11": {
+      "xMm": 0.0,
+      "yMm": 16.56,
+      "rotation": 180,
+      "pins": 30
+    },
+    "J12": {
+      "xMm": 0.0,
+      "yMm": -16.56,
+      "rotation": 0,
+      "pins": 30
+    },
+    "J13": {
+      "xMm": -21.17,
+      "yMm": -5.9,
+      "rotation": -90.00000000000001,
+      "pins": 12
+    }
+  },
+  "gpioCount": 54,
+  "canLinPorts": [
+    "J5",
+    "J7"
+  ],
+  "buttonRowY": 12.04999876,
+  "minimumPadCopperEdge": {
+    "reference": "J3",
+    "pin": "2",
+    "clearanceMm": 0.3259
+  },
+  "nativeDrcCounts": {
+    "No Connection": 44
+  },
+  "componentEnvelopeOverlaps": [],
+  "routingCompleted": false,
+  "humanVisualReview": "pending_required_before_fabrication",
+  "sourceHashes": {
+    "output/g431-escape-first-Db8Dpq/c18-c16-trial-model.json": "39907b73ddec838d7c0980096d0da69496ce8c4a1c8c42ad0f051a33bf350ebc",
+    "output/g431-escape-first-Db8Dpq/c18-c16-trial/pcb/MCU Peripheral Board RevA.epcb2": "9e1e1ede2ee2b0bd28f47dc1ea941e9a785a1a5d5eac8e3b54e63667c7ddb944",
+    "output/g431-escape-first-Db8Dpq/c18-c16-dogleg-state.json": "576715fb9981642e6c078f49ca6ee85deb4b7e319acafbbf44ab326a492861ee",
+    "design/board-design.json": "4ea02f35ca0d0c0e4907835d6647028fda67064bec88eafbe9a229decbf6f59f"
+  }
+}

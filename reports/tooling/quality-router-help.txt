@@ -1,0 +1,14 @@
+usage: run-revc-quality-router.py [-h] [--optimize-only] [--seconds SECONDS]
+                                  [--via-cost VIA_COST] [--router ROUTER]
+                                  dsn destination
+
+positional arguments:
+  dsn
+  destination
+
+options:
+  -h, --help           show this help message and exit
+  --optimize-only
+  --seconds SECONDS
+  --via-cost VIA_COST
+  --router ROUTER

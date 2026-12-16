@@ -1,0 +1,1 @@
+{"ok":false,"error":{"code":"EXECUTION_ERROR","message":"Created copper missing on readback: fanout-24 / a1fef276b5966cd3 / {\"name\":\"fanout-24\",\"id\":\"a1fef276b5966cd3\",\"net\":\"GPIO_PE15\",\"layer\":1,\"start\":[85.03911023622052,465.35446456692904],\"end\":[51.968110236220504,465.35446456692904],\"widthMil\":5.5}","cause":{"name":"Error"}}}

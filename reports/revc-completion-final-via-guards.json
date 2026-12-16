@@ -1,0 +1,8 @@
+{
+  "viaKeepouts": 373,
+  "source": "output/revc-completion-final-pass/layers.dsn",
+  "destination": "output/revc-completion-final-pass/route.dsn",
+  "padEnvelopeExpansionMm": -0.10239999999999999,
+  "clearancePolicy": "Compensated router keepout clearance; independent via and native audits remain mandatory",
+  "sha256": "067dbaeb475badfb30b3c2b53f7ffa22330e0930f0878badcb2df21ecce7e990"
+}

@@ -1,0 +1,32 @@
+2026-12-14 14:02:00.519 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-14 14:02:00.520 INFO   Hardware: 24 CPU cores, 32742 MB RAM
+2026-12-14 14:02:00.778 INFO   [B53E34\4F290B] Loading board file 'fresh-priority.dsn'...
+2026-12-14 14:02:00.889 INFO   Auto-detected differential pair: USB (USB_DP, USB_DM)
+2026-12-14 14:02:00.889 INFO   [B53E34\4F290B] Job 'B53E34\4F290B' started at 2026-12-14T06:02:00.889570881Z.
+2026-12-14 14:02:00.920 INFO   [B53E34\4F290B] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-14 14:02:00.977 INFO   [B53E34\4F290B] Auto-routing stage started on board '22c52f434fc6f8e72b3551d5fa1a168c' with baseline score 185.30 for 226 unrouted items.
+2026-12-14 14:02:28.019 INFO   [B53E34\4F290B] Auto-routing pass #1 on board '22c52f434fc6f8e72b3551d5fa1a168c' was completed in 27.02 seconds with score 454.74 (128 unrouted and 0 violations).
+2026-12-14 14:02:41.984 INFO   [B53E34\4F290B] Auto-routing pass #2 on board 'aafe054d8ad5e8cbd5a291e8ac4f3a9c' was completed in 13.92 seconds with score 446.22 (130 unrouted and 0 violations).
+2026-12-14 14:02:58.615 INFO   [B53E34\4F290B] Auto-routing pass #3 on board '66b1628fd86223bdf757fc795a1737c7' was completed in 16.59 seconds with score 514.38 (114 unrouted and 0 violations).
+2026-12-14 14:03:15.417 INFO   [B53E34\4F290B] Auto-routing pass #4 on board '869fb47fdf9b211ea0ccfbc53c4173fe' was completed in 16.76 seconds with score 522.90 (112 unrouted and 0 violations).
+2026-12-14 14:03:31.630 INFO   [B53E34\4F290B] Auto-routing pass #5 on board '4f5273457ae10f2ab1e0728af5f6b1b3' was completed in 16.17 seconds with score 544.20 (107 unrouted and 0 violations).
+2026-12-14 14:03:44.393 INFO   [B53E34\4F290B] Auto-routing pass #6 on board '7099a6fd77b0df8740b9ec6102365d15' was completed in 12.72 seconds with score 539.94 (108 unrouted and 0 violations).
+2026-12-14 14:03:58.159 INFO   [B53E34\4F290B] Auto-routing pass #7 on board '1435a38f5b8f342f21ca9a7269a54f34' was completed in 13.72 seconds with score 556.98 (104 unrouted and 0 violations).
+2026-12-14 14:04:11.111 INFO   [B53E34\4F290B] Auto-routing pass #8 on board '22a6b2835ac296abe72f4f8c590392ee' was completed in 12.90 seconds with score 565.50 (102 unrouted and 0 violations).
+2026-12-14 14:04:21.748 INFO   [B53E34\4F290B] Auto-routing pass #9 on board 'ac2738ef500640b5210116dcd5e12e02' was completed in 10.59 seconds with score 578.27 (99 unrouted and 0 violations).
+2026-12-14 14:04:34.308 INFO   [B53E34\4F290B] Auto-routing pass #10 on board 'e3218dedb4d5a6fa9296a0727a29284f' was completed in 12.51 seconds with score 565.50 (102 unrouted and 0 violations).
+2026-12-14 14:04:44.467 INFO   [B53E34\4F290B] Auto-routing pass #11 on board '1d26e356d0347b5b56432a1bf2cb9c09' was completed in 10.11 seconds with score 586.79 (97 unrouted and 0 violations).
+2026-12-14 14:05:00.396 INFO   [B53E34\4F290B] Auto-routing pass #12 on board 'bdc5e9a09ff74c3b9c17b7aefcfbe039' was completed in 15.88 seconds with score 586.79 (97 unrouted and 0 violations).
+2026-12-14 14:05:07.227 INFO   [B53E34\4F290B] Auto-routing pass #13 on board 'bdc5e9a09ff74c3b9c17b7aefcfbe039' was completed in 6.82 seconds with score 556.98 (104 unrouted and 0 violations).
+2026-12-14 14:05:15.302 INFO   [B53E34\4F290B] Auto-routing pass #14 on board 'ed758cf7698bb3a91ff93170ef74078d' was completed in 8.03 seconds with score 565.50 (102 unrouted and 0 violations).
+2026-12-14 14:05:25.749 INFO   [B53E34\4F290B] Auto-routing pass #15 on board '437247f56f0ea8347c7b12382538de35' was completed in 10.41 seconds with score 586.79 (97 unrouted and 0 violations).
+2026-12-14 14:05:35.389 INFO   [B53E34\4F290B] Auto-routing pass #16 on board 'bdc5e9a09ff74c3b9c17b7aefcfbe039' was completed in 9.60 seconds with score 586.79 (97 unrouted and 0 violations).
+2026-12-14 14:05:44.779 INFO   [B53E34\4F290B] Auto-routing pass #17 on board 'bdc5e9a09ff74c3b9c17b7aefcfbe039' was completed in 9.38 seconds with score 556.98 (104 unrouted and 0 violations).
+2026-12-14 14:05:54.053 INFO   [B53E34\4F290B] Auto-routing pass #18 on board 'b3c71d61b6eaf3704ee37950f01ac1d1' was completed in 9.23 seconds with score 582.53 (98 unrouted and 0 violations).
+2026-12-14 14:06:02.497 INFO   [B53E34\4F290B] Auto-routing pass #19 on board '3baff269941f95222d0df5f6623fd41e' was completed in 8.40 seconds with score 565.50 (102 unrouted and 0 violations).
+2026-12-14 14:06:11.750 INFO   [B53E34\4F290B] Auto-routing pass #20 on board 'bdc5e9a09ff74c3b9c17b7aefcfbe039' was completed in 9.21 seconds with score 586.79 (97 unrouted and 0 violations).
+2026-12-14 14:06:11.818 INFO   [B53E34\4F290B] Auto-routing stage completed with timeout: started with 226 unrouted nets, completed in 250.88 seconds, final score: 586.79 (97 unrouted and 0 violations), using 0.00 total CPU seconds, 0.00 GB total allocated, and 712.6 MB peak heap usage.
+2026-12-14 14:06:11.822 INFO   [B53E34\4F290B] Dangling copper after the last stage: removed 1 via(s) and 0 trace piece(s) behind 1 tail(s) in 1 pass(es); 1 connection(s) of their nets open, as before.
+2026-12-14 14:06:11.827 INFO   [B53E34\4F290B] Job 'B53E34\4F290B' finished with state: TIMED_OUT (elapsed: 4 minutes 10.94 seconds, finished at UTC: 2026-12-14T06:06:11.827795619Z).
+2026-12-14 14:06:11.854 INFO   Saving output file '/home/iauser/Documents/kane/pcb-mcu-board/output/g431-close-1214/fresh/route.ses' (SES)...
+2026-12-14 14:06:11.854 INFO   Successfully saved output file '/home/iauser/Documents/kane/pcb-mcu-board/output/g431-close-1214/fresh/route.ses' (137755 bytes).

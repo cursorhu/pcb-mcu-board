@@ -1,0 +1,195 @@
+{
+  "results": [
+    {
+      "net": "USB_DP",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USB_DM",
+      "components": 2,
+      "message": "no path after 275 nodes"
+    },
+    {
+      "net": "USB_VBUS_SENSE",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "USB_VBUS_SENSE",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USB_RST_N",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USB_3V3",
+      "components": 6,
+      "message": "ok"
+    },
+    {
+      "net": "USB_3V3",
+      "components": 5,
+      "message": "ok"
+    },
+    {
+      "net": "USB_3V3",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "USB_3V3",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "USB_3V3",
+      "components": 2,
+      "message": "no path after 5809 nodes"
+    },
+    {
+      "net": "VBUS_USB",
+      "components": 5,
+      "message": "ok"
+    },
+    {
+      "net": "VBUS_USB",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "VBUS_USB",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "VBUS_USB",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "+3V3",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "CP_TX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "CP_RX",
+      "components": 2,
+      "message": "no path after 161 nodes"
+    },
+    {
+      "net": "MCU_CON_RX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "MCU_CON_TX",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "MCU_CON_TX",
+      "components": 2,
+      "message": "no path after 501 nodes"
+    },
+    {
+      "net": "USER_BTN",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "USER_BTN",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "USER_BTN",
+      "components": 2,
+      "message": "no path after 530 nodes"
+    },
+    {
+      "net": "SYS_EN",
+      "components": 2,
+      "message": "no path after 1444 nodes"
+    }
+  ],
+  "wires": 1634,
+  "vias": 211,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/g431-fanout-rebuild-fEIyvL/usb12/seed.ses",
+    "analysis": "output/g431-close-1214/analysis/report.json",
+    "destination": "output/g431-fanout-rebuild-fEIyvL/usb12/b.ses",
+    "negotiate": false,
+    "pitch": 0.04,
+    "net": [
+      "USB_DP",
+      "USB_DM",
+      "USB_VBUS_SENSE",
+      "USB_RST_N",
+      "USB_ACTIVE",
+      "USB_3V3",
+      "VBUS_USB",
+      "+3V3",
+      "CP_TX",
+      "CP_RX",
+      "MCU_CON_RX",
+      "MCU_CON_TX",
+      "USER_BTN",
+      "SYS_EN"
+    ],
+    "drop_normal_net": [],
+    "drop_net": [],
+    "iterations": 55,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": false,
+    "move_net": [],
+    "native_rules_state": "reports/g431-current-native-state.json",
+    "power_spec": "design/g431-power-pours.json",
+    "try_all_clusters": true,
+    "diagnostics": true,
+    "model": "output/g431-fanout-rebuild-fEIyvL/usb12/model.json",
+    "ground_backbone": false,
+    "prune_orphans": true,
+    "signal_width_mm": 0.1397,
+    "grid_engine": "output/g431-fanout-rebuild-fEIyvL/grid.so",
+    "via_cost_mm": 2.5,
+    "move_window": null,
+    "connect_nearest": true,
+    "congestion_memory": false
+  },
+  "sourceHashes": {
+    "output/g431-fanout-rebuild-fEIyvL/usb12/seed.ses": "c284e8eb6c74f5623ef401714195274e0a210709c6f02a41cf692e0a10d64fd3",
+    "output/g431-close-1214/analysis/report.json": "0ae46c4b9e1464300ed4d27e735adfe2cc8084d2f359f68ee7b0c59d8f89c1ba",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "63bd4b6149566b3f9f17045ccf49ad28cf60ff3bd268429b7fb17949db623db7",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/pcb_drill_geometry.py": "b20a067ef0869ea49daa29769ad3d405bcfb1a86c8775963da9c1ad3c7735d36",
+    "output/g431-fanout-rebuild-fEIyvL/usb12/model.json": "19646f07e3d882c9bf297eaf0de05d5ba69b47341495ff80f1d2c1f3213c0c4f",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "reports/g431-current-native-state.json": "6b79e19a0ae94a4e74e06fcf07cd7043964b5a437cfc7c61e1a1d01681b86228",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "8c8a850bab536a0dd4f9af9f45c2b4f39fcf3a33306a299a93daa488ce9f5cca"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "8c58cd0a64e123c87272a27c6c06c92ed295a6a44d884e43b0adf6b0065f2773"
+}

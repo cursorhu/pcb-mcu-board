@@ -1,0 +1,1 @@
+{"deleteLines": [{"id": "1f873acaef7c115f", "net": "USER_BTN"}, {"id": "6b8b2d90677599e9", "net": "USER_BTN"}, {"id": "067112dce43f8abd", "net": "GPIO_PC11"}], "deleteVias": [{"id": "2fe0db32c43932b7", "net": "SYS_FAULT_N"}]}

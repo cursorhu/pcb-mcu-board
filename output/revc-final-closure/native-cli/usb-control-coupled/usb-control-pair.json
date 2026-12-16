@@ -1,0 +1,55 @@
+{
+  "options": {
+    "dsn": "output/revc-final-closure/native-cli/usb-mcu-fixed-seed/native-raw.dsn",
+    "session": "output/revc-final-closure/native-cli/usb-mcu-fixed-seed/native-base.ses",
+    "destination": "output/revc-final-closure/native-cli/usb-control-coupled/usb-control-pair.dsn",
+    "drop_normal_net": [],
+    "release_signals": false,
+    "release_net": [
+      "USB_RST_N",
+      "USB_ACTIVE"
+    ],
+    "native_rules_state": "output/revc-final-closure/native-cli/current/state.json",
+    "mechanical_guards": false,
+    "restore_native_seed": null,
+    "replace_net": []
+  },
+  "counts": {
+    "protect": {
+      "wires": 1904,
+      "vias": 234
+    },
+    "normal": {
+      "wires": 28,
+      "vias": 1
+    }
+  },
+  "dropped": [],
+  "sourceHashes": {
+    "output/revc-final-closure/native-cli/usb-mcu-fixed-seed/native-raw.dsn": "142adfa88ca6cd0c132365e4b1c35e0b59210f2e2dab2e4f4f6dc6da8fa684e5",
+    "output/revc-final-closure/native-cli/usb-mcu-fixed-seed/native-base.ses": "8903881a001444c02130bd795e370482cab267534e9e0900146ecaee7b6d3cb4",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/seed-revc-session-dsn.py": "36977f5d4e8dddc31adb9c981483ccb0de5b5ba8063662a4e14befdb271d052c",
+    "output/revc-final-closure/native-cli/current/state.json": "163e4d96643b91ebc516b1905bf01d50bf97f5c6d12079da8f7d2d20f5c9e92d"
+  },
+  "enforcedNativeMinimumWidthsMil": {
+    "+3V3": 5.999999999999999,
+    "VDDA_3V3": 8.0,
+    "VREF_3V3": 8.0,
+    "VBUS_USB": 8.0,
+    "+5V_SYS": 8.0,
+    "+5V_DUT": 8.0,
+    "LIN_VSUP": 8.0,
+    "CAN_H": 10.0,
+    "CAN_L": 10.0,
+    "LIN_12V_IN": 8.0,
+    "LIN_BUS": 10.0,
+    "LIN_PULLUP": 10.0,
+    "CAN_TERM": 10.0,
+    "BUCK_SW": 8.0
+  },
+  "mechanicalGuards": 0,
+  "restoredNativeSeed": null,
+  "sha256": "ee3443b29b4999433e288a02dff6bb294c70ae3bed64f64c890449f05b1984ee",
+  "nativeImportPerformed": false,
+  "fabricationReleased": false
+}

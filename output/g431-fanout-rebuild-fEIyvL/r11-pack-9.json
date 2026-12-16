@@ -1,0 +1,76 @@
+{
+  "drop": [
+    "MCU_CON_TX",
+    "USB_VBUS_SENSE",
+    "USB_ACTIVE",
+    "USB_RST_N",
+    "USER_BTN"
+  ],
+  "remove": [
+    "60a092709a068ee0",
+    "03a87e2f07bb9831",
+    "2080320002e485ad"
+  ],
+  "release": [
+    "USER_BTN",
+    "GPIO_PC5",
+    "I2C_SDA",
+    "I2C_SCL",
+    "GPIO_PC10",
+    "GPIO_PC11",
+    "GND",
+    "USB_3V3",
+    "VBUS_USB",
+    "SYS_FAULT_N",
+    "CP_RX",
+    "CP_TX",
+    "VBUS_USB",
+    "USB_3V3",
+    "SYS_FAULT_N",
+    "R11",
+    "USER_BTN",
+    "MCU_CON_RX",
+    "CP_RX",
+    "CP_TX",
+    "SYS_EN",
+    "GPIO_PC10"
+  ],
+  "place": {
+    "R12": [
+      -11,
+      2.58,
+      180,
+      1
+    ],
+    "R13": [
+      -10.35,
+      4.9,
+      90,
+      1
+    ],
+    "R15": [
+      -8.5,
+      12.9,
+      0,
+      2
+    ],
+    "C15": [
+      -12.65,
+      4.9,
+      0,
+      1
+    ],
+    "C16": [
+      -15.12,
+      5.75,
+      90,
+      1
+    ],
+    "R11": [
+      -7.75,
+      5.5,
+      0,
+      1
+    ]
+  }
+}

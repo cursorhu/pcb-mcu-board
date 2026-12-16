@@ -1,0 +1,37 @@
+{
+  "sourceExport": "output/revc-native-dsn.json",
+  "sourceSha256": "fc31da2241ae92360d9607c4e56b4e20c63a9ecc17c274123c863ec074ed0b95",
+  "preparedSha256": "1bed7b2941405c51554b8dbb4b352eecb00c682ca564e69f8de91db441ab04e2",
+  "preservedWiringSha256": "4451e6977c9e3dc1b11243ff59cfcf92ef85bed6bf0b56d90da0edda2de6ef34",
+  "movableSignalPrimitiveCount": 0,
+  "protectedNets": [
+    "+3V3",
+    "+5V_DUT",
+    "+5V_SYS",
+    "BUCK_PG",
+    "BUCK_SW",
+    "CAN_H",
+    "CAN_L",
+    "GND",
+    "HSE_CLK",
+    "HSE_SRC",
+    "LIN_12V_IN",
+    "LIN_BUS",
+    "LIN_VSUP",
+    "USB_3V3",
+    "USB_DM",
+    "USB_DP",
+    "VBUS_USB",
+    "VDDA_3V3",
+    "VREF_3V3"
+  ],
+  "signalLayers": [
+    "TopLayer",
+    "BottomLayer"
+  ],
+  "groundPlaneLayers": [
+    "Inner1",
+    "Inner2"
+  ],
+  "preparedDsn": "output/revc-routing-standard/base.dsn"
+}

@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "session": "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-route-closure-iERu8j/native-final.ses",
+  "wires": 1719,
+  "vias": 208,
+  "issueCounts": {},
+  "issues": [],
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-route-closure-iERu8j/native-final.ses": "f13ae70d7191265f8df63578f182d74f442d682b13997c85ae834adadc3e8f2d",
+    "reports/revc-board-model.json": "6d4a78879f65f15a4248cac034aeb7a9380ee8b422ff3f9a044ed1addcef9068",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "03bcde23be5d702989c416103683077fbf6d051ca31c3d9c11e31363a3d8bbed",
+    "reports/g431-current-native-state.json": "6781a67eaeca31c0a12b6634fb939a2afb72ac142b89271b2a39ee302289a864",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "c9c07e1ab0256ac7e2adea8f3c57f3ff21e1b4c7b6d9021ea3fcb04f53334c34"
+  }
+}

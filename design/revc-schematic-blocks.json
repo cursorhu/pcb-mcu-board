@@ -1,0 +1,45 @@
+{
+  "pages": [
+    {
+      "name": "MCU Clock Debug",
+      "title": "MCU / CLOCK / DEBUG",
+      "notes": ["STM32G431VBT6 | 3.3 V logic | 8 MHz HSE bypass", "Cortex-10 SWD/JTAG | PB4 is nTRST | PWR indicates 3.3 V; RUN is firmware-controlled"],
+      "blocks": [[50, 1055, 280, 590, "RESET / BOOT"], [340, 1055, 460, 590, "MCU / PIN MULTIPLEXING"], [50, 440, 750, 165, "VDD DECOUPLING"], [50, 255, 750, 150, "PWR INDICATOR"], [850, 1055, 485, 440, "VDDA / VREF FILTERING"], [1350, 1055, 270, 205, "SWD / JTAG"], [850, 595, 485, 325, "HSE / RUN INDICATOR"], [1350, 655, 270, 385, "USER INPUT"]]
+    },
+    {
+      "name": "USB Console",
+      "title": "USB TYPE-C / CONSOLE",
+      "notes": ["5 V USB 2.0 device | CC1 and CC2 have independent Rd | no USB-PD", "Program and verify CP2102N MaxPower = 500 mA before fitting JP1"],
+      "blocks": [[55, 1055, 550, 775, "USB CONNECTOR / CC / ESD"], [620, 1055, 510, 775, "USB UART BRIDGE / RESET / BYPASS"], [1145, 1055, 445, 660, "UART ISOLATION WHEN MCU IS OFF"]]
+    },
+    {
+      "name": "Power Tree",
+      "title": "USB POWER / DUT POWER",
+      "notes": ["VBUS to 5V_SYS to 3V3; 5V_DUT is an independently enabled branch", "JP1 open during USB configuration | 5V_DUT default OFF, 100 mA design load"],
+      "blocks": [[55, 1055, 780, 555, "MAIN USB LIMITER / ENABLE"], [850, 1055, 725, 555, "3.3 V BUCK / KELVIN SENSE"], [55, 480, 835, 350, "DUT 5 V SWITCH / LIMIT / FAULT"]]
+    },
+    {
+      "name": "CAN and LIN",
+      "title": "CAN / LIN PHYSICAL INTERFACES",
+      "notes": ["2.50 mm keyed XH headers: CAN 3-pin, LIN 4-pin; common signal ground", "CAN: JP2 at the end of the bus only | LIN: JP3 for commander only; use isolated bench supply"],
+      "blocks": [[55, 1055, 685, 720, "CAN // TRANSCEIVER / ESD / END TERMINATION"], [755, 1055, 835, 720, "LIN // TRANSCEIVER / REVERSE POLARITY / COMMANDER PULL-UP"]],
+      "moves": {"U8":[260,870,0],"J5":[665,865,0],"D2":[525,760,0],"R23":[160,625,270],"C26":[295,625,270],"C27":[430,625,270],"R24":[265,465,0],"JP2":[510,460,0],"U9":[960,870,0],"J7":[1490,855,0],"D5":[1350,755,0],"D3":[1005,650,180],"D4":[1340,650,0],"R25":[865,520,90],"R26":[1005,520,90],"C28":[1140,520,270],"C29":[1260,520,0],"R39":[1400,520,90],"D6":[925,405,180],"R27":[1140,405,0],"JP3":[1430,400,0]},
+      "rewire": "page",
+      "links": [["U8.7", "J5.1"], ["U8.6", "J5.2"], ["R24.2", "JP2.1"], ["U9.6", "J7.1"], ["D6.1", "R27.1"], ["R27.2", "JP3.1"]]
+    },
+    {
+      "name": "Peripheral Signals",
+      "title": "SPI / UART / I2C SIGNAL CONDITIONING",
+      "notes": ["All signals are 3.3 V; J13 is the external peripheral header", "SCK/MOSI/CS and TX/RTS drive out; MISO and RX/CTS are driven by the DUT"],
+      "blocks": [[55, 1055, 460, 425, "SPI MASTER / 33R SERIES"], [530, 1055, 505, 425, "UART / 33R SERIES"], [1050, 1055, 540, 425, "I2C3 / 2.2K PULL-UPS"]],
+      "moves": {"R28":[235,965,0],"R29":[235,900,0],"R30":[235,835,0],"R31":[235,770,0],"R32":[235,705,0],"R33":[760,965,0],"R34":[760,900,0],"R35":[760,835,0],"R36":[760,770,0],"R37":[1230,900,90],"R38":[1430,900,90]},
+      "rewire": "page"
+    },
+    {
+      "name": "Expansion Headers",
+      "title": "GPIO / PERIPHERAL CONNECTORS",
+      "notes": ["J11/J12: 2x15, J13: 2x6 | pitch 2.54 mm | 54 GPIO, all 3.3 V logic", "J12.30 is switched 5V_DUT, 100 mA design load; all external interfaces share GND"],
+      "blocks": [[65, 785, 470, 285, "J11 // GPIO EXPANSION A"], [550, 785, 500, 285, "J12 // GPIO EXPANSION B / DUT POWER"], [1065, 785, 515, 285, "J13 // SPI / UART / I2C"]]
+    }
+  ]
+}

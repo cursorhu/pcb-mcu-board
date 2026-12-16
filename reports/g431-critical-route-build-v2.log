@@ -1,0 +1,20 @@
+CP2102N-ground-escape 1.677
+CP2102N-unused-DCD 3.023
+CP2102N-ground-pad 2.608
+USB-ESD-power-escape 1.245
+U3-GND 1.093
+USB-DP-ESD-flow 2.296
+USB-DM-ESD-flow 2.296
+USB-DP-bridge 2.783
+USB-DM-bridge 1.852
+USB-DP-A6 13.374
+USB-DP-B6 1.512
+USB-DP-duplicate 5.319
+USB-DP-flow-via 0.299
+USB-DM-A7 1.676
+Traceback (most recent call last):
+  File "/home/iauser/Documents/kane/pcb-mcu-board/scripts/build-revc-critical-routes.py", line 272, in <module>
+    route(name,net,layer,5.5,start,finish)
+  File "/home/iauser/Documents/kane/pcb-mcu-board/scripts/build-revc-critical-routes.py", line 150, in route
+    raise ValueError(f'Blocked route endpoint {name}: {endpoint}')
+ValueError: Blocked route endpoint USB-DM-duplicate-high: [-19.3959999892, 9.3507999958]

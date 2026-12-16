@@ -1,0 +1,29 @@
+USB_RST_N 2 ok
+USB_ACTIVE 3 ok
+USB_ACTIVE 2 ok
+USB_VBUS_SENSE 3 ok
+USB_VBUS_SENSE 2 ok
+VBUS_USB 5 ok
+VBUS_USB 4 ok
+VBUS_USB 3 ok
+{"net": "VBUS_USB", "sourcePins": ["U5.1"], "targetPins": ["C13.1", "C14.1", "C18.1", "J3.B4A9", "J3.A4B9", "R11.1", "U2.7", "U3.5"], "reachable": {"BottomLayer": {"count": 1762, "boundsMm": [-14.120000000000203, 1.8599999999995518, -12.44000000000024, 3.859999999999509], "viaSites": 0}}}
+VBUS_USB 2 no path after 1762 nodes
+{"net": "USB_3V3", "sourcePins": ["U2.6"], "targetPins": ["C15.1", "C16.1", "R13.1"], "reachable": {"TopLayer": {"count": 920, "boundsMm": [-14.520000000000195, 7.499999999999432, -11.360000000000262, 8.619999999999408], "viaSites": 0}}}
+{"net": "USB_3V3", "sourcePins": ["R13.1"], "targetPins": ["C15.1", "C16.1", "U2.6"], "reachable": {"TopLayer": {"count": 1286, "boundsMm": [-11.680000000000256, 3.219999999999523, -9.960000000000292, 6.339999999999456], "viaSites": 0}}}
+{"net": "USB_3V3", "sourcePins": ["C16.1"], "targetPins": ["C15.1", "R13.1", "U2.6"], "reachable": {"TopLayer": {"count": 6833, "boundsMm": [-17.680000000000128, 1.0199999999995697, -11.360000000000262, 7.539999999999431], "viaSites": 0}}}
+USB_3V3 5 ok
+{"net": "USB_3V3", "sourcePins": ["U2.6"], "targetPins": ["C15.1", "C16.1", "R13.1"], "reachable": {"TopLayer": {"count": 920, "boundsMm": [-14.520000000000195, 7.499999999999432, -11.360000000000262, 8.619999999999408], "viaSites": 0}}}
+{"net": "USB_3V3", "sourcePins": ["R13.1"], "targetPins": ["C15.1", "C16.1", "U2.6"], "reachable": {"TopLayer": {"count": 1286, "boundsMm": [-11.680000000000256, 3.219999999999523, -9.960000000000292, 6.339999999999456], "viaSites": 0}}}
+{"net": "USB_3V3", "sourcePins": ["C16.1"], "targetPins": ["C15.1", "R13.1", "U2.6"], "reachable": {"TopLayer": {"count": 6833, "boundsMm": [-17.680000000000128, 1.0199999999995697, -11.360000000000262, 7.539999999999431], "viaSites": 0}}}
+USB_3V3 4 no path after 6833 nodes
+SYS_EN 2 ok
+MCU_CON_TX 3 ok
+MCU_CON_TX 2 ok
+{"net": "MCU_CON_RX", "sourcePins": ["U4.6"], "targetPins": ["U1.71"], "reachable": {"TopLayer": {"count": 323617, "boundsMm": [-23.6, -19.1, 23.599999999998992, 19.099999999999184], "viaSites": 65849}, "Inner2": {"count": 332035, "boundsMm": [-23.6, -19.1, 23.599999999998992, 19.099999999999184], "viaSites": 65895}, "BottomLayer": {"count": 325989, "boundsMm": [-23.6, -19.1, 23.599999999998992, 19.099999999999184], "viaSites": 62545}}}
+MCU_CON_RX 2 no path after 981641 nodes
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["SW3.1", "SW3.2", "R8.2"], "reachable": {"TopLayer": {"count": 6343, "boundsMm": [-12.120000000000246, 0.3399999999995842, -5.600000000000385, 7.09999999999944], "viaSites": 75}, "Inner2": {"count": 35121, "boundsMm": [-17.04000000000014, -0.8600000000003902, -6.200000000000372, 12.69999999999932], "viaSites": 82}, "BottomLayer": {"count": 3521, "boundsMm": [-12.920000000000229, 0.13999999999958845, -4.600000000000406, 4.699999999999491], "viaSites": 82}}}
+USER_BTN 4 ok
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["R8.2", "SW3.1", "SW3.2"], "reachable": {"TopLayer": {"count": 6343, "boundsMm": [-12.120000000000246, 0.3399999999995842, -5.600000000000385, 7.09999999999944], "viaSites": 75}, "Inner2": {"count": 35121, "boundsMm": [-17.04000000000014, -0.8600000000003902, -6.200000000000372, 12.69999999999932], "viaSites": 82}, "BottomLayer": {"count": 3521, "boundsMm": [-12.920000000000229, 0.13999999999958845, -4.600000000000406, 4.699999999999491], "viaSites": 82}}}
+USER_BTN 3 ok
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["R8.2", "SW3.1", "SW3.2"], "reachable": {"TopLayer": {"count": 6343, "boundsMm": [-12.120000000000246, 0.3399999999995842, -5.600000000000385, 7.09999999999944], "viaSites": 75}, "Inner2": {"count": 35121, "boundsMm": [-17.04000000000014, -0.8600000000003902, -6.200000000000372, 12.69999999999932], "viaSites": 82}, "BottomLayer": {"count": 3521, "boundsMm": [-12.920000000000229, 0.13999999999958845, -4.600000000000406, 4.699999999999491], "viaSites": 82}}}
+USER_BTN 2 no path after 44985 nodes

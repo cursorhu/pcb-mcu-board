@@ -1,0 +1,95 @@
+{
+  "doctor": {
+    "endpoint": "JLCEDAPro8a4a9ab3",
+    "connected": true,
+    "bridgeVersion": "4.1.128.eafc08c8",
+    "versionMatch": true,
+    "resultChannel": true
+  },
+  "nativeReopenOk": true,
+  "pcb": {
+    "lines": 1932,
+    "vias": 235,
+    "pours": 6,
+    "ratlines": 8,
+    "openNets": [
+      "USB_ACTIVE",
+      "USB_RST_N",
+      "SPI_CS1_MCU",
+      "UART_TX_MCU",
+      "MCU_CON_RX",
+      "GPIO_PC6",
+      "GPIO_PC7",
+      "GPIO_PD7"
+    ],
+    "unconnectedRecords": 16,
+    "otherViolations": 0,
+    "failedChecks": 0
+  },
+  "r13Site": {
+    "positionMm": [
+      -7.747,
+      14.701
+    ],
+    "layer": 2,
+    "copperIssues": [
+      {
+        "check": "foreign_copper_clearance",
+        "firstKind": "wire",
+        "first": 0,
+        "secondKind": "wire",
+        "second": 1780,
+        "net": "USB_RST_N",
+        "otherNet": "USB_ACTIVE",
+        "layers": [
+          2
+        ],
+        "actualMm": 0.0,
+        "requiredMm": 0.1524
+      },
+      {
+        "check": "foreign_copper_clearance",
+        "firstKind": "wire",
+        "first": 0,
+        "secondKind": "pad",
+        "second": "J11.22",
+        "net": "USB_RST_N",
+        "otherNet": "GPIO_PB13",
+        "layers": [
+          2
+        ],
+        "actualMm": 0.0,
+        "requiredMm": 0.1524
+      },
+      {
+        "check": "foreign_copper_clearance",
+        "firstKind": "via",
+        "first": 0,
+        "secondKind": "pad",
+        "second": "J11.22",
+        "net": "USB_RST_N",
+        "otherNet": "GPIO_PB13",
+        "layers": [
+          1,
+          2,
+          15,
+          16
+        ],
+        "actualMm": 0.0,
+        "requiredMm": 0.1524
+      }
+    ],
+    "drillIssues": [
+      {
+        "check": "via_to_component_drill",
+        "via": 0,
+        "net": "USB_RST_N",
+        "pad": "J11.22",
+        "holeToHoleMm": -0.09895,
+        "conservativeSlotEnvelope": false
+      }
+    ]
+  },
+  "routedCandidateApplied": false,
+  "fabricationReleased": false
+}

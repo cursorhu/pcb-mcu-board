@@ -1,0 +1,24 @@
+[
+  {
+    "id": "stm32g431-cost-candidate",
+    "url": "https://item.szlcsc.com/datasheet/STM32G431VBT6/549637.html",
+    "catalog_page": true,
+    "retrieved_at": "2026-12-14T02:01:57.696258+00:00",
+    "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20200511/C529354_7C66CF00837B904D0C15DCE45B69418C.pdf",
+    "status": "downloaded-and-pdf-validated",
+    "path": "docs/evidence/stm32g431-cost-candidate.pdf",
+    "sha256": "cabefb21b47dc4c12494b3d9283e3ed1b83925036a65194580b8ebe68adeb71e",
+    "bytes": 2769660
+  },
+  {
+    "id": "stm32g473-cost-candidate",
+    "url": "https://item.szlcsc.com/datasheet/STM32G473VCT6/778076.html",
+    "catalog_page": true,
+    "retrieved_at": "2026-12-14T02:01:57.696501+00:00",
+    "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20200902/C730111_19331807E2800E1C1C13BFFAAC550E20.pdf",
+    "status": "downloaded-and-pdf-validated",
+    "path": "docs/evidence/stm32g473-cost-candidate.pdf",
+    "sha256": "63caa155ed7b741d4223fd8f1cef5b631e189ca986fb5fdbb07580c214113af4",
+    "bytes": 2778166
+  }
+]

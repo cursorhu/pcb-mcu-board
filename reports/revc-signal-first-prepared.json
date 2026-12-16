@@ -1,0 +1,29 @@
+{
+  "options": {
+    "dsn": "output/revc-completion-movable/route.dsn",
+    "session": "output/revc-connectivity-integration/route.ses",
+    "destination": "output/revc-signal-first/route.dsn",
+    "drop_normal_net": [
+      "GND"
+    ],
+    "release_signals": true
+  },
+  "counts": {
+    "protect": {
+      "wires": 271,
+      "vias": 39
+    },
+    "normal": {
+      "wires": 488,
+      "vias": 145
+    }
+  },
+  "sourceHashes": {
+    "output/revc-completion-movable/route.dsn": "c8506a158bc830d8a0aaeea733cd7aba19e6d0788d0a0418ce204ed29c5e1821",
+    "output/revc-connectivity-integration/route.ses": "5e774322e16583d15d9eab33a938b70779aa7485ddb46e561787fccb1da075b1",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/seed-revc-session-dsn.py": "6ccf864f77ec1b9346d4fd1d70724fd470e8b12a3340750b77a366b8b3597450"
+  },
+  "sha256": "1b896c2aa9d37245e3bb1fd1b2d73cc21f5989f28ba126f67026d31bdd2a888a",
+  "nativeImportPerformed": false,
+  "fabricationReleased": false
+}

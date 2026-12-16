@@ -1,0 +1,28 @@
+MCU_CON_TX 2 ok
+ripup MCU_CON_TX ['CP_RX', 'GPIO_PA11', 'GPIO_PC11', 'I2C_SDA', 'SYS_FAULT_N', 'USER_BTN']
+GPIO_PA11 2 ok
+GPIO_PC11 2 ok
+CP_RX 2 ok
+USER_BTN 2 ok
+ripup USER_BTN ['BOOT0', 'CAN_STB', 'DUT_EN', 'DUT_FAULT_N', 'MCU_CON_TX']
+I2C_SDA 2 ok
+ripup I2C_SDA ['I2C_SCL']
+SYS_FAULT_N 2 ok
+ripup SYS_FAULT_N ['GPIO_PA12', 'MCU_CON_RX']
+MCU_CON_TX 2 ok
+CAN_STB 2 ok
+DUT_EN 3 ok
+DUT_EN 2 ok
+BOOT0 2 ok
+DUT_FAULT_N 2 ok
+ripup DUT_FAULT_N ['I2C_SCL', 'NRST', 'STATUS_LED']
+I2C_SCL 3 ok
+I2C_SCL 2 no path after 112 nodes
+GPIO_PA12 2 ok
+ripup GPIO_PA12 ['SYS_EN', 'SYS_FAULT_N']
+MCU_CON_RX 2 no path after 131 nodes
+NRST 2 ok
+STATUS_LED 2 no path after 465 nodes
+SYS_EN 2 ok
+SYS_FAULT_N 3 ok
+SYS_FAULT_N 2 ok

@@ -1,0 +1,46 @@
+{
+  "results": [
+    {
+      "net": "SPI_SCK_MCU",
+      "components": 2,
+      "message": "ok"
+    }
+  ],
+  "wires": 804,
+  "vias": 200,
+  "pendingNets": [
+    "GPIO_PB1",
+    "SPI_MISO_MCU",
+    "SPI_SCK"
+  ],
+  "ripCounts": {
+    "GPIO_PB1": 1,
+    "SPI_MISO_MCU": 1,
+    "SPI_SCK": 1
+  },
+  "options": {
+    "session": "output/revc-wide-layer-local-final/route.ses",
+    "analysis": "output/revc-wide-layer-local-final/analysis/report.json",
+    "destination": "output/revc-targeted-negotiation-spi/route.ses",
+    "negotiate": true,
+    "pitch": 0.05,
+    "net": [
+      "SPI_SCK_MCU"
+    ],
+    "iterations": 1,
+    "ripup_scope": "object",
+    "protect_repairs": false
+  },
+  "sourceHashes": {
+    "output/revc-wide-layer-local-final/route.ses": "1cfa5ed79da760ccdbd25e936b6f2ba9e4b295fab4ac5fda3ac8d86cbf3ba31f",
+    "output/revc-wide-layer-local-final/analysis/report.json": "36b428facd780e7f9750b4d37d28d6130e7d03e115f7ba3a21af2ebfaf48c21b",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "132486331fd7a5fa06131e30fb6ef12c3227db883ac3b902c46f93ea57664169",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/board-geometry.json": "a6190e130266572054ff25608a985d975ba1705d9b3a52a109ba7ffa8e9d1838",
+    "design/revc-power-pours.json": "f71f9b948408f3273aa8f5405534a34b3f03813326bbdef1bd7912d5fdf557d6",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "df83f64b112819767197536800a68f814cef4299da8a8829c409da3b14f4a32b"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "b3f2926e7e6742e0403b441541d37e9f0a6c5b535a9e0a460ecf98cd3971f911"
+}

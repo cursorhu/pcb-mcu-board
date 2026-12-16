@@ -1,0 +1,1168 @@
+{
+  "passed": true,
+  "mcu": "STM32G431VBT6",
+  "mcuRotation": 45,
+  "boardSizeMm": [
+    48,
+    39
+  ],
+  "componentCount": 100,
+  "minimumEnvelopeSpacingMm": 0.2,
+  "mountingHoles": [
+    [
+      -21.7,
+      -16.5
+    ],
+    [
+      -21.7,
+      16.5
+    ],
+    [
+      21.7,
+      -16.5
+    ],
+    [
+      21.7,
+      16.5
+    ]
+  ],
+  "packingChanges": [
+    {
+      "reference": "J1",
+      "target": {
+        "x": -13.09999974,
+        "y": -6.7999991,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": -13.09999974,
+        "y": -6.7999991,
+        "rot": 0,
+        "layer": 2
+      },
+      "displacementMm": 0.0
+    },
+    {
+      "reference": "JP1",
+      "target": {
+        "x": -15.00000102,
+        "y": -12.5000004,
+        "rot": 0,
+        "layer": 1
+      },
+      "placed": {
+        "x": -15.00000102,
+        "y": -12.2500004,
+        "rot": 0,
+        "layer": 1
+      },
+      "displacementMm": 0.25
+    },
+    {
+      "reference": "JP2",
+      "target": {
+        "x": 19.49999964,
+        "y": 1.9000012800000001,
+        "rot": 0,
+        "layer": 1
+      },
+      "placed": {
+        "x": 19.74999964,
+        "y": 1.9000012800000001,
+        "rot": 0,
+        "layer": 1
+      },
+      "displacementMm": 0.25
+    },
+    {
+      "reference": "C1",
+      "target": {
+        "x": -1.0976441670290664,
+        "y": -9.631887188454282,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": -1.0976441670290664,
+        "y": -9.631887188454282,
+        "rot": 0,
+        "layer": 2
+      },
+      "displacementMm": 0.0
+    },
+    {
+      "reference": "C2",
+      "target": {
+        "x": -8.6315595096719,
+        "y": 0.0992368913978634,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": -8.6315595096719,
+        "y": 0.0992368913978634,
+        "rot": 0,
+        "layer": 2
+      },
+      "displacementMm": 0.0
+    },
+    {
+      "reference": "C3",
+      "target": {
+        "x": -5.0079821550944805,
+        "y": 3.400561882794312,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": -5.0079821550944805,
+        "y": 3.400561882794312,
+        "rot": 0,
+        "layer": 2
+      },
+      "displacementMm": 0.0
+    },
+    {
+      "reference": "C4",
+      "target": {
+        "x": 1.4064655153709222,
+        "y": 7.284442158596217,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": 1.4064655153709222,
+        "y": 7.284442158596217,
+        "rot": 0,
+        "layer": 2
+      },
+      "displacementMm": 0.0
+    },
+    {
+      "reference": "C5",
+      "target": {
+        "x": 8.284828887326164,
+        "y": -2.408066261924613,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": 5.784828887326164,
+        "y": -2.408066261924613,
+        "rot": 90,
+        "layer": 2
+      },
+      "displacementMm": 2.5
+    },
+    {
+      "reference": "C6",
+      "target": {
+        "x": 2.617088319959523,
+        "y": -7.926781315135522,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": 2.617088319959523,
+        "y": -7.926781315135522,
+        "rot": 0,
+        "layer": 2
+      },
+      "displacementMm": 0.0
+    },
+    {
+      "reference": "C7",
+      "target": {
+        "x": 5.006628691587278,
+        "y": 3.4004605713697886,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": 5.006628691587278,
+        "y": 3.4004605713697886,
+        "rot": 0,
+        "layer": 2
+      },
+      "displacementMm": 0.0
+    },
+    {
+      "reference": "C9",
+      "target": {
+        "x": 5.315731848733219,
+        "y": 3.100923371132194,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": 5.315731848733219,
+        "y": 1.3509233711321942,
+        "rot": 0,
+        "layer": 2
+      },
+      "displacementMm": 1.75
+    },
+    {
+      "reference": "C8",
+      "target": {
+        "x": 4,
+        "y": 5.2,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": 4.75,
+        "y": 5.45,
+        "rot": 0,
+        "layer": 2
+      },
+      "displacementMm": 0.791
+    },
+    {
+      "reference": "C10",
+      "target": {
+        "x": 5.8,
+        "y": 3.8,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": 7.8,
+        "y": 4.05,
+        "rot": 90,
+        "layer": 2
+      },
+      "displacementMm": 2.016
+    },
+    {
+      "reference": "R1",
+      "target": {
+        "x": 3.8,
+        "y": 6.8,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": 4.8,
+        "y": 7.3,
+        "rot": 0,
+        "layer": 2
+      },
+      "displacementMm": 1.118
+    },
+    {
+      "reference": "R2",
+      "target": {
+        "x": 5.7,
+        "y": 5.5,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": 7.45,
+        "y": 7.25,
+        "rot": 90,
+        "layer": 2
+      },
+      "displacementMm": 2.475
+    },
+    {
+      "reference": "Y1",
+      "target": {
+        "x": 4,
+        "y": -7.5,
+        "rot": 45,
+        "layer": 2
+      },
+      "placed": {
+        "x": 1.75,
+        "y": -4.0,
+        "rot": 315,
+        "layer": 2
+      },
+      "displacementMm": 4.161
+    },
+    {
+      "reference": "C11",
+      "target": {
+        "x": 2,
+        "y": -9,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": 2.25,
+        "y": -10.0,
+        "rot": 0,
+        "layer": 2
+      },
+      "displacementMm": 1.031
+    },
+    {
+      "reference": "R3",
+      "target": {
+        "x": 5.6,
+        "y": -6.8,
+        "rot": 45,
+        "layer": 2
+      },
+      "placed": {
+        "x": 5.6,
+        "y": -6.8,
+        "rot": 135,
+        "layer": 2
+      },
+      "displacementMm": 0.0
+    },
+    {
+      "reference": "U6",
+      "target": {
+        "x": -3.9999996199999996,
+        "y": 0.0,
+        "rot": 180,
+        "layer": 2
+      },
+      "placed": {
+        "x": -6.49999962,
+        "y": 5.75,
+        "rot": 180,
+        "layer": 2
+      },
+      "displacementMm": 6.27
+    },
+    {
+      "reference": "L1",
+      "target": {
+        "x": -8.80000018,
+        "y": 0.29999939999999997,
+        "rot": 180,
+        "layer": 2
+      },
+      "placed": {
+        "x": -11.30000018,
+        "y": 6.0499994,
+        "rot": 180,
+        "layer": 2
+      },
+      "displacementMm": 6.27
+    },
+    {
+      "reference": "C21",
+      "target": {
+        "x": -1.25000004,
+        "y": 0.49999899999999997,
+        "rot": 90,
+        "layer": 2
+      },
+      "placed": {
+        "x": -3.7500000399999998,
+        "y": 6.249999,
+        "rot": 90,
+        "layer": 2
+      },
+      "displacementMm": 6.27
+    },
+    {
+      "reference": "C20",
+      "target": {
+        "x": 1.00000054,
+        "y": 0.49999899999999997,
+        "rot": 90,
+        "layer": 2
+      },
+      "placed": {
+        "x": -1.4999994599999997,
+        "y": 6.249999,
+        "rot": 90,
+        "layer": 2
+      },
+      "displacementMm": 6.27
+    },
+    {
+      "reference": "C22",
+      "target": {
+        "x": -12.600000199999998,
+        "y": 1.29999994,
+        "rot": 90,
+        "layer": 2
+      },
+      "placed": {
+        "x": -15.1000002,
+        "y": 7.04999994,
+        "rot": 90,
+        "layer": 2
+      },
+      "displacementMm": 6.27
+    },
+    {
+      "reference": "C23",
+      "target": {
+        "x": -7.999999239999999,
+        "y": -3.09999888,
+        "rot": 180,
+        "layer": 2
+      },
+      "placed": {
+        "x": -10.49999924,
+        "y": 2.65000112,
+        "rot": 180,
+        "layer": 2
+      },
+      "displacementMm": 6.27
+    },
+    {
+      "reference": "R19",
+      "target": {
+        "x": -2.50000008,
+        "y": 3.50000062,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": -5.0000000799999995,
+        "y": 9.25000062,
+        "rot": 0,
+        "layer": 2
+      },
+      "displacementMm": 6.27
+    },
+    {
+      "reference": "U5",
+      "target": {
+        "x": -15.00000102,
+        "y": 1.29999994,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": -15.00000102,
+        "y": 1.29999994,
+        "rot": 0,
+        "layer": 2
+      },
+      "displacementMm": 0.0
+    },
+    {
+      "reference": "C18",
+      "target": {
+        "x": -13.650719999999998,
+        "y": 2.2504399999999998,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": -11.900719999999998,
+        "y": -0.24956000000000023,
+        "rot": 90,
+        "layer": 2
+      },
+      "displacementMm": 3.052
+    },
+    {
+      "reference": "C19",
+      "target": {
+        "x": -16.350740000000002,
+        "y": 2.2504399999999998,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": -16.100740000000002,
+        "y": -1.7495600000000002,
+        "rot": 0,
+        "layer": 2
+      },
+      "displacementMm": 4.008
+    },
+    {
+      "reference": "U4",
+      "target": {
+        "x": -8.09999904,
+        "y": 4.3999988199999995,
+        "rot": 180,
+        "layer": 2
+      },
+      "placed": {
+        "x": -9.34999904,
+        "y": 10.14999882,
+        "rot": 0,
+        "layer": 2
+      },
+      "displacementMm": 5.884
+    },
+    {
+      "reference": "C17",
+      "target": {
+        "x": -11.14825808,
+        "y": 11.12607764,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": -12.89825808,
+        "y": 11.12607764,
+        "rot": 90,
+        "layer": 2
+      },
+      "displacementMm": 1.75
+    },
+    {
+      "reference": "U8",
+      "target": {
+        "x": 11.5000004,
+        "y": 7.00000124,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": 12.5000004,
+        "y": 7.25000124,
+        "rot": 270,
+        "layer": 2
+      },
+      "displacementMm": 1.031
+    },
+    {
+      "reference": "C26",
+      "target": {
+        "x": 15.10119916,
+        "y": 6.615661639999997,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": 17.35119916,
+        "y": 6.615661639999997,
+        "rot": 90,
+        "layer": 2
+      },
+      "displacementMm": 2.25
+    },
+    {
+      "reference": "C27",
+      "target": {
+        "x": 9.899279159999999,
+        "y": 5.345661639999999,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": 10.399279159999999,
+        "y": 3.5956616399999994,
+        "rot": 0,
+        "layer": 2
+      },
+      "displacementMm": 1.82
+    },
+    {
+      "reference": "U7",
+      "target": {
+        "x": -4,
+        "y": -8,
+        "rot": 180,
+        "layer": 2
+      },
+      "placed": {
+        "x": -4.5,
+        "y": -8.0,
+        "rot": 90,
+        "layer": 2
+      },
+      "displacementMm": 0.5
+    },
+    {
+      "reference": "D2",
+      "target": {
+        "x": 17.7500006,
+        "y": 7.25000074,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": 17.7500006,
+        "y": 11.75000074,
+        "rot": 0,
+        "layer": 2
+      },
+      "displacementMm": 4.5
+    },
+    {
+      "reference": "C25",
+      "target": {
+        "x": -5.450518800000001,
+        "y": -9.35031988,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": -5.450518800000001,
+        "y": -11.10031988,
+        "rot": 0,
+        "layer": 2
+      },
+      "displacementMm": 1.75
+    },
+    {
+      "reference": "C13",
+      "target": {
+        "x": -20.799999579999998,
+        "y": 3.4000008200000003,
+        "rot": 0,
+        "layer": 1
+      },
+      "placed": {
+        "x": -17.299999579999998,
+        "y": -1.5999991799999997,
+        "rot": 90,
+        "layer": 1
+      },
+      "displacementMm": 6.103
+    },
+    {
+      "reference": "C24",
+      "target": {
+        "x": -5.450518800000001,
+        "y": -6.65029988,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": -5.450518800000001,
+        "y": -4.90029988,
+        "rot": 0,
+        "layer": 2
+      },
+      "displacementMm": 1.75
+    },
+    {
+      "reference": "C12",
+      "target": {
+        "x": -9.499998779999999,
+        "y": -10.74999882,
+        "rot": 270,
+        "layer": 1
+      },
+      "placed": {
+        "x": -9.499998779999999,
+        "y": -10.74999882,
+        "rot": 270,
+        "layer": 1
+      },
+      "displacementMm": 0.0
+    },
+    {
+      "reference": "R37",
+      "target": {
+        "x": -14.249999979999998,
+        "y": -7.25000074,
+        "rot": 90,
+        "layer": 1
+      },
+      "placed": {
+        "x": -14.249999979999998,
+        "y": -7.25000074,
+        "rot": 90,
+        "layer": 1
+      },
+      "displacementMm": 0.0
+    },
+    {
+      "reference": "R23",
+      "target": {
+        "x": 8.75000028,
+        "y": 3.7500001199999997,
+        "rot": 90,
+        "layer": 2
+      },
+      "placed": {
+        "x": 11.50000028,
+        "y": 1.0000001199999997,
+        "rot": 90,
+        "layer": 2
+      },
+      "displacementMm": 3.889
+    },
+    {
+      "reference": "R40",
+      "target": {
+        "x": 16.99999956,
+        "y": 11.99999886,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": 15.24999956,
+        "y": 11.99999886,
+        "rot": 90,
+        "layer": 2
+      },
+      "displacementMm": 1.75
+    },
+    {
+      "reference": "R6",
+      "target": {
+        "x": -9.499998779999999,
+        "y": -5.7500012,
+        "rot": 90,
+        "layer": 2
+      },
+      "placed": {
+        "x": -8.499998779999999,
+        "y": -5.7500012,
+        "rot": 90,
+        "layer": 2
+      },
+      "displacementMm": 1.0
+    },
+    {
+      "reference": "R32",
+      "target": {
+        "x": -11.7,
+        "y": -3,
+        "rot": 90,
+        "layer": 1
+      },
+      "placed": {
+        "x": -12.2,
+        "y": -3.25,
+        "rot": 90,
+        "layer": 1
+      },
+      "displacementMm": 0.559
+    },
+    {
+      "reference": "R13",
+      "target": {
+        "x": -8.500000779999997,
+        "y": 13.149999099999999,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": -8.500000779999997,
+        "y": 12.899999099999999,
+        "rot": 0,
+        "layer": 2
+      },
+      "displacementMm": 0.25
+    },
+    {
+      "reference": "R31",
+      "target": {
+        "x": 19.749999139999996,
+        "y": -13.500000939999998,
+        "rot": 0,
+        "layer": 1
+      },
+      "placed": {
+        "x": 20.999999139999996,
+        "y": -13.500000939999998,
+        "rot": 0,
+        "layer": 1
+      },
+      "displacementMm": 1.25
+    },
+    {
+      "reference": "R33",
+      "target": {
+        "x": -13.5,
+        "y": -3.5,
+        "rot": 90,
+        "layer": 1
+      },
+      "placed": {
+        "x": -14.0,
+        "y": -3.5,
+        "rot": 90,
+        "layer": 1
+      },
+      "displacementMm": 0.5
+    },
+    {
+      "reference": "R4",
+      "target": {
+        "x": -11.9999994,
+        "y": -5.499999159999999,
+        "rot": 270,
+        "layer": 1
+      },
+      "placed": {
+        "x": -11.7499994,
+        "y": -5.999999159999999,
+        "rot": 0,
+        "layer": 1
+      },
+      "displacementMm": 0.559
+    },
+    {
+      "reference": "R34",
+      "target": {
+        "x": -12,
+        "y": -8,
+        "rot": 90,
+        "layer": 1
+      },
+      "placed": {
+        "x": -11.75,
+        "y": -8.0,
+        "rot": 180,
+        "layer": 1
+      },
+      "displacementMm": 0.25
+    },
+    {
+      "reference": "R22",
+      "target": {
+        "x": -7,
+        "y": -10,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": -8.5,
+        "y": -10.0,
+        "rot": 90,
+        "layer": 2
+      },
+      "displacementMm": 1.5
+    },
+    {
+      "reference": "R38",
+      "target": {
+        "x": -12.500000939999998,
+        "y": -8.75000028,
+        "rot": 90,
+        "layer": 1
+      },
+      "placed": {
+        "x": -12.500000939999998,
+        "y": -9.75000028,
+        "rot": 180,
+        "layer": 1
+      },
+      "displacementMm": 1.0
+    },
+    {
+      "reference": "R36",
+      "target": {
+        "x": -14,
+        "y": -8,
+        "rot": 90,
+        "layer": 1
+      },
+      "placed": {
+        "x": -16.0,
+        "y": -8.0,
+        "rot": 90,
+        "layer": 1
+      },
+      "displacementMm": 2.0
+    },
+    {
+      "reference": "R24",
+      "target": {
+        "x": 15.00000102,
+        "y": 4.24999912,
+        "rot": 90,
+        "layer": 1
+      },
+      "placed": {
+        "x": 15.00000102,
+        "y": 5.49999912,
+        "rot": 180,
+        "layer": 1
+      },
+      "displacementMm": 1.25
+    },
+    {
+      "reference": "R8",
+      "target": {
+        "x": 8.75000028,
+        "y": 7.00000124,
+        "rot": 90,
+        "layer": 2
+      },
+      "placed": {
+        "x": 7.25000028,
+        "y": 9.75000124,
+        "rot": 180,
+        "layer": 2
+      },
+      "displacementMm": 3.132
+    },
+    {
+      "reference": "R7",
+      "target": {
+        "x": 16.99999956,
+        "y": 10.00000032,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": 13.49999956,
+        "y": 11.75000032,
+        "rot": 90,
+        "layer": 2
+      },
+      "displacementMm": 3.913
+    },
+    {
+      "reference": "R12",
+      "target": {
+        "x": -9.00000032,
+        "y": 2.79999948,
+        "rot": 0,
+        "layer": 1
+      },
+      "placed": {
+        "x": -10.25000032,
+        "y": 3.04999948,
+        "rot": 0,
+        "layer": 1
+      },
+      "displacementMm": 1.275
+    },
+    {
+      "reference": "R14",
+      "target": {
+        "x": -8.500000779999997,
+        "y": 8.500000779999997,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": -5.750000779999997,
+        "y": 11.750000779999997,
+        "rot": 90,
+        "layer": 2
+      },
+      "displacementMm": 4.257
+    },
+    {
+      "reference": "R9",
+      "target": {
+        "x": -22.09999952,
+        "y": 3.09999888,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": -16.09999952,
+        "y": 10.84999888,
+        "rot": 90,
+        "layer": 2
+      },
+      "displacementMm": 9.801
+    },
+    {
+      "reference": "R28",
+      "target": {
+        "x": 10.99999886,
+        "y": -1.7499990399999998,
+        "rot": 0,
+        "layer": 1
+      },
+      "placed": {
+        "x": 12.74999886,
+        "y": 0.7500009600000002,
+        "rot": 90,
+        "layer": 1
+      },
+      "displacementMm": 3.052
+    },
+    {
+      "reference": "R16",
+      "target": {
+        "x": -12.99999994,
+        "y": -1.49999954,
+        "rot": 0,
+        "layer": 1
+      },
+      "placed": {
+        "x": -12.99999994,
+        "y": 4.600000000909432e-07,
+        "rot": 90,
+        "layer": 1
+      },
+      "displacementMm": 1.5
+    },
+    {
+      "reference": "R20",
+      "target": {
+        "x": -2.5,
+        "y": -11,
+        "rot": 90,
+        "layer": 2
+      },
+      "placed": {
+        "x": -1.5,
+        "y": -11.5,
+        "rot": 180,
+        "layer": 2
+      },
+      "displacementMm": 1.118
+    },
+    {
+      "reference": "R18",
+      "target": {
+        "x": -15.999999019999997,
+        "y": -1.49999954,
+        "rot": 0,
+        "layer": 1
+      },
+      "placed": {
+        "x": -16.499999019999997,
+        "y": -4.24999954,
+        "rot": 0,
+        "layer": 1
+      },
+      "displacementMm": 2.795
+    },
+    {
+      "reference": "R30",
+      "target": {
+        "x": 15.500000020000002,
+        "y": -1.7499990399999998,
+        "rot": 0,
+        "layer": 1
+      },
+      "placed": {
+        "x": 12.000000020000002,
+        "y": 3.2500009600000004,
+        "rot": 0,
+        "layer": 1
+      },
+      "displacementMm": 6.103
+    },
+    {
+      "reference": "R17",
+      "target": {
+        "x": -10.00000086,
+        "y": -1.49999954,
+        "rot": 0,
+        "layer": 1
+      },
+      "placed": {
+        "x": -9.25000086,
+        "y": -6.24999954,
+        "rot": 90,
+        "layer": 1
+      },
+      "displacementMm": 4.809
+    },
+    {
+      "reference": "R15",
+      "target": {
+        "x": -15.999999019999997,
+        "y": 0.8000009399999999,
+        "rot": 0,
+        "layer": 1
+      },
+      "placed": {
+        "x": -8.499999019999997,
+        "y": 4.80000094,
+        "rot": 0,
+        "layer": 1
+      },
+      "displacementMm": 8.5
+    },
+    {
+      "reference": "R35",
+      "target": {
+        "x": -9.24999982,
+        "y": -7.25000074,
+        "rot": 0,
+        "layer": 1
+      },
+      "placed": {
+        "x": -7.499999819999999,
+        "y": -8.00000074,
+        "rot": 90,
+        "layer": 1
+      },
+      "displacementMm": 1.904
+    },
+    {
+      "reference": "R5",
+      "target": {
+        "x": -9.49999932,
+        "y": -5.499999159999999,
+        "rot": 0,
+        "layer": 1
+      },
+      "placed": {
+        "x": -6.999999320000001,
+        "y": -10.499999159999998,
+        "rot": 0,
+        "layer": 1
+      },
+      "displacementMm": 5.59
+    },
+    {
+      "reference": "R11",
+      "target": {
+        "x": -9.00000032,
+        "y": 4.70000076,
+        "rot": 0,
+        "layer": 1
+      },
+      "placed": {
+        "x": -6.00000032,
+        "y": 7.45000076,
+        "rot": 90,
+        "layer": 1
+      },
+      "displacementMm": 4.07
+    },
+    {
+      "reference": "R29",
+      "target": {
+        "x": 10.99999886,
+        "y": 3.50000062,
+        "rot": 0,
+        "layer": 1
+      },
+      "placed": {
+        "x": 10.99999886,
+        "y": 5.00000062,
+        "rot": 0,
+        "layer": 1
+      },
+      "displacementMm": 1.5
+    },
+    {
+      "reference": "R10",
+      "target": {
+        "x": -18.800001039999998,
+        "y": 2.8999992800000003,
+        "rot": 0,
+        "layer": 2
+      },
+      "placed": {
+        "x": -15.5,
+        "y": 12.5,
+        "rot": 0,
+        "layer": 1
+      },
+      "displacementMm": 10.151
+    },
+    {
+      "reference": "R21",
+      "target": {
+        "x": -5,
+        "y": -11,
+        "rot": 90,
+        "layer": 2
+      },
+      "placed": {
+        "x": -9.25,
+        "y": -12.5,
+        "rot": 180,
+        "layer": 2
+      },
+      "displacementMm": 4.507
+    }
+  ],
+  "humanVisualReview": "pending"
+}

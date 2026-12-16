@@ -1,0 +1,59 @@
+{
+  "revision": "RevC",
+  "passed": false,
+  "issues": [
+    {
+      "check": "usb_endpoint_length_mismatch",
+      "orientation": "B",
+      "mismatchMm": 1.4837
+    },
+    {
+      "check": "native_differential_pair",
+      "count": 1
+    }
+  ],
+  "positive": {
+    "totalTrackMm": 13.4126,
+    "endpointPathsMm": {
+      "J3.A6": 8.5565,
+      "J3.B6": 16.6126
+    },
+    "trackPrimitives": 13,
+    "vias": 2
+  },
+  "negative": {
+    "totalTrackMm": 14.8963,
+    "endpointPathsMm": {
+      "J3.A7": 8.5565,
+      "J3.B7": 18.0963
+    },
+    "trackPrimitives": 15,
+    "vias": 2
+  },
+  "paths": [
+    {
+      "orientation": "A",
+      "positiveLengthMm": 8.5565,
+      "negativeLengthMm": 8.5565,
+      "mismatchMm": 0.0,
+      "passed": true
+    },
+    {
+      "orientation": "B",
+      "positiveLengthMm": 16.6126,
+      "negativeLengthMm": 18.0963,
+      "mismatchMm": 1.4837,
+      "passed": false
+    }
+  ],
+  "endpointLengthMismatchMaxMm": 0.254,
+  "viaLengthModelMm": 1.6,
+  "scope": "Centerline shortest-path geometry including intersections, pad copper nodes and through-via transitions; impedance and coupled geometry require separate verification",
+  "couplingVerified": false,
+  "manufacturerImpedanceConfirmed": false,
+  "sourceHashes": {
+    "reports/g431-common-branch-planned-state.json": "4586c32d85b2bcd5b9f630ec8347681d7b73bb01d3aa86a29ffae85024938c46",
+    "reports/revc-board-model.json": "69c29878f55fdd6aa253c9a56d43f3b05ac5106b0ba7364a59c93196340aa2e6",
+    "design/g431-balanced-common-branch.json": "eeeedec3ac96e75e72d02e6a020c7495cb15b1ff3231c3fe518a70081a56a4e8"
+  }
+}

@@ -1,0 +1,5 @@
+USB_CC1 61 -> 61 reject
+MCU_CON_TX 61 -> 63 reject
+GPIO_PB14 61 -> 60 reject
+GPIO_PC6 61 -> 65 reject
+GPIO_PC7 61 -> 71 reject

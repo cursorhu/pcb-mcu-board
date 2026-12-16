@@ -1,0 +1,55 @@
+{
+  "revision": "RevC",
+  "passed": false,
+  "issues": [
+    {
+      "check": "planned_geometry_requires_native_drc"
+    }
+  ],
+  "positive": {
+    "totalTrackMm": 16.7113,
+    "endpointPathsMm": {
+      "J3.A6": 9.5575,
+      "J3.B6": 19.1011
+    },
+    "trackPrimitives": 24,
+    "vias": 2
+  },
+  "negative": {
+    "totalTrackMm": 16.1048,
+    "endpointPathsMm": {
+      "J3.A7": 9.5553,
+      "J3.B7": 19.0915
+    },
+    "trackPrimitives": 23,
+    "vias": 2
+  },
+  "paths": [
+    {
+      "orientation": "A",
+      "positiveLengthMm": 9.5575,
+      "negativeLengthMm": 9.5553,
+      "mismatchMm": 0.0022,
+      "passed": true
+    },
+    {
+      "orientation": "B",
+      "positiveLengthMm": 19.1011,
+      "negativeLengthMm": 19.0915,
+      "mismatchMm": 0.0096,
+      "passed": true
+    }
+  ],
+  "plannedOnly": true,
+  "nativeDrcVerified": false,
+  "endpointLengthMismatchMaxMm": 0.254,
+  "viaLengthModelMm": 1.6,
+  "scope": "Centerline shortest-path geometry including intersections, pad copper nodes and through-via transitions; impedance and coupled geometry require separate verification",
+  "couplingVerified": false,
+  "manufacturerImpedanceConfirmed": false,
+  "sourceHashes": {
+    "output/revc-58x46/redistributed/routed-model-state.json": "06c2ab5ef9b2fa1fac545aecb9a030dce2ab85526f7f71721ebead9fd1fbcba9",
+    "output/revc-58x46/redistributed/model.json": "8df5a11234723afd9d8782802b518139a63bc2e2f6b531aae638080afa2003b3",
+    "design/revc-critical-routes.json": "84fdaad7d1687154936c01fdf50f0bf55e81ba298bc8f36ad7a33fad1cd6c4f8"
+  }
+}

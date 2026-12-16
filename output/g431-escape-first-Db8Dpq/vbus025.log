@@ -1,0 +1,4 @@
+{"net": "VBUS_USB", "sourcePins": ["R11.1"], "targetPins": ["C13.1", "C14.1", "J3.B4A9", "U2.7", "U3.5", "U5.1"], "reachable": {"TopLayer": {"count": 2439, "boundsMm": [-5.825000000001012, 6.049999999998569, -3.8750000000011227, 7.649999999998478], "viaSites": 0}}}
+{"net": "VBUS_USB", "sourcePins": ["C18.1"], "targetPins": ["C13.1", "C14.1", "J3.B4A9", "U2.7", "U3.5", "U5.1"], "reachable": {"BottomLayer": {"count": 3027, "boundsMm": [-13.42500000000058, -1.2750000000010147, -10.07500000000077, 0.6999999999988731], "viaSites": 0}}}
+{"net": "VBUS_USB", "sourcePins": ["J3.A4B9"], "targetPins": ["C13.1", "C14.1", "J3.B4A9", "U2.7", "U3.5", "U5.1"], "reachable": {"TopLayer": {"count": 1626, "boundsMm": [-19.07500000000026, 10.449999999998319, -16.725000000000392, 11.47499999999826], "viaSites": 0}}}
+VBUS_USB 4 no path after 1626 nodes

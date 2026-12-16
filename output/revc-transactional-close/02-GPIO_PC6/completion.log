@@ -1,0 +1,5 @@
+GPIO_PC6 2 ok
+ripup GPIO_PC6 ['BOOT0', 'GPIO_PC8', 'GPIO_PC9']
+BOOT0 2 ok
+GPIO_PC8 2 no path after 129 nodes
+GPIO_PC9 2 no path after 384 nodes

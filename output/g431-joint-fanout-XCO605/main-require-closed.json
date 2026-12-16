@@ -1,0 +1,77 @@
+{
+  "passed": false,
+  "checks": {
+    "layout": true,
+    "native_geometry": true,
+    "native_drills": true,
+    "native_usb": true,
+    "critical_copper_kelvin_and_power": true,
+    "session_from_unmodified_native_copper": true,
+    "native_drc": true,
+    "native_drc_connectivity": true,
+    "connectivity_improved_without_transferring_defects": true,
+    "all_connections_closed_if_required": false,
+    "rules_stackup_regions_and_pours_unchanged": true,
+    "only_scoped_copper_changes": true,
+    "only_scoped_placement_changes": true,
+    "pin_nets_unchanged": true,
+    "ground_only_inner1": true,
+    "usb_data_via_locations_unchanged": true,
+    "ordinary_through_vias": true,
+    "rebuild_and_save": true
+  },
+  "beforeRatlines": {
+    "USB_ACTIVE": 1,
+    "VBUS_USB": 1,
+    "USB_VBUS_SENSE": 2,
+    "USB_RST_N": 1,
+    "SPI_CS1_MCU": 1,
+    "UART_TX_MCU": 1,
+    "MCU_CON_RX": 1,
+    "GPIO_PC6": 1,
+    "GPIO_PC7": 1,
+    "GPIO_PD7": 1,
+    "GPIO_PB6": 1,
+    "GND": 13
+  },
+  "afterRatlines": {
+    "USB_ACTIVE": 1,
+    "VBUS_USB": 1,
+    "USB_VBUS_SENSE": 2,
+    "USB_RST_N": 1,
+    "SPI_CS1_MCU": 1,
+    "UART_TX_MCU": 1,
+    "MCU_CON_RX": 1,
+    "GPIO_PC6": 1,
+    "GPIO_PC7": 1,
+    "GPIO_PD7": 1,
+    "GPIO_PB6": 1,
+    "GND": 12
+  },
+  "nativeDrcCounts": {
+    "No Connection": 42
+  },
+  "changedNets": [
+    "GND"
+  ],
+  "moved": [
+    "R20"
+  ],
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-fanout-XCO605/main-before-state.json": "c64ba6a322691d0c9eabd432adbbb86fc51737424f62b4ce731233b4cca76d52",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-fanout-XCO605/main-before-model.json": "689a2b697e6170f21f1057788d51e1565bdea85fb4d6fa2000a259e1451d2614",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-fanout-XCO605/main-before-rats.json": "79b70d559b6dadb7471f09350311c40b49b6dd16130fb6febe2b5408d99a5526",
+    "reports/g431-current-native-state.json": "6b79e19a0ae94a4e74e06fcf07cd7043964b5a437cfc7c61e1a1d01681b86228",
+    "reports/revc-board-model.json": "da82c3b59df6ef0e762b69ece4a2af1ea4bc691b0171506b3ef3fb46acb79be6",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "8c8a850bab536a0dd4f9af9f45c2b4f39fcf3a33306a299a93daa488ce9f5cca",
+    "reports/g431-current-ratlines.json": "eb731eec9e7b3b435886fa8a460dc2c955383201603e02a924b60a07e662d89a",
+    "reports/g431-current-layout-audit.json": "98dac65b196d668a52bd0a68c1dd70e5052759ebb1dd723f398e807c1d5bafdb",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-fanout-XCO605/main.ses": "35d4ee050533854ea8f8ac5a24562e2dd94d41d8eddac676097bcefff1108bcc",
+    "reports/g431-current-geometry-audit.json": "a87743e67943dfc10374496d1d9ae6de5b6a5db71417367daf72c92e6d5483de",
+    "reports/g431-current-via-audit.json": "68d1dd406e87078d53a19fac54e28bcb78715c21149f7f137fbd63f116d0ba36",
+    "reports/g431-current-usb-audit.json": "42aaa81a581cbe88f2c1202f8da351fdecd5aa5cb5d4cbf5b2beb23680f66015",
+    "reports/g431-current-routing-audit.json": "beb6c7c6c601f7acfd137846d07005f61b6ae4a15f865678599ad8b49525064a",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-fanout-XCO605/main.json": "62a883c1d2d58d2f5971f5c29ab4daf5de42bd60bb9e624a6c9ea93353f3bcb1"
+  }
+}

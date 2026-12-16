@@ -1,0 +1,24 @@
+GPIO_PC6 2 ok
+ripup GPIO_PC6 ['GPIO_PC11', 'SYS_FAULT_N', 'USER_BTN']
+GPIO_PC11 2 ok
+USER_BTN 2 ok
+ripup USER_BTN ['GPIO_PA11', 'GPIO_PC10', 'I2C_SDA', 'SYS_FAULT_N']
+SYS_FAULT_N 2 no path after 470 nodes
+I2C_SDA 2 ok
+GPIO_PA11 2 ok
+GPIO_PC10 2 ok
+ripup GPIO_PC10 ['CP_TX', 'GPIO_PB15', 'USB_ACTIVE']
+CP_TX 2 ok
+GPIO_PB15 2 ok
+ripup GPIO_PB15 ['SYS_FAULT_N']
+USB_ACTIVE 3 ok
+ripup USB_ACTIVE ['MCU_CON_TX', 'SPI_MISO', 'SYS_FAULT_N']
+USB_ACTIVE 2 ok
+ripup USB_ACTIVE ['CP_TX']
+SYS_FAULT_N 3 ok
+SYS_FAULT_N 2 no path after 470 nodes
+MCU_CON_TX 3 no path after 2043 nodes
+SPI_MISO 2 ok
+CP_TX 2 ok
+ripup CP_TX ['CP_RX']
+CP_RX 2 no path after 1187395 nodes

@@ -1,0 +1,23 @@
+Rolled back USB_VBUS_SENSE unable to restore ['SYS_FAULT_N']
+Rolled back USB_VBUS_SENSE unable to restore ['USER_BTN']
+Transaction blocked USB_VBUS_SENSE 2 no path after 558190 nodes
+Rolled back USB_VBUS_SENSE unable to restore ['SYS_FAULT_N']
+Rolled back USB_VBUS_SENSE unable to restore ['USER_BTN']
+Transaction blocked USB_VBUS_SENSE 1 no path after 561698 nodes
+Rolled back USB_RST_N unable to restore ['CP_RX']
+Rolled back USB_RST_N unable to restore ['USB_ACTIVE']
+Rolled back USB_RST_N unable to restore ['MCU_CON_TX']
+Transaction blocked USB_RST_N 1 no path after 564970 nodes
+Rolled back USB_ACTIVE unable to restore ['USER_BTN']
+Transaction blocked USB_ACTIVE 1 no path after 5988 nodes
+Committed VBUS_USB 3 restored []
+Rolled back VBUS_USB unable to restore ['SYS_FAULT_N']
+Transaction blocked VBUS_USB 1 no path after 1288 nodes
+Committed GND 6 restored ['CP_TX']
+Rolled back GND unable to restore ['MCU_CON_TX']
+Transaction blocked GND 4 no path after 1764 nodes
+Transaction blocked GND 3 no path after 1914 nodes
+Rolled back GND unable to restore ['USER_BTN']
+Rolled back GND unable to restore ['MCU_CON_TX']
+Transaction blocked GND 2 no path after 5859 nodes
+Transaction blocked GND 1 no path after 11747 nodes

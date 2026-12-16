@@ -1,0 +1,29 @@
+{
+  "revision": "RevC",
+  "unit": "mm",
+  "width": 50,
+  "height": 40,
+  "chamfer": 0.5,
+  "mountingHoles": [
+    [
+      -22,
+      17
+    ],
+    [
+      22,
+      17
+    ],
+    [
+      -22,
+      -17
+    ],
+    [
+      22,
+      -17
+    ]
+  ],
+  "mountingHoleDiameter": 2.2,
+  "mountingKeepoutDiameter": 4,
+  "buttonRowY": 10.4,
+  "status": "placement_and_routing_in_progress"
+}

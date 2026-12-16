@@ -1,0 +1,112 @@
+{
+  "results": [
+    {
+      "net": "USB_RST_N",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USB_VBUS_SENSE",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "USB_VBUS_SENSE",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "components": 2,
+      "message": "no path after 314 nodes"
+    },
+    {
+      "net": "VBUS_USB",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "VBUS_USB",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "VBUS_USB",
+      "components": 2,
+      "message": "no path after 1262 nodes"
+    },
+    {
+      "net": "USB_3V3",
+      "components": 5,
+      "message": "ok"
+    },
+    {
+      "net": "USB_3V3",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "USB_3V3",
+      "components": 3,
+      "message": "no path after 1189 nodes"
+    },
+    {
+      "net": "MCU_CON_TX",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "MCU_CON_TX",
+      "components": 2,
+      "message": "no path after 740 nodes"
+    }
+  ],
+  "wires": 1722,
+  "vias": 210,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-fanout-XCO605/candidate-c/seed.ses",
+    "analysis": "output/g431-close-1214/analysis/report.json",
+    "destination": "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-fanout-XCO605/candidate-c/signal.ses",
+    "negotiate": false,
+    "pitch": 0.05,
+    "net": [
+      "USB_RST_N",
+      "USB_VBUS_SENSE",
+      "USB_ACTIVE",
+      "VBUS_USB",
+      "USB_3V3",
+      "MCU_CON_TX"
+    ],
+    "drop_normal_net": [],
+    "drop_net": [],
+    "iterations": 55,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": false,
+    "move_net": [],
+    "native_rules_state": "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-fanout-XCO605/candidate-c/seed-state.json",
+    "power_spec": "design/g431-power-pours.json",
+    "try_all_clusters": true,
+    "diagnostics": true,
+    "model": "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-fanout-XCO605/candidate-c/model.json",
+    "ground_backbone": false,
+    "prune_orphans": false,
+    "signal_width_mm": 0.1524
+  },
+  "sourceHashes": {
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-fanout-XCO605/candidate-c/seed.ses": "8358d53725964be74500f55c3f19df1c3946320b0992f1e44dd523bd01377131",
+    "output/g431-close-1214/analysis/report.json": "0ae46c4b9e1464300ed4d27e735adfe2cc8084d2f359f68ee7b0c59d8f89c1ba",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "4703cb45c5e127baa5b83bc578fedf4fd9d1343d48724c7aba438c3d9fb2366f",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/pcb_drill_geometry.py": "b20a067ef0869ea49daa29769ad3d405bcfb1a86c8775963da9c1ad3c7735d36",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-fanout-XCO605/candidate-c/model.json": "d8e32875e43d94c6d4f9c5d29acb75069983019193665a65ab3dfca30d7c2da9",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-fanout-XCO605/candidate-c/seed-state.json": "5041ba28d80fe2a3d6e2bcec6dd8e107fe27b7146de30443a0a85a442006e943",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "5b32541c7e0e1bcea79bd91c1b4b83e678e4bb0d2bcfb99c18db81204562eed1"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "e6a9a175ccb884b00d8260fc333bfded21226db34533dc4b98bdb72513441717"
+}

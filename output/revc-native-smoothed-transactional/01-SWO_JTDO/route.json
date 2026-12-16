@@ -1,0 +1,330 @@
+{
+  "results": [
+    {
+      "net": "SWO_JTDO",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RX_MCU",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB9",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB9",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB9",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "JTDI",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "NRST",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "NRST",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PE1",
+      "components": 3,
+      "message": "no path after 414 nodes"
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "components": 3,
+      "message": "new via drill spacing check failed"
+    },
+    {
+      "net": "UART_RX_MCU",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "I2C_SDA",
+      "components": 3,
+      "message": "new via drill spacing check failed"
+    },
+    {
+      "net": "UART_RTS",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PE0",
+      "components": 2,
+      "message": "no path after 405 nodes"
+    },
+    {
+      "net": "JNTRST",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PE4",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC10",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PE2",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PE2",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PF9",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC14",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC15",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "JTDI",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SWCLK_TCK",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "SWCLK_TCK",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RX_MCU",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SYS_FAULT_N",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB9",
+      "components": 2,
+      "message": "ok"
+    }
+  ],
+  "wires": 3025,
+  "vias": 248,
+  "pendingNets": [
+    "SPI_CS0",
+    "GPIO_PE6",
+    "SPI_SCK",
+    "SPI_MISO",
+    "GPIO_PE4",
+    "GPIO_PC13",
+    "GPIO_PE5",
+    "GPIO_PE3",
+    "GPIO_PE2",
+    "JNTRST",
+    "JTDI",
+    "BOOT0",
+    "NRST"
+  ],
+  "ripCounts": {
+    "JTDI": 6,
+    "STATUS_LED": 0,
+    "GPIO_PC14": 1,
+    "GPIO_PA2": 0,
+    "UART_CTS_MCU": 2,
+    "LIN_EN": 0,
+    "UART_RTS": 1,
+    "GPIO_PE10": 0,
+    "GPIO_PB10": 0,
+    "I2C_SDA": 1,
+    "CP_RX": 0,
+    "SWCLK_TCK": 4,
+    "CAN_TX": 0,
+    "LIN_PULLUP": 0,
+    "SYS_ILIM": 0,
+    "GPIO_PB11": 0,
+    "GPIO_PB13": 0,
+    "GPIO_PE6": 1,
+    "GPIO_PC8": 0,
+    "GPIO_PA11": 0,
+    "UART_CTS": 0,
+    "DUT_ILIM": 0,
+    "GPIO_PB14": 0,
+    "LIN_MASTER_JP": 0,
+    "GPIO_PE2": 3,
+    "SPI_CS1": 0,
+    "CAN_STB": 0,
+    "GPIO_PA3": 0,
+    "GPIO_PE11": 0,
+    "GPIO_PE4": 2,
+    "GPIO_PF2": 0,
+    "GPIO_PC13": 1,
+    "GPIO_PA1": 0,
+    "GPIO_PF10": 0,
+    "UART_RX": 0,
+    "UART_TX": 0,
+    "USB_VBUS_SENSE": 0,
+    "GPIO_PF9": 1,
+    "GPIO_PC15": 1,
+    "GPIO_PE14": 0,
+    "JNTRST": 5,
+    "UART_TX_MCU": 0,
+    "SPI_MISO_MCU": 0,
+    "BOOT0": 1,
+    "SPI_MOSI": 0,
+    "GPIO_PE5": 1,
+    "LIN_RX": 0,
+    "GPIO_PC1": 0,
+    "MCU_CON_TX": 0,
+    "USB_CC2": 0,
+    "GPIO_PE15": 0,
+    "CP_TX": 0,
+    "GPIO_PB15": 0,
+    "GPIO_PE3": 1,
+    "SYS_EN": 0,
+    "GPIO_PC10": 1,
+    "NRST": 4,
+    "GPIO_PE7": 0,
+    "USB_CC1": 0,
+    "GPIO_PB12": 0,
+    "DUT_EN": 0,
+    "GPIO_PD2": 0,
+    "LIN_TX": 0,
+    "UART_RX_MCU": 6,
+    "GPIO_PC9": 0,
+    "SPI_MISO": 1,
+    "GPIO_PC0": 0,
+    "GPIO_PE13": 0,
+    "USB_RST_N": 0,
+    "SPI_SCK": 1,
+    "PWR_LED_A": 0,
+    "GPIO_PC5": 0,
+    "GPIO_PF1": 0,
+    "SPI_SCK_MCU": 0,
+    "GPIO_PC12": 0,
+    "I2C_SCL": 0,
+    "GPIO_PE9": 0,
+    "GPIO_PB2": 0,
+    "UART_RTS_MCU": 3,
+    "GPIO_PE0": 1,
+    "CAN_TERM": 0,
+    "SYS_FAULT_N": 1,
+    "GPIO_PA0": 0,
+    "GPIO_PB9": 3,
+    "MCU_CON_RX": 0,
+    "SPI_CS0": 1,
+    "LED_A": 0,
+    "GPIO_PC3": 0,
+    "SPI_CS0_MCU": 0,
+    "SWDIO_TMS": 0,
+    "GPIO_PB0": 0,
+    "GPIO_PE1": 2,
+    "DUT_FAULT_N": 0,
+    "GPIO_PC2": 0,
+    "SPI_CS1_MCU": 0,
+    "USER_BTN": 0,
+    "GPIO_PB1": 0
+  },
+  "options": {
+    "session": "output/revc-native-all-vias-clear/route.ses",
+    "analysis": "output/revc-native-clean-spacing/analysis/report.json",
+    "destination": "output/revc-native-smoothed-transactional/01-SWO_JTDO/route.ses",
+    "negotiate": true,
+    "pitch": 0.05,
+    "net": [
+      "SWO_JTDO"
+    ],
+    "drop_normal_net": [],
+    "drop_net": [],
+    "iterations": 25,
+    "ripup_scope": "object",
+    "protect_repairs": true,
+    "release_seed_signals": false,
+    "native_rules_state": "reports/revc-completion-fanout-state.json"
+  },
+  "sourceHashes": {
+    "output/revc-native-all-vias-clear/route.ses": "05d46854a40fbfa2a3bcfbbc1ebcd45abdb9b72139926bae9155e89b49834a2c",
+    "output/revc-native-clean-spacing/analysis/report.json": "29a67ac85220924355846e86f3204dbed2f93e04ce72b6f92f6ab1be4a50bf88",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "df24e349a5fd64454244b68d570485fe6d94afd0860785e0a2ae80bfe41d8372",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/board-geometry.json": "a6190e130266572054ff25608a985d975ba1705d9b3a52a109ba7ffa8e9d1838",
+    "design/revc-power-pours.json": "f71f9b948408f3273aa8f5405534a34b3f03813326bbdef1bd7912d5fdf557d6",
+    "reports/revc-completion-fanout-state.json": "606232ebb38545ac81cd1b9f7d8091fc6be52debb9cd09a13714f74fa09a509f",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "9beda31dac69e0e356bc34c8cac6a46579bc360a42e49268a4f758ae96532eed"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "4c2bac9ba904883c2539b0374e72f4ee2b49026c5fae881a0a55df984727b81c"
+}

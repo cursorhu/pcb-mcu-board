@@ -1,0 +1,116 @@
+{
+  "fixedBodyOverlaps": [],
+  "packed": [
+    {
+      "reference": "U7",
+      "displacementMm": 1.251
+    },
+    {
+      "reference": "D2",
+      "displacementMm": 0.112
+    },
+    {
+      "reference": "C25",
+      "displacementMm": 6.731
+    },
+    {
+      "reference": "C24",
+      "displacementMm": 3.363
+    },
+    {
+      "reference": "C12",
+      "displacementMm": 2.942
+    },
+    {
+      "reference": "R39",
+      "displacementMm": 0.255
+    },
+    {
+      "reference": "R24",
+      "displacementMm": 0.15
+    },
+    {
+      "reference": "R36",
+      "displacementMm": 1.0
+    },
+    {
+      "reference": "R38",
+      "displacementMm": 0.502
+    },
+    {
+      "reference": "R6",
+      "displacementMm": 10.161
+    },
+    {
+      "reference": "R28",
+      "displacementMm": 8.509
+    },
+    {
+      "reference": "R31",
+      "displacementMm": 9.824
+    },
+    {
+      "reference": "R5",
+      "displacementMm": 0.1
+    },
+    {
+      "reference": "R25",
+      "displacementMm": 0.5
+    },
+    {
+      "reference": "R32",
+      "displacementMm": 0.0
+    },
+    {
+      "reference": "R35",
+      "displacementMm": 3.459
+    },
+    {
+      "reference": "R30",
+      "displacementMm": 11.261
+    },
+    {
+      "reference": "R34",
+      "displacementMm": 0.354
+    },
+    {
+      "reference": "R4",
+      "displacementMm": 7.267
+    },
+    {
+      "reference": "R8",
+      "displacementMm": 2.25
+    },
+    {
+      "reference": "R33",
+      "displacementMm": 1.761
+    },
+    {
+      "reference": "R37",
+      "displacementMm": 2.62
+    },
+    {
+      "reference": "R26",
+      "displacementMm": 3.913
+    },
+    {
+      "reference": "R29",
+      "displacementMm": 11.643
+    },
+    {
+      "reference": "R23",
+      "displacementMm": 3.482
+    },
+    {
+      "reference": "R40",
+      "displacementMm": 0.0
+    },
+    {
+      "reference": "R7",
+      "displacementMm": 0.5
+    }
+  ],
+  "bodyGapMm": 0.2,
+  "boardMarginMm": 0.2,
+  "elapsedSeconds": 1.3
+}

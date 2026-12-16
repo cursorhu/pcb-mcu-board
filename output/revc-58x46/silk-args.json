@@ -1,0 +1,47 @@
+{
+  "labels": [
+    {
+      "text": "LIN",
+      "x": 25.200000399999997,
+      "y": 2.4,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3,
+      "previous": "LIN 9-16V"
+    },
+    {
+      "text": "4: 9-16V IN",
+      "x": 24.200000399999997,
+      "y": -15.2,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "3: VSUP OUT",
+      "x": 24.200000399999997,
+      "y": -16.4,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "MCU 58x46",
+      "x": 2.8,
+      "y": 4.1,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 4,
+      "mirror": true,
+      "previous": "MCU 48x39"
+    }
+  ]
+}

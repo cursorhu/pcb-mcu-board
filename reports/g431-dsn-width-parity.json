@@ -1,0 +1,93 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "net": "+3V3",
+      "requiredMm": 0.15239999999999998,
+      "dsnWidthMm": 0.2032,
+      "passed": true
+    },
+    {
+      "net": "VDDA_3V3",
+      "requiredMm": 0.2032,
+      "dsnWidthMm": 0.2032,
+      "passed": true
+    },
+    {
+      "net": "VREF_3V3",
+      "requiredMm": 0.2032,
+      "dsnWidthMm": 0.2032,
+      "passed": true
+    },
+    {
+      "net": "VBUS_USB",
+      "requiredMm": 0.2032,
+      "dsnWidthMm": 0.2032,
+      "passed": true
+    },
+    {
+      "net": "+5V_SYS",
+      "requiredMm": 0.2032,
+      "dsnWidthMm": 0.2032,
+      "passed": true
+    },
+    {
+      "net": "+5V_DUT",
+      "requiredMm": 0.2032,
+      "dsnWidthMm": 0.2032,
+      "passed": true
+    },
+    {
+      "net": "LIN_VSUP",
+      "requiredMm": 0.2032,
+      "dsnWidthMm": 0.2032,
+      "passed": true
+    },
+    {
+      "net": "CAN_H",
+      "requiredMm": 0.254,
+      "dsnWidthMm": 0.254,
+      "passed": true
+    },
+    {
+      "net": "CAN_L",
+      "requiredMm": 0.254,
+      "dsnWidthMm": 0.254,
+      "passed": true
+    },
+    {
+      "net": "LIN_12V_IN",
+      "requiredMm": 0.2032,
+      "dsnWidthMm": 0.2032,
+      "passed": true
+    },
+    {
+      "net": "LIN_BUS",
+      "requiredMm": 0.254,
+      "dsnWidthMm": 0.254,
+      "passed": true
+    },
+    {
+      "net": "LIN_PULLUP",
+      "requiredMm": 0.254,
+      "dsnWidthMm": 0.254,
+      "passed": true
+    },
+    {
+      "net": "CAN_TERM",
+      "requiredMm": 0.254,
+      "dsnWidthMm": 0.254,
+      "passed": true
+    },
+    {
+      "net": "BUCK_SW",
+      "requiredMm": 0.2032,
+      "dsnWidthMm": 0.508,
+      "passed": true
+    }
+  ],
+  "dsn": "output/g431-edge-width-corrected/route.dsn",
+  "sha256": "89d6dc417218b7f8736d511dfb4750b83a43be1e2a8bc1c378efca5104e4e76a",
+  "nativeImportPerformed": false,
+  "scope": "DSN class width parity; routing and via validation remain required"
+}

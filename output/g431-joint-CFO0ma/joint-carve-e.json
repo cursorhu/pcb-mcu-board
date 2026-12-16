@@ -1,0 +1,85 @@
+{
+  "drop": [],
+  "fanout": {
+    "U1.69": {
+      "angle": 135,
+      "sides": [
+        -1,
+        1
+      ],
+      "depth": 49,
+      "step": 0.05
+    },
+    "U1.70": {
+      "angle": 135,
+      "sides": [
+        -1,
+        1
+      ],
+      "depth": 49,
+      "step": 0.05
+    },
+    "U1.71": {
+      "angle": 135,
+      "sides": [
+        -1,
+        1
+      ],
+      "depth": 49,
+      "step": 0.05
+    },
+    "U4.2": {
+      "angle": 0
+    },
+    "U4.3": {
+      "angle": 0
+    },
+    "U4.5": {
+      "angle": 0
+    },
+    "U4.6": {
+      "angle": 0
+    }
+  },
+  "diagnose": false,
+  "movable": [
+    "I2C_SDA",
+    "I2C_SCL",
+    "SPI_CS1",
+    "UART_TX",
+    "GPIO_PC12",
+    "GPIO_PC11",
+    "GPIO_PC10",
+    "GPIO_PD2",
+    "UART_RTS_MCU",
+    "UART_RX_MCU",
+    "UART_CTS_MCU",
+    "NRST",
+    "JTDI",
+    "SYS_FAULT_N",
+    "DUT_FAULT_N",
+    "DUT_EN",
+    "GPIO_PA11",
+    "GPIO_PA12",
+    "GPIO_PB12",
+    "GPIO_PB13",
+    "GPIO_PB14",
+    "GPIO_PB15",
+    "GPIO_PE15",
+    "SPI_MOSI",
+    "SPI_SCK",
+    "BOOT0",
+    "CAN_TX",
+    "STATUS_LED",
+    "SWDIO_TMS",
+    "SWCLK_TCK",
+    "GPIO_PE0",
+    "GPIO_PE1",
+    "SPI_CS0",
+    "JNTRST",
+    "SWO_JTDO",
+    "UART_RTS",
+    "GPIO_PB7",
+    "BUCK_PG"
+  ]
+}

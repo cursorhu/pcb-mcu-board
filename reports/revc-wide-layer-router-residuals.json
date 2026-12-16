@@ -1,0 +1,367 @@
+{
+  "stage": "FreeRouting best candidate before optimization",
+  "unroutedConnections": 39,
+  "nets": [
+    {
+      "net": "+3V3",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-098b57511cd64f9e235",
+          "to": "u1-cc265049a279104927"
+        }
+      ]
+    },
+    {
+      "net": "NRST",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-098b57511cd64f9e296",
+          "to": "u1-166d9aba7960892e11"
+        }
+      ]
+    },
+    {
+      "net": "SWO_JTDO",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-098b57511cd64f9e220",
+          "to": "u1-5b229c34486da39021"
+        }
+      ]
+    },
+    {
+      "net": "SWCLK_TCK",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-098b57511cd64f9e233",
+          "to": "u1-5b229c34486da39023"
+        }
+      ]
+    },
+    {
+      "net": "SWDIO_TMS",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-098b57511cd64f9e234",
+          "to": "u1-5b229c34486da39025"
+        }
+      ]
+    },
+    {
+      "net": "USB_ACTIVE",
+      "connectionCount": 2,
+      "links": [
+        {
+          "from": "u1-a283daf7d948574152",
+          "to": "u1-570a6b59fd58b3ae8"
+        },
+        {
+          "from": "u1-4885a782f20a438b7",
+          "to": "u1-a283daf7d948574152"
+        }
+      ]
+    },
+    {
+      "net": "BOOT0",
+      "connectionCount": 3,
+      "links": [
+        {
+          "from": "u1-cf9ef44bb9147c5e8",
+          "to": "u1-098b57511cd64f9e215"
+        },
+        {
+          "from": "u1-6a464c62491122bf13",
+          "to": "u1-6a464c62491122bf14"
+        },
+        {
+          "from": "u1-6a464c62491122bf13",
+          "to": "u1-098b57511cd64f9e215"
+        }
+      ]
+    },
+    {
+      "net": "JNTRST",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-098b57511cd64f9e219",
+          "to": "u1-695758d1d2a022fa8"
+        }
+      ]
+    },
+    {
+      "net": "USER_BTN",
+      "connectionCount": 2,
+      "links": [
+        {
+          "from": "u1-c9022c006286031e11",
+          "to": "u1-5860891558f85f6e7"
+        },
+        {
+          "from": "u1-5860891558f85f6e7",
+          "to": "u1-098b57511cd64f9e241"
+        }
+      ]
+    },
+    {
+      "net": "MCU_CON_TX",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-098b57511cd64f9e240",
+          "to": "u1-cc265049a279104930"
+        }
+      ]
+    },
+    {
+      "net": "LIN_EN",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-5269f2042afa879e8",
+          "to": "u1-098b57511cd64f9e253"
+        }
+      ]
+    },
+    {
+      "net": "SPI_SCK_MCU",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-098b57511cd64f9e283",
+          "to": "u1-b52d73d71fb015ee8"
+        }
+      ]
+    },
+    {
+      "net": "SPI_MOSI",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-f922f058f028796e29",
+          "to": "u1-6acd7191cc3309a17"
+        }
+      ]
+    },
+    {
+      "net": "SPI_MISO",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-94da648a0dc261777",
+          "to": "u1-f922f058f028796e28"
+        }
+      ]
+    },
+    {
+      "net": "SPI_MISO_MCU",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-098b57511cd64f9e282",
+          "to": "u1-94da648a0dc261778"
+        }
+      ]
+    },
+    {
+      "net": "SPI_CS1",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-f922f058f028796e26",
+          "to": "u1-a5f4639a2ac70bce7"
+        }
+      ]
+    },
+    {
+      "net": "UART_TX",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-f922f058f028796e24",
+          "to": "u1-a365cb0157ba409e7"
+        }
+      ]
+    },
+    {
+      "net": "UART_TX_MCU",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-098b57511cd64f9e223",
+          "to": "u1-a365cb0157ba409e8"
+        }
+      ]
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-098b57511cd64f9e224",
+          "to": "u1-959ba90d9be4092e8"
+        }
+      ]
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-098b57511cd64f9e225",
+          "to": "u1-4958c8dfd337ce8e8"
+        }
+      ]
+    },
+    {
+      "net": "I2C_SCL",
+      "connectionCount": 2,
+      "links": [
+        {
+          "from": "u1-1f3d57da15aa989e7",
+          "to": "u1-098b57511cd64f9e217"
+        },
+        {
+          "from": "u1-1f3d57da15aa989e7",
+          "to": "u1-f922f058f028796e20"
+        }
+      ]
+    },
+    {
+      "net": "I2C_SDA",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-098b57511cd64f9e216",
+          "to": "u1-d89d6d9c9ab18c127"
+        }
+      ]
+    },
+    {
+      "net": "GPIO_PD7",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-4a96931c42b78f0e63",
+          "to": "u1-098b57511cd64f9e221"
+        }
+      ]
+    },
+    {
+      "net": "GPIO_PC11",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-4a96931c42b78f0e66",
+          "to": "u1-098b57511cd64f9e230"
+        }
+      ]
+    },
+    {
+      "net": "GPIO_PC10",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-098b57511cd64f9e231",
+          "to": "u1-4a96931c42b78f0e64"
+        }
+      ]
+    },
+    {
+      "net": "GPIO_PA12",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-4a96931c42b78f0e62",
+          "to": "u1-098b57511cd64f9e237"
+        }
+      ]
+    },
+    {
+      "net": "GPIO_PC6",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-4a96931c42b78f0e57",
+          "to": "u1-098b57511cd64f9e245"
+        }
+      ]
+    },
+    {
+      "net": "GPIO_PE14",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-4a96931c42b78f0e44",
+          "to": "u1-098b57511cd64f9e265"
+        }
+      ]
+    },
+    {
+      "net": "GPIO_PE13",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-4a96931c42b78f0e48",
+          "to": "u1-098b57511cd64f9e266"
+        }
+      ]
+    },
+    {
+      "net": "GPIO_PE12",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-4a96931c42b78f0e45",
+          "to": "u1-098b57511cd64f9e267"
+        }
+      ]
+    },
+    {
+      "net": "GPIO_PE8",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-4a96931c42b78f0e47",
+          "to": "u1-098b57511cd64f9e271"
+        }
+      ]
+    },
+    {
+      "net": "GPIO_PE7",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-098b57511cd64f9e272",
+          "to": "u1-4a96931c42b78f0e53"
+        }
+      ]
+    },
+    {
+      "net": "GPIO_PB2",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-4a96931c42b78f0e49",
+          "to": "u1-098b57511cd64f9e276"
+        }
+      ]
+    },
+    {
+      "net": "CP_RX",
+      "connectionCount": 1,
+      "links": [
+        {
+          "from": "u1-cc265049a279104925",
+          "to": "u1-a283daf7d948574166"
+        }
+      ]
+    }
+  ],
+  "routerLogSha256": "3b592676409ee6e61ddebbaaa83ef93e04e9daa2528028667bdb55290f102330"
+}

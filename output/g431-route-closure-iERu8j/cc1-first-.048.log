@@ -1,0 +1,4 @@
+USB_CC1 2 ok
+{"net": "VBUS_USB", "sourcePins": ["R11.1"], "targetPins": ["C13.1", "C14.1", "C18.1", "J3.B4A9", "U2.7", "U3.5", "U5.1"], "reachable": {"TopLayer": {"count": 648, "boundsMm": [-5.792000000000645, 6.05199999999909, -3.872000000000714, 7.635999999999033], "viaSites": 0}}}
+{"net": "VBUS_USB", "sourcePins": ["J3.A4B9"], "targetPins": ["C13.1", "C14.1", "C18.1", "J3.B4A9", "U2.7", "U3.5", "U5.1"], "reachable": {"TopLayer": {"count": 422, "boundsMm": [-18.94400000000017, 10.611999999998925, -16.73600000000025, 11.427999999998896], "viaSites": 0}}}
+VBUS_USB 3 no path after 422 nodes

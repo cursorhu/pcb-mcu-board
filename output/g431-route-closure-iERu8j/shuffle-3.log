@@ -1,0 +1,5 @@
+GPIO_PB7 2 ok
+GPIO_PB6 2 ok
+{"net": "JNTRST", "sourcePins": ["U1.91"], "targetPins": ["J12.29"], "reachable": {"TopLayer": {"count": 7013, "boundsMm": [-6.569999999999666, -9.479999999999812, 4.93500000000056, -2.0699999999996663], "viaSites": 84}, "Inner2": {"count": 2133, "boundsMm": [-2.1499999999995794, -7.0099999999997635, 2.855000000000519, -2.199999999999669], "viaSites": 84}, "BottomLayer": {"count": 1837, "boundsMm": [-5.464999999999645, -7.074999999999765, 0.6450000000004756, -1.74499999999966], "viaSites": 84}}}
+{"net": "JNTRST", "sourcePins": ["R6.1"], "targetPins": ["J12.29"], "reachable": {"BottomLayer": {"count": 3425, "boundsMm": [-10.469999999999743, -7.85499999999978, -3.1899999999996, -1.1599999999996484], "viaSites": 0}}}
+JNTRST 3 no path after 3425 nodes

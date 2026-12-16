@@ -1,0 +1,3 @@
+{"net": "USB_VBUS_SENSE", "sourcePins": ["U2.8"], "targetPins": ["R11.2"], "reachable": {"TopLayer": {"count": 3740, "boundsMm": [-11.489999999999952, 3.650000000000091, -6.764999999999933, 7.570000000000107], "viaSites": 0}}}
+{"net": "USB_VBUS_SENSE", "sourcePins": ["R12.1"], "targetPins": ["R11.2"], "reachable": {"TopLayer": {"count": 401085, "boundsMm": [-23.6, -19.1, 23.58000000000019, 19.085000000000157], "viaSites": 74978}, "Inner2": {"count": 463239, "boundsMm": [-23.6, -19.1, 23.58000000000019, 19.085000000000157], "viaSites": 74978}, "BottomLayer": {"count": 373979, "boundsMm": [-23.6, -19.1, 23.58000000000019, 19.085000000000157], "viaSites": 74978}}}
+USB_VBUS_SENSE 3 no path after 1238303 nodes

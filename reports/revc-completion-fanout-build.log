@@ -1,0 +1,59 @@
+CP2102N-ground-escape 1.005
+CP2102N-unused-DCD 3.023
+CP2102N-ground-pad 2.609
+USB-ESD-power-escape 1.058
+U3-GND 0.967
+USB-DP-ESD-flow 2.299
+USB-DM-ESD-flow 2.299
+USB-DP-bridge 2.76
+USB-DM-bridge-0 0.786
+USB-DM-bridge-1 0.424
+USB-DM-bridge-2 0.08
+USB-DM-bridge-3 0.424
+USB-DM-bridge-4 0.786
+USB-DM-bridge-5 1.149
+USB-DP-A6 2.828
+USB-DP-B6 1.512
+USB-DP-duplicate 3.329
+USB-DP-flow-via 0.099
+USB-DM-A7 1.999
+USB-DM-duplicate-high 1.571
+USB-DM-duplicate-fall 1.001
+USB-DM-duplicate-low 1.571
+U1_ESCAPE_77 2.617
+U1_ESCAPE_78 1.424
+U1_ESCAPE_79 2.407
+U1_ESCAPE_84 1.8
+U1_ESCAPE_38 1.6
+U1_ESCAPE_40 1.765
+U1_ESCAPE_32 1.612
+U1_ESCAPE_33 3.7
+U1_ESCAPE_87 1.766
+U1_ESCAPE_71 2.166
+U1_ESCAPE_41 2.59
+U1_ESCAPE_31 2.171
+U1_ESCAPE_83 3.631
+U1_ESCAPE_82 13.859
+C8-GND 3.368
+C10-GND 1.253
+C27-GND 0.9
+C28-GND 1.0
+U8-GND 1.664
+U9-GND 1.4
+D2-GND 0.9
+D5-GND 0.906
+buck-input-local 1.856
+buck-enable 1.802
+buck-input-bulk 2.27
+Traceback (most recent call last):
+  File "/home/iauser/Documents/kane/pcb-mcu-board/scripts/build-revc-usb-routes.py", line 8, in <module>
+    specification.loader.exec_module(critical)
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/iauser/Documents/kane/pcb-mcu-board/scripts/build-revc-critical-routes.py", line 296, in <module>
+    connect(name,first,last,width)
+  File "/home/iauser/Documents/kane/pcb-mcu-board/scripts/build-revc-critical-routes.py", line 214, in connect
+    route(name,net,first_layer,width,first,last)
+  File "/home/iauser/Documents/kane/pcb-mcu-board/scripts/build-revc-critical-routes.py", line 168, in route
+    raise ValueError(f'No local route: {name}')
+ValueError: No local route: buck-switch

@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "session": "output/revc-55x48/planned.ses",
+  "wires": 2182,
+  "vias": 235,
+  "issueCounts": {},
+  "issues": [],
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/revc-55x48/planned.ses": "8b3dfeb19cc77d2e2274058d50cf9e9b32239084c8e6f09f4770a1340cd7a5e9",
+    "output/revc-55x48/planned-model.json": "22c4542e2d515bebde145b0b9712482cb117f9b747257c6c94dcd89380dbf214",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "bc006167d6e7295c0a03f2cfa06f2ce74370bf10cfa8c35874cce87118efc37e",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "d03deb1068cf2fda073df919d560c4f72b0d8b52155f4ebf5229c3116df76471",
+    "output/revc-55x48/planned-state.json": "993e801aeb40c6ba70f24bcd9b0d92d5eee9bb3d15503e38171938aaac11f018",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "62dbdf9698b25010deca3cdc26a9b0b2caa188005a2d5fe1db5944e4a58de08d"
+  }
+}

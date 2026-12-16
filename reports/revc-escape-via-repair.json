@@ -1,0 +1,39 @@
+{
+  "source": "output/revc-via-repaired-strict/route.ses",
+  "sourceSha256": "72d6fa8495734a93ac71b5f4286aabf08b637b028d043211b06a856b4641ba51",
+  "repairs": [
+    {
+      "via": 25,
+      "net": "GND",
+      "status": "no_legal_shift"
+    },
+    {
+      "via": 48,
+      "net": "GND",
+      "status": "no_legal_shift"
+    },
+    {
+      "via": 51,
+      "net": "GND",
+      "status": "no_legal_shift"
+    },
+    {
+      "via": 59,
+      "net": "GND",
+      "status": "fixed_or_unqualified"
+    },
+    {
+      "via": 173,
+      "net": "SYS_ILIM",
+      "status": "no_legal_shift"
+    },
+    {
+      "via": 194,
+      "net": "USB_RST_N",
+      "status": "no_legal_shift"
+    }
+  ],
+  "sessionSha256": "72d6fa8495734a93ac71b5f4286aabf08b637b028d043211b06a856b4641ba51",
+  "nativeImportPerformed": false,
+  "fabricationReleased": false
+}

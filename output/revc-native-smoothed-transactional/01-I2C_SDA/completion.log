@@ -1,0 +1,37 @@
+I2C_SDA 2 ok
+ripup I2C_SDA ['GPIO_PB9', 'I2C_SCL', 'JNTRST', 'NRST', 'SYS_EN', 'UART_CTS_MCU', 'UART_RTS_MCU', 'UART_RX_MCU']
+UART_CTS_MCU 2 ok
+ripup UART_CTS_MCU ['GPIO_PB2']
+SYS_EN 2 ok
+NRST 2 ok
+ripup NRST ['GPIO_PB9']
+UART_RTS_MCU 2 ok
+ripup UART_RTS_MCU ['SYS_FAULT_N', 'SYS_ILIM']
+I2C_SCL 3 ok
+ripup I2C_SCL ['BOOT0', 'GPIO_PE0', 'I2C_SDA', 'JNTRST', 'NRST', 'UART_CTS', 'UART_RX']
+I2C_SCL 2 ok
+UART_RX_MCU 2 ok
+JNTRST 4 no legal grid terminal
+GPIO_PB9 3 ok
+ripup GPIO_PB9 ['GPIO_PE4', 'JNTRST', 'JTDI', 'UART_RTS_MCU', 'UART_RX_MCU']
+GPIO_PB9 2 ok
+GPIO_PB2 2 ok
+SYS_FAULT_N 3 no legal grid terminal
+SYS_ILIM 2 ok
+UART_CTS 2 ok
+BOOT0 2 ok
+ripup BOOT0 ['CAN_TX', 'GPIO_PC12', 'GPIO_PC9', 'GPIO_PE4', 'JNTRST', 'JTDI', 'SWCLK_TCK', 'UART_RX_MCU']
+I2C_SDA 2 ok
+GPIO_PE0 2 ok
+ripup GPIO_PE0 ['GPIO_PE1', 'GPIO_PE2', 'JTDI', 'SWCLK_TCK', 'UART_RX_MCU']
+UART_RX 2 ok
+NRST 2 ok
+JTDI 3 no legal grid terminal
+GPIO_PE4 2 ok
+ripup GPIO_PE4 ['JNTRST']
+UART_RX_MCU 3 ok
+ripup UART_RX_MCU ['GPIO_PB9', 'GPIO_PE1', 'JNTRST', 'JTDI', 'SWCLK_TCK', 'UART_CTS_MCU']
+JNTRST 5 no path after 1855 nodes
+CAN_TX 2 ok
+SWCLK_TCK 4 ok
+SWCLK_TCK 2 ok

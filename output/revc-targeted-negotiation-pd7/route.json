@@ -1,0 +1,164 @@
+{
+  "results": [
+    {
+      "net": "GPIO_PD7",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_MOSI",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SWDIO_TMS",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "NRST",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_MOSI",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "SYS_FAULT_N",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_TX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SYS_ILIM",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SWDIO_TMS",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_MOSI",
+      "components": 2,
+      "message": "ok"
+    }
+  ],
+  "wires": 820,
+  "vias": 211,
+  "pendingNets": [
+    "SYS_FAULT_N",
+    "GPIO_PD7",
+    "UART_CTS_MCU",
+    "JNTRST",
+    "NRST",
+    "MCU_CON_TX",
+    "SYS_ILIM",
+    "UART_TX",
+    "UART_TX_MCU",
+    "UART_RX_MCU",
+    "SWDIO_TMS"
+  ],
+  "ripCounts": {
+    "UART_RX_MCU": 3,
+    "UART_CTS_MCU": 5,
+    "SPI_MOSI": 3,
+    "SWDIO_TMS": 3,
+    "UART_RTS_MCU": 3,
+    "GPIO_PD7": 6,
+    "JNTRST": 3,
+    "NRST": 2,
+    "SYS_FAULT_N": 2,
+    "UART_TX_MCU": 2,
+    "SYS_ILIM": 2,
+    "MCU_CON_TX": 1,
+    "UART_TX": 1
+  },
+  "options": {
+    "session": "output/revc-targeted-negotiation-spi-full/route.ses",
+    "analysis": "output/revc-targeted-negotiation-spi-full/analysis/report.json",
+    "destination": "output/revc-targeted-negotiation-pd7/route.ses",
+    "negotiate": true,
+    "pitch": 0.05,
+    "net": [
+      "GPIO_PD7"
+    ],
+    "iterations": 20,
+    "ripup_scope": "object",
+    "protect_repairs": false
+  },
+  "sourceHashes": {
+    "output/revc-targeted-negotiation-spi-full/route.ses": "c30aa91181c10bd10cdb9681afc606658b94675fbce117eb2c8259d4273388cf",
+    "output/revc-targeted-negotiation-spi-full/analysis/report.json": "b87e19c8f77a2d3436787843cb3bc97a6d4b1dfa9e8ce8fc865eece80f5cd392",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "132486331fd7a5fa06131e30fb6ef12c3227db883ac3b902c46f93ea57664169",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/board-geometry.json": "a6190e130266572054ff25608a985d975ba1705d9b3a52a109ba7ffa8e9d1838",
+    "design/revc-power-pours.json": "f71f9b948408f3273aa8f5405534a34b3f03813326bbdef1bd7912d5fdf557d6",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "df83f64b112819767197536800a68f814cef4299da8a8829c409da3b14f4a32b"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "ad68ae3dfca6e6c351d394c893f1fb353d08274256af0fdfb02ce71dd0133f11"
+}

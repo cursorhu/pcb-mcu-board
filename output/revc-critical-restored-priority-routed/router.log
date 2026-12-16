@@ -1,0 +1,47 @@
+2026-12-11 19:10:17.503 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-11 19:10:17.504 INFO   Hardware: 24 CPU cores, 32742 MB RAM
+2026-12-11 19:10:17.762 INFO   [0A8F6E\E03BE4] Loading board file 'route.dsn'...
+2026-12-11 19:10:17.981 INFO   Auto-detected differential pair: USB (USB_DP, USB_DM)
+2026-12-11 19:10:17.981 INFO   [0A8F6E\E03BE4] Job '0A8F6E\E03BE4' started at 2026-12-11T11:10:17.981401321Z.
+2026-12-11 19:10:18.055 WARN   Design Warning: Board has 62 pre-existing clearance violation(s) in the loaded design (before routing):
+  - 39 unfixable violation(s) (cannot be resolved by Freerouting):
+      * 39 fixed trace/via clearance violations (first 5 shown):
+          - FixedVia#2167 [net CAN_RX] <-> FixedVia#2085 [net CAN_RX]
+          - FixedVia#2166 [net CAN_RX] <-> FixedVia#2086 [net CAN_RX]
+          - FixedVia#2165 [net GND] <-> FixedVia#2087 [net GND]
+          - FixedVia#2156 [net GND] <-> FixedVia#2088 [net GND]
+          - FixedVia#2155 [net GND] <-> FixedVia#2089 [net GND]
+          ... and 34 more
+  - 23 potentially fixable violation(s) (involving unfixed traces/vias, first 5 shown):
+      - Trace#2841 [net GPIO_PB9] <-> u1.6ad6c878d1cfc05a55
+      - Trace#2841 [net GPIO_PB9] <-> ObstacleArea#20
+      - Via#2804 [net UART_TX_MCU] <-> FixedVia#2168 [net UART_TX_MCU]
+      - Via#2778 [net SWCLK_TCK] <-> FixedVia#2157 [net SWCLK_TCK]
+      - Via#2766 [net SPI_MISO] <-> u1.4adc4643e9938a3e7 [net LIN_BUS]
+      ... and 18 more
+Notice: Freerouting does not modify component placement, board outlines, or fixed items.
+Resolving these 39 unfixable violation(s) is the responsibility of the board author in their EDA tool (e.g. KiCad).
+2026-12-11 19:10:18.065 INFO   [0A8F6E\E03BE4] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-11 19:10:18.216 INFO   [0A8F6E\E03BE4] Auto-routing stage started on board 'd9630299a53dcf14d8c314dfddee0944' with baseline score 666.59 for 78 unrouted items.
+2026-12-11 19:10:24.064 INFO   [0A8F6E\E03BE4] Auto-routing pass #1 on board 'd9630299a53dcf14d8c314dfddee0944' was completed in 5.78 seconds with score 590.64 (96 unrouted and 46 violations).
+2026-12-11 19:10:34.876 INFO   [0A8F6E\E03BE4] Auto-routing pass #2 on board '877a8a189f891b106055e00adc5dfd74' was completed in 10.75 seconds with score 607.82 (92 unrouted and 44 violations).
+2026-12-11 19:10:51.826 INFO   [0A8F6E\E03BE4] Auto-routing pass #3 on board 'cffedacb928c6e3aa2fbd21fabacfe27' was completed in 16.88 seconds with score 658.94 (80 unrouted and 44 violations).
+2026-12-11 19:11:02.808 INFO   [0A8F6E\E03BE4] Auto-routing pass #4 on board '67599cced0b0e949fb9602089296ff8a' was completed in 10.91 seconds with score 684.50 (74 unrouted and 44 violations).
+2026-12-11 19:11:14.751 INFO   [0A8F6E\E03BE4] Auto-routing pass #5 on board 'd8f7380912f020dd36082d00ec8bb8f5' was completed in 11.88 seconds with score 684.50 (74 unrouted and 44 violations).
+2026-12-11 19:11:29.155 INFO   [0A8F6E\E03BE4] Auto-routing pass #6 on board 'a4f93f1c4d5fee9ab70be0400934bced' was completed in 14.34 seconds with score 705.80 (69 unrouted and 44 violations).
+2026-12-11 19:11:41.889 INFO   [0A8F6E\E03BE4] Auto-routing pass #7 on board '6ed7ca38efb20f89ddb4efeb2d9f164d' was completed in 12.68 seconds with score 710.06 (68 unrouted and 44 violations).
+2026-12-11 19:11:57.188 INFO   [0A8F6E\E03BE4] Auto-routing pass #8 on board '549d5687c15aefc061d30ed78deba32c' was completed in 15.23 seconds with score 722.84 (65 unrouted and 44 violations).
+2026-12-11 19:12:11.728 INFO   [0A8F6E\E03BE4] Auto-routing pass #9 on board '1ed218c3a105deb412bb1a1bb5632294' was completed in 14.46 seconds with score 727.10 (64 unrouted and 44 violations).
+2026-12-11 19:12:26.693 INFO   [0A8F6E\E03BE4] Auto-routing pass #10 on board 'cc158ce1fb445803265bde0b1347244a' was completed in 14.90 seconds with score 722.84 (65 unrouted and 44 violations).
+2026-12-11 19:12:38.962 INFO   [0A8F6E\E03BE4] Auto-routing pass #11 on board 'a58b66220b62a66a2364ba55cdbb802b' was completed in 12.20 seconds with score 731.42 (63 unrouted and 42 violations).
+2026-12-11 19:12:52.973 INFO   [0A8F6E\E03BE4] Auto-routing pass #12 on board '2af7fee207ea28c6deda70d9bc8296fe' was completed in 13.94 seconds with score 731.42 (63 unrouted and 42 violations).
+2026-12-11 19:13:04.655 INFO   [0A8F6E\E03BE4] Auto-routing pass #13 on board '2af7fee207ea28c6deda70d9bc8296fe' was completed in 11.66 seconds with score 727.16 (64 unrouted and 42 violations).
+2026-12-11 19:13:17.778 INFO   [0A8F6E\E03BE4] Auto-routing pass #14 on board 'b965286933207b7c1d818e840d217e32' was completed in 13.07 seconds with score 731.42 (63 unrouted and 42 violations).
+2026-12-11 19:13:29.768 INFO   [0A8F6E\E03BE4] Auto-routing pass #15 on board 'd2c1f6a02f39eccfa749b523b1b37ea8' was completed in 11.94 seconds with score 714.38 (67 unrouted and 42 violations).
+2026-12-11 19:13:45.322 INFO   [0A8F6E\E03BE4] Auto-routing pass #16 on board '2af7fee207ea28c6deda70d9bc8296fe' was completed in 15.35 seconds with score 731.42 (63 unrouted and 42 violations).
+2026-12-11 19:13:57.811 INFO   [0A8F6E\E03BE4] Auto-routing pass #17 on board '2af7fee207ea28c6deda70d9bc8296fe' was completed in 12.47 seconds with score 735.68 (62 unrouted and 42 violations).
+2026-12-11 19:14:08.346 INFO   [0A8F6E\E03BE4] Auto-routing pass #18 on board 'bb04dac7279d5cb715316d1ecb580119' was completed in 10.47 seconds with score 744.20 (60 unrouted and 42 violations).
+2026-12-11 19:14:19.123 INFO   [0A8F6E\E03BE4] Auto-routing pass #19 on board 'f0b375de1af38428459595d7eaef3308' was completed in 10.72 seconds with score 731.42 (63 unrouted and 42 violations).
+2026-12-11 19:14:28.955 INFO   [0A8F6E\E03BE4] Auto-routing pass #20 on board 'f0b375de1af38428459595d7eaef3308' was completed in 9.77 seconds with score 744.20 (60 unrouted and 42 violations).
+2026-12-11 19:14:38.400 INFO   [0A8F6E\E03BE4] Auto-routing pass #21 on board 'f0b375de1af38428459595d7eaef3308' was completed in 9.43 seconds with score 727.16 (64 unrouted and 42 violations).
+2026-12-11 19:14:51.269 INFO   [0A8F6E\E03BE4] Auto-routing pass #22 on board '412e94ff131688af00402cbf94e2ebf6' was completed in 12.81 seconds with score 752.71 (58 unrouted and 42 violations).

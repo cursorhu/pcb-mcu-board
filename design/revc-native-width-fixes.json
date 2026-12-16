@@ -1,0 +1,144 @@
+{
+  "lines": [
+    {
+      "id": "c7c2ea7476c330ee",
+      "net": "LIN_PULLUP",
+      "before": {
+        "lineWidth": 6
+      },
+      "properties": {
+        "lineWidth": 10.0
+      }
+    },
+    {
+      "id": "d3258a54673706db",
+      "net": "LIN_PULLUP",
+      "before": {
+        "lineWidth": 6
+      },
+      "properties": {
+        "lineWidth": 10.0
+      }
+    },
+    {
+      "id": "a52eb220925c06fb",
+      "net": "LIN_PULLUP",
+      "before": {
+        "lineWidth": 6
+      },
+      "properties": {
+        "lineWidth": 10.0
+      }
+    },
+    {
+      "id": "a5c2f128788d2f98",
+      "net": "LIN_PULLUP",
+      "before": {
+        "lineWidth": 6
+      },
+      "properties": {
+        "lineWidth": 10.0
+      }
+    },
+    {
+      "id": "d957faa28322f6ad",
+      "net": "LIN_PULLUP",
+      "before": {
+        "lineWidth": 6
+      },
+      "properties": {
+        "lineWidth": 10.0
+      }
+    },
+    {
+      "id": "7b0441bf8c727c88",
+      "net": "VREF_3V3",
+      "before": {
+        "lineWidth": 6
+      },
+      "properties": {
+        "lineWidth": 8.0
+      }
+    },
+    {
+      "id": "3ef682650589ce5a",
+      "net": "LIN_PULLUP",
+      "before": {
+        "lineWidth": 6
+      },
+      "properties": {
+        "lineWidth": 10.0
+      }
+    },
+    {
+      "id": "36ab76bf911861ef",
+      "net": "LIN_PULLUP",
+      "before": {
+        "lineWidth": 6
+      },
+      "properties": {
+        "lineWidth": 10.0
+      }
+    },
+    {
+      "id": "7b4cf5998aa71e64",
+      "net": "CAN_TERM",
+      "before": {
+        "lineWidth": 6
+      },
+      "properties": {
+        "lineWidth": 10.0
+      }
+    },
+    {
+      "id": "93e18c20695fe6fb",
+      "net": "CAN_TERM",
+      "before": {
+        "lineWidth": 6
+      },
+      "properties": {
+        "lineWidth": 10.0
+      }
+    },
+    {
+      "id": "47334dd0654146c3",
+      "net": "CAN_TERM",
+      "before": {
+        "lineWidth": 6
+      },
+      "properties": {
+        "lineWidth": 10.0
+      }
+    },
+    {
+      "id": "a8efb80cfdceff1c",
+      "net": "CAN_TERM",
+      "before": {
+        "lineWidth": 6
+      },
+      "properties": {
+        "lineWidth": 10.0
+      }
+    },
+    {
+      "id": "e4528cbdba8b3703",
+      "net": "LIN_PULLUP",
+      "before": {
+        "lineWidth": 6
+      },
+      "properties": {
+        "lineWidth": 10.0
+      }
+    },
+    {
+      "id": "06cea6a671384d0a",
+      "net": "LIN_PULLUP",
+      "before": {
+        "lineWidth": 6
+      },
+      "properties": {
+        "lineWidth": 10.0
+      }
+    }
+  ]
+}

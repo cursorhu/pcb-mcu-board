@@ -1,0 +1,137 @@
+2026-12-14 11:32:37.940 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-14 11:32:37.941 INFO   Hardware: 24 CPU cores, 32742 MB RAM
+2026-12-14 11:32:38.200 INFO   [02163E\6ECE18] Loading board file 'route.dsn'...
+2026-12-14 11:32:38.307 INFO   Auto-detected differential pair: USB (USB_DP, USB_DM)
+2026-12-14 11:32:38.308 INFO   [02163E\6ECE18] Job '02163E\6ECE18' started at 2026-12-14T03:32:38.308051825Z.
+2026-12-14 11:32:38.352 WARN   Design Warning: Board has 19 pre-existing clearance violation(s) in the loaded design (before routing):
+  - 0 unfixable violation(s)
+  - 19 potentially fixable violation(s) (involving unfixed traces/vias, first 5 shown):
+      - Via#2449 [net MCU_CON_RX] <-> FixedVia#1918 [net USB_DM]
+      - Via#2449 [net MCU_CON_RX] <-> FixedTrace#1849 [net USB_DM]
+      - Via#2449 [net MCU_CON_RX] <-> FixedTrace#1848 [net USB_DM]
+      - Via#2449 [net MCU_CON_RX] <-> FixedVia#1918 [net USB_DM]
+      - Via#2449 [net MCU_CON_RX] <-> FixedVia#1918 [net USB_DM]
+      ... and 14 more
+Notice: Freerouting will attempt to resolve potentially fixable violations by ripping up and rerouting traces/vias.
+2026-12-14 11:32:38.361 INFO   [02163E\6ECE18] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-14 11:32:38.447 INFO   [02163E\6ECE18] Auto-routing stage started on board '54a2d52e5ce81618d3d3f977afcb46a3' with baseline score 718.06 for 66 unrouted items.
+2026-12-14 11:32:46.190 INFO   [02163E\6ECE18] Auto-routing pass #1 on board '54a2d52e5ce81618d3d3f977afcb46a3' was completed in 7.70 seconds with score 671.99 (77 unrouted and 0 violations).
+2026-12-14 11:32:53.815 INFO   [02163E\6ECE18] Auto-routing pass #2 on board '51fe697787d722b8581c237b4dc3bf47' was completed in 7.58 seconds with score 646.43 (83 unrouted and 0 violations).
+2026-12-14 11:33:01.814 INFO   [02163E\6ECE18] Auto-routing pass #3 on board '4ae5e1afea488736b442f0192506af45' was completed in 7.95 seconds with score 671.99 (77 unrouted and 0 violations).
+2026-12-14 11:33:09.686 INFO   [02163E\6ECE18] Auto-routing pass #4 on board 'edcc3b2eefa576f7d6642e42e1cea53a' was completed in 7.82 seconds with score 676.25 (76 unrouted and 0 violations).
+2026-12-14 11:33:18.494 INFO   [02163E\6ECE18] Auto-routing pass #5 on board '000f3c309798816db1116f6cad1dff02' was completed in 8.75 seconds with score 676.25 (76 unrouted and 0 violations).
+2026-12-14 11:33:30.842 INFO   [02163E\6ECE18] Auto-routing pass #6 on board '8477b512320029a474d32890b6043f7c' was completed in 12.31 seconds with score 654.95 (81 unrouted and 0 violations).
+2026-12-14 11:33:47.867 INFO   [02163E\6ECE18] Auto-routing pass #7 on board '8adf78bff27c2295ff1e9b3e29af10d3' was completed in 16.96 seconds with score 693.29 (72 unrouted and 0 violations).
+2026-12-14 11:34:02.145 INFO   [02163E\6ECE18] Auto-routing pass #8 on board '54a2d52e5ce81618d3d3f977afcb46a3' was completed in 14.23 seconds with score 718.06 (66 unrouted and 19 violations).
+2026-12-14 11:34:08.534 INFO   [02163E\6ECE18] Auto-routing pass #9 on board '54a2d52e5ce81618d3d3f977afcb46a3' was completed in 6.38 seconds with score 727.35 (64 unrouted and 1 violation).
+2026-12-14 11:34:20.193 INFO   [02163E\6ECE18] Auto-routing pass #10 on board '9ff6f8dce3e2c75de1cb8e0b467508b5' was completed in 11.61 seconds with score 710.31 (68 unrouted and 1 violation).
+2026-12-14 11:34:30.846 INFO   [02163E\6ECE18] Auto-routing pass #11 on board '7ab593c42e22e994f4e2944565dc8a7d' was completed in 10.61 seconds with score 714.59 (67 unrouted and 0 violations).
+2026-12-14 11:34:41.890 INFO   [02163E\6ECE18] Auto-routing pass #12 on board '9ff6f8dce3e2c75de1cb8e0b467508b5' was completed in 11.00 seconds with score 727.35 (64 unrouted and 1 violation).
+2026-12-14 11:34:52.227 INFO   [02163E\6ECE18] Auto-routing pass #13 on board '9ff6f8dce3e2c75de1cb8e0b467508b5' was completed in 10.32 seconds with score 723.09 (65 unrouted and 1 violation).
+2026-12-14 11:35:03.098 INFO   [02163E\6ECE18] Auto-routing pass #14 on board 'ff1fcdff916c6ba76ec8a4d23258efcb' was completed in 10.82 seconds with score 723.11 (65 unrouted and 0 violations).
+2026-12-14 11:35:14.031 INFO   [02163E\6ECE18] Auto-routing pass #15 on board '2ad68eb885356c51122762029834fd6a' was completed in 10.86 seconds with score 718.85 (66 unrouted and 0 violations).
+2026-12-14 11:35:27.756 INFO   [02163E\6ECE18] Auto-routing pass #16 on board '9ff6f8dce3e2c75de1cb8e0b467508b5' was completed in 13.68 seconds with score 727.35 (64 unrouted and 1 violation).
+2026-12-14 11:35:37.265 INFO   [02163E\6ECE18] Auto-routing pass #17 on board '9ff6f8dce3e2c75de1cb8e0b467508b5' was completed in 9.50 seconds with score 718.83 (66 unrouted and 1 violation).
+2026-12-14 11:35:48.009 INFO   [02163E\6ECE18] Auto-routing pass #18 on board 'f6761676e00f21edcd626c98748b872a' was completed in 10.68 seconds with score 727.35 (64 unrouted and 1 violation).
+2026-12-14 11:35:58.853 INFO   [02163E\6ECE18] Auto-routing pass #19 on board '4c7eba1e6a4b3b4a81db14a4362a4235' was completed in 10.80 seconds with score 714.57 (67 unrouted and 1 violation).
+2026-12-14 11:35:58.874 INFO   [02163E\6ECE18] The router's best score (727.35) has not improved by more than 0.5 points since pass #9. Stopping the auto-router after 19 passes (64 items still unconnected).
+The following connections could not be routed -- please review your design (e.g. check pad clearances, trace width rules, and available routing space):
+  Net 'GND' (44 unrouted connections):
+    - u1-106b05b01a1f3c5e11  ->  u1-b4267f762922116d7
+    - u1-485dc5463a5a78be247  ->  u1-106b05b01a1f3c5e10
+    - u1-a28b74d460884dce14  ->  u1-485dc5463a5a78be262
+    - u1-62465687a8e0e24e14  ->  u1-485dc5463a5a78be275
+    - u1-a283daf7d948574142  ->  u1-cc265049a279104928
+    - u1-26c886d715d89bbe8  ->  u1-24327f898215304e7
+    - u1-29a512b4ddf24d1e14  ->  via
+    - u1-6046502ffc83d43114  ->  u1-24327f898215304e7
+    - via  ->  u1-185002d121080d2f15
+    - u1-3ff734982144080914  ->  u1-3878dbc0f0c46a2e7
+    - via  ->  u1-4a350d019b061bee7
+    - u1-106b05b01a1f3c5e15  ->  u1-106b05b01a1f3c5e7
+    - u1-c9022c006286031e14  ->  via
+    - u1-5b229c34486da39022  ->  u1-5b229c34486da39024
+    - u1-485dc5463a5a78be211  ->  u1-bb5faa56375673dc7
+    - u1-6ad6c878d1cfc05a58  ->  u1-6ad6c878d1cfc05a36
+    - u1-6ad6c878d1cfc05a35  ->  u1-6ad6c878d1cfc05a59
+    - u1-485dc5463a5a78be211  ->  u1-27243d4864c6647414
+    - u1-26c886d715d89bbe8  ->  u1-7c0cd1a007e2a78e14
+    - u1-730ba05bb7f7cace21  ->  u1-c82d98eb6ced18ee11
+    - u1-67cc5e8bc909627e7  ->  u1-438d0fd20bd934ac7
+    - via  ->  u1-6046502ffc83d43114
+    - u1-6ad6c878d1cfc05a35  ->  u1-438d0fd20bd934ac7
+    - u1-1325f91378e0f39e8  ->  u1-77ad0b98fa7d6a5e14
+    - via  ->  u1-485dc5463a5a78be287
+    - u1-6b1952ba7710955e15  ->  u1-cf9ef44bb9147c5e7
+    - u1-cc265049a279104926  ->  u1-a283daf7d948574170
+    - u1-cc265049a279104923  ->  u1-cc265049a279104926
+    - u1-2b5c75997f59cba77  ->  via
+    - via  ->  u1-166d9aba7960892e13
+    - u1-bb5faa56375673dc7  ->  u1-6b1952ba7710955e15
+    - u1-cc265049a279104923  ->  u1-570a6b59fd58b3ae7
+    - u1-29ba8057cc8295ce15  ->  u1-03ad9225c2d24dce14
+    - u1-5b229c34486da39018  ->  u1-5b229c34486da39022
+    - u1-485dc5463a5a78be287  ->  u1-5269f2042afa879e7
+    - u1-7c0cd1a007e2a78e14  ->  u1-29ba8057cc8295ce15
+    - u1-5b229c34486da39024  ->  u1-29ba8057cc8295ce15
+    - u1-d16c04a1a64aa5fe13  ->  u1-ee22b76c1a16588e29
+    - u1-cf9ef44bb9147c5e7  ->  u1-3ff734982144080914
+    - u1-d79599ed79c55d5e14  ->  u1-8e36173358e2f1be15
+    - u1-c9022c006286031e13  ->  u1-166d9aba7960892e14
+    - u1-375409ccb094c2977  ->  u1-5b229c34486da39022
+    - u1-166d9aba7960892e14  ->  u1-166d9aba7960892e13
+    - u1-1325f91378e0f39e8  ->  u1-cf9ef44bb9147c5e7
+  Net 'VBUS_USB' (4 unrouted connections):
+    - u1-9c8d91743d93049e11  ->  u1-6ad6c878d1cfc05a38
+    - via  ->  u1-6046502ffc83d43115
+    - u1-9c8d91743d93049e11  ->  u1-a283daf7d948574148
+    - u1-803f8f77af4d066e8  ->  u1-a283daf7d948574148
+  Net 'USB_3V3' (1 unrouted connection):
+    - u1-ac21a9d1d3f6981c15  ->  u1-1fc973a57d57109e15
+  Net 'JTDI' (1 unrouted connection):
+    - u1-485dc5463a5a78be232  ->  u1-5b229c34486da39019
+  Net 'SWO_JTDO' (1 unrouted connection):
+    - u1-485dc5463a5a78be220  ->  u1-5b229c34486da39021
+  Net 'SWDIO_TMS' (1 unrouted connection):
+    - u1-485dc5463a5a78be234  ->  u1-5b229c34486da39025
+  Net 'USB_ACTIVE' (1 unrouted connection):
+    - u1-570a6b59fd58b3ae8  ->  u1-a283daf7d948574152
+  Net 'BOOT0' (1 unrouted connection):
+    - u1-485dc5463a5a78be215  ->  u1-cf9ef44bb9147c5e8
+  Net 'USER_BTN' (1 unrouted connection):
+    - u1-485dc5463a5a78be241  ->  u1-5860891558f85f6e7
+  Net 'USB_VBUS_SENSE' (2 unrouted connections):
+    - u1-a283daf7d948574149  ->  u1-2b5c75997f59cba78
+    - u1-803f8f77af4d066e7  ->  u1-a283daf7d948574149
+  Net 'USB_RST_N' (1 unrouted connection):
+    - u1-a283daf7d948574150  ->  u1-764ff4d266250ca17
+  Net 'SYS_FAULT_N' (2 unrouted connections):
+    - u1-0a8b0478118777de8  ->  u1-26c886d715d89bbe12
+    - u1-485dc5463a5a78be249  ->  u1-26c886d715d89bbe12
+  Net 'SPI_CS1' (1 unrouted connection):
+    - u1-f922f058f028796e26  ->  u1-a5f4639a2ac70bce7
+  Net 'SPI_CS1_MCU' (1 unrouted connection):
+    - u1-485dc5463a5a78be218  ->  u1-a5f4639a2ac70bce8
+  Net 'UART_TX_MCU' (1 unrouted connection):
+    - u1-485dc5463a5a78be223  ->  u1-a365cb0157ba409e8
+  Net 'UART_CTS_MCU' (1 unrouted connection):
+    - u1-485dc5463a5a78be225  ->  u1-4958c8dfd337ce8e8
+  Net 'I2C_SDA' (1 unrouted connection):
+    - u1-485dc5463a5a78be242  ->  u1-d89d6d9c9ab18c127
+  Net 'GPIO_PC10' (1 unrouted connection):
+    - u1-485dc5463a5a78be231  ->  u1-4a96931c42b78f0e65
+  Net 'CP_RX' (1 unrouted connection):
+    - u1-cc265049a279104925  ->  u1-a283daf7d948574166
+2026-12-14 11:35:59.042 INFO   [02163E\6ECE18] Auto-routing stage completed: started with 66 unrouted nets, completed in 200.66 seconds, final score: 727.35 (64 unrouted and 1 violation), using 0.00 total CPU seconds, 0.00 GB total allocated, and 649.8 MB peak heap usage.
+2026-12-14 11:35:59.086 INFO   [02163E\6ECE18] Optimization stage started on board '9ff6f8dce3e2c75de1cb8e0b467508b5'. Baseline router score: 727.35, optimizer score: 413.03, incomplete connections: 64, clearance violations: 1.
+2026-12-14 11:39:49.786 INFO   [02163E\6ECE18] Optimizer pass #1 on board 'f552ea6d1329d147a8b261dee7c15bff' was completed in 230.60 seconds with the score of 408.52 (63 unrouted and 0 violations).
+2026-12-14 11:39:49.807 INFO   [02163E\6ECE18] Optimizer pass #1 candidate rejected: OPTIMIZER_SCORE_NOT_IMPROVED. Restoring incumbent (optimizer score 413.03, incomplete connections: 64, clearance violations: 1).
+2026-12-14 11:39:49.864 INFO   [02163E\6ECE18] Optimizer pass #1: optimizer score 413.03 -> 408.52 (REGRESSED, -1.0920%), router score: 731.63, incomplete connections: 63, clearance violations: 0.
+2026-12-14 11:40:38.973 INFO   [02163E\6ECE18] Optimizer pass #2 on board '9ff6f8dce3e2c75de1cb8e0b467508b5' was completed in 49.02 seconds with the score of 413.03 (64 unrouted and 1 violation).
+2026-12-14 11:40:38.993 INFO   [02163E\6ECE18] Optimizer pass #2 candidate rejected: OPTIMIZER_SCORE_NOT_IMPROVED. Restoring incumbent (optimizer score 413.03, incomplete connections: 64, clearance violations: 1).
+2026-12-14 11:40:39.055 INFO   [02163E\6ECE18] Optimizer pass #2: optimizer score 413.03 -> 413.03 (UNCHANGED, 0.0000%), router score: 727.35, incomplete connections: 64, clearance violations: 1.
+2026-12-14 11:40:39.055 INFO   [02163E\6ECE18] Stopping optimizer because the improvement in this pass (0.0000%) is below the threshold (2.50%).
+2026-12-14 11:40:39.102 INFO   [02163E\6ECE18] Optimization stage interrupted:. Baseline router score: 727.35, baseline optimizer score: 413.03, final router score: 727.35, final optimizer score: 413.03, completed in 279.99 seconds, using 279.26 total CPU seconds, 282.16 GB total allocated, and 361.5 MB peak heap usage.
+2026-12-14 11:40:39.108 INFO   [02163E\6ECE18] Job '02163E\6ECE18' finished with state: TIMED_OUT (elapsed: 8 minutes 0.80 seconds, finished at UTC: 2026-12-14T03:40:39.108723142Z).
+2026-12-14 11:40:39.121 INFO   Saving output file '/home/iauser/Documents/kane/pcb-mcu-board/output/g431-resume/candidate-01/route.ses' (SES)...
+2026-12-14 11:40:39.121 INFO   Successfully saved output file '/home/iauser/Documents/kane/pcb-mcu-board/output/g431-resume/candidate-01/route.ses' (121132 bytes).

@@ -1,0 +1,2 @@
+{"net": "MCU_CON_RX", "sourcePins": ["U4.6"], "targetPins": ["U1.71"], "reachable": {"BottomLayer": {"count": 460, "boundsMm": [-11.664999999999953, 9.565000000000115, -10.614999999999949, 10.090000000000117], "viaSites": 0}}}
+MCU_CON_RX 2 no path after 460 nodes

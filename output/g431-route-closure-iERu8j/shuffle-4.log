@@ -1,0 +1,9 @@
+GPIO_PC6 2 ok
+{"net": "GPIO_PC7", "sourcePins": ["U1.66"], "targetPins": ["J11.27"], "reachable": {"TopLayer": {"count": 1461, "boundsMm": [-10.79499999999975, 2.870000000000431, -5.9199999999996535, 7.550000000000523], "viaSites": 0}}}
+GPIO_PC7 2 no path after 1461 nodes
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["SW3.1"], "reachable": {"TopLayer": {"count": 1564, "boundsMm": [-10.79499999999975, 0.9850000000003938, -6.3749999999996625, 7.550000000000523], "viaSites": 0}}}
+USER_BTN 4 ok
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["R8.2", "SW3.1"], "reachable": {"TopLayer": {"count": 1564, "boundsMm": [-10.79499999999975, 0.9850000000003938, -6.3749999999996625, 7.550000000000523], "viaSites": 0}}}
+USER_BTN 3 ok
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["R8.2", "SW3.1", "SW3.2"], "reachable": {"TopLayer": {"count": 1564, "boundsMm": [-10.79499999999975, 0.9850000000003938, -6.3749999999996625, 7.550000000000523], "viaSites": 0}}}
+USER_BTN 2 no path after 1564 nodes

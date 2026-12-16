@@ -1,0 +1,105 @@
+{
+  "name": "JLC04161H-3313",
+  "source": "https://jlcpcb.com/impedance",
+  "retrieved": "2026-12-09",
+  "copperLayers": [
+    1,
+    15,
+    16,
+    2
+  ],
+  "stack": [
+    {
+      "layerId": 3,
+      "thicknessMm": 0,
+      "material": null,
+      "permittivity": null,
+      "order": 1
+    },
+    {
+      "layerId": 7,
+      "thicknessMm": 0,
+      "material": null,
+      "permittivity": null,
+      "order": 2
+    },
+    {
+      "layerId": 5,
+      "thicknessMm": 0.01,
+      "material": "Solder mask",
+      "permittivity": 3.3,
+      "order": 3
+    },
+    {
+      "layerId": 1,
+      "thicknessMm": 0.035,
+      "material": "Copper",
+      "permittivity": null,
+      "order": 1000
+    },
+    {
+      "layerId": 361,
+      "thicknessMm": 0.0994,
+      "material": "FR4 3313",
+      "permittivity": 4.1,
+      "order": 1001
+    },
+    {
+      "layerId": 15,
+      "thicknessMm": 0.0152,
+      "material": "Copper",
+      "permittivity": null,
+      "order": 1002
+    },
+    {
+      "layerId": 362,
+      "thicknessMm": 1.265,
+      "material": "FR4 core",
+      "permittivity": 4.6,
+      "order": 1003
+    },
+    {
+      "layerId": 16,
+      "thicknessMm": 0.0152,
+      "material": "Copper",
+      "permittivity": null,
+      "order": 1004
+    },
+    {
+      "layerId": 363,
+      "thicknessMm": 0.0994,
+      "material": "FR4 3313",
+      "permittivity": 4.1,
+      "order": 1005
+    },
+    {
+      "layerId": 2,
+      "thicknessMm": 0.035,
+      "material": "Copper",
+      "permittivity": null,
+      "order": 9000
+    },
+    {
+      "layerId": 6,
+      "thicknessMm": 0.01,
+      "material": "Solder mask",
+      "permittivity": 3.3,
+      "order": 10000
+    },
+    {
+      "layerId": 8,
+      "thicknessMm": 0,
+      "material": null,
+      "permittivity": null,
+      "order": 10001
+    },
+    {
+      "layerId": 4,
+      "thicknessMm": 0,
+      "material": null,
+      "permittivity": null,
+      "order": 10002
+    }
+  ],
+  "corePermittivityStatus": "editor value; USB reference uses 3313 prepreg only"
+}

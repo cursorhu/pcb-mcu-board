@@ -1,0 +1,30 @@
+GPIO_PC6 2 ok
+ripup GPIO_PC6 ['GPIO_PC11', 'SYS_FAULT_N', 'USER_BTN']
+SYS_FAULT_N 2 no path after 470 nodes
+USER_BTN 2 ok
+ripup USER_BTN ['BOOT0', 'CAN_STB', 'DUT_EN', 'DUT_FAULT_N', 'GPIO_PA11', 'I2C_SDA']
+GPIO_PC11 2 ok
+DUT_FAULT_N 2 ok
+BOOT0 2 ok
+GPIO_PA11 2 ok
+I2C_SDA 2 ok
+ripup I2C_SDA ['I2C_SCL']
+DUT_EN 3 ok
+DUT_EN 2 ok
+CAN_STB 2 ok
+I2C_SCL 2 ok
+ripup I2C_SCL ['CAN_TX', 'DUT_EN', 'GPIO_PC12']
+GPIO_PC12 2 ok
+ripup GPIO_PC12 ['GPIO_PC11', 'I2C_SDA']
+CAN_TX 2 ok
+DUT_EN 2 ok
+ripup DUT_EN ['GPIO_PA12', 'SYS_EN']
+I2C_SDA 2 ok
+GPIO_PC11 2 ok
+ripup GPIO_PC11 ['GPIO_PC10', 'JTDI', 'UART_RTS']
+SYS_EN 2 ok
+ripup SYS_EN ['DUT_EN', 'MCU_CON_RX', 'SYS_FAULT_N']
+GPIO_PA12 2 ok
+JTDI 2 ok
+UART_RTS 2 ok
+ripup UART_RTS ['SYS_ILIM']

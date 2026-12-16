@@ -1,0 +1,343 @@
+{
+  "unit": "mm",
+  "routes": [
+    {
+      "name": "USB_CC1-0",
+      "net": "USB_CC1",
+      "layer": 1,
+      "widthMil": 6.0,
+      "path": [
+        [
+          -19.9512,
+          10.8262
+        ],
+        [
+          -19.9512,
+          11.1756
+        ]
+      ]
+    },
+    {
+      "name": "USB_CC1-1",
+      "net": "USB_CC1",
+      "layer": 1,
+      "widthMil": 6.0,
+      "path": [
+        [
+          -19.9512,
+          10.8262
+        ],
+        [
+          -19.675,
+          10.55
+        ]
+      ]
+    },
+    {
+      "name": "USB_CC1-2",
+      "net": "USB_CC1",
+      "layer": 1,
+      "widthMil": 6.0,
+      "path": [
+        [
+          -19.675,
+          10.55
+        ],
+        [
+          -19.175,
+          10.05
+        ]
+      ]
+    },
+    {
+      "name": "USB_CC1-3",
+      "net": "USB_CC1",
+      "layer": 1,
+      "widthMil": 6.0,
+      "path": [
+        [
+          -19.175,
+          10.05
+        ],
+        [
+          -19.075,
+          10.05
+        ]
+      ]
+    },
+    {
+      "name": "USB_CC1-4",
+      "net": "USB_CC1",
+      "layer": 1,
+      "widthMil": 6.0,
+      "path": [
+        [
+          -19.075,
+          10.05
+        ],
+        [
+          -18.8231,
+          10.05
+        ]
+      ]
+    },
+    {
+      "name": "USB_CC1-5",
+      "net": "USB_CC1",
+      "layer": 1,
+      "widthMil": 6.0,
+      "path": [
+        [
+          -18.8231,
+          10.05
+        ],
+        [
+          -18.699,
+          9.9259
+        ]
+      ]
+    },
+    {
+      "name": "USB_DM-6",
+      "net": "USB_DM",
+      "layer": 1,
+      "widthMil": 5.5,
+      "path": [
+        [
+          -20.1011,
+          9.7989
+        ],
+        [
+          -19.9771,
+          9.6749
+        ]
+      ]
+    },
+    {
+      "name": "USB_DM-7",
+      "net": "USB_DM",
+      "layer": 1,
+      "widthMil": 5.5,
+      "path": [
+        [
+          -19.9771,
+          9.6749
+        ],
+        [
+          -19.0271,
+          9.6749
+        ]
+      ]
+    },
+    {
+      "name": "USB_DM-8",
+      "net": "USB_DM",
+      "layer": 1,
+      "widthMil": 5.5,
+      "path": [
+        [
+          -19.0271,
+          9.6749
+        ],
+        [
+          -18.699,
+          9.3493
+        ]
+      ]
+    },
+    {
+      "name": "VBUS_USB-9",
+      "net": "VBUS_USB",
+      "layer": 1,
+      "widthMil": 8.0,
+      "path": [
+        [
+          -19.9,
+          6.9
+        ],
+        [
+          -19.45,
+          6.45
+        ]
+      ]
+    },
+    {
+      "name": "VBUS_USB-10",
+      "net": "VBUS_USB",
+      "layer": 1,
+      "widthMil": 8.0,
+      "path": [
+        [
+          -19.45,
+          6.45
+        ],
+        [
+          -18.6,
+          6.45
+        ]
+      ]
+    },
+    {
+      "name": "VBUS_USB-11",
+      "net": "VBUS_USB",
+      "layer": 1,
+      "widthMil": 8.0,
+      "path": [
+        [
+          -18.95,
+          10.6
+        ],
+        [
+          -18.5499,
+          11.0
+        ]
+      ]
+    },
+    {
+      "name": "VBUS_USB-12",
+      "net": "VBUS_USB",
+      "layer": 1,
+      "widthMil": 8.0,
+      "path": [
+        [
+          -18.6,
+          6.45
+        ],
+        [
+          -18.55,
+          6.4
+        ]
+      ]
+    },
+    {
+      "name": "VBUS_USB-13",
+      "net": "VBUS_USB",
+      "layer": 1,
+      "widthMil": 8.0,
+      "path": [
+        [
+          -18.55,
+          6.4
+        ],
+        [
+          -18.45,
+          6.4
+        ]
+      ]
+    },
+    {
+      "name": "VBUS_USB-14",
+      "net": "VBUS_USB",
+      "layer": 1,
+      "widthMil": 8.0,
+      "path": [
+        [
+          -18.5499,
+          11.0
+        ],
+        [
+          -17.8259,
+          11.0
+        ]
+      ]
+    },
+    {
+      "name": "VBUS_USB-15",
+      "net": "VBUS_USB",
+      "layer": 16,
+      "widthMil": 8.0,
+      "path": [
+        [
+          -19.9,
+          6.9
+        ],
+        [
+          -19.8,
+          6.8
+        ]
+      ]
+    },
+    {
+      "name": "VBUS_USB-16",
+      "net": "VBUS_USB",
+      "layer": 16,
+      "widthMil": 8.0,
+      "path": [
+        [
+          -19.8,
+          6.8
+        ],
+        [
+          -19.05,
+          6.8
+        ]
+      ]
+    },
+    {
+      "name": "VBUS_USB-17",
+      "net": "VBUS_USB",
+      "layer": 16,
+      "widthMil": 8.0,
+      "path": [
+        [
+          -19.05,
+          6.8
+        ],
+        [
+          -18.7,
+          7.15
+        ]
+      ]
+    },
+    {
+      "name": "VBUS_USB-18",
+      "net": "VBUS_USB",
+      "layer": 16,
+      "widthMil": 8.0,
+      "path": [
+        [
+          -18.95,
+          10.4
+        ],
+        [
+          -18.7,
+          10.15
+        ]
+      ]
+    },
+    {
+      "name": "VBUS_USB-19",
+      "net": "VBUS_USB",
+      "layer": 16,
+      "widthMil": 8.0,
+      "path": [
+        [
+          -18.7,
+          7.15
+        ],
+        [
+          -18.7,
+          10.15
+        ]
+      ]
+    }
+  ],
+  "vias": [
+    {
+      "name": "VBUS_USB-via-0",
+      "net": "VBUS_USB",
+      "xMm": -19.9,
+      "yMm": 6.9,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "VBUS_USB-via-1",
+      "net": "VBUS_USB",
+      "xMm": -18.95,
+      "yMm": 10.6,
+      "diameterMil": 24,
+      "drillMil": 12
+    }
+  ]
+}

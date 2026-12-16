@@ -1,0 +1,19 @@
+{
+  "unit": "mm",
+  "routes": [
+    {"name":"sense-escape","net":"USB_VBUS_SENSE","layer":1,"widthMil":6,"path":["U2.8",[-10.95,8.05],[-11.65,7.35],"sense-via"]},
+    {"name":"reset-escape","net":"USB_RST_N","layer":1,"widthMil":6,"path":["U2.9",[-10.45,7.3],"reset-via"]},
+    {"name":"active-escape","net":"USB_ACTIVE","layer":1,"widthMil":6,"path":["U2.11",[-9.45,7.3],"active-via"]},
+    {"name":"regulator-escape","net":"USB_3V3","layer":1,"widthMil":6,"path":["U2.6",[-12.6,9.65],"regulator-via"]},
+    {"name":"rx-escape","net":"CP_RX","layer":1,"widthMil":6,"path":["U2.25",[-9.45,13.45],"rx-via"]},
+    {"name":"tx-escape","net":"CP_TX","layer":1,"widthMil":6,"path":["U2.26",[-9.95,13.45],"tx-via"]}
+  ],
+  "vias": [
+    {"name":"sense-via","net":"USB_VBUS_SENSE","xMm":-11.65,"yMm":7.25,"diameterMil":24,"drillMil":12},
+    {"name":"reset-via","net":"USB_RST_N","xMm":-10.45,"yMm":7.25,"diameterMil":24,"drillMil":12},
+    {"name":"active-via","net":"USB_ACTIVE","xMm":-9.45,"yMm":7.25,"diameterMil":24,"drillMil":12},
+    {"name":"regulator-via","net":"USB_3V3","xMm":-12.85,"yMm":9.4,"diameterMil":24,"drillMil":12},
+    {"name":"rx-via","net":"CP_RX","xMm":-9.05,"yMm":13.85,"diameterMil":24,"drillMil":12},
+    {"name":"tx-via","net":"CP_TX","xMm":-10.35,"yMm":13.85,"diameterMil":24,"drillMil":12}
+  ]
+}

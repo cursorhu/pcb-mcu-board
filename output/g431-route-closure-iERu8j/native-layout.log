@@ -1,0 +1,17 @@
+{
+  "passed": false,
+  "issues": [
+    {
+      "check": "component_body_and_pad_envelope",
+      "first": "C16",
+      "second": "C18",
+      "intersectionMm2": 0.4755
+    }
+  ],
+  "checkedComponents": 100,
+  "checkedPins": 462,
+  "gpioCount": 54,
+  "nativeDrcCounts": {
+    "No Connection": 46
+  }
+}

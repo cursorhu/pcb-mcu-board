@@ -1,0 +1,9 @@
+BOOT0 2 no path after 795 nodes
+USB_RST_N 2 no path after 85 nodes
+LIN_EN 2 ok
+SPI_SCK 2 no path after 2063 nodes
+SPI_SCK_MCU 2 no path after 128 nodes
+SPI_MISO_MCU 2 no path after 105 nodes
+GPIO_PC6 2 no path after 191 nodes
+GPIO_PE13 2 ok
+GPIO_PE11 2 no path after 118 nodes

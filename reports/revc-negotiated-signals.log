@@ -1,0 +1,70 @@
+UART_TX_MCU 2 ok
+ripup UART_TX_MCU ['+3V3', 'GPIO_PD7', 'JTDI', 'UART_RTS', 'UART_RX_MCU', 'UART_TX']
+GPIO_PD7 2 ok
+UART_RX_MCU 2 ok
+UART_RTS 2 ok
+JTDI 2 ok
++3V3 29 ok
++3V3 28 ok
++3V3 26 ok
+ripup +3V3 ['GPIO_PB9', 'GPIO_PE0', 'I2C_SDA', 'UART_RTS']
++3V3 25 ok
++3V3 24 ok
++3V3 23 ok
++3V3 22 ok
++3V3 20 ok
++3V3 19 ok
++3V3 18 ok
++3V3 17 ok
++3V3 16 ok
+ripup +3V3 ['CAN_TX', 'GND', 'GPIO_PD7']
++3V3 15 ok
++3V3 14 ok
++3V3 13 ok
++3V3 12 ok
++3V3 11 ok
++3V3 10 ok
++3V3 9 ok
++3V3 8 ok
++3V3 7 ok
++3V3 6 ok
++3V3 5 ok
++3V3 4 ok
++3V3 3 ok
++3V3 2 ok
+UART_TX 2 ok
+GPIO_PB9 2 ok
+I2C_SDA 3 ok
+I2C_SDA 2 ok
+GPIO_PE0 2 ok
+ripup GPIO_PE0 ['+3V3', 'GPIO_PB9', 'GPIO_PE1', 'NRST']
+UART_RTS 2 ok
+GND 79 ok
+GND 76 ok
+GND 75 ok
+GND 72 ok
+ripup GND ['BOOT0', 'DUT_FAULT_N', 'GPIO_PA11', 'GPIO_PB1']
+GND 69 ok
+ripup GND ['GPIO_PE13', 'GPIO_PE14', 'GPIO_PE15', 'GPIO_PE9']
+GND 68 ok
+GND 67 ok
+GND 66 ok
+GND 64 ok
+GND 62 ok
+GND 61 ok
+GND 60 ok
+GND 59 ok
+GND 57 ok
+GND 56 ok
+GND 54 ok
+GND 53 ok
+ripup GND ['UART_RTS', 'UART_RTS_MCU']
+GND 52 ok
+GND 51 ok
+GND 50 ok
+GND 49 ok
+GND 48 ok
+GND 47 ok
+GND 46 ok
+GND 45 ok
+GND 44 ok

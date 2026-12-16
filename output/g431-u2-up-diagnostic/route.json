@@ -1,0 +1,56 @@
+{
+  "results": [
+    {
+      "net": "USB_ACTIVE",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "components": 2,
+      "message": "ok"
+    }
+  ],
+  "wires": 683,
+  "vias": 195,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/g431-cluster-completion/route.ses",
+    "analysis": "output/g431-cluster-completion/analysis/report.json",
+    "destination": "output/g431-u2-up-diagnostic/route.ses",
+    "negotiate": false,
+    "pitch": 0.05,
+    "net": [
+      "USB_ACTIVE"
+    ],
+    "drop_normal_net": [],
+    "drop_net": [
+      "USB_ACTIVE",
+      "USB_RST_N",
+      "USB_VBUS_SENSE"
+    ],
+    "iterations": 1,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": false,
+    "native_rules_state": "reports/g431-integrated-native-state.json",
+    "power_spec": "design/g431-power-pours.json",
+    "try_all_clusters": false,
+    "diagnostics": true,
+    "model": "reports/g431-u2-up-model.json"
+  },
+  "sourceHashes": {
+    "output/g431-cluster-completion/route.ses": "bbe362a151703f6be3debf4e480bdd63064000d46d01e18f699055d6fcb000d5",
+    "output/g431-cluster-completion/analysis/report.json": "42b54b233abb5aa284dfcf9647c59ea8558ceaa9ba990fbfd4477e3d1f40575a",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "c276c13a0849d67780e8e7dc7f4f9044acee336d1a32b4c5b7610db226e5c7a5",
+    "reports/g431-u2-up-model.json": "a7cedc795d7519dd45a6eca27c5bbe6be69e803d6be5cbfebb40ab6f79bd83d1",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "reports/g431-integrated-native-state.json": "3219eee8707efec98208cbe1c14c6f6d5876f07282c6d4bf6c219196c02d2d0d",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "36dc7b3ebfcc00c2a6d14280c3f704657f449b54bf01babd7322a52404a5b645"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "2b4d9df40b83470ba207b0102429bdba2c92c42faf086d566ba7f267aa473710"
+}

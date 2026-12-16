@@ -1,0 +1,8 @@
+{
+  "asset": "https://api.github.com/repos/freerouting/freerouting/releases/assets/792254087",
+  "archive": "/tmp/mcu-router-download/freerouting-cli-2.6.0-linux-x64.tar.gz",
+  "size": 23049014,
+  "sha256": "dafccebde17577c6752e755eaba40504a6b37df03842b57be8b1bc9d17132445",
+  "expectedSha256": "dafccebde17577c6752e755eaba40504a6b37df03842b57be8b1bc9d17132445",
+  "passed": true
+}

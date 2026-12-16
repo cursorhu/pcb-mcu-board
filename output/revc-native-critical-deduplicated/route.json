@@ -1,0 +1,3283 @@
+{
+  "options": {
+    "dsn": "output/revc-completion-movable/route.dsn",
+    "session": "output/revc-native-clean-spacing/route.ses",
+    "destination": "output/revc-native-critical-deduplicated/route.dsn",
+    "drop_normal_net": [
+      "GND"
+    ],
+    "release_signals": false,
+    "native_rules_state": "reports/revc-completion-fanout-state.json",
+    "mechanical_guards": true,
+    "restore_native_seed": "reports/revc-completion-fanout-state.json"
+  },
+  "counts": {
+    "protect": {
+      "wires": 199,
+      "vias": 51
+    },
+    "normal": {
+      "wires": 2950,
+      "vias": 132
+    }
+  },
+  "dropped": [
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1131.5,
+          1154.5
+        ],
+        [
+          1130.6000000000001,
+          1153.6000000000001
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          594.5,
+          999.0
+        ],
+        [
+          594.5,
+          1019.4
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1177.1000000000001,
+          731.1
+        ],
+        [
+          1177.1000000000001,
+          727.7
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1177.1000000000001,
+          727.7
+        ],
+        [
+          1255.2,
+          649.6
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1255.2,
+          649.6
+        ],
+        [
+          1289.4,
+          649.6
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          580.8000000000001,
+          728.4
+        ],
+        [
+          580.8000000000001,
+          754.4
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          443.3,
+          838.6
+        ],
+        [
+          496.6,
+          838.6
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          496.6,
+          838.6
+        ],
+        [
+          580.8000000000001,
+          754.4
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          704.2,
+          1122.1000000000001
+        ],
+        [
+          706.8000000000001,
+          1119.4
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          706.8000000000001,
+          1119.4
+        ],
+        [
+          726.0,
+          1119.4
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          620.2,
+          871.6
+        ],
+        [
+          624.3000000000001,
+          871.6
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          624.3000000000001,
+          871.6
+        ],
+        [
+          634.5,
+          861.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          679.3000000000001,
+          1122.1000000000001
+        ],
+        [
+          704.2,
+          1122.1000000000001
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          407.5,
+          838.6
+        ],
+        [
+          443.3,
+          838.6
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1181.1000000000001,
+          403.5
+        ],
+        [
+          1181.1000000000001,
+          370.90000000000003
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1193.6000000000001,
+          315.2
+        ],
+        [
+          1179.3,
+          329.40000000000003
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1179.3,
+          329.40000000000003
+        ],
+        [
+          1179.3,
+          369.1
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1179.3,
+          369.1
+        ],
+        [
+          1181.1000000000001,
+          370.90000000000003
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          519.7,
+          1122.1000000000001
+        ],
+        [
+          494.90000000000003,
+          1122.1000000000001
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          391.7,
+          1189.0
+        ],
+        [
+          444.2,
+          1189.0
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          444.2,
+          1189.0
+        ],
+        [
+          494.90000000000003,
+          1138.3
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          494.90000000000003,
+          1138.3
+        ],
+        [
+          494.90000000000003,
+          1122.1000000000001
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          610.2,
+          336.6
+        ],
+        [
+          610.2,
+          306.6
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          620.2,
+          897.6
+        ],
+        [
+          620.2,
+          871.6
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          594.5,
+          999.0
+        ],
+        [
+          607.9,
+          999.0
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          607.9,
+          999.0
+        ],
+        [
+          627.2,
+          979.7
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          627.2,
+          979.7
+        ],
+        [
+          627.2,
+          941.6
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          627.2,
+          941.6
+        ],
+        [
+          607.8000000000001,
+          922.2
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          607.8000000000001,
+          922.2
+        ],
+        [
+          594.5,
+          922.2
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1260.4,
+          1159.7
+        ],
+        [
+          1265.6000000000001,
+          1154.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1295.3,
+          1154.5
+        ],
+        [
+          1265.6000000000001,
+          1154.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1621.7,
+          342.5
+        ],
+        [
+          1621.7,
+          398.8
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1621.7,
+          398.8
+        ],
+        [
+          1620.7,
+          398.8
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1620.7,
+          398.8
+        ],
+        [
+          1615.5,
+          404.0
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1617.8,
+          590.8000000000001
+        ],
+        [
+          1613.9,
+          590.8000000000001
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1613.9,
+          590.8000000000001
+        ],
+        [
+          1608.3,
+          585.2
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          344.6,
+          844.9
+        ],
+        [
+          369.5,
+          844.9
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1044.5,
+          376.0
+        ],
+        [
+          1044.5,
+          357.40000000000003
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1044.5,
+          357.40000000000003
+        ],
+        [
+          1049.2,
+          352.7
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          153.5,
+          954.0
+        ],
+        [
+          153.5,
+          921.3000000000001
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          862.2,
+          1056.6
+        ],
+        [
+          862.2,
+          1023.6
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          393.7,
+          763.7
+        ],
+        [
+          393.7,
+          708.7
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1092.5,
+          471.3
+        ],
+        [
+          1092.5,
+          441.0
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          963.1,
+          596.8000000000001
+        ],
+        [
+          968.4,
+          602.1
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          968.4,
+          602.1
+        ],
+        [
+          968.4,
+          620.1
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1003.9,
+          620.1
+        ],
+        [
+          968.4,
+          620.1
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1617.8,
+          633.9
+        ],
+        [
+          1617.8,
+          590.8000000000001
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1628.9,
+          1168.7
+        ],
+        [
+          1638.6000000000001,
+          1159.0
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1638.6000000000001,
+          1159.0
+        ],
+        [
+          1638.6000000000001,
+          1149.6000000000001
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1663.4,
+          1149.6000000000001
+        ],
+        [
+          1638.6000000000001,
+          1149.6000000000001
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          529.1,
+          606.5
+        ],
+        [
+          529.1,
+          550.2
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          514.7,
+          539.0
+        ],
+        [
+          525.9,
+          550.2
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          525.9,
+          550.2
+        ],
+        [
+          529.1,
+          550.2
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          438.6,
+          672.2
+        ],
+        [
+          429.1,
+          662.7
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          379.1,
+          606.5
+        ],
+        [
+          379.1,
+          662.7
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          429.1,
+          606.5
+        ],
+        [
+          429.1,
+          662.7
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          429.1,
+          662.7
+        ],
+        [
+          379.1,
+          662.7
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          298.8,
+          1290.5
+        ],
+        [
+          293.40000000000003,
+          1285.1000000000001
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          293.40000000000003,
+          1285.1000000000001
+        ],
+        [
+          293.40000000000003,
+          1279.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          258.8,
+          1279.5
+        ],
+        [
+          293.40000000000003,
+          1279.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          299.40000000000003,
+          1027.6
+        ],
+        [
+          258.8,
+          1027.6
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          600.5,
+          544.8
+        ],
+        [
+          574.9,
+          544.8
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          600.5,
+          570.9
+        ],
+        [
+          600.5,
+          544.8
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          104.5,
+          909.5
+        ],
+        [
+          104.5,
+          878.2
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          234.4,
+          901.6
+        ],
+        [
+          234.4,
+          875.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          251.9,
+          871.2
+        ],
+        [
+          247.6,
+          875.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          247.6,
+          875.5
+        ],
+        [
+          234.4,
+          875.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          344.6,
+          818.9
+        ],
+        [
+          344.6,
+          844.9
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          437.5,
+          702.3000000000001
+        ],
+        [
+          462.7,
+          702.3000000000001
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          462.7,
+          728.4
+        ],
+        [
+          462.7,
+          702.3000000000001
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1289.5,
+          315.0
+        ],
+        [
+          1314.4,
+          315.0
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1319.8,
+          316.7
+        ],
+        [
+          1316.2,
+          316.7
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1316.2,
+          316.7
+        ],
+        [
+          1314.4,
+          315.0
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1163.5,
+          315.0
+        ],
+        [
+          1188.4,
+          315.0
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1193.6000000000001,
+          315.2
+        ],
+        [
+          1188.6000000000001,
+          315.2
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1188.6000000000001,
+          315.2
+        ],
+        [
+          1188.4,
+          315.0
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1387.9,
+          767.7
+        ],
+        [
+          1387.9,
+          793.7
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1358.3,
+          799.2
+        ],
+        [
+          1363.7,
+          793.7
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1363.7,
+          793.7
+        ],
+        [
+          1387.9,
+          793.7
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          679.1,
+          492.1
+        ],
+        [
+          711.8000000000001,
+          492.1
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          720.5,
+          488.2
+        ],
+        [
+          715.6,
+          488.2
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          715.6,
+          488.2
+        ],
+        [
+          711.8000000000001,
+          492.1
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          984.3000000000001,
+          1013.8000000000001
+        ],
+        [
+          984.3000000000001,
+          1046.4
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          992.1,
+          1074.8
+        ],
+        [
+          992.1,
+          1048.1
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          992.1,
+          1048.1
+        ],
+        [
+          990.5,
+          1046.4
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          990.5,
+          1046.4
+        ],
+        [
+          984.3000000000001,
+          1046.4
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1289.4,
+          905.5
+        ],
+        [
+          1322.0,
+          905.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1322.0,
+          905.5
+        ],
+        [
+          1354.4,
+          873.1
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          791.3000000000001,
+          968.5
+        ],
+        [
+          774.1,
+          968.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          774.1,
+          968.5
+        ],
+        [
+          753.5,
+          947.8000000000001
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          753.5,
+          947.8000000000001
+        ],
+        [
+          736.2,
+          947.8000000000001
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1078.7,
+          561.0
+        ],
+        [
+          1109.4,
+          561.0
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1114.1000000000001,
+          550.1
+        ],
+        [
+          1109.4,
+          554.9
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1109.4,
+          554.9
+        ],
+        [
+          1109.4,
+          561.0
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1007.9,
+          376.0
+        ],
+        [
+          1044.5,
+          376.0
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1752.2,
+          1218.4
+        ],
+        [
+          1747.2,
+          1223.4
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1747.2,
+          1223.4
+        ],
+        [
+          1747.2,
+          1228.4
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1722.4,
+          1228.4
+        ],
+        [
+          1747.2,
+          1228.4
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          964.6,
+          1148.8
+        ],
+        [
+          970.3000000000001,
+          1154.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1000.0,
+          1154.5
+        ],
+        [
+          970.3000000000001,
+          1154.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1430.9,
+          1121.3
+        ],
+        [
+          1430.9,
+          1154.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1460.6000000000001,
+          1154.5
+        ],
+        [
+          1430.9,
+          1154.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          883.0,
+          757.9
+        ],
+        [
+          888.3000000000001,
+          752.6
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          864.2,
+          757.9
+        ],
+        [
+          883.0,
+          757.9
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          574.8000000000001,
+          1179.1000000000001
+        ],
+        [
+          594.5,
+          1159.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          1659.9,
+          598.6
+        ],
+        [
+          1659.8,
+          598.6
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          826.8000000000001,
+          781.5
+        ],
+        [
+          826.8000000000001,
+          787.4
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          822.9,
+          1074.8
+        ],
+        [
+          822.8000000000001,
+          1074.8
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          992.2,
+          1074.8
+        ],
+        [
+          992.1,
+          1074.8
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          397.7,
+          937.0
+        ],
+        [
+          397.6,
+          937.0
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          1023.7,
+          846.5
+        ],
+        [
+          1023.6,
+          846.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          935.1,
+          834.6
+        ],
+        [
+          935.0,
+          834.7
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          1504.0,
+          1250.0
+        ],
+        [
+          1503.9,
+          1250.0
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          767.8000000000001,
+          1013.8000000000001
+        ],
+        [
+          767.7,
+          1013.8000000000001
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          785.4,
+          968.5
+        ],
+        [
+          791.3000000000001,
+          968.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          767.7,
+          986.2
+        ],
+        [
+          785.4,
+          968.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          767.8000000000001,
+          1013.8000000000001
+        ],
+        [
+          767.7,
+          986.2
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          1504.0,
+          1250.0
+        ],
+        [
+          1504.0,
+          1285.4
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          630.0,
+          665.4
+        ],
+        [
+          630.0,
+          708.7
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          488.2,
+          878.0
+        ],
+        [
+          488.2,
+          921.3000000000001
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          935.1,
+          834.6
+        ],
+        [
+          935.1,
+          870.0
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          1023.7,
+          846.5
+        ],
+        [
+          1023.7,
+          889.8000000000001
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          397.7,
+          937.0
+        ],
+        [
+          413.40000000000003,
+          972.4
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          372.1,
+          1035.4
+        ],
+        [
+          372.1,
+          1070.8
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          826.8000000000001,
+          350.40000000000003
+        ],
+        [
+          791.3000000000001,
+          358.3
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          1358.3,
+          563.0
+        ],
+        [
+          1405.5,
+          570.9
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          1358.3,
+          748.0
+        ],
+        [
+          1358.3,
+          799.2
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          854.4,
+          492.1
+        ],
+        [
+          854.4,
+          527.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          1200.8,
+          437.0
+        ],
+        [
+          1200.8,
+          472.40000000000003
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          1358.3,
+          972.4
+        ],
+        [
+          1362.2,
+          1003.9
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          992.2,
+          1074.8
+        ],
+        [
+          992.2,
+          1110.2
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          822.9,
+          1074.8
+        ],
+        [
+          822.9,
+          1110.2
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          677.2,
+          452.8
+        ],
+        [
+          720.5,
+          488.2
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          803.2,
+          757.9
+        ],
+        [
+          826.8000000000001,
+          781.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          789.4,
+          757.9
+        ],
+        [
+          803.2,
+          757.9
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          850.4,
+          757.9
+        ],
+        [
+          826.8000000000001,
+          781.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          864.2,
+          757.9
+        ],
+        [
+          850.4,
+          757.9
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 16.0,
+      "pts": [
+        [
+          935.1,
+          834.6
+        ],
+        [
+          1023.7,
+          846.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          864.2,
+          816.9
+        ],
+        [
+          935.1,
+          834.6
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          1659.9,
+          598.6
+        ],
+        [
+          1663.8,
+          634.0
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          1683.1000000000001,
+          1072.8
+        ],
+        [
+          1683.1000000000001,
+          1108.2
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          1590.8,
+          464.40000000000003
+        ],
+        [
+          1590.8,
+          519.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          1451.4,
+          1165.4
+        ],
+        [
+          1415.9,
+          1220.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          1370.1000000000001,
+          563.0
+        ],
+        [
+          1393.7,
+          594.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          1620.1000000000001,
+          1027.6
+        ],
+        [
+          1620.1000000000001,
+          1063.0
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          1259.9,
+          610.2
+        ],
+        [
+          1224.4,
+          618.1
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          1259.9,
+          736.2
+        ],
+        [
+          1244.1000000000001,
+          767.7
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          428.0,
+          1177.2
+        ],
+        [
+          391.7,
+          1189.0
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          574.8000000000001,
+          1179.1000000000001
+        ],
+        [
+          594.5,
+          1159.4
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          535.4,
+          1218.5
+        ],
+        [
+          574.8000000000001,
+          1179.1000000000001
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          500.0,
+          1179.1000000000001
+        ],
+        [
+          574.8000000000001,
+          1179.1000000000001
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          500.0,
+          1218.5
+        ],
+        [
+          535.4,
+          1218.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 8.0,
+      "pts": [
+        [
+          500.0,
+          1218.5
+        ],
+        [
+          464.6,
+          1236.2
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          574.9,
+          544.8
+        ],
+        [
+          573.9,
+          544.4
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          251.9,
+          871.2
+        ],
+        [
+          251.9,
+          870.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          369.5,
+          844.9
+        ],
+        [
+          370.6,
+          846.0
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1114.1000000000001,
+          550.1
+        ],
+        [
+          1114.9,
+          550.1
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1049.2,
+          352.7
+        ],
+        [
+          1050.0,
+          352.7
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1430.9,
+          1121.3
+        ],
+        [
+          1429.6000000000001,
+          1119.9
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "TopLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          1131.5,
+          1154.5
+        ],
+        [
+          1165.4,
+          1154.5
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "wires",
+      "net": "GND",
+      "layer": "BottomLayer",
+      "width": 6.0,
+      "pts": [
+        [
+          381.90000000000003,
+          972.4
+        ],
+        [
+          413.40000000000003,
+          972.4
+        ]
+      ],
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1177.1000000000001,
+      "y": 731.1,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 726.0,
+      "y": 1119.4,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 634.5,
+      "y": 861.5,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1260.4,
+      "y": 1159.7,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 610.2,
+      "y": 306.6,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 153.5,
+      "y": 954.0,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 862.2,
+      "y": 1056.6,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 393.7,
+      "y": 763.7,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1092.5,
+      "y": 471.3,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 963.1,
+      "y": 596.8000000000001,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1608.3,
+      "y": 585.2,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1628.9,
+      "y": 1168.7,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1615.5,
+      "y": 404.0,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 514.7,
+      "y": 539.0,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 438.6,
+      "y": 672.2,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 298.8,
+      "y": 1290.5,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 299.40000000000003,
+      "y": 1027.6,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 573.9,
+      "y": 544.4,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 104.5,
+      "y": 878.2,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 251.9,
+      "y": 870.5,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 370.6,
+      "y": 846.0,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 436.087,
+      "y": 701.72,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1319.8,
+      "y": 316.7,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1193.6000000000001,
+      "y": 315.2,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1354.4,
+      "y": 873.1,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 594.5,
+      "y": 1019.4,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 443.3,
+      "y": 838.6,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1114.9,
+      "y": 550.1,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1050.0,
+      "y": 352.7,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1752.2,
+      "y": 1218.4,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 964.6,
+      "y": 1148.8,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1130.6000000000001,
+      "y": 1153.6000000000001,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1429.6000000000001,
+      "y": 1119.9,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 888.3000000000001,
+      "y": 752.6,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 791.3000000000001,
+      "y": 968.5,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1504.0,
+      "y": 1285.4,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 630.0,
+      "y": 708.7,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 488.2,
+      "y": 921.3000000000001,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 935.1,
+      "y": 870.0,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1023.7,
+      "y": 889.8000000000001,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 413.40000000000003,
+      "y": 972.4,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 372.1,
+      "y": 1070.8,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 791.3000000000001,
+      "y": 358.3,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1405.5,
+      "y": 570.9,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1358.3,
+      "y": 799.2,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 854.4,
+      "y": 527.5,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1200.8,
+      "y": 472.40000000000003,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1362.2,
+      "y": 1003.9,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 992.2,
+      "y": 1110.2,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 822.9,
+      "y": 1110.2,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 720.5,
+      "y": 488.2,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1663.8,
+      "y": 634.0,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1683.1000000000001,
+      "y": 1108.2,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1590.8,
+      "y": 519.5,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1415.9,
+      "y": 1220.5,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1393.7,
+      "y": 594.5,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1620.1000000000001,
+      "y": 1063.0,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1224.4,
+      "y": 618.1,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 1244.1000000000001,
+      "y": 767.7,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 391.7,
+      "y": 1189.0,
+      "type": null
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "padstack": "via0",
+      "x": 464.6,
+      "y": 1236.2,
+      "type": null
+    }
+  ],
+  "sourceHashes": {
+    "output/revc-completion-movable/route.dsn": "c8506a158bc830d8a0aaeea733cd7aba19e6d0788d0a0418ce204ed29c5e1821",
+    "output/revc-native-clean-spacing/route.ses": "6938870f468b7a836b7093777e9b5ad84410c326823b104bb79216900b632083",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/seed-revc-session-dsn.py": "3625f67021954b056968dca2b50f3809525ece63d8864c0bbd8358a1cb1b7fbc",
+    "reports/revc-completion-fanout-state.json": "606232ebb38545ac81cd1b9f7d8091fc6be52debb9cd09a13714f74fa09a509f"
+  },
+  "enforcedNativeMinimumWidthsMil": {
+    "+3V3": 5.999999999999999,
+    "VDDA_3V3": 8.0,
+    "VREF_3V3": 8.0,
+    "VBUS_USB": 8.0,
+    "+5V_SYS": 8.0,
+    "+5V_DUT": 8.0,
+    "LIN_VSUP": 8.0,
+    "CAN_H": 10.0,
+    "CAN_L": 10.0,
+    "LIN_12V_IN": 8.0,
+    "LIN_BUS": 10.0,
+    "LIN_PULLUP": 10.0,
+    "CAN_TERM": 10.0,
+    "BUCK_SW": 8.0
+  },
+  "mechanicalGuards": 2,
+  "restoredNativeSeed": {
+    "path": "reports/revc-completion-fanout-state.json",
+    "sha256": "606232ebb38545ac81cd1b9f7d8091fc6be52debb9cd09a13714f74fa09a509f",
+    "lines": 199,
+    "vias": 51
+  },
+  "sha256": "943764520bac34eb800f58417880f9c9564b67130a02d23d26f3aefca3dde89b",
+  "nativeImportPerformed": false,
+  "fabricationReleased": false
+}

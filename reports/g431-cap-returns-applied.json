@@ -1,0 +1,343 @@
+{
+  "ok": true,
+  "nativeBoardSha256": "dc44008bf7ca5c8803b81b40ad59cd1db0bcb365e3c6840eb7eb2710b3c1a617",
+  "value": {
+    "made": [
+      {
+        "name": "CP2102N-input",
+        "id": "f8abd0076224097f",
+        "net": "VBUS_USB",
+        "layer": 1,
+        "start": [
+          -466.5,
+          313
+        ],
+        "end": [
+          -466.53543307086613,
+          269.68503937007875
+        ],
+        "widthMil": 8
+      },
+      {
+        "name": "CP2102N-input",
+        "id": "d0d223fc7e6419b4",
+        "net": "VBUS_USB",
+        "layer": 1,
+        "start": [
+          -466.53543307086613,
+          269.68503937007875
+        ],
+        "end": [
+          -419.2913385826772,
+          222.44094488188978
+        ],
+        "widthMil": 8
+      },
+      {
+        "name": "CP2102N-input",
+        "id": "3f56cc58153da4c2",
+        "net": "VBUS_USB",
+        "layer": 1,
+        "start": [
+          -419.2913385826772,
+          222.44094488188978
+        ],
+        "end": [
+          -405.5118110236221,
+          222.44094488188978
+        ],
+        "widthMil": 8
+      },
+      {
+        "name": "CP2102N-input",
+        "id": "d3ba7d25da51e812",
+        "net": "VBUS_USB",
+        "layer": 1,
+        "start": [
+          -405.5118110236221,
+          222.44094488188978
+        ],
+        "end": [
+          -405.5118110236221,
+          90.55118110236221
+        ],
+        "widthMil": 8
+      },
+      {
+        "name": "CP2102N-input",
+        "id": "1a045bdbdd7c186f",
+        "net": "VBUS_USB",
+        "layer": 1,
+        "start": [
+          -405.5118110236221,
+          90.55118110236221
+        ],
+        "end": [
+          -598.4251968503937,
+          90.55118110236221
+        ],
+        "widthMil": 8
+      },
+      {
+        "id": "06f9a696c9fb8854",
+        "net": "GND",
+        "layer": 1,
+        "widthMil": 6,
+        "start": [
+          -649.0669,
+          93.9665
+        ],
+        "end": [
+          -649.0669,
+          118.7705
+        ],
+        "name": "C14-return"
+      },
+      {
+        "id": "63b79d176f6d51ed",
+        "net": "GND",
+        "layer": 1,
+        "widthMil": 6,
+        "start": [
+          -594.4999,
+          39.4005
+        ],
+        "end": [
+          -649.0669,
+          93.9665
+        ],
+        "name": "C14-return"
+      },
+      {
+        "id": "a67d6bf2601fd9f8",
+        "net": "VBUS_USB",
+        "layer": 1,
+        "widthMil": 8,
+        "start": [
+          -625.9839,
+          132.8745
+        ],
+        "end": [
+          -626.9689,
+          132.8745
+        ],
+        "name": "CP2102N-input-feed"
+      },
+      {
+        "id": "0192faa1a329e403",
+        "net": "VBUS_USB",
+        "layer": 1,
+        "widthMil": 8,
+        "start": [
+          -626.9689,
+          132.8745
+        ],
+        "end": [
+          -662.4019,
+          168.3075
+        ],
+        "name": "CP2102N-input-feed"
+      },
+      {
+        "id": "b346e9fcb0d4404d",
+        "net": "+5V_DUT",
+        "layer": 2,
+        "widthMil": 8,
+        "start": [
+          -215.3599,
+          -473.6165
+        ],
+        "end": [
+          -193.8979,
+          -495.0785000000001
+        ],
+        "name": "C25-DUT-output-detour"
+      },
+      {
+        "id": "1cc154ea596a0d7d",
+        "net": "+5V_DUT",
+        "layer": 2,
+        "widthMil": 8,
+        "start": [
+          -215.3599,
+          -473.6165
+        ],
+        "end": [
+          -253.9819,
+          -473.6165
+        ],
+        "name": "C25-DUT-output-detour"
+      },
+      {
+        "id": "713974896f9793ba",
+        "net": "+5V_DUT",
+        "layer": 2,
+        "widthMil": 8,
+        "start": [
+          -193.8979,
+          -495.0785000000001
+        ],
+        "end": [
+          -180.11789999999996,
+          -495.0785000000001
+        ],
+        "name": "C25-DUT-output-detour"
+      },
+      {
+        "id": "a80666fed7dec3fc",
+        "net": "+5V_DUT",
+        "layer": 2,
+        "widthMil": 8,
+        "start": [
+          -180.11789999999996,
+          -495.0785000000001
+        ],
+        "end": [
+          -173.2279,
+          -501.96849999999995
+        ],
+        "name": "C25-DUT-output-detour"
+      },
+      {
+        "id": "a1393876e054491b",
+        "net": "+5V_DUT",
+        "layer": 2,
+        "widthMil": 8,
+        "start": [
+          -173.2279,
+          -501.96849999999995
+        ],
+        "end": [
+          -151.5749,
+          -501.96849999999995
+        ],
+        "name": "C25-DUT-output-detour"
+      },
+      {
+        "id": "0da87525bfb8192b",
+        "net": "GND",
+        "layer": 2,
+        "widthMil": 6,
+        "start": [
+          -175.1999,
+          -466.7635
+        ],
+        "end": [
+          -162.7989,
+          -479.1655
+        ],
+        "name": "C25-return"
+      },
+      {
+        "id": "3195e21c300e04a7",
+        "net": "GND",
+        "layer": 2,
+        "widthMil": 6,
+        "start": [
+          -175.1999,
+          -436.9995
+        ],
+        "end": [
+          -175.1999,
+          -466.7635
+        ],
+        "name": "C25-return"
+      },
+      {
+        "id": "5e8177d38bb60ede",
+        "net": "VBUS_USB",
+        "layer": 1,
+        "widthMil": 8,
+        "start": [
+          -603.1496,
+          96.06300000000002
+        ],
+        "end": [
+          -598.026,
+          90.9394
+        ],
+        "name": "CP2102N-input"
+      },
+      {
+        "id": "a357adf60b876151",
+        "net": "VBUS_USB",
+        "layer": 1,
+        "widthMil": 8,
+        "start": [
+          -603.1499,
+          95.3515
+        ],
+        "end": [
+          -603.1499,
+          96.0635
+        ],
+        "name": "CP2102N-input"
+      },
+      {
+        "id": "1f3f59da4031a424",
+        "net": "+5V_DUT",
+        "layer": 2,
+        "widthMil": 8,
+        "start": [
+          -68.8819,
+          -552.1165
+        ],
+        "end": [
+          -135.3019,
+          -485.6955
+        ],
+        "name": "C25-DUT-output-detour"
+      },
+      {
+        "id": "a6ca347b431e9a38",
+        "net": "+5V_DUT",
+        "layer": 2,
+        "widthMil": 8,
+        "start": [
+          -151.5749,
+          -501.96849999999995
+        ],
+        "end": [
+          -135.3019,
+          -485.6955
+        ],
+        "name": "C25-DUT-output-detour"
+      },
+      {
+        "id": "39b2e8f8426a67da",
+        "net": "VBUS_USB",
+        "layer": 1,
+        "widthMil": 8,
+        "start": [
+          -603.1496,
+          96.06300000000002
+        ],
+        "end": [
+          -603.1496,
+          107.874
+        ],
+        "name": "CP2102N-input"
+      }
+    ],
+    "madeVias": [
+      {
+        "id": "4046a23f51183fb7",
+        "net": "GND",
+        "x": -649.0669,
+        "y": 118.7705,
+        "diameterMil": 24,
+        "drillMil": 12,
+        "name": "C14_RETURN_GND"
+      },
+      {
+        "id": "be7e4e6c37d14e5d",
+        "net": "GND",
+        "x": -162.7989,
+        "y": -479.1655,
+        "diameterMil": 24,
+        "drillMil": 12,
+        "name": "C25_RETURN_GND"
+      }
+    ]
+  }
+}

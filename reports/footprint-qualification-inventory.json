@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "components": 104,
-  "uniqueFootprints": 31,
+  "components": 100,
+  "uniqueFootprints": 30,
   "inventory": [
     {
       "footprintUuid": "8032a1bcfbeee997",
@@ -228,29 +228,6 @@
       "pinOneOrientationReview": "pending_human"
     },
     {
-      "footprintUuid": "3ec19fd86cb07625",
-      "name": "HDR-TH_2P-P2.54-V-M-1",
-      "references": [
-        "J2",
-        "JP1",
-        "JP2",
-        "JP3"
-      ],
-      "mpns": [
-        "B-2100S02P-A110"
-      ],
-      "supplierParts": [
-        "C124375"
-      ],
-      "padCountPerComponent": 2,
-      "padShapesMm": [
-        "[\"ELLIPSE\", 1.8009, 1.8009]",
-        "[\"RECT\", 1.8009, 1.8009]"
-      ],
-      "datasheetMechanicalQualification": "pending",
-      "pinOneOrientationReview": "pending_human"
-    },
-    {
       "footprintUuid": "e5a38615316525af",
       "name": "USB-C_SMD-TYPE-C-31-M-12_1",
       "references": [
@@ -272,97 +249,20 @@
       "pinOneOrientationReview": "pending_human"
     },
     {
-      "footprintUuid": "c1470d758ce87cf2",
-      "name": "CONN-TH_2P-P2.50_HCTL_XH-2A-X",
+      "footprintUuid": "3ec19fd86cb07625",
+      "name": "HDR-TH_2P-P2.54-V-M-1",
       "references": [
-        "J4",
-        "J6"
+        "JP1",
+        "JP2",
+        "JP3"
       ],
       "mpns": [
-        "XH-2A"
+        "B-2100S02P-A110"
       ],
       "supplierParts": [
-        "C2908600"
+        "C124375"
       ],
       "padCountPerComponent": 2,
-      "padShapesMm": [
-        "[\"ELLIPSE\", 1.8009, 1.8009]"
-      ],
-      "datasheetMechanicalQualification": "pending",
-      "pinOneOrientationReview": "pending_human"
-    },
-    {
-      "footprintUuid": "73610d6e15af35b8",
-      "name": "CONN-TH_4P-P2.50-XH2.54-4P",
-      "references": [
-        "J10",
-        "J5"
-      ],
-      "mpns": [
-        "XH-4A"
-      ],
-      "supplierParts": [
-        "C2904944"
-      ],
-      "padCountPerComponent": 4,
-      "padShapesMm": [
-        "[\"ELLIPSE\", 1.6993, 1.6993]"
-      ],
-      "datasheetMechanicalQualification": "pending",
-      "pinOneOrientationReview": "pending_human"
-    },
-    {
-      "footprintUuid": "dcc514b6d285a551",
-      "name": "CONN-TH_XH-3A",
-      "references": [
-        "J7"
-      ],
-      "mpns": [
-        "XH-3A"
-      ],
-      "supplierParts": [
-        "C2908601"
-      ],
-      "padCountPerComponent": 3,
-      "padShapesMm": [
-        "[\"ELLIPSE\", 1.8009, 1.8009]"
-      ],
-      "datasheetMechanicalQualification": "pending",
-      "pinOneOrientationReview": "pending_human"
-    },
-    {
-      "footprintUuid": "6c1a991a66218a76",
-      "name": "CONN-TH_8P-P2.50_HCTL_XH-8A_C2908606",
-      "references": [
-        "J8"
-      ],
-      "mpns": [
-        "XH-8A"
-      ],
-      "supplierParts": [
-        "C2908606"
-      ],
-      "padCountPerComponent": 8,
-      "padShapesMm": [
-        "[\"ELLIPSE\", 1.8009, 1.8009]",
-        "[\"RECT\", 1.8009, 1.8009]"
-      ],
-      "datasheetMechanicalQualification": "pending",
-      "pinOneOrientationReview": "pending_human"
-    },
-    {
-      "footprintUuid": "24aeb29cebdb97b3",
-      "name": "CONN-TH_6P-P2.50_HCTL_XH-6A_C2908604",
-      "references": [
-        "J9"
-      ],
-      "mpns": [
-        "XH-6A"
-      ],
-      "supplierParts": [
-        "C2908604"
-      ],
-      "padCountPerComponent": 6,
       "padShapesMm": [
         "[\"ELLIPSE\", 1.8009, 1.8009]",
         "[\"RECT\", 1.8009, 1.8009]"
@@ -426,6 +326,7 @@
         "R38",
         "R39",
         "R4",
+        "R40",
         "R5",
         "R6",
         "R7",
@@ -486,27 +387,6 @@
       "padCountPerComponent": 2,
       "padShapesMm": [
         "[\"RECT\", 1.2827, 2.7]"
-      ],
-      "datasheetMechanicalQualification": "pending",
-      "pinOneOrientationReview": "pending_human"
-    },
-    {
-      "footprintUuid": "34f95a1060d49d09",
-      "name": "SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5",
-      "references": [
-        "SW1",
-        "SW2",
-        "SW3"
-      ],
-      "mpns": [
-        "TS-1187A-B-A-B"
-      ],
-      "supplierParts": [
-        "C318884"
-      ],
-      "padCountPerComponent": 4,
-      "padShapesMm": [
-        "[\"RECT\", 1.0008, 0.7493]"
       ],
       "datasheetMechanicalQualification": "pending",
       "pinOneOrientationReview": "pending_human"
@@ -688,23 +568,121 @@
       "pinOneOrientationReview": "pending_human"
     },
     {
-      "footprintUuid": "1338b523a3d73f10",
-      "name": "HDR-TH_20P-P2.54-V-M-R2-C10-S2.54",
+      "footprintUuid": "fd5cc372ecf153b1",
+      "name": "LED0603-RD",
       "references": [
-        "J11",
-        "J12",
-        "J13"
+        "D7"
       ],
       "mpns": [
-        "Z-21320110021001"
+        "KT-0603YG"
       ],
       "supplierParts": [
-        "C193453"
+        "C2289"
       ],
-      "padCountPerComponent": 20,
+      "padCountPerComponent": 2,
+      "padShapesMm": [
+        "[\"RECT\", 0.8001, 0.8001]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "4a464e184d3621a1",
+      "name": "HDR-TH_30P-P2.54-V-M-R2-C15-S2.54",
+      "references": [
+        "J11",
+        "J12"
+      ],
+      "mpns": [
+        "KH-2.54PH180-2X15P-L11.5"
+      ],
+      "supplierParts": [
+        "C19630943"
+      ],
+      "padCountPerComponent": 30,
+      "padShapesMm": [
+        "[\"ELLIPSE\", 1.8009, 1.8009]",
+        "[\"RECT\", 1.8009, 1.5748]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "1fba60eeb7003c62",
+      "name": "HDR-TH_3P-P2.54-V-M",
+      "references": [
+        "J5"
+      ],
+      "mpns": [
+        "KH-2.54PH180-1X3P-L11.5"
+      ],
+      "supplierParts": [
+        "C2932698"
+      ],
+      "padCountPerComponent": 3,
       "padShapesMm": [
         "[\"ELLIPSE\", 1.6993, 1.6993]",
         "[\"RECT\", 1.6993, 1.6993]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "73610d6e15af35b8",
+      "name": "CONN-TH_4P-P2.50-XH2.54-4P",
+      "references": [
+        "J7"
+      ],
+      "mpns": [
+        "XH-4A"
+      ],
+      "supplierParts": [
+        "C2904944"
+      ],
+      "padCountPerComponent": 4,
+      "padShapesMm": [
+        "[\"ELLIPSE\", 1.6993, 1.6993]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "c9fbdbc42aed1e6c",
+      "name": "HDR-TH_12P-P2.54-V-M-R2-C6-S2.54_77313-101-12LF",
+      "references": [
+        "J13"
+      ],
+      "mpns": [
+        "KH-2.54PH180-2X6P-L11.5"
+      ],
+      "supplierParts": [
+        "C19630934"
+      ],
+      "padCountPerComponent": 12,
+      "padShapesMm": [
+        "[\"ELLIPSE\", 1.5189, 1.5189]",
+        "[\"RECT\", 1.5189, 1.5189]"
+      ],
+      "datasheetMechanicalQualification": "pending",
+      "pinOneOrientationReview": "pending_human"
+    },
+    {
+      "footprintUuid": "51294e372f2ac37c",
+      "name": "KEY-SMD_4P-L4.2-W3.2-P2.20-LS4.6",
+      "references": [
+        "SW1",
+        "SW2",
+        "SW3"
+      ],
+      "mpns": [
+        "SKRPACE010"
+      ],
+      "supplierParts": [
+        "C139797"
+      ],
+      "padCountPerComponent": 4,
+      "padShapesMm": [
+        "[\"RECT\", 1.049, 0.701]"
       ],
       "datasheetMechanicalQualification": "pending",
       "pinOneOrientationReview": "pending_human"

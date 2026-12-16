@@ -1,0 +1,59 @@
+{
+  "results": [
+    {
+      "net": "GND",
+      "components": 20,
+      "message": "ground-plane direct connection"
+    },
+    {
+      "net": "GND",
+      "components": 19,
+      "message": "ground-plane direct connection"
+    },
+    {
+      "net": "GND",
+      "components": 18,
+      "message": "no path after 3197 nodes"
+    }
+  ],
+  "wires": 1705,
+  "vias": 208,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/g431-slot-resolved/route.ses",
+    "analysis": "output/g431-slot-resolved/analysis/report.json",
+    "destination": "output/g431-ground-final-attempt/route.ses",
+    "negotiate": false,
+    "pitch": 0.05,
+    "net": [
+      "GND"
+    ],
+    "drop_normal_net": [],
+    "drop_net": [],
+    "iterations": 1,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": false,
+    "native_rules_state": "reports/g431-slot-resolved-native-state.json",
+    "power_spec": "design/g431-power-pours.json",
+    "try_all_clusters": true,
+    "diagnostics": false,
+    "model": "reports/revc-board-model.json",
+    "ground_backbone": true
+  },
+  "sourceHashes": {
+    "output/g431-slot-resolved/route.ses": "9e28619c69d9523e0915ade6c521fb5e1509fe49926d01ea31c27f7d8f519d64",
+    "output/g431-slot-resolved/analysis/report.json": "1b410a3a9f6b61b7e1481b863b292d348e9003dfc7401bae9012c9ad15c2249d",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "79cfde88665de4e002e77ffd417f8892a9b9a6552035136efbd30a7cf37b282a",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/pcb_drill_geometry.py": "b20a067ef0869ea49daa29769ad3d405bcfb1a86c8775963da9c1ad3c7735d36",
+    "reports/revc-board-model.json": "69c29878f55fdd6aa253c9a56d43f3b05ac5106b0ba7364a59c93196340aa2e6",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "reports/g431-slot-resolved-native-state.json": "4faa5299c802b3d176a7de22deb69edbf42ec4656862dd3da48fbe80f07f745b",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "597c2ef736a6c9c7525c54eea72fa204ef713296326bf9068a201ebbe4085ca1"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "d9d0cc5ba6174e07127fc0ea1e0f7c783c6dc1a0011a5de0f02b1a9ae54ed74a"
+}

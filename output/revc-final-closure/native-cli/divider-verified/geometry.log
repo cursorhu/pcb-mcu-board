@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "session": "output/revc-final-closure/native-cli/divider-verified/native.ses",
+  "wires": 1932,
+  "vias": 235,
+  "issueCounts": {},
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/revc-final-closure/native-cli/divider-verified/native.ses": "187d5c4a2a29e4ba07deb7880ef70d105e266d76edd74306b092394b34dcbbf7",
+    "output/revc-final-closure/native-cli/divider-verified/model.json": "69c1cb087dca8d1a021b5656484d9b040900203f4cf23ea141ebcfe716d2ee72",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "76d5e148b126f7cf55a59f42a0e36fbdde2286a40ddb70488eb3d5d44f70fd8a",
+    "output/revc-final-closure/native-cli/divider-verified/state.json": "45fbd26e2c383fde4759838a5f7c685d41a8431468234f45059226b02e9aa588",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "62dbdf9698b25010deca3cdc26a9b0b2caa188005a2d5fe1db5944e4a58de08d"
+  }
+}

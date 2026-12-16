@@ -1,0 +1,50 @@
+{
+  "options": {
+    "dsn": "output/revc-1214-unique/vias.dsn",
+    "session": "output/revc-1214-unique/current.ses",
+    "destination": "output/revc-1214-unique/route.dsn",
+    "drop_normal_net": [],
+    "release_signals": true,
+    "native_rules_state": "reports/revc-2026-12-14-start-state.json",
+    "mechanical_guards": true,
+    "restore_native_seed": null
+  },
+  "counts": {
+    "protect": {
+      "wires": 552,
+      "vias": 79
+    },
+    "normal": {
+      "wires": 2559,
+      "vias": 138
+    }
+  },
+  "dropped": [],
+  "sourceHashes": {
+    "output/revc-1214-unique/vias.dsn": "0f7442ee3a976f1b2d4f5918f1d9ad0634497fd22af2d85d4edf58d83b31274d",
+    "output/revc-1214-unique/current.ses": "e9d8b68f92d3da1379f793e49d759c8baedd37a0b3e2ddf9ea532f1c4958482c",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/seed-revc-session-dsn.py": "3625f67021954b056968dca2b50f3809525ece63d8864c0bbd8358a1cb1b7fbc",
+    "reports/revc-2026-12-14-start-state.json": "775d068ec2f14c68ea29deacf4ab294f367699b6475354e8d4eab90c13c7711f"
+  },
+  "enforcedNativeMinimumWidthsMil": {
+    "+3V3": 5.999999999999999,
+    "VDDA_3V3": 8.0,
+    "VREF_3V3": 8.0,
+    "VBUS_USB": 8.0,
+    "+5V_SYS": 8.0,
+    "+5V_DUT": 8.0,
+    "LIN_VSUP": 8.0,
+    "CAN_H": 10.0,
+    "CAN_L": 10.0,
+    "LIN_12V_IN": 8.0,
+    "LIN_BUS": 10.0,
+    "LIN_PULLUP": 10.0,
+    "CAN_TERM": 10.0,
+    "BUCK_SW": 8.0
+  },
+  "mechanicalGuards": 2,
+  "restoredNativeSeed": null,
+  "sha256": "a0fb97686f9d0df801a5f7e354831caeb487e168030a7b511194fd431db86008",
+  "nativeImportPerformed": false,
+  "fabricationReleased": false
+}

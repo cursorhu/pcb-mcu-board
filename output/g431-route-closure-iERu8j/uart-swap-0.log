@@ -1,0 +1,5 @@
+UART_TX_MCU 2 ok
+UART_RTS_MCU 2 ok
+{"net": "UART_TX", "sourcePins": ["R33.2"], "targetPins": ["J13.7"], "reachable": {"TopLayer": {"count": 2345, "boundsMm": [-14.08500000000005, -9.035000000000053, -6.660000000000089, -4.910000000000075], "viaSites": 0}}}
+UART_TX 2 no path after 2345 nodes
+UART_RTS 2 ok

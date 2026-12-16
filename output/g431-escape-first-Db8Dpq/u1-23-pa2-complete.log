@@ -1,0 +1,2 @@
+{"net": "GPIO_PA2", "sourcePins": ["U1.22"], "targetPins": ["J11.6"], "reachable": {"TopLayer": {"count": 366, "boundsMm": [6.950000000000433, -3.949999999999786, 9.150000000000468, -2.449999999999765], "viaSites": 0}}}
+GPIO_PA2 2 no path after 366 nodes

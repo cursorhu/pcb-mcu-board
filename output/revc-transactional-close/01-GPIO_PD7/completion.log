@@ -1,0 +1,13 @@
+GPIO_PD7 2 ok
+ripup GPIO_PD7 ['BOOT0', 'GPIO_PE0', 'I2C_SCL', 'I2C_SDA', 'JNTRST', 'NRST', 'SPI_CS1_MCU', 'UART_RTS']
+NRST 3 ok
+NRST 2 ok
+JNTRST 2 ok
+ripup JNTRST ['UART_RTS_MCU']
+I2C_SDA 3 no path after 105 nodes
+GPIO_PE0 2 no path after 185 nodes
+BOOT0 3 no path after 199 nodes
+I2C_SCL 3 no path after 158 nodes
+SPI_CS1_MCU 2 no path after 156 nodes
+UART_RTS 2 ok
+UART_RTS_MCU 2 ok

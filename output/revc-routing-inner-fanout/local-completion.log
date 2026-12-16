@@ -1,0 +1,16 @@
+USB_3V3 3 ok
+USB_3V3 2 ok
+SWO_JTDO 2 ok
+SYS_FAULT_N 3 ok
+SYS_FAULT_N 2 ok
+UART_TX_MCU 2 no path after 765939 nodes
+UART_RTS 2 no path after 1179 nodes
+UART_RTS_MCU 2 no path after 765936 nodes
+GPIO_PB9 2 no path after 701 nodes
+CAN_TX 2 ok
+CAN_RX 2 no path after 227 nodes
+GPIO_PA11 2 no path after 179 nodes
+GPIO_PE11 2 no path after 115 nodes
+GPIO_PE8 2 ok
+GPIO_PB2 2 no path after 127 nodes
+GPIO_PC5 2 no path after 4797 nodes

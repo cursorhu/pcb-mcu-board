@@ -1,0 +1,15 @@
+[
+  {
+    "id": "revc-pwr-led",
+    "manufacturer": "KENTO",
+    "mpn": "KT-0603YG",
+    "url": "https://item.szlcsc.com/datasheet/KT-0603YG/2662.html",
+    "catalog_page": true,
+    "retrieved_at": "2026-12-11T03:42:09.037367+00:00",
+    "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20250710/0AC533040E54CF64FEC640E2654CE4F9.pdf",
+    "status": "downloaded-and-pdf-validated",
+    "path": "docs/evidence/revc-pwr-led.pdf",
+    "sha256": "867413c6866252ed5bfb4c73d17d4ded19a1e0c63ef7a565f824afe39a22654b",
+    "bytes": 614260
+  }
+]

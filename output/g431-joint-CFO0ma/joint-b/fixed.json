@@ -1,0 +1,299 @@
+{
+  "results": [
+    {
+      "net": "MCU_CON_RX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "MCU_CON_TX",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "MCU_CON_TX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "CP_RX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "CP_TX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC6",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC7",
+      "components": 2,
+      "message": "no path after 9133 nodes"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 2,
+      "message": "no path after 102479 nodes"
+    },
+    {
+      "net": "GPIO_PB6",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_TX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "+3V3",
+      "components": 5,
+      "message": "ok"
+    },
+    {
+      "net": "+3V3",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "+3V3",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "+3V3",
+      "components": 2,
+      "message": "no path after 820 nodes"
+    },
+    {
+      "net": "+5V_SYS",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "BOOT0",
+      "components": 2,
+      "message": "no path after 3166 nodes"
+    },
+    {
+      "net": "CAN_TX",
+      "components": 2,
+      "message": "no path after 30344 nodes"
+    },
+    {
+      "net": "DUT_EN",
+      "components": 5,
+      "message": "no path after 27734 nodes"
+    },
+    {
+      "net": "DUT_FAULT_N",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PA11",
+      "components": 2,
+      "message": "no path after 228 nodes"
+    },
+    {
+      "net": "GPIO_PC10",
+      "components": 2,
+      "message": "no path after 8265 nodes"
+    },
+    {
+      "net": "GPIO_PC11",
+      "components": 2,
+      "message": "no path after 1288 nodes"
+    },
+    {
+      "net": "GPIO_PC12",
+      "components": 2,
+      "message": "no path after 920 nodes"
+    },
+    {
+      "net": "GPIO_PD2",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "I2C_SCL",
+      "components": 3,
+      "message": "no path after 288 nodes"
+    },
+    {
+      "net": "I2C_SDA",
+      "components": 3,
+      "message": "no path after 284 nodes"
+    },
+    {
+      "net": "JNTRST",
+      "components": 2,
+      "message": "no path after 4738 nodes"
+    },
+    {
+      "net": "JTDI",
+      "components": 4,
+      "message": "no legal grid terminal"
+    },
+    {
+      "net": "SPI_CS1",
+      "components": 2,
+      "message": "no path after 23131 nodes"
+    },
+    {
+      "net": "STATUS_LED",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SWO_JTDO",
+      "components": 2,
+      "message": "no path after 1140 nodes"
+    },
+    {
+      "net": "SYS_FAULT_N",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RX_MCU",
+      "components": 2,
+      "message": "no path after 543 nodes"
+    },
+    {
+      "net": "UART_TX",
+      "components": 2,
+      "message": "no path after 2249 nodes"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USB_VBUS_SENSE",
+      "components": 2,
+      "message": "no path after 11599 nodes"
+    },
+    {
+      "net": "USER_BTN",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "USER_BTN",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "USER_BTN",
+      "components": 2,
+      "message": "no path after 13696 nodes"
+    }
+  ],
+  "wires": 1709,
+  "vias": 222,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/g431-joint-CFO0ma/joint-b/seed.ses",
+    "analysis": "output/g431-close-1214/analysis/report.json",
+    "destination": "output/g431-joint-CFO0ma/joint-b/fixed.ses",
+    "negotiate": false,
+    "pitch": 0.042,
+    "net": [
+      "MCU_CON_RX",
+      "MCU_CON_TX",
+      "CP_RX",
+      "CP_TX",
+      "GPIO_PC6",
+      "GPIO_PC7",
+      "GPIO_PD7",
+      "GPIO_PB6",
+      "SPI_CS1_MCU",
+      "UART_TX_MCU",
+      "+3V3",
+      "+5V_SYS",
+      "BOOT0",
+      "CAN_TX",
+      "CP_RX",
+      "CP_TX",
+      "DUT_EN",
+      "DUT_FAULT_N",
+      "GPIO_PA11",
+      "GPIO_PC10",
+      "GPIO_PC11",
+      "GPIO_PC12",
+      "GPIO_PD2",
+      "I2C_SCL",
+      "I2C_SDA",
+      "JNTRST",
+      "JTDI",
+      "MCU_CON_TX",
+      "SPI_CS1",
+      "STATUS_LED",
+      "SWO_JTDO",
+      "SYS_FAULT_N",
+      "UART_CTS_MCU",
+      "UART_RX_MCU",
+      "UART_TX",
+      "USB_ACTIVE",
+      "USB_VBUS_SENSE",
+      "USER_BTN"
+    ],
+    "drop_normal_net": [],
+    "drop_net": [],
+    "iterations": 100,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": false,
+    "move_net": [],
+    "native_rules_state": "output/g431-fanout-rebuild-fEIyvL/usb17/native-ground-state.json",
+    "power_spec": "design/g431-power-pours.json",
+    "try_all_clusters": true,
+    "diagnostics": true,
+    "model": "output/g431-joint-CFO0ma/joint-b/model.json",
+    "ground_backbone": false,
+    "prune_orphans": false,
+    "signal_width_mm": 0.1397,
+    "grid_engine": "output/g431-joint-CFO0ma/grid.so",
+    "via_cost_mm": 2.75,
+    "move_window": null,
+    "connect_nearest": true,
+    "congestion_memory": false
+  },
+  "sourceHashes": {
+    "output/g431-joint-CFO0ma/joint-b/seed.ses": "70c77fe20bddfbb170b967d42e5e12fbbb226d6520fa41f4c6a9f66f2c65769a",
+    "output/g431-close-1214/analysis/report.json": "0ae46c4b9e1464300ed4d27e735adfe2cc8084d2f359f68ee7b0c59d8f89c1ba",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-CFO0ma/complete-revc-session.py": "13a5ddf63301ceb78d4d684d4b42a72bba5b383aba947f01e48329bfe5bcdcd6",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-CFO0ma/pcb_drill_geometry.py": "b20a067ef0869ea49daa29769ad3d405bcfb1a86c8775963da9c1ad3c7735d36",
+    "output/g431-joint-CFO0ma/joint-b/model.json": "b42400137b443e5e2079e3dae0022008d798861be11a485b84c8a7f9ef502e76",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "output/g431-fanout-rebuild-fEIyvL/usb17/native-ground-state.json": "46023447de2337612b0ccecdc4bb24f7c1afddcbc36ae6bbb0a306378da21fbb",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "8c8a850bab536a0dd4f9af9f45c2b4f39fcf3a33306a299a93daa488ce9f5cca"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "513357353f42ee00d7e29a3d8d4a3937e5a2b313e1c093b1c0d90eb0d520aa86"
+}

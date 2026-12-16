@@ -1,0 +1,76 @@
+{
+  "passed": false,
+  "session": "output/revc-routing-standard/route.ses",
+  "viaCount": 242,
+  "issues": [
+    {
+      "check": "via_to_smd_clearance",
+      "via": 15,
+      "net": "GND",
+      "pad": "C19.2",
+      "copperToPadMm": 0.01566,
+      "holeToPadMm": 0.16806
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 18,
+      "net": "GND",
+      "pad": "R5.2",
+      "copperToPadMm": 0.03679,
+      "holeToPadMm": 0.18919
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 29,
+      "net": "GND",
+      "pad": "SW1.3",
+      "copperToPadMm": 0.0092,
+      "holeToPadMm": 0.1616
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 30,
+      "net": "GND",
+      "pad": "SW1.4",
+      "copperToPadMm": 0.02789,
+      "holeToPadMm": 0.18029
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 32,
+      "net": "GND",
+      "pad": "U6.4",
+      "copperToPadMm": 0.0176,
+      "holeToPadMm": 0.17
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 65,
+      "net": "+3V3",
+      "pad": "J1.1",
+      "copperToPadMm": 0.02152,
+      "holeToPadMm": 0.17392
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 75,
+      "net": "NRST",
+      "pad": "SW1.1",
+      "copperToPadMm": 0.02616,
+      "holeToPadMm": 0.17856
+    }
+  ],
+  "minimumClearance": {
+    "via": 29,
+    "net": "GND",
+    "pad": "SW1.3",
+    "copperToPadMm": 0.0092,
+    "holeToPadMm": 0.1616
+  },
+  "drillMapping": "via0 requires 24mil copper / 12mil drill; actual native imported dimensions remain mandatory",
+  "sourceHashes": {
+    "output/revc-routing-standard/route.ses": "626297a75b61a4a569fe7bac877e42cbf0a78ca04f330d7ac70242e47fccf75c",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37"
+  }
+}

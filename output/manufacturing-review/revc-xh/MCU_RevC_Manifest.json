@@ -1,0 +1,46 @@
+{
+  "revision": "RevC",
+  "status": "REVIEW_ONLY",
+  "fabricationReleased": false,
+  "boardMm": [
+    58,
+    46
+  ],
+  "components": 100,
+  "pcbPads": 462,
+  "schematicPinNetChanges": 0,
+  "erc": 0,
+  "drc": 0,
+  "ratlines": 0,
+  "viaCount": 305,
+  "canHeader": {
+    "Unique ID": "gge111",
+    "Manufacturer Part": "XH-3A",
+    "Supplier Part": "C2908601",
+    "Footprint": "33e8cc7ded32af82"
+  },
+  "linHeader": {
+    "Unique ID": "gge112",
+    "Manufacturer Part": "XH-4A",
+    "Supplier Part": "C2904944",
+    "Footprint": "73610d6e15af35b8"
+  },
+  "nativeSha256": {
+    "MCU Peripheral Test Board.eprj3": "28b616d6efee061b43f09c87efab4660ee415d8eb5e57b29154bc57e9692044e",
+    "sch/MCU Peripheral Board/CAN and LIN.esch2": "2174717f8abcc8da9c1c2179bb65231ff829b478f640962e2e75fdc80b50d625",
+    "sch/MCU Peripheral Board/Expansion Headers.esch2": "3175101c5a745ced54b5a48760adf3196bc9fb8abdd996d8663fed2121ab8f9c",
+    "sch/MCU Peripheral Board/MCU Clock Debug.esch2": "7b329ebe0fe1ae5b3103f944cbe1e911409ef34b64ec368bb48d7c5d6873ee91",
+    "sch/MCU Peripheral Board/Peripheral Signals.esch2": "de78e7d232df87f08c0fad436d896a14a674e2de37a78f35bb91e15098e6cddd",
+    "sch/MCU Peripheral Board/Power Tree.esch2": "6dc8e608fbfa8b385b96823a481d724f63855f4a561388f078017f6c8b4f9f66",
+    "sch/MCU Peripheral Board/USB Console.esch2": "5b6284aedb18868eccb758f8b32101ee8a579802526d4c44b2f1496282dddf3f",
+    "pcb/MCU Peripheral Board RevA.epcb2": "a02a6834184cde695f25dfe7c1b7535cb609744d433fe2bbdc4d0fbab32dadac"
+  },
+  "artifacts": {
+    "MCU_RevC_REVIEW_ONLY_CAM.zip": "904c29e2714d003f136e11976790d1866c0bd5cb87f1f816ac347a6714802266",
+    "MCU_RevC_REVIEW_ONLY_BOM_UTF8.csv": "5ae2070c2d75236a92c417046620e26b68b34d2b62b53895a39c12ef84daaa4e",
+    "MCU_RevC_REVIEW_ONLY_CPL_UTF8.csv": "4eeb2bd29b6304f18a83becf2103bca1040ff24fc83a372214f73017f845492e",
+    "MCU_RevC_Schematics.zip": "812fed1ad3771e6f9b6be76f7a3cc359f46357b1c0ec809d4d16a3d5f3865d9a",
+    "MCU_RevC_Silkscreen.svg": "2917b6482622edc9d26cb2f87c7a22022ce87c89bf5452366a1a120b2e5a59bb",
+    "MCU_RevC_REVIEW_ONLY_Audit.json": "a6fb8690fdce6099cfacb11fe56ab9d05462e9c2f2730b883b10f833abc7bd4a"
+  }
+}

@@ -6,13 +6,14 @@ import { tmpdir } from 'node:os';
 
 const projectRoot = fileURLToPath(new URL('..', import.meta.url));
 const cli = resolve(projectRoot, 'scripts/eda-cli.sh');
-const projectPath = resolve(projectRoot, 'output/easyeda-pro/mcu-peripheral-test-board/MCU Peripheral Test Board.eprj3');
+const projectPath = resolve(projectRoot, process.env.EDA_PROJECT_PATH ?? 'output/easyeda-pro/mcu-peripheral-test-board/MCU Peripheral Test Board.eprj3');
 const [codeFile, argumentFile] = process.argv.slice(2);
 if (!codeFile) throw new Error('Usage: node scripts/eda-invoke.mjs CODE_FILE [ARGUMENT_FILE]');
 const sessions = spawnSync('bash', [cli, 'session', 'list'], { encoding: 'utf8' });
 if (sessions.status !== 0) throw new Error(sessions.stderr || sessions.stdout);
 const sessionResult = JSON.parse(sessions.stdout);
-const matches = sessionResult.value.filter(session => session.path === projectPath && session.status === 'alive');
+const matches = sessionResult.value.filter(session => session.status === 'alive' &&
+  (process.env.EDA_SESSION_ID ? session.sessionId === process.env.EDA_SESSION_ID : session.path === projectPath));
 if (matches.length !== 1) throw new Error(`Expected one active project session; found ${matches.length}`);
 const options = ['invoke', '--session', matches[0].sessionId, '--ext-uuid', 'eda', '--timeout', '900000', '--code-file', resolve(codeFile)];
 let temporaryDirectory;

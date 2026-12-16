@@ -1,0 +1,27 @@
+GPIO_PC7 2 ok
+ripup GPIO_PC7 ['GPIO_PC12', 'GPIO_PC9', 'USER_BTN']
+GPIO_PC9 2 ok
+GPIO_PC12 2 ok
+ripup GPIO_PC12 ['BOOT0']
+USER_BTN 2 ok
+ripup USER_BTN ['GPIO_PC12', 'GPIO_PC8', 'GPIO_PC9']
+BOOT0 2 ok
+GPIO_PC8 2 ok
+ripup GPIO_PC8 ['MCU_CON_RX', 'MCU_CON_TX', 'USER_BTN']
+GPIO_PC9 2 ok
+ripup GPIO_PC9 ['BOOT0', 'CP_RX', 'GPIO_PA11', 'MCU_CON_RX', 'MCU_CON_TX', 'SWCLK_TCK', 'USER_BTN']
+MCU_CON_TX 4 no path after 102 nodes
+MCU_CON_RX 2 ok
+ripup MCU_CON_RX ['GPIO_PA11', 'GPIO_PC10', 'MCU_CON_TX']
+USER_BTN 2 no path after 126 nodes
+SWCLK_TCK 2 ok
+CP_RX 2 ok
+GPIO_PA11 2 no path after 192 nodes
+BOOT0 2 ok
+GPIO_PC10 2 ok
+ripup GPIO_PC10 ['BOOT0', 'GPIO_PD2', 'MCU_CON_TX']
+MCU_CON_TX 5 no path after 102 nodes
+GPIO_PD2 2 ok
+ripup GPIO_PD2 ['LIN_RX']
+BOOT0 2 ok
+LIN_RX 2 ok

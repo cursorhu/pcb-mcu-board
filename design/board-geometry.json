@@ -1,0 +1,29 @@
+{
+  "revision": "RevC",
+  "unit": "mm",
+  "width": 58,
+  "height": 46,
+  "chamfer": 0.5,
+  "mountingHoles": [
+    [
+      -26.7,
+      20
+    ],
+    [
+      26.7,
+      20
+    ],
+    [
+      -26.7,
+      -20
+    ],
+    [
+      26.7,
+      -20
+    ]
+  ],
+  "mountingHoleDiameter": 2.2,
+  "mountingKeepoutDiameter": 4,
+  "buttonRowY": 12.05,
+  "status": "g431_45degree_layout_routing_in_progress"
+}

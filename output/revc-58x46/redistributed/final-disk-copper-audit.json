@@ -1,0 +1,156 @@
+{
+  "passed": false,
+  "session": "output/revc-58x46/redistributed/final-disk-copper.ses",
+  "wires": 2408,
+  "vias": 305,
+  "issueCounts": {
+    "foreign_copper_clearance": 9,
+    "copper_to_board_edge": 1
+  },
+  "issues": [
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 246,
+      "secondKind": "pad",
+      "second": "C20.2",
+      "net": "+3V3",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 411,
+      "secondKind": "wire",
+      "second": 873,
+      "net": "CAN_L",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.012348,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 411,
+      "secondKind": "wire",
+      "second": 875,
+      "net": "CAN_L",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.012348,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 414,
+      "secondKind": "wire",
+      "second": 873,
+      "net": "CAN_L",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 414,
+      "secondKind": "wire",
+      "second": 875,
+      "net": "CAN_L",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 415,
+      "secondKind": "wire",
+      "second": 873,
+      "net": "CAN_L",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.01237,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 415,
+      "secondKind": "wire",
+      "second": 875,
+      "net": "CAN_L",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.01237,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "copper_to_board_edge",
+      "kind": "wire",
+      "identity": 871,
+      "net": "GND"
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 873,
+      "secondKind": "pad",
+      "second": "U8.6",
+      "net": "GND",
+      "otherNet": "CAN_L",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 875,
+      "secondKind": "pad",
+      "second": "U8.6",
+      "net": "GND",
+      "otherNet": "CAN_L",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    }
+  ],
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/revc-58x46/redistributed/final-disk-copper.ses": "26b18ac2aba94ecd312bcccfbeb6ba5104cad575be04ea28d839cfa3c1a32b9c",
+    "output/revc-58x46/redistributed/final-native-model.json": "d3de78c8cbde9f4d953d8b77fafaf0222e0ca29a0478aa711ef0f77a037192e3",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "cdf0b3735a35c0729790aaadfd52de2a271b35e0f2924dab1d9222328ac9e7e4",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "482f358550110825a85878866029faa9f483b938bbad16c7888d3859fa3611ae",
+    "reports/revc-native-width-fixed-state.json": "aeaad4ac663d402575c81fb88d292b79110e343e69faa4e8eca9d50f37f644a5",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "62dbdf9698b25010deca3cdc26a9b0b2caa188005a2d5fe1db5944e4a58de08d"
+  }
+}

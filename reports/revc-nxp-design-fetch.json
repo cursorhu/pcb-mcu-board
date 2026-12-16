@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://www.nxp.com/webapp/Download?colCode=S32K144EVB-SCH-29248-C1",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 210932,
+    "sha256": "a2cb3841b5d2ef977e67099a6eeb4d4be4e785232698e6b1b1b14ca9fad08049",
+    "retrieved": "2026-12-11",
+    "responseKind": "authentication_page",
+    "bodyArchived": false
+  },
+  {
+    "url": "https://www.nxp.com/webapp/Download?colCode=S32K144EVB-SCH-29248-RB1",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 210932,
+    "sha256": "5650c77d2549ad579390edee5ee5c46a203421810db16a0dac3bb4f7e2fd20f2",
+    "retrieved": "2026-12-11",
+    "responseKind": "authentication_page",
+    "bodyArchived": false
+  }
+]

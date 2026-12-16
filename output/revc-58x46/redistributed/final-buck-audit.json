@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "checks": {
+    "plannedWidthsRealized": true,
+    "senseEndpoints": true,
+    "noKelvinLoadTap": true,
+    "inputAndOutputPours": true
+  },
+  "senseLengthMm": 3.9700292308864786,
+  "offPadKelvinTapAreaMm2": 0.0,
+  "missingCopper": [],
+  "scope": "C22 is the local primary output capacitor; C23 is the load-side sense capacitor. Geometry only, no thermal or transient measurement.",
+  "sourceHashes": {
+    "output/revc-58x46/redistributed/final-native-state.json": "de77151945763e8a60dbe36e21dcf69de07f484f76e74f8a9d8ea4f0a754139a",
+    "output/revc-58x46/redistributed/final-native-model.json": "d3de78c8cbde9f4d953d8b77fafaf0222e0ca29a0478aa711ef0f77a037192e3",
+    "output/revc-58x46/redistributed/buck-local-plan.json": "cf70136c2ce131ef33db97ed3768c5d1ce46e5a6e410eb6c29b212f1108b4a1f"
+  }
+}

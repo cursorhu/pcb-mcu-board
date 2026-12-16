@@ -1,0 +1,41 @@
+{
+  "updatedAt": "2026-12-11",
+  "status": "g431_45degree_redesign",
+  "unit": "mm",
+  "maximumBoardWidth": 58,
+  "maximumBoardHeight": 46,
+  "gpioHeaderPitch": 2.54,
+  "gpioCountMinimum": 54,
+  "requiredInterfaces": [
+    "UART",
+    "SPI",
+    "I2C",
+    "LIN",
+    "CAN",
+    "USB-C power and USB-UART",
+    "SWD/JTAG"
+  ],
+  "indicators": [
+    "PWR on +3V3",
+    "RUN controlled by STATUS_LED"
+  ],
+  "buttonAlignmentRequired": true,
+  "humanVisualReviewRequiredBeforeFabrication": true,
+  "supersededCandidates": [
+    "85x70 perimeter candidate",
+    "1.27mm GPIO header candidate"
+  ],
+  "nativeCompactLayoutApplied": true,
+  "nativeIndicatorChangesApplied": true,
+  "gpioHeaderArrangement": "J11/J12 centrally symmetric top/bottom 2x15",
+  "peripheralHeaderLocation": "J13 left edge, 2x6",
+  "canLinZone": "right edge, independent ports",
+  "tactileSwitch": "ALPS SKRPACE010 C139797, 4.2x3.2mm",
+  "fabricationReleased": false,
+  "selectedMcu": "STM32G431VBT6",
+  "mcuRotationDegrees": 45,
+  "currentBoardSizeMm": [
+    58,
+    46
+  ]
+}

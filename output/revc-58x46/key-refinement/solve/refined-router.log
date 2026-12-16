@@ -1,0 +1,63 @@
+2026-12-16 14:36:09.050 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-16 14:36:09.051 INFO   Hardware: 24 CPU cores, 32742 MB RAM
+2026-12-16 14:36:09.324 INFO   [A107C8\5F7DF2] Loading board file 'route.dsn'...
+2026-12-16 14:36:09.343 WARN   Library.read_padstack_scope: Padstack 'J3_8' contains non-convex custom geometry (3 convex tiles on layer 0). Decomposing into primary core pin and auxiliary copper obstacles.
+2026-12-16 14:36:09.343 WARN   Library.read_padstack_scope: Padstack 'J3_11' contains non-convex custom geometry (3 convex tiles on layer 0). Decomposing into primary core pin and auxiliary copper obstacles.
+2026-12-16 14:36:09.878 INFO   Auto-detected differential pair: USB (USB_DP, USB_DM)
+2026-12-16 14:36:09.878 INFO   [A107C8\5F7DF2] Job 'A107C8\5F7DF2' started at 2026-12-16T06:36:09.878645321Z.
+2026-12-16 14:36:09.970 WARN   Design Warning: Board has 12 pre-existing clearance violation(s) in the loaded design (before routing):
+  - 12 unfixable violation(s) (cannot be resolved by Freerouting):
+      * 12 fixed trace/via clearance violations (first 5 shown):
+          - FixedTrace#4150 [net GPIO_PE3] <-> FixedTrace#3294 [net DUT_EN]
+          - FixedTrace#4150 [net GPIO_PE3] <-> FixedTrace#3293 [net DUT_EN]
+          - FixedTrace#4149 [net GPIO_PE3] <-> FixedTrace#3294 [net DUT_EN]
+          - FixedTrace#4149 [net GPIO_PE3] <-> FixedTrace#3293 [net DUT_EN]
+          - FixedTrace#3362 [net CAN_STB] <-> U8.2 [net CAN_H]
+          ... and 7 more
+  - 0 potentially fixable violations
+Notice: Freerouting does not modify component placement, board outlines, or fixed items.
+Resolving these 12 unfixable violation(s) is the responsibility of the board author in their EDA tool (e.g. KiCad).
+2026-12-16 14:36:09.990 INFO   [A107C8\5F7DF2] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-16 14:36:10.169 INFO   [A107C8\5F7DF2] Auto-routing stage started on board '2c7d37e4b579c301cfdd53491775a18c' with baseline score 867.94 for 31 unrouted items.
+2026-12-16 14:36:19.864 INFO   [A107C8\5F7DF2] Auto-routing pass #1 on board '2c7d37e4b579c301cfdd53491775a18c' was completed in 9.59 seconds with score 961.66 (9 unrouted and 12 violations).
+2026-12-16 14:36:23.969 INFO   [A107C8\5F7DF2] Auto-routing pass #2 on board '0510b253a30b682c99aa3da8e8fdbb1e' was completed in 3.95 seconds with score 957.40 (10 unrouted and 12 violations).
+2026-12-16 14:36:29.986 INFO   [A107C8\5F7DF2] Auto-routing pass #3 on board '9f4376869ff9d0188fd34339562b73fa' was completed in 5.86 seconds with score 961.66 (9 unrouted and 12 violations).
+2026-12-16 14:36:35.249 INFO   [A107C8\5F7DF2] Auto-routing pass #4 on board '514b85e9800d8eff0f10e59eb1528d48' was completed in 5.10 seconds with score 957.40 (10 unrouted and 12 violations).
+2026-12-16 14:36:40.823 INFO   [A107C8\5F7DF2] Auto-routing pass #5 on board '1044226c71172c7dd4e16ce90d6007c5' was completed in 5.42 seconds with score 965.92 (8 unrouted and 12 violations).
+2026-12-16 14:36:45.715 INFO   [A107C8\5F7DF2] Auto-routing pass #6 on board '61f13d72221fcefcedb3d59594656178' was completed in 4.74 seconds with score 965.92 (8 unrouted and 12 violations).
+2026-12-16 14:36:50.400 INFO   [A107C8\5F7DF2] Auto-routing pass #7 on board '61f13d72221fcefcedb3d59594656178' was completed in 4.62 seconds with score 965.92 (8 unrouted and 12 violations).
+2026-12-16 14:36:55.998 INFO   [A107C8\5F7DF2] Auto-routing pass #8 on board '61f13d72221fcefcedb3d59594656178' was completed in 5.53 seconds with score 965.92 (8 unrouted and 12 violations).
+2026-12-16 14:37:04.901 INFO   [A107C8\5F7DF2] Auto-routing pass #9 on board '61f13d72221fcefcedb3d59594656178' was completed in 8.84 seconds with score 965.92 (8 unrouted and 12 violations).
+2026-12-16 14:37:09.559 INFO   [A107C8\5F7DF2] Auto-routing pass #10 on board '61f13d72221fcefcedb3d59594656178' was completed in 4.59 seconds with score 965.92 (8 unrouted and 12 violations).
+2026-12-16 14:37:18.733 INFO   [A107C8\5F7DF2] Auto-routing pass #11 on board '61f13d72221fcefcedb3d59594656178' was completed in 9.11 seconds with score 965.92 (8 unrouted and 12 violations).
+2026-12-16 14:37:18.896 INFO   [A107C8\5F7DF2] Last-mile rip-up removed 24 blocking trace(s) or via(s) around 8 remaining connection(s).
+2026-12-16 14:37:22.387 INFO   [A107C8\5F7DF2] Auto-routing pass #12 on board '63b7cdbc63630f306cd15f300547dd07' was completed in 3.40 seconds with score 965.92 (8 unrouted and 12 violations).
+2026-12-16 14:37:28.428 INFO   [A107C8\5F7DF2] Auto-routing pass #13 on board '74009a0150d540b38bd0f9d4a7cfa40d' was completed in 5.90 seconds with score 965.92 (8 unrouted and 12 violations).
+2026-12-16 14:37:34.217 INFO   [A107C8\5F7DF2] Auto-routing pass #14 on board '5ab897ff2cd8cd6ca6f85823c404beda' was completed in 5.63 seconds with score 965.92 (8 unrouted and 12 violations).
+2026-12-16 14:37:43.094 INFO   [A107C8\5F7DF2] Auto-routing pass #15 on board '9edca438d5cc6401c018efabcc1bf3c2' was completed in 8.72 seconds with score 965.92 (8 unrouted and 12 violations).
+2026-12-16 14:37:43.269 INFO   [A107C8\5F7DF2] Last-mile rip-up removed 23 blocking trace(s) or via(s) around 8 remaining connection(s).
+2026-12-16 14:37:53.061 INFO   [A107C8\5F7DF2] Auto-routing pass #16 on board 'dc1fcb01b041aa4fc9656e568ab455b6' was completed in 9.69 seconds with score 965.92 (8 unrouted and 12 violations).
+2026-12-16 14:37:58.344 INFO   [A107C8\5F7DF2] Auto-routing pass #17 on board '7482cc70d984af9442035905c4ca1afc' was completed in 5.13 seconds with score 965.92 (8 unrouted and 12 violations).
+2026-12-16 14:38:00.112 INFO   [A107C8\5F7DF2] Auto-routing pass #18 on board '3f46de09a8cd3f4eab1d83682e347dd9' was completed in 1.62 seconds with score 965.92 (8 unrouted and 12 violations).
+2026-12-16 14:38:00.163 INFO   [A107C8\5F7DF2] The router's best score (965.92) has not improved by more than 0.5 points since pass #8. Stopping the auto-router after 18 passes (8 items still unconnected).
+The following connections could not be routed -- please review your design (e.g. check pad clearances, trace width rules, and available routing space):
+  Net 'BOOT0' (1 unrouted connection):
+    - U1-5  ->  R5-1
+  Net 'JNTRST' (1 unrouted connection):
+    - U1-9  ->  via
+  Net 'SPI_CS1' (1 unrouted connection):
+    - R32-0  ->  J13-7
+  Net 'CAN_RX' (1 unrouted connection):
+    - U1-18  ->  via
+  Net 'GPIO_PA2' (1 unrouted connection):
+    - U1-78  ->  via
+  Net 'GPIO_PB6' (1 unrouted connection):
+    - U1-7  ->  via
+  Net 'GPIO_PB9' (1 unrouted connection):
+    - J12-6  ->  U1-4
+  Net 'GPIO_PB7' (1 unrouted connection):
+    - U1-6  ->  via
+2026-12-16 14:38:00.360 INFO   [A107C8\5F7DF2] Auto-routing stage completed with timeout: started with 31 unrouted nets, completed in 110.30 seconds, final score: 965.92 (8 unrouted and 12 violations), using 0.00 total CPU seconds, 0.00 GB total allocated, and 287.0 MB peak heap usage.
+2026-12-16 14:38:00.384 INFO   [A107C8\5F7DF2] Job 'A107C8\5F7DF2' finished with state: TIMED_OUT (elapsed: 1 minute 50.50 seconds, finished at UTC: 2026-12-16T06:38:00.384287521Z).
+2026-12-16 14:38:00.423 INFO   Saving output file '/home/iauser/Documents/kane/pcb-mcu-board/output/revc-58x46/key-refinement/solve/refined.ses' (SES)...
+2026-12-16 14:38:00.424 INFO   Successfully saved output file '/home/iauser/Documents/kane/pcb-mcu-board/output/revc-58x46/key-refinement/solve/refined.ses' (440980 bytes).

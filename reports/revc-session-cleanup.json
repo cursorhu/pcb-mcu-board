@@ -1,0 +1,11 @@
+{
+  "removed": [
+    {
+      "net": "GND",
+      "sessionXMil": 536.742,
+      "sessionYMil": 1153.54,
+      "reason": "Superseded unfilled QFN exposed-pad via; current native filled center via is retained in base"
+    }
+  ],
+  "sha256": "bc04366974d879cfa125c170448c80627c8f6bdbeda653492a5a3d3bf83e936f"
+}

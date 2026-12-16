@@ -1,0 +1,663 @@
+{
+  "results": [
+    {
+      "net": "CP_RX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB6",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC6",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC7",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "MCU_CON_RX",
+      "components": 2,
+      "message": "new via drill spacing check failed"
+    },
+    {
+      "net": "MCU_CON_TX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SYS_EN",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_TX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USER_BTN",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB15",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD2",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "DUT_FAULT_N",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "BOOT0",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "BOOT0",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB14",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB14",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB13",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB12",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB12",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB12",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SYS_FAULT_N",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USB_VBUS_SENSE",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PA11",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RX_MCU",
+      "components": 2,
+      "message": "new via drill spacing check failed"
+    },
+    {
+      "net": "I2C_SCL",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "I2C_SCL",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS0",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_MOSI",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "I2C_SDA",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "I2C_SDA",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC6",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC6",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC10",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC10",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC11",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC11",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "NRST",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "NRST",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "NRST",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC12",
+      "components": 2,
+      "message": "new via drill spacing check failed"
+    },
+    {
+      "net": "GPIO_PB6",
+      "components": 2,
+      "message": "new via drill spacing check failed"
+    },
+    {
+      "net": "SWDIO_TMS",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SWCLK_TCK",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS",
+      "components": 2,
+      "message": "new via drill spacing check failed"
+    },
+    {
+      "net": "JTDI",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "JTDI",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SYS_ILIM",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "SYS_ILIM",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "SYS_ILIM",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SYS_EN",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "SYS_EN",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "components": 2,
+      "message": "new via drill spacing check failed"
+    },
+    {
+      "net": "GPIO_PE8",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PE12",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PE11",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "MCU_CON_TX",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "MCU_CON_TX",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "MCU_CON_TX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "CP_RX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PE0",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "DUT_ILIM",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PE1",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SWO_JTDO",
+      "components": 2,
+      "message": "new via drill spacing check failed"
+    },
+    {
+      "net": "GPIO_PB15",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB15",
+      "components": 2,
+      "message": "new via drill spacing check failed"
+    },
+    {
+      "net": "USER_BTN",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "USER_BTN",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC7",
+      "components": 2,
+      "message": "new via drill spacing check failed"
+    },
+    {
+      "net": "DUT_EN",
+      "components": 6,
+      "message": "ok"
+    },
+    {
+      "net": "DUT_EN",
+      "components": 5,
+      "message": "ok"
+    },
+    {
+      "net": "DUT_EN",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "DUT_EN",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "DUT_EN",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "components": 2,
+      "message": "new via drill spacing check failed"
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "DUT_FAULT_N",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "DUT_FAULT_N",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "STATUS_LED",
+      "components": 2,
+      "message": "ok"
+    }
+  ],
+  "wires": 1701,
+  "vias": 286,
+  "pendingNets": [
+    "SYS_FAULT_N",
+    "I2C_SCL",
+    "I2C_SDA",
+    "UART_TX_MCU",
+    "JNTRST",
+    "SPI_MISO",
+    "USB_VBUS_SENSE",
+    "SPI_MOSI",
+    "SPI_CS0",
+    "GPIO_PD7",
+    "UART_RX_MCU",
+    "UART_TX",
+    "SPI_CS1",
+    "SWCLK_TCK",
+    "UART_RX",
+    "SPI_CS1_MCU",
+    "GPIO_PC10",
+    "UART_RTS",
+    "JTDI",
+    "SWDIO_TMS",
+    "GPIO_PB11",
+    "GPIO_PE15",
+    "GPIO_PB13",
+    "GPIO_PB12",
+    "CP_TX",
+    "GPIO_PE3",
+    "GPIO_PE2",
+    "GPIO_PE14",
+    "GPIO_PE13",
+    "GPIO_PE10",
+    "CAN_STB",
+    "GPIO_PE12",
+    "BOOT0",
+    "GPIO_PC11",
+    "GPIO_PA12",
+    "MCU_CON_TX",
+    "SYS_EN",
+    "CAN_TX",
+    "GPIO_PD2",
+    "GPIO_PB6",
+    "UART_CTS_MCU",
+    "DUT_EN"
+  ],
+  "ripCounts": {
+    "GPIO_PE12": 2,
+    "GPIO_PE4": 0,
+    "USB_VBUS_SENSE": 2,
+    "GPIO_PE15": 2,
+    "GPIO_PB7": 0,
+    "SYS_EN": 4,
+    "GPIO_PE5": 0,
+    "GPIO_PF10": 0,
+    "LIN_RX": 0,
+    "LIN_MASTER_JP": 0,
+    "SPI_SCK": 0,
+    "GPIO_PA11": 2,
+    "SPI_MOSI": 2,
+    "UART_RX_MCU": 4,
+    "GPIO_PC14": 0,
+    "SYS_ILIM": 3,
+    "GPIO_PC3": 0,
+    "GPIO_PC13": 0,
+    "GPIO_PA2": 0,
+    "UART_RTS": 4,
+    "GPIO_PE0": 1,
+    "GPIO_PB13": 2,
+    "I2C_SDA": 5,
+    "STATUS_LED": 1,
+    "GPIO_PC5": 0,
+    "GPIO_PC10": 4,
+    "GPIO_PE6": 0,
+    "GPIO_PE3": 1,
+    "SPI_MOSI_MCU": 0,
+    "GPIO_PA0": 0,
+    "CAN_TERM": 0,
+    "GPIO_PF1": 0,
+    "LIN_EN": 0,
+    "I2C_SCL": 5,
+    "GPIO_PB12": 4,
+    "SWCLK_TCK": 3,
+    "GPIO_PE2": 1,
+    "SYS_FAULT_N": 3,
+    "UART_RX": 1,
+    "SPI_CS0": 2,
+    "USER_BTN": 2,
+    "GPIO_PB11": 1,
+    "GPIO_PC4": 0,
+    "SPI_CS1": 1,
+    "UART_CTS": 0,
+    "GPIO_PC1": 0,
+    "GPIO_PE10": 1,
+    "LIN_PULLUP": 0,
+    "GPIO_PE13": 1,
+    "USB_CC2": 0,
+    "SPI_MISO": 1,
+    "UART_TX": 1,
+    "GPIO_PE1": 2,
+    "GPIO_PF2": 0,
+    "GPIO_PB0": 0,
+    "LIN_TX": 0,
+    "GPIO_PE11": 1,
+    "GPIO_PE14": 1,
+    "SPI_MISO_MCU": 0,
+    "GPIO_PD2": 2,
+    "GPIO_PC15": 0,
+    "GPIO_PC11": 5,
+    "DUT_EN": 7,
+    "DUT_FAULT_N": 5,
+    "CAN_TX": 1,
+    "GPIO_PE7": 0,
+    "JNTRST": 5,
+    "LED_A": 0,
+    "PWR_LED_A": 0,
+    "JTDI": 5,
+    "GPIO_PE8": 1,
+    "GPIO_PB9": 0,
+    "GPIO_PC0": 0,
+    "SPI_SCK_MCU": 0,
+    "USB_ACTIVE": 7,
+    "NRST": 3,
+    "GPIO_PB1": 0,
+    "CP_TX": 1,
+    "UART_CTS_MCU": 3,
+    "USB_RST_N": 0,
+    "USB_CC1": 0,
+    "GPIO_PB15": 4,
+    "GPIO_PC12": 3,
+    "GPIO_PA12": 2,
+    "GPIO_PB10": 0,
+    "GPIO_PE9": 0,
+    "SPI_CS0_MCU": 0,
+    "BOOT0": 4,
+    "SWDIO_TMS": 3,
+    "SWO_JTDO": 2,
+    "GPIO_PB14": 2,
+    "GPIO_PA3": 0,
+    "GPIO_PF9": 0,
+    "GPIO_PA1": 0,
+    "CAN_STB": 1,
+    "GPIO_PB2": 0,
+    "UART_RTS_MCU": 2,
+    "GPIO_PC2": 0,
+    "MCU_CON_TX": 3,
+    "DUT_ILIM": 2,
+    "CP_RX": 1,
+    "GPIO_PB6": 2,
+    "GPIO_PC6": 2,
+    "GPIO_PC7": 1,
+    "GPIO_PD7": 2,
+    "SPI_CS1_MCU": 6,
+    "UART_TX_MCU": 2
+  },
+  "options": {
+    "session": "output/g431-joint-CFO0ma/usb.ses",
+    "analysis": "output/g431-close-1214/analysis/report.json",
+    "destination": "output/g431-joint-CFO0ma/movable.ses",
+    "negotiate": true,
+    "pitch": 0.04,
+    "net": [
+      "CP_RX",
+      "GPIO_PB6",
+      "GPIO_PC6",
+      "GPIO_PC7",
+      "GPIO_PD7",
+      "MCU_CON_RX",
+      "MCU_CON_TX",
+      "SPI_CS1_MCU",
+      "SYS_EN",
+      "UART_TX_MCU",
+      "USER_BTN"
+    ],
+    "drop_normal_net": [],
+    "drop_net": [],
+    "iterations": 60,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": true,
+    "move_net": [],
+    "native_rules_state": "output/g431-fanout-rebuild-fEIyvL/usb17/native-ground-state.json",
+    "power_spec": "design/g431-power-pours.json",
+    "try_all_clusters": true,
+    "diagnostics": true,
+    "model": "output/g431-fanout-rebuild-fEIyvL/usb17/native-r-model.json",
+    "ground_backbone": false,
+    "prune_orphans": false,
+    "signal_width_mm": 0.1397,
+    "grid_engine": "output/g431-joint-CFO0ma/grid.so",
+    "via_cost_mm": 2.75,
+    "move_window": null,
+    "connect_nearest": true,
+    "congestion_memory": true
+  },
+  "sourceHashes": {
+    "output/g431-joint-CFO0ma/usb.ses": "ad884da4057878c900cc2deb65827cff628b8777ed575a582b825ff6d40063bd",
+    "output/g431-close-1214/analysis/report.json": "0ae46c4b9e1464300ed4d27e735adfe2cc8084d2f359f68ee7b0c59d8f89c1ba",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-CFO0ma/complete-revc-session.py": "5c25f0be2bf3c60a37eeafe4a1d506da4a4b0060a286ecd23d216b11fede3b62",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-CFO0ma/pcb_drill_geometry.py": "b20a067ef0869ea49daa29769ad3d405bcfb1a86c8775963da9c1ad3c7735d36",
+    "output/g431-fanout-rebuild-fEIyvL/usb17/native-r-model.json": "5890c47373576de4d128f7aa62f28248cb579323efcc76ec4440d660b99f2e1e",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "output/g431-fanout-rebuild-fEIyvL/usb17/native-ground-state.json": "46023447de2337612b0ccecdc4bb24f7c1afddcbc36ae6bbb0a306378da21fbb",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "8c8a850bab536a0dd4f9af9f45c2b4f39fcf3a33306a299a93daa488ce9f5cca"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "eaad8d8083b3c1fd933950e5e2e10b1a76bec5b6cb5781308bcb4362373e6167"
+}

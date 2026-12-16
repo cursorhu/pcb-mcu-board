@@ -1,0 +1,2 @@
+SPI_SCK_MCU 2 ok
+ripup SPI_SCK_MCU ['GPIO_PB1', 'SPI_MISO_MCU', 'SPI_SCK']

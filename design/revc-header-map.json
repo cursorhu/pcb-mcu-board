@@ -1,0 +1,366 @@
+{
+  "pitchMm": 2.54,
+  "gpioCount": 54,
+  "pins": [
+    {
+      "header": "J11",
+      "pin": 1,
+      "net": "GND"
+    },
+    {
+      "header": "J11",
+      "pin": 2,
+      "net": "+3V3"
+    },
+    {
+      "header": "J11",
+      "pin": 3,
+      "net": "GPIO_PC4"
+    },
+    {
+      "header": "J11",
+      "pin": 4,
+      "net": "GPIO_PA3"
+    },
+    {
+      "header": "J11",
+      "pin": 5,
+      "net": "GPIO_PB0"
+    },
+    {
+      "header": "J11",
+      "pin": 6,
+      "net": "GPIO_PA2"
+    },
+    {
+      "header": "J11",
+      "pin": 7,
+      "net": "GPIO_PB1"
+    },
+    {
+      "header": "J11",
+      "pin": 8,
+      "net": "GPIO_PC5"
+    },
+    {
+      "header": "J11",
+      "pin": 9,
+      "net": "GPIO_PE7"
+    },
+    {
+      "header": "J11",
+      "pin": 10,
+      "net": "GPIO_PB2"
+    },
+    {
+      "header": "J11",
+      "pin": 11,
+      "net": "GPIO_PE9"
+    },
+    {
+      "header": "J11",
+      "pin": 12,
+      "net": "GPIO_PE8"
+    },
+    {
+      "header": "J11",
+      "pin": 13,
+      "net": "GPIO_PE12"
+    },
+    {
+      "header": "J11",
+      "pin": 14,
+      "net": "GPIO_PE10"
+    },
+    {
+      "header": "J11",
+      "pin": 15,
+      "net": "GPIO_PE13"
+    },
+    {
+      "header": "J11",
+      "pin": 16,
+      "net": "GPIO_PE11"
+    },
+    {
+      "header": "J11",
+      "pin": 17,
+      "net": "GPIO_PB10"
+    },
+    {
+      "header": "J11",
+      "pin": 18,
+      "net": "GPIO_PE14"
+    },
+    {
+      "header": "J11",
+      "pin": 19,
+      "net": "GPIO_PB11"
+    },
+    {
+      "header": "J11",
+      "pin": 20,
+      "net": "GPIO_PE15"
+    },
+    {
+      "header": "J11",
+      "pin": 21,
+      "net": "GPIO_PB12"
+    },
+    {
+      "header": "J11",
+      "pin": 22,
+      "net": "GPIO_PB13"
+    },
+    {
+      "header": "J11",
+      "pin": 23,
+      "net": "GPIO_PB14"
+    },
+    {
+      "header": "J11",
+      "pin": 24,
+      "net": "GPIO_PC6"
+    },
+    {
+      "header": "J11",
+      "pin": 25,
+      "net": "GPIO_PB15"
+    },
+    {
+      "header": "J11",
+      "pin": 26,
+      "net": "GPIO_PC11"
+    },
+    {
+      "header": "J11",
+      "pin": 27,
+      "net": "GPIO_PC7"
+    },
+    {
+      "header": "J11",
+      "pin": 28,
+      "net": "GPIO_PC10"
+    },
+    {
+      "header": "J11",
+      "pin": 29,
+      "net": "GPIO_PA11"
+    },
+    {
+      "header": "J11",
+      "pin": 30,
+      "net": "GPIO_PA12"
+    },
+    {
+      "header": "J12",
+      "pin": 1,
+      "net": "GND"
+    },
+    {
+      "header": "J12",
+      "pin": 2,
+      "net": "+3V3"
+    },
+    {
+      "header": "J12",
+      "pin": 3,
+      "net": "GPIO_PD7"
+    },
+    {
+      "header": "J12",
+      "pin": 4,
+      "net": "GPIO_PC12"
+    },
+    {
+      "header": "J12",
+      "pin": 5,
+      "net": "GPIO_PB6"
+    },
+    {
+      "header": "J12",
+      "pin": 6,
+      "net": "GPIO_PD2"
+    },
+    {
+      "header": "J12",
+      "pin": 7,
+      "net": "GPIO_PB9"
+    },
+    {
+      "header": "J12",
+      "pin": 8,
+      "net": "GPIO_PB7"
+    },
+    {
+      "header": "J12",
+      "pin": 9,
+      "net": "GPIO_PE1"
+    },
+    {
+      "header": "J12",
+      "pin": 10,
+      "net": "GPIO_PE0"
+    },
+    {
+      "header": "J12",
+      "pin": 11,
+      "net": "GPIO_PE2"
+    },
+    {
+      "header": "J12",
+      "pin": 12,
+      "net": "GPIO_PE3"
+    },
+    {
+      "header": "J12",
+      "pin": 13,
+      "net": "GPIO_PE4"
+    },
+    {
+      "header": "J12",
+      "pin": 14,
+      "net": "GPIO_PE5"
+    },
+    {
+      "header": "J12",
+      "pin": 15,
+      "net": "GPIO_PE6"
+    },
+    {
+      "header": "J12",
+      "pin": 16,
+      "net": "GPIO_PC13"
+    },
+    {
+      "header": "J12",
+      "pin": 17,
+      "net": "GPIO_PC14"
+    },
+    {
+      "header": "J12",
+      "pin": 18,
+      "net": "GPIO_PC15"
+    },
+    {
+      "header": "J12",
+      "pin": 19,
+      "net": "GPIO_PF9"
+    },
+    {
+      "header": "J12",
+      "pin": 20,
+      "net": "GPIO_PF10"
+    },
+    {
+      "header": "J12",
+      "pin": 21,
+      "net": "GPIO_PF1"
+    },
+    {
+      "header": "J12",
+      "pin": 22,
+      "net": "GPIO_PC1"
+    },
+    {
+      "header": "J12",
+      "pin": 23,
+      "net": "GPIO_PC0"
+    },
+    {
+      "header": "J12",
+      "pin": 24,
+      "net": "GPIO_PC2"
+    },
+    {
+      "header": "J12",
+      "pin": 25,
+      "net": "GPIO_PC3"
+    },
+    {
+      "header": "J12",
+      "pin": 26,
+      "net": "GPIO_PF2"
+    },
+    {
+      "header": "J12",
+      "pin": 27,
+      "net": "GPIO_PA0"
+    },
+    {
+      "header": "J12",
+      "pin": 28,
+      "net": "GPIO_PA1"
+    },
+    {
+      "header": "J12",
+      "pin": 29,
+      "net": "JNTRST"
+    },
+    {
+      "header": "J12",
+      "pin": 30,
+      "net": "+5V_DUT"
+    },
+    {
+      "header": "J13",
+      "pin": 1,
+      "net": "SPI_SCK"
+    },
+    {
+      "header": "J13",
+      "pin": 2,
+      "net": "SPI_MOSI"
+    },
+    {
+      "header": "J13",
+      "pin": 3,
+      "net": "SPI_MISO"
+    },
+    {
+      "header": "J13",
+      "pin": 4,
+      "net": "SPI_CS0"
+    },
+    {
+      "header": "J13",
+      "pin": 5,
+      "net": "SPI_CS1"
+    },
+    {
+      "header": "J13",
+      "pin": 6,
+      "net": "GND"
+    },
+    {
+      "header": "J13",
+      "pin": 7,
+      "net": "UART_TX"
+    },
+    {
+      "header": "J13",
+      "pin": 8,
+      "net": "UART_RX"
+    },
+    {
+      "header": "J13",
+      "pin": 9,
+      "net": "UART_RTS"
+    },
+    {
+      "header": "J13",
+      "pin": 10,
+      "net": "UART_CTS"
+    },
+    {
+      "header": "J13",
+      "pin": 11,
+      "net": "I2C_SCL"
+    },
+    {
+      "header": "J13",
+      "pin": 12,
+      "net": "I2C_SDA"
+    }
+  ]
+}

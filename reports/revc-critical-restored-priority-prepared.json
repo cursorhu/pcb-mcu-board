@@ -1,0 +1,62 @@
+{
+  "options": {
+    "dsn": "output/revc-completion-movable/route.dsn",
+    "session": "output/revc-transactional-close/02-GPIO_PC7/route.ses",
+    "destination": "output/revc-critical-restored-priority/route.dsn",
+    "drop_normal_net": [
+      "GND",
+      "USB_CC1",
+      "GPIO_PB9",
+      "SPI_MOSI",
+      "SPI_SCK",
+      "CAN_TERM",
+      "LIN_PULLUP"
+    ],
+    "release_signals": true,
+    "native_rules_state": "reports/revc-completion-fanout-state.json",
+    "mechanical_guards": true,
+    "restore_native_seed": "reports/revc-completion-fanout-state.json"
+  },
+  "counts": {
+    "protect": {
+      "wires": 470,
+      "vias": 90
+    },
+    "normal": {
+      "wires": 487,
+      "vias": 149
+    }
+  },
+  "sourceHashes": {
+    "output/revc-completion-movable/route.dsn": "c8506a158bc830d8a0aaeea733cd7aba19e6d0788d0a0418ce204ed29c5e1821",
+    "output/revc-transactional-close/02-GPIO_PC7/route.ses": "911da9753af6a3553a12c26a6a0c303f1b96414f315df8fa46cfbbd2cfd94e3b",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/seed-revc-session-dsn.py": "6738c476e3445759da1b2e484336d5a54a943ef8b24b0c64a4547d14950d96c8",
+    "reports/revc-completion-fanout-state.json": "606232ebb38545ac81cd1b9f7d8091fc6be52debb9cd09a13714f74fa09a509f"
+  },
+  "enforcedNativeMinimumWidthsMil": {
+    "+3V3": 5.999999999999999,
+    "VDDA_3V3": 8.0,
+    "VREF_3V3": 8.0,
+    "VBUS_USB": 8.0,
+    "+5V_SYS": 8.0,
+    "+5V_DUT": 8.0,
+    "LIN_VSUP": 8.0,
+    "CAN_H": 10.0,
+    "CAN_L": 10.0,
+    "LIN_12V_IN": 8.0,
+    "LIN_BUS": 10.0,
+    "LIN_PULLUP": 10.0,
+    "CAN_TERM": 10.0,
+    "BUCK_SW": 8.0
+  },
+  "mechanicalGuards": 2,
+  "restoredNativeSeed": {
+    "path": "reports/revc-completion-fanout-state.json",
+    "sha256": "606232ebb38545ac81cd1b9f7d8091fc6be52debb9cd09a13714f74fa09a509f",
+    "lines": 199,
+    "vias": 51
+  },
+  "sha256": "6fc3d8f14e1579ee73fbe30d1ebe9ad6e4712aa6ced6a37b5985b76ba8bc373a",
+  "nativeImportPerformed": false,
+  "fabricationReleased": false
+}

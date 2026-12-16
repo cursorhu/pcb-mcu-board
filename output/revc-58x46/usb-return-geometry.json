@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "session": "output/revc-58x46/usb-return.ses",
+  "wires": 2124,
+  "vias": 238,
+  "issueCounts": {},
+  "issues": [],
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/revc-58x46/usb-return.ses": "1ebdbcc120423832b0d1b9697d63c5f08a715c3a51b6a81c31cdce71676fa875",
+    "output/revc-58x46/final-model.json": "79cba94fabb770664a0cd56e4bd413625e8517745a8bd1057c650b1e268b310a",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "cdf0b3735a35c0729790aaadfd52de2a271b35e0f2924dab1d9222328ac9e7e4",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "4a3e4bbe2153dd87b25b3ec773ed2f84975dd6601a9c9666b91476c08c45a2b3",
+    "output/revc-58x46/final-state.json": "c2d31f9d245a0240edcb3e6ff44764626cbaa2de8197a101fb1e02ecd8c4253f",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "62dbdf9698b25010deca3cdc26a9b0b2caa188005a2d5fe1db5944e4a58de08d"
+  }
+}

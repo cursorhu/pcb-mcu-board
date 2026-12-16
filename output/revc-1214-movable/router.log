@@ -1,0 +1,20 @@
+2026-12-14 09:53:09.616 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-14 09:53:09.617 INFO   Hardware: 24 CPU cores, 32742 MB RAM
+2026-12-14 09:53:09.876 INFO   [665CAD\54FCD2] Loading board file 'guarded.dsn'...
+2026-12-14 09:53:10.292 INFO   Auto-detected differential pair: USB (USB_DP, USB_DM)
+2026-12-14 09:53:10.292 INFO   [665CAD\54FCD2] Job '665CAD\54FCD2' started at 2026-12-14T01:53:10.292437232Z.
+2026-12-14 09:53:10.356 WARN   Design Warning: Board has 2 pre-existing clearance violation(s) in the loaded design (before routing):
+  - 0 unfixable violation(s)
+  - 2 potentially fixable violation(s) (involving unfixed traces/vias):
+      - Trace#5125 [net MCU_CON_RX] <-> FixedTrace#1963 [net GND]
+      - Trace#5125 [net MCU_CON_RX] <-> FixedTrace#1962 [net GND]
+Notice: Freerouting will attempt to resolve potentially fixable violations by ripping up and rerouting traces/vias.
+2026-12-14 09:53:10.367 INFO   [665CAD\54FCD2] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-14 09:53:10.504 INFO   [665CAD\54FCD2] Auto-routing stage started on board '6e31b9a12adc0036036f5b9b35c373b1' with baseline score 884.95 for 27 unrouted items.
+2026-12-14 09:54:38.514 INFO   [665CAD\54FCD2] Auto-routing pass #1 on board '6e31b9a12adc0036036f5b9b35c373b1' was completed in 87.95 seconds with score 808.31 (45 unrouted and 0 violations).
+2026-12-14 09:58:10.663 INFO   [665CAD\54FCD2] Auto-routing pass #2 on board '6e31b9a12adc0036036f5b9b35c373b1' was completed in 212.08 seconds with score 884.95 (27 unrouted and 2 violations).
+2026-12-14 09:58:10.903 INFO   [665CAD\54FCD2] Auto-routing stage completed with timeout: started with 27 unrouted nets, completed in 300.49 seconds, final score: 884.95 (27 unrouted and 2 violations), using 0.00 total CPU seconds, 0.00 GB total allocated, and 318.1 MB peak heap usage.
+2026-12-14 09:58:10.942 INFO   [665CAD\54FCD2] Dangling copper after the last stage: removed 35 via(s) and 121 trace piece(s) behind 63 tail(s) in 2 pass(es); 11 connection(s) of their nets open, as before.
+2026-12-14 09:58:10.951 INFO   [665CAD\54FCD2] Job '665CAD\54FCD2' finished with state: TIMED_OUT (elapsed: 5 minutes 0.66 seconds, finished at UTC: 2026-12-14T01:58:10.951571784Z).
+2026-12-14 09:58:10.952 INFO   Saving output file '/home/iauser/Documents/kane/pcb-mcu-board/output/revc-1214-movable/route.ses' (SES)...
+2026-12-14 09:58:10.952 INFO   Successfully saved output file '/home/iauser/Documents/kane/pcb-mcu-board/output/revc-1214-movable/route.ses' (204010 bytes).

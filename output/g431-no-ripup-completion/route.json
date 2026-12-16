@@ -1,0 +1,146 @@
+{
+  "results": [
+    {
+      "net": "VBUS_USB",
+      "components": 4,
+      "message": "no path after 612 nodes"
+    },
+    {
+      "net": "SWDIO_TMS",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USB_CC1",
+      "components": 2,
+      "message": "no path after 142 nodes"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "components": 3,
+      "message": "no path after 1617 nodes"
+    },
+    {
+      "net": "USB_VBUS_SENSE",
+      "components": 3,
+      "message": "no path after 1745 nodes"
+    },
+    {
+      "net": "USB_RST_N",
+      "components": 2,
+      "message": "no path after 1617 nodes"
+    },
+    {
+      "net": "MCU_CON_TX",
+      "components": 2,
+      "message": "no path after 740863 nodes"
+    },
+    {
+      "net": "DUT_EN",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 2,
+      "message": "no path after 1876 nodes"
+    },
+    {
+      "net": "UART_TX_MCU",
+      "components": 2,
+      "message": "no path after 594 nodes"
+    },
+    {
+      "net": "CP_RX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "CP_TX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "CAN_RX",
+      "components": 2,
+      "message": "no path after 160 nodes"
+    },
+    {
+      "net": "GPIO_PB14",
+      "components": 2,
+      "message": "no path after 3612 nodes"
+    },
+    {
+      "net": "GPIO_PC6",
+      "components": 2,
+      "message": "no path after 619 nodes"
+    },
+    {
+      "net": "GPIO_PC7",
+      "components": 2,
+      "message": "no path after 110 nodes"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 2,
+      "message": "no path after 1725 nodes"
+    },
+    {
+      "net": "GPIO_PB6",
+      "components": 2,
+      "message": "no path after 1879 nodes"
+    },
+    {
+      "net": "LIN_PULLUP",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "CAN_TERM",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "PWR_LED_A",
+      "components": 2,
+      "message": "ok"
+    }
+  ],
+  "wires": 679,
+  "vias": 184,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/g431-edge-routing/candidate-01/route.ses",
+    "analysis": "output/g431-edge-routing/candidate-01/analysis/report.json",
+    "destination": "output/g431-no-ripup-completion/route.ses",
+    "negotiate": false,
+    "pitch": 0.05,
+    "net": [],
+    "drop_normal_net": [],
+    "drop_net": [
+      "LIN_PULLUP",
+      "CAN_TERM",
+      "PWR_LED_A"
+    ],
+    "iterations": 30,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": false,
+    "native_rules_state": "reports/g431-matched-native-state.json",
+    "power_spec": "design/g431-power-pours.json"
+  },
+  "sourceHashes": {
+    "output/g431-edge-routing/candidate-01/route.ses": "f088f0e5553ede0b14fb086a0fb5837c0a6f6523dba48ca01981523627e44ffe",
+    "output/g431-edge-routing/candidate-01/analysis/report.json": "7c4c72fe0d90b3a76631ab6b9c29953ed0407dd630fad71f2d13a6cfbd903628",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "6b5cec8db5e05677a64e1f4070503cb2554b36101c3a3c6bb24238b4fa3de889",
+    "reports/revc-board-model.json": "69c29878f55fdd6aa253c9a56d43f3b05ac5106b0ba7364a59c93196340aa2e6",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "reports/g431-matched-native-state.json": "833945fe555119238af2cbe9a73a75bde0236266cd8943ac74bfb8c7c25b9195",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "914dcf102d7527d987233fdd11489ddf1364c5abe9d25243890f6e3efad3e257"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "7f0751db08508b20d91830532ce86e5bf319142941ef45065dc89fcd9a48c702"
+}

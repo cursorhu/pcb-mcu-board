@@ -1,0 +1,21 @@
+{
+  "source": "output/g431-routing/vias.dsn",
+  "inputSha256": "57fcbfd40b6a55809a0d1a4ef0b2447d0b746c79b25cfd31e30a9fe7d36201e9",
+  "output": "output/g431-routing/route.dsn",
+  "outputSha256": "d08ad3b19ad3e364c78ab77ce7537dbffa65cf996bbe5f7d82d134197de9b8a6",
+  "copperCounts": {
+    "wire": 175,
+    "via": 39
+  },
+  "exactDuplicateObjects": 0,
+  "alignedClearanceNets": [
+    "CAN_H",
+    "CAN_L",
+    "LIN_BUS"
+  ],
+  "clearanceMm": 0.1524,
+  "edgeCopperClearanceMm": 0.3,
+  "fixedInputDrcRequired": true,
+  "nativeImportPerformed": false,
+  "fabricationReleased": false
+}

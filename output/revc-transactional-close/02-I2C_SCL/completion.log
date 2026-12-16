@@ -1,0 +1,11 @@
+I2C_SCL 2 ok
+ripup I2C_SCL ['BOOT0', 'GPIO_PE0', 'I2C_SDA', 'JNTRST', 'NRST', 'UART_CTS', 'UART_RX']
+I2C_SDA 3 no path after 105 nodes
+BOOT0 2 no path after 199 nodes
+UART_RX 2 ok
+JNTRST 2 ok
+ripup JNTRST ['UART_RTS_MCU']
+GPIO_PE0 2 no path after 185 nodes
+NRST 2 ok
+UART_CTS 2 ok
+UART_RTS_MCU 2 ok

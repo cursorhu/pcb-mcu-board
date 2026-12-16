@@ -1,0 +1,13 @@
+{
+  "deleteLines": [
+    {
+      "id": "b285504f8e3bbda4",
+      "net": "GND"
+    },
+    {
+      "id": "40507c7e6cc9ddd0",
+      "net": "GND"
+    }
+  ],
+  "deleteVias": []
+}

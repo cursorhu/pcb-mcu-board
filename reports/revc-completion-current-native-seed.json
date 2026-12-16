@@ -1,0 +1,16 @@
+{
+  "sourceSha256": "943764520bac34eb800f58417880f9c9564b67130a02d23d26f3aefca3dde89b",
+  "outputSha256": "bf0aa61b1f5e73641c56710ef08174cc84d385e6ba724894b3d3cd3b10d89771",
+  "seedState": "reports/revc-native-short-detour-state.json",
+  "restoredSeedCounts": {
+    "wires": 3111,
+    "vias": 217
+  },
+  "clearanceAlignment": [
+    "CAN_H",
+    "CAN_L",
+    "LIN_BUS"
+  ],
+  "ordinaryViaEdgeKeepoutMm": 0.2,
+  "fabricationReleased": false
+}

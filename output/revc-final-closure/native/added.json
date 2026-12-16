@@ -1,0 +1,1 @@
+{"ok":false,"error":{"code":"EXECUTION_ERROR","message":"Created copper missing on readback: fanout-36 / 395ca1809a35e5ed / {\"name\":\"fanout-36\",\"id\":\"395ca1809a35e5ed\",\"net\":\"GPIO_PC12\",\"layer\":16,\"start\":[-281.8898897637796,-142.5195354330709],\"end\":[-281.8898897637796,-277.9525354330709],\"widthMil\":6}","cause":{"name":"Error"}}}

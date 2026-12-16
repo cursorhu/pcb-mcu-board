@@ -1,0 +1,22 @@
+2026-12-11 17:42:40.829 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-11 17:42:40.830 INFO   Hardware: 24 CPU cores, 32742 MB RAM
+2026-12-11 17:42:41.098 INFO   [CD7486\997B66] Loading board file 'route.dsn'...
+2026-12-11 17:42:41.204 INFO   Auto-detected differential pair: USB (USB_DP, USB_DM)
+2026-12-11 17:42:41.207 INFO   [CD7486\997B66] Job 'CD7486\997B66' started at 2026-12-11T09:42:41.207125871Z.
+2026-12-11 17:42:41.243 WARN   Design Warning: Board has 408 pre-existing clearance violation(s) in the loaded design (before routing):
+  - 408 unfixable violation(s) (cannot be resolved by Freerouting):
+      * 408 fixed trace/via clearance violations (first 5 shown):
+          - FixedVia#1854 [net GPIO_PC5] <-> ObstacleArea#1023
+          - FixedVia#1854 [net GPIO_PC5] <-> ObstacleArea#1020
+          - FixedVia#1854 [net GPIO_PC5] <-> ObstacleArea#75
+          - FixedVia#1854 [net GPIO_PC5] <-> ObstacleArea#1024
+          - FixedVia#1854 [net GPIO_PC5] <-> ObstacleArea#1021
+          ... and 403 more
+  - 0 potentially fixable violations
+Notice: Freerouting does not modify component placement, board outlines, or fixed items.
+Resolving these 408 unfixable violation(s) is the responsibility of the board author in their EDA tool (e.g. KiCad).
+2026-12-11 17:42:41.251 INFO   [CD7486\997B66] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-11 17:42:41.303 INFO   [CD7486\997B66] Auto-routing stage started on board 'e71002ba5071aa3cc7aa1a6d4710df43' with baseline score 181.04 for 228 unrouted items.
+2026-12-11 17:43:06.589 INFO   [CD7486\997B66] Auto-routing pass #1 on board 'e71002ba5071aa3cc7aa1a6d4710df43' was completed in 25.26 seconds with score 574.01 (100 unrouted and 408 violations).
+2026-12-11 17:43:21.462 INFO   [CD7486\997B66] Auto-routing pass #2 on board 'b83428e000f141c804f3bac080a7d005' was completed in 14.82 seconds with score 650.69 (82 unrouted and 408 violations).
+2026-12-11 17:43:36.356 INFO   [CD7486\997B66] Auto-routing pass #3 on board 'ab23f733f990dadc6f1790ba8a6fbc28' was completed in 14.84 seconds with score 723.11 (65 unrouted and 408 violations).

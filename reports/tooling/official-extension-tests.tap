@@ -1,0 +1,135 @@
+TAP version 13
+# Subtest: final invalid base64 leaves every primitive untouched
+ok 1 - final invalid base64 leaves every primitive untouched
+  ---
+  duration_ms: 345.257381
+  ...
+# Subtest: final non-SES leaves every primitive untouched
+ok 2 - final non-SES leaves every primitive untouched
+  ---
+  duration_ms: 328.18558
+  ...
+# Subtest: final truncated SES leaves every primitive untouched
+ok 3 - final truncated SES leaves every primitive untouched
+  ---
+  duration_ms: 321.738825
+  ...
+# Subtest: final not a session token leaves every primitive untouched
+ok 4 - final not a session token leaves every primitive untouched
+  ---
+  duration_ms: 321.210315
+  ...
+# Subtest: final multiple sessions leaves every primitive untouched
+ok 5 - final multiple sessions leaves every primitive untouched
+  ---
+  duration_ms: 318.032764
+  ...
+# Subtest: final empty leaves every primitive untouched
+ok 6 - final empty leaves every primitive untouched
+  ---
+  duration_ms: 316.162838
+  ...
+# Subtest: final missing response leaves every primitive untouched
+ok 7 - final missing response leaves every primitive untouched
+  ---
+  duration_ms: 319.475251
+  ...
+# Subtest: bad partial is ignored before the successful final result (preserve=true)
+ok 8 - bad partial is ignored before the successful final result (preserve=true)
+  ---
+  duration_ms: 318.762176
+  ...
+# Subtest: valid partial and final SES: pre-existing preserved, only preview-created routes deleted
+ok 9 - valid partial and final SES: pre-existing preserved, only preview-created routes deleted
+  ---
+  duration_ms: 317.238248
+  ...
+# Subtest: preserveExistingRouting=false clears unlocked primitives before DSN export and rewrites protect->fix
+ok 10 - preserveExistingRouting=false clears unlocked primitives before DSN export and rewrites protect->fix
+  ---
+  duration_ms: 319.412709
+  ...
+# Subtest: 100% protected SES short-circuits as clean no-op without calling importAutoRouteSesFile
+ok 11 - 100% protected SES short-circuits as clean no-op without calling importAutoRouteSesFile
+  ---
+  duration_ms: 314.985114
+  ...
+# Subtest: rewriteProtectedWiringToFix converts wiring wire/via protect to fix without touching quotes or network
+ok 12 - rewriteProtectedWiringToFix converts wiring wire/via protect to fix without touching quotes or network
+  ---
+  duration_ms: 0.927364
+  ...
+# Subtest: stripProtectedFromSes strips protected wires/vias and empty nets while keeping normal routes
+ok 13 - stripProtectedFromSes strips protected wires/vias and empty nets while keeping normal routes
+  ---
+  duration_ms: 0.256461
+  ...
+# Subtest: stripProtectedFromSes returns hasRoutes=false when all routes are protected
+ok 14 - stripProtectedFromSes returns hasRoutes=false when all routes are protected
+  ---
+  duration_ms: 0.10794
+  ...
+# Subtest: utf8ToBase64 and base64ToUtf8 round-trip non-ASCII text
+ok 15 - utf8ToBase64 and base64ToUtf8 round-trip non-ASCII text
+  ---
+  duration_ms: 0.379509
+  ...
+# Subtest: custom Via Cost: untouched
+ok 16 - custom Via Cost: untouched
+  ---
+  duration_ms: 79.85717
+  ...
+# Subtest: custom Via Cost: cleared
+ok 17 - custom Via Cost: cleared
+  ---
+  duration_ms: 29.428027
+  ...
+# Subtest: custom Via Cost: explicit 50
+ok 18 - custom Via Cost: explicit 50
+  ---
+  duration_ms: 25.283758
+  ...
+# Subtest: custom Via Cost: explicit 173
+ok 19 - custom Via Cost: explicit 173
+  ---
+  duration_ms: 19.812643
+  ...
+# Subtest: custom Via Cost: zero clamps to 1
+ok 20 - custom Via Cost: zero clamps to 1
+  ---
+  duration_ms: 17.669912
+  ...
+# Subtest: custom Via Cost: below min clamps to 1
+ok 21 - custom Via Cost: below min clamps to 1
+  ---
+  duration_ms: 18.24176
+  ...
+# Subtest: custom Via Cost: above max clamps to 1000
+ok 22 - custom Via Cost: above max clamps to 1000
+  ---
+  duration_ms: 16.881061
+  ...
+# Subtest: custom Via Cost: decimal rounds to 51
+ok 23 - custom Via Cost: decimal rounds to 51
+  ---
+  duration_ms: 17.124329
+  ...
+# Subtest: custom Via Cost: non-numeric inherits
+ok 24 - custom Via Cost: non-numeric inherits
+  ---
+  duration_ms: 17.317826
+  ...
+# Subtest: quick routing inherits Via Cost
+ok 25 - quick routing inherits Via Cost
+  ---
+  duration_ms: 13.201731
+  ...
+1..25
+# tests 25
+# suites 0
+# pass 25
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3767.496462

@@ -1,0 +1,48 @@
+{
+  "issues": [
+    {
+      "kind": "unrouted",
+      "nets": [
+        "GPIO_PB9"
+      ]
+    },
+    {
+      "kind": "unrouted",
+      "nets": [
+        "GPIO_PE1"
+      ]
+    },
+    {
+      "kind": "unrouted",
+      "nets": [
+        "GPIO_PE0"
+      ]
+    }
+  ],
+  "groups": {
+    "GPIO_PB9": [
+      [
+        "J12.7"
+      ],
+      [
+        "U1.96"
+      ]
+    ],
+    "GPIO_PE1": [
+      [
+        "J12.9"
+      ],
+      [
+        "U1.98"
+      ]
+    ],
+    "GPIO_PE0": [
+      [
+        "J12.10"
+      ],
+      [
+        "U1.97"
+      ]
+    ]
+  }
+}

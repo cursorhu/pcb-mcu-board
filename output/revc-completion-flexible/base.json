@@ -1,0 +1,53 @@
+{
+  "sourceExport": "output/revc-completion-native-dsn.json",
+  "sourceSha256": "5681a92e63d0f4fe23c76ed9ef353c55624293111dee8fe67527cdba2bb2856c",
+  "preparedSha256": "3d47d6eca60f73dabe12cf4b8e0a1cea6398339c8a8e0346a4b16e092db8980c",
+  "preservedWiringSha256": "c6b98ebdf7866bc3c2245150f916cf07a80b452f71b7c3c52c38b89eac2e1305",
+  "movableSignalPrimitiveCount": 28,
+  "movableByNet": {
+    "USB_3V3": 3,
+    "SWCLK_TCK": 2,
+    "JTDI": 3,
+    "GPIO_PC10": 5,
+    "GPIO_PD2": 3,
+    "GPIO_PE7": 2,
+    "GPIO_PE9": 2,
+    "GPIO_PB0": 2,
+    "GPIO_PB1": 6
+  },
+  "protectedNets": [
+    "+3V3",
+    "+5V_DUT",
+    "+5V_SYS",
+    "BUCK_PG",
+    "BUCK_SW",
+    "CAN_H",
+    "CAN_L",
+    "CAN_RX",
+    "GND",
+    "GPIO_PC5",
+    "GPIO_PE10",
+    "HSE_CLK",
+    "HSE_SRC",
+    "LIN_12V_IN",
+    "LIN_BUS",
+    "LIN_VSUP",
+    "MCU_CON_RX",
+    "UART_TX_MCU",
+    "USB_DM",
+    "USB_DP",
+    "VBUS_USB",
+    "VDDA_3V3",
+    "VREF_3V3"
+  ],
+  "releaseExistingSignals": true,
+  "signalLayers": [
+    "TopLayer",
+    "BottomLayer"
+  ],
+  "groundPlaneLayers": [
+    "Inner1",
+    "Inner2"
+  ],
+  "preparedDsn": "output/revc-completion-flexible/base.dsn"
+}

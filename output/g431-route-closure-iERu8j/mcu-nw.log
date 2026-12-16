@@ -1,0 +1,17 @@
+{"net": "GPIO_PC6", "sourcePins": ["U1.65"], "targetPins": ["J11.24"], "reachable": {"TopLayer": {"count": 427, "boundsMm": [-6.680000000000362, 3.0399999999995266, -5.600000000000385, 6.9399999999994435], "viaSites": 0}}}
+GPIO_PC6 2 ok
+ripup GPIO_PC6 ['USER_BTN']
+{"net": "GPIO_PC7", "sourcePins": ["U1.66"], "targetPins": ["J11.27"], "reachable": {"TopLayer": {"count": 91, "boundsMm": [-6.980000000000356, 2.8599999999995305, -5.960000000000377, 3.8799999999995087], "viaSites": 0}}}
+GPIO_PC7 2 ok
+ripup GPIO_PC7 ['MCU_CON_TX', 'USER_BTN']
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["R8.2", "SW3.1", "SW3.2"], "reachable": {"TopLayer": {"count": 272, "boundsMm": [-8.540000000000322, 0.9999999999995701, -6.3800000000003685, 3.579999999999515], "viaSites": 0}}}
+USER_BTN 2 ok
+ripup USER_BTN ['I2C_SDA']
+{"net": "MCU_CON_TX", "sourcePins": ["U1.70"], "targetPins": ["U4.5"], "reachable": {"TopLayer": {"count": 122, "boundsMm": [-8.540000000000322, 1.47999999999956, -7.280000000000349, 2.8599999999995305], "viaSites": 0}}}
+{"net": "MCU_CON_TX", "sourcePins": ["U1.70"], "targetPins": ["U4.5"], "reachable": {"TopLayer": {"count": 148, "boundsMm": [-8.540000000000322, 1.47999999999956, -7.280000000000349, 3.579999999999515], "viaSites": 0}}}
+{"net": "MCU_CON_TX", "sourcePins": ["R15.1"], "targetPins": ["U4.5"], "reachable": {"TopLayer": {"count": 2016, "boundsMm": [-10.820000000000274, 3.219999999999523, -6.920000000000357, 7.539999999999431], "viaSites": 0}}}
+{"net": "MCU_CON_TX", "sourcePins": ["R15.1"], "targetPins": ["U4.5"], "reachable": {"TopLayer": {"count": 2016, "boundsMm": [-10.820000000000274, 3.219999999999523, -6.920000000000357, 7.539999999999431], "viaSites": 0}}}
+MCU_CON_TX 3 no path after 2016 nodes
+{"net": "I2C_SDA", "sourcePins": ["U1.68"], "targetPins": ["R38.2", "J13.12"], "reachable": {"TopLayer": {"count": 329, "boundsMm": [-7.760000000000339, 0.6399999999995778, -5.060000000000397, 3.579999999999515], "viaSites": 0}}}
+{"net": "I2C_SDA", "sourcePins": ["U1.68"], "targetPins": ["R38.2", "J13.12"], "reachable": {"TopLayer": {"count": 12010, "boundsMm": [-8.540000000000322, -4.700000000000308, 8.9799999999993, 5.67999999999947], "viaSites": 394}, "Inner2": {"count": 10787, "boundsMm": [-2.1200000000004593, -3.6200000000003314, 9.399999999999295, 12.459999999999326], "viaSites": 394}, "BottomLayer": {"count": 8437, "boundsMm": [-3.6200000000004273, -2.660000000000352, 7.77999999999933, 6.819999999999446], "viaSites": 394}}}
+I2C_SDA 2 no path after 31234 nodes

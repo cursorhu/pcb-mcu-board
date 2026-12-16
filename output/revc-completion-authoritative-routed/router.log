@@ -1,0 +1,145 @@
+2026-12-11 17:06:25.333 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-11 17:06:25.334 INFO   Hardware: 24 CPU cores, 32742 MB RAM
+2026-12-11 17:06:25.594 INFO   [7D5786\74903A] Loading board file 'route.dsn'...
+2026-12-11 17:06:25.685 INFO   Auto-detected differential pair: USB (USB_DP, USB_DM)
+2026-12-11 17:06:25.685 INFO   [7D5786\74903A] Job '7D5786\74903A' started at 2026-12-11T09:06:25.685897520Z.
+2026-12-11 17:06:25.713 INFO   [7D5786\74903A] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-11 17:06:25.745 INFO   [7D5786\74903A] Auto-routing stage started on board '956bf22d935f30e1771e688a4cb5e18b' with baseline score 181.04 for 228 unrouted items.
+2026-12-11 17:06:41.886 INFO   [7D5786\74903A] Auto-routing pass #1 on board '956bf22d935f30e1771e688a4cb5e18b' was completed in 16.12 seconds with score 501.60 (117 unrouted and 0 violations).
+2026-12-11 17:06:54.718 INFO   [7D5786\74903A] Auto-routing pass #2 on board 'adde36a1c94140999459a966549e8f16' was completed in 12.80 seconds with score 565.50 (102 unrouted and 0 violations).
+2026-12-11 17:07:08.512 INFO   [7D5786\74903A] Auto-routing pass #3 on board 'dc72204b4f78c4535a0fcdfda9b31caf' was completed in 13.75 seconds with score 625.13 (88 unrouted and 0 violations).
+2026-12-11 17:07:22.667 INFO   [7D5786\74903A] Auto-routing pass #4 on board '74bc7c0c43ce23eb277f39c164064bcc' was completed in 14.12 seconds with score 608.09 (92 unrouted and 0 violations).
+2026-12-11 17:07:38.641 INFO   [7D5786\74903A] Auto-routing pass #5 on board '695306c64e83282c032dd05fd1cad453' was completed in 15.94 seconds with score 667.73 (78 unrouted and 0 violations).
+2026-12-11 17:07:56.568 INFO   [7D5786\74903A] Auto-routing pass #6 on board 'b5549f041d12989d0eb5d5520514a07e' was completed in 17.89 seconds with score 671.99 (77 unrouted and 0 violations).
+2026-12-11 17:08:16.028 INFO   [7D5786\74903A] Auto-routing pass #7 on board '7c018f52c697bde718d3c52d4b7d049f' was completed in 19.43 seconds with score 723.11 (65 unrouted and 0 violations).
+2026-12-11 17:08:33.841 INFO   [7D5786\74903A] Auto-routing pass #8 on board 'c561d923348cc742287aab49053b9539' was completed in 17.78 seconds with score 723.11 (65 unrouted and 0 violations).
+2026-12-11 17:08:43.328 INFO   [7D5786\74903A] Auto-routing pass #9 on board 'c561d923348cc742287aab49053b9539' was completed in 9.48 seconds with score 684.77 (74 unrouted and 0 violations).
+2026-12-11 17:08:57.121 INFO   [7D5786\74903A] Auto-routing pass #10 on board '8de87f17cc9219b1df8408c5e7a6987a' was completed in 13.76 seconds with score 731.63 (63 unrouted and 0 violations).
+2026-12-11 17:09:13.804 INFO   [7D5786\74903A] Auto-routing pass #11 on board '6f393da566e53d73a8bd980e3b62bd6a' was completed in 16.65 seconds with score 710.33 (68 unrouted and 0 violations).
+2026-12-11 17:09:28.908 INFO   [7D5786\74903A] Auto-routing pass #12 on board 'a4a2f72e8b75fb63af5967fd7d5276e0' was completed in 15.07 seconds with score 765.71 (55 unrouted and 0 violations).
+2026-12-11 17:09:43.215 INFO   [7D5786\74903A] Auto-routing pass #13 on board '82bec9937f4344bd6173c13782a40c5a' was completed in 14.28 seconds with score 740.15 (61 unrouted and 0 violations).
+2026-12-11 17:09:58.739 INFO   [7D5786\74903A] Auto-routing pass #14 on board '6135b67c075b15c2ae59b6bc0b208d97' was completed in 15.49 seconds with score 782.75 (51 unrouted and 0 violations).
+2026-12-11 17:10:15.409 INFO   [7D5786\74903A] Auto-routing pass #15 on board 'c6edc560d7d7ab0965e82b6c3f7b1ba0' was completed in 16.63 seconds with score 774.23 (53 unrouted and 0 violations).
+2026-12-11 17:10:32.680 INFO   [7D5786\74903A] Auto-routing pass #16 on board 'c6edc560d7d7ab0965e82b6c3f7b1ba0' was completed in 17.24 seconds with score 782.75 (51 unrouted and 0 violations).
+2026-12-11 17:10:45.506 INFO   [7D5786\74903A] Auto-routing pass #17 on board 'c6edc560d7d7ab0965e82b6c3f7b1ba0' was completed in 12.82 seconds with score 787.01 (50 unrouted and 0 violations).
+2026-12-11 17:10:59.588 INFO   [7D5786\74903A] Auto-routing pass #18 on board '5a77132ee1f7d21f7c1fb244751835ff' was completed in 14.05 seconds with score 782.75 (51 unrouted and 0 violations).
+2026-12-11 17:11:14.720 INFO   [7D5786\74903A] Auto-routing pass #19 on board 'abed0effc80eb097f916d0d2b837c326' was completed in 15.10 seconds with score 774.23 (53 unrouted and 0 violations).
+2026-12-11 17:11:36.790 INFO   [7D5786\74903A] Auto-routing pass #20 on board '5a77132ee1f7d21f7c1fb244751835ff' was completed in 22.03 seconds with score 787.01 (50 unrouted and 0 violations).
+2026-12-11 17:11:49.799 INFO   [7D5786\74903A] Auto-routing pass #21 on board '5a77132ee1f7d21f7c1fb244751835ff' was completed in 13.00 seconds with score 774.23 (53 unrouted and 0 violations).
+2026-12-11 17:12:04.590 INFO   [7D5786\74903A] Auto-routing pass #22 on board 'a12a3c586bdbf7348e1e0fd03b88df0b' was completed in 14.75 seconds with score 774.23 (53 unrouted and 0 violations).
+2026-12-11 17:12:19.298 INFO   [7D5786\74903A] Auto-routing pass #23 on board '80d941a5cfb4b3dd5c3156016f76e5e8' was completed in 14.67 seconds with score 799.79 (47 unrouted and 0 violations).
+2026-12-11 17:12:35.673 INFO   [7D5786\74903A] Auto-routing pass #24 on board 'fe313585170c87bea909e7874000232c' was completed in 16.34 seconds with score 799.79 (47 unrouted and 0 violations).
+2026-12-11 17:12:48.781 INFO   [7D5786\74903A] Auto-routing pass #25 on board 'fe313585170c87bea909e7874000232c' was completed in 13.10 seconds with score 774.23 (53 unrouted and 0 violations).
+2026-12-11 17:13:05.989 INFO   [7D5786\74903A] Auto-routing pass #26 on board '02215e95edf415b5ac36564ac7d2c1e1' was completed in 17.16 seconds with score 769.97 (54 unrouted and 0 violations).
+2026-12-11 17:13:22.008 INFO   [7D5786\74903A] Auto-routing pass #27 on board '9c382a3a6caca26d875554a00e1c18c8' was completed in 15.97 seconds with score 778.49 (52 unrouted and 0 violations).
+2026-12-11 17:13:39.862 INFO   [7D5786\74903A] Auto-routing pass #28 on board 'fe313585170c87bea909e7874000232c' was completed in 17.82 seconds with score 799.79 (47 unrouted and 0 violations).
+2026-12-11 17:13:54.247 INFO   [7D5786\74903A] Auto-routing pass #29 on board 'fe313585170c87bea909e7874000232c' was completed in 14.38 seconds with score 752.93 (58 unrouted and 0 violations).
+2026-12-11 17:14:10.891 INFO   [7D5786\74903A] Auto-routing pass #30 on board '3e558946839a68c5933563a2a9293273' was completed in 16.61 seconds with score 714.59 (67 unrouted and 0 violations).
+2026-12-11 17:14:32.137 INFO   [7D5786\74903A] Auto-routing pass #31 on board '36ae84341b353cef4a4de6c8bf5a24a8' was completed in 21.21 seconds with score 740.15 (61 unrouted and 0 violations).
+2026-12-11 17:14:49.560 INFO   [7D5786\74903A] Auto-routing pass #32 on board 'fe313585170c87bea909e7874000232c' was completed in 17.39 seconds with score 799.79 (47 unrouted and 0 violations).
+2026-12-11 17:15:05.533 INFO   [7D5786\74903A] Auto-routing pass #33 on board 'fe313585170c87bea909e7874000232c' was completed in 15.96 seconds with score 774.23 (53 unrouted and 0 violations).
+2026-12-11 17:15:05.546 INFO   [7D5786\74903A] The router's best score (799.79) has not improved by more than 0.5 points since pass #23. Stopping the auto-router after 33 passes (47 items still unconnected).
+The following connections could not be routed -- please review your design (e.g. check pad clearances, trace width rules, and available routing space):
+  Net 'GND' (1 unrouted connection):
+    - u1-cc265049a279104923  ->  u1-2b5c75997f59cba77
+  Net '+3V3' (2 unrouted connections):
+    - u1-098b57511cd64f9e261  ->  u1-b31df542f71ebd2e8
+    - u1-3b8b462f695b4d037  ->  u1-098b57511cd64f9e246
+  Net 'NRST' (2 unrouted connections):
+    - u1-098b57511cd64f9e296  ->  via
+    - u1-166d9aba7960892e11  ->  u1-098b57511cd64f9e296
+  Net 'JTDI' (1 unrouted connection):
+    - u1-098b57511cd64f9e232  ->  u1-5b229c34486da39019
+  Net 'SWDIO_TMS' (1 unrouted connection):
+    - u1-098b57511cd64f9e234  ->  u1-5b229c34486da39025
+  Net 'SYS_EN' (1 unrouted connection):
+    - u1-24327f898215304e8  ->  u1-26c886d715d89bbe7
+  Net 'USB_ACTIVE' (2 unrouted connections):
+    - u1-a283daf7d948574152  ->  u1-570a6b59fd58b3ae8
+    - u1-4885a782f20a438b7  ->  u1-a283daf7d948574152
+  Net 'BOOT0' (1 unrouted connection):
+    - u1-098b57511cd64f9e215  ->  u1-6a464c62491122bf13
+  Net 'JNTRST' (1 unrouted connection):
+    - u1-695758d1d2a022fa8  ->  u1-098b57511cd64f9e219
+  Net 'STATUS_LED' (1 unrouted connection):
+    - u1-098b57511cd64f9e248  ->  u1-14c90cf2bfcfb2cf8
+  Net 'USER_BTN' (1 unrouted connection):
+    - u1-098b57511cd64f9e241  ->  u1-5860891558f85f6e7
+  Net 'USB_VBUS_SENSE' (1 unrouted connection):
+    - u1-a283daf7d948574149  ->  u1-803f8f77af4d066e7
+  Net 'USB_RST_N' (1 unrouted connection):
+    - u1-a283daf7d948574150  ->  u1-764ff4d266250ca17
+  Net 'MCU_CON_TX' (2 unrouted connections):
+    - u1-cc265049a279104930  ->  u1-098b57511cd64f9e240
+    - u1-b4267f762922116d8  ->  u1-cc265049a279104930
+  Net 'SYS_FAULT_N' (1 unrouted connection):
+    - u1-26c886d715d89bbe12  ->  u1-098b57511cd64f9e249
+  Net 'DUT_ILIM' (1 unrouted connection):
+    - u1-1325f91378e0f39e11  ->  u1-bb5faa56375673dc8
+  Net 'DUT_EN' (1 unrouted connection):
+    - u1-098b57511cd64f9e251  ->  u1-1325f91378e0f39e7
+  Net 'LIN_EN' (1 unrouted connection):
+    - u1-5269f2042afa879e8  ->  u1-098b57511cd64f9e253
+  Net 'LIN_TX' (2 unrouted connections):
+    - u1-c08cd2fc837d4d9e8  ->  u1-098b57511cd64f9e255
+    - u1-c08cd2fc837d4d9e8  ->  u1-ee22b76c1a16588e25
+  Net 'SPI_SCK' (1 unrouted connection):
+    - u1-f922f058f028796e30  ->  u1-b52d73d71fb015ee7
+  Net 'SPI_SCK_MCU' (1 unrouted connection):
+    - u1-098b57511cd64f9e283  ->  u1-b52d73d71fb015ee8
+  Net 'SPI_MOSI' (1 unrouted connection):
+    - u1-f922f058f028796e29  ->  u1-6acd7191cc3309a17
+  Net 'SPI_MOSI_MCU' (1 unrouted connection):
+    - u1-098b57511cd64f9e281  ->  u1-6acd7191cc3309a18
+  Net 'SPI_MISO_MCU' (1 unrouted connection):
+    - u1-098b57511cd64f9e282  ->  u1-94da648a0dc261778
+  Net 'SPI_CS1' (1 unrouted connection):
+    - u1-f922f058f028796e26  ->  u1-a5f4639a2ac70bce7
+  Net 'UART_TX' (1 unrouted connection):
+    - u1-f922f058f028796e24  ->  u1-a365cb0157ba409e7
+  Net 'UART_TX_MCU' (1 unrouted connection):
+    - u1-098b57511cd64f9e223  ->  u1-a365cb0157ba409e8
+  Net 'UART_RX' (1 unrouted connection):
+    - u1-f922f058f028796e23  ->  u1-c6256dc2b950d1fa7
+  Net 'UART_RX_MCU' (1 unrouted connection):
+    - u1-098b57511cd64f9e222  ->  u1-c6256dc2b950d1fa8
+  Net 'UART_RTS_MCU' (1 unrouted connection):
+    - u1-098b57511cd64f9e224  ->  u1-959ba90d9be4092e8
+  Net 'UART_CTS_MCU' (1 unrouted connection):
+    - u1-098b57511cd64f9e225  ->  u1-4958c8dfd337ce8e8
+  Net 'I2C_SDA' (1 unrouted connection):
+    - u1-d89d6d9c9ab18c127  ->  u1-098b57511cd64f9e216
+  Net 'GPIO_PE0' (1 unrouted connection):
+    - u1-a67c8fc281298f3b41  ->  u1-098b57511cd64f9e213
+  Net 'GPIO_PD7' (1 unrouted connection):
+    - u1-4a96931c42b78f0e63  ->  u1-098b57511cd64f9e221
+  Net 'GPIO_PD2' (1 unrouted connection):
+    - u1-098b57511cd64f9e226  ->  u1-4a96931c42b78f0e61
+  Net 'CAN_TX' (1 unrouted connection):
+    - u1-a831a53a9731d20e30  ->  u1-098b57511cd64f9e227
+  Net 'GPIO_PC12' (1 unrouted connection):
+    - u1-4a96931c42b78f0e65  ->  u1-098b57511cd64f9e229
+  Net 'GPIO_PC11' (1 unrouted connection):
+    - u1-4a96931c42b78f0e66  ->  u1-098b57511cd64f9e230
+  Net 'GPIO_PA12' (1 unrouted connection):
+    - u1-4a96931c42b78f0e62  ->  u1-098b57511cd64f9e237
+  Net 'GPIO_PC6' (1 unrouted connection):
+    - u1-4a96931c42b78f0e57  ->  u1-098b57511cd64f9e245
+  Net 'GPIO_PB10' (1 unrouted connection):
+    - u1-4a96931c42b78f0e42  ->  u1-098b57511cd64f9e263
+  Net 'GPIO_PE14' (1 unrouted connection):
+    - u1-4a96931c42b78f0e44  ->  u1-098b57511cd64f9e265
+  Net 'GPIO_PE8' (1 unrouted connection):
+    - u1-4a96931c42b78f0e47  ->  u1-098b57511cd64f9e271
+  Net 'GPIO_PB2' (1 unrouted connection):
+    - u1-4a96931c42b78f0e49  ->  u1-098b57511cd64f9e276
+  Net 'GPIO_PB0' (1 unrouted connection):
+    - u1-098b57511cd64f9e278  ->  u1-a67c8fc281298f3b61
+  Net 'GPIO_PF2' (1 unrouted connection):
+    - u1-a67c8fc281298f3b56  ->  u1-098b57511cd64f9e291
+  Net 'GPIO_PE4' (1 unrouted connection):
+    - u1-a67c8fc281298f3b44  ->  u1-098b57511cd64f9e307
+  Net 'CP_TX' (1 unrouted connection):
+    - u1-cc265049a279104924  ->  u1-a283daf7d948574167
+2026-12-11 17:15:05.696 INFO   [7D5786\74903A] Auto-routing stage completed: started with 228 unrouted nets, completed in 519.96 seconds, final score: 799.79 (47 unrouted and 0 violations), using 0.00 total CPU seconds, 0.00 GB total allocated, and 1112.0 MB peak heap usage.
+2026-12-11 17:15:05.731 INFO   [7D5786\74903A] Optimization stage started on board 'fe313585170c87bea909e7874000232c'. Baseline router score: 799.79, optimizer score: 695.87, incomplete connections: 47, clearance violations: 0.

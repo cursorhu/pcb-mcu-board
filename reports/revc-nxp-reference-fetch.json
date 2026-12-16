@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://www.nxp.com/design/design-center/development-boards-and-designs/S32K144EVB",
+    "status": 200,
+    "bytes": 425371,
+    "contentType": "text/html; charset=utf-8",
+    "sha256": "3688f0aae6d129c8d69cd426b43c362020e55da2dce277e6be60353d460056e2",
+    "path": "docs/evidence/nxp-s32k144evb-page.html"
+  },
+  {
+    "url": "https://www.nxp.com/docs/en/user-guide/S32K144EVB.pdf",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "url": "https://www.nxp.com/docs/en/application-note/AN12217.pdf",
+    "status": 200,
+    "bytes": 1083510,
+    "contentType": "application/pdf",
+    "sha256": "d83b48a4607d3d119002aa052321ce0f33d254ba1cebd02bb2ba72842d0cda89",
+    "path": "docs/evidence/nxp-an12217.pdf"
+  }
+]

@@ -1,0 +1,35 @@
+{"net": "USB_VBUS_SENSE", "sourcePins": ["U2.8"], "targetPins": ["R11.2", "R12.1"], "reachable": {"TopLayer": {"count": 302, "boundsMm": [-15.504999999999505, 6.290000000001093, -14.784999999999478, 7.550000000001141], "viaSites": 0}}}
+USB_VBUS_SENSE 2 ok
+ripup USB_VBUS_SENSE ['USB_RST_N']
+I2C_SDA 2 ok
+ripup I2C_SDA ['GPIO_PA11', 'JTDI', 'NRST', 'SWDIO_TMS', 'UART_RX_MCU', 'USB_ACTIVE', 'USER_BTN']
+{"net": "CP_TX", "sourcePins": ["U2.26"], "targetPins": ["U4.2"], "reachable": {"TopLayer": {"count": 139, "boundsMm": [-14.06499999999945, 11.375000000001286, -13.79499999999944, 12.54500000000133], "viaSites": 0}}}
+CP_TX 2 ok
+ripup CP_TX ['CP_RX', 'GPIO_PC11', 'MCU_CON_RX', 'MCU_CON_TX', 'SYS_FAULT_N', 'USB_ACTIVE', 'USB_RST_N']
+{"net": "GPIO_PB6", "sourcePins": ["U1.93"], "targetPins": ["J12.5"], "reachable": {"TopLayer": {"count": 583, "boundsMm": [-5.289999999999118, -10.854999999999556, -3.2199999999990396, -7.839999999999442], "viaSites": 0}}}
+GPIO_PB6 2 ok
+ripup GPIO_PB6 ['BOOT0', 'GPIO_PB7', 'GPIO_PB9', 'GPIO_PE0', 'JNTRST', 'NRST', 'SPI_CS1_MCU', 'SWO_JTDO']
+USB_RST_N 2 ok
+JTDI 2 ok
+USER_BTN 2 ok
+UART_RX_MCU 2 ok
+SWDIO_TMS 2 ok
+USB_ACTIVE 3 ok
+USB_ACTIVE 2 ok
+GPIO_PA11 2 ok
+NRST 3 ok
+GPIO_PC11 2 ok
+{"net": "MCU_CON_TX", "sourcePins": ["U4.5"], "targetPins": ["R15.1", "U1.70"], "reachable": {"BottomLayer": {"count": 3533, "boundsMm": [-15.684999999999512, 8.225000000001167, -8.75499999999925, 12.27500000000132], "viaSites": 0}}}
+MCU_CON_TX 2 ok
+ripup MCU_CON_TX ['GPIO_PC10', 'I2C_SCL']
+{"net": "CP_RX", "sourcePins": ["U4.3"], "targetPins": ["U2.25"], "reachable": {"TopLayer": {"count": 578886, "boundsMm": [-28.6, -22.6, 28.595000000002166, 22.58000000000171], "viaSites": 187711}, "Inner2": {"count": 582628, "boundsMm": [-28.6, -22.6, 28.595000000002166, 22.58000000000171], "viaSites": 187711}, "BottomLayer": {"count": 598670, "boundsMm": [-28.6, -22.6, 28.595000000002166, 22.58000000000171], "viaSites": 187711}}}
+CP_RX 2 ok
+ripup CP_RX ['I2C_SCL', 'USB_ACTIVE']
+MCU_CON_RX 2 ok
+SYS_FAULT_N 2 ok
+GPIO_PB7 2 ok
+GPIO_PE0 2 ok
+BOOT0 2 ok
+JNTRST 2 ok
+ripup JNTRST ['GPIO_PD7', 'SPI_CS1_MCU']
+SWO_JTDO 2 ok

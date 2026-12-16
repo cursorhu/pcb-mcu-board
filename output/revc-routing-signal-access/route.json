@@ -1,0 +1,28 @@
+{
+  "results": [
+    {
+      "net": "UART_TX_MCU",
+      "components": 2,
+      "message": "ok"
+    }
+  ],
+  "wires": 1211,
+  "vias": 207,
+  "pendingNets": [
+    "I2C_SDA",
+    "GPIO_PD7",
+    "UART_TX",
+    "JTDI",
+    "UART_RTS",
+    "UART_RX_MCU"
+  ],
+  "ripCounts": {
+    "I2C_SDA": 1,
+    "GPIO_PD7": 1,
+    "UART_TX": 1,
+    "JTDI": 1,
+    "UART_RTS": 1,
+    "UART_RX_MCU": 1
+  },
+  "sha256": "8d9e87302322016aff86ee5bd894556d5a975678762f94123c19b48d7ee6f25e"
+}

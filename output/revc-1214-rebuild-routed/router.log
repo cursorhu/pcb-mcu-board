@@ -1,0 +1,41 @@
+2026-12-14 09:58:46.322 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-14 09:58:46.323 INFO   Hardware: 24 CPU cores, 32742 MB RAM
+2026-12-14 09:58:46.582 INFO   [2D5125\78C2E0] Loading board file 'route.dsn'...
+2026-12-14 09:58:46.828 INFO   Auto-detected differential pair: USB (USB_DP, USB_DM)
+2026-12-14 09:58:46.828 INFO   [2D5125\78C2E0] Job '2D5125\78C2E0' started at 2026-12-14T01:58:46.828689955Z.
+2026-12-14 09:58:46.875 INFO   [2D5125\78C2E0] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-14 09:58:46.941 INFO   [2D5125\78C2E0] Auto-routing stage started on board 'e63323db53f0d932fa5fa4bd2bd5d601' with baseline score 441.96 for 131 unrouted items.
+2026-12-14 09:59:15.473 INFO   [2D5125\78C2E0] Auto-routing pass #1 on board 'e63323db53f0d932fa5fa4bd2bd5d601' was completed in 28.50 seconds with score 761.45 (56 unrouted and 0 violations).
+2026-12-14 09:59:34.998 INFO   [2D5125\78C2E0] Auto-routing pass #2 on board '070ff803ce4d7336a4fcd790a05a6279' was completed in 19.47 seconds with score 752.93 (58 unrouted and 0 violations).
+2026-12-14 09:59:54.010 INFO   [2D5125\78C2E0] Auto-routing pass #3 on board '4d0c7e041b8528c7f993e66b27bd54e1' was completed in 18.95 seconds with score 795.53 (48 unrouted and 0 violations).
+2026-12-14 10:00:15.340 INFO   [2D5125\78C2E0] Auto-routing pass #4 on board '63aeaa5e53747a0aa849cb2b328d4792' was completed in 21.28 seconds with score 799.79 (47 unrouted and 0 violations).
+2026-12-14 10:00:42.583 INFO   [2D5125\78C2E0] Auto-routing pass #5 on board '973d0b6d0eb0515077f764a064b3f1dc' was completed in 27.19 seconds with score 799.79 (47 unrouted and 0 violations).
+2026-12-14 10:01:11.659 INFO   [2D5125\78C2E0] Auto-routing pass #6 on board 'a8683c87afbf31a05e25f2091214a9e0' was completed in 29.02 seconds with score 804.05 (46 unrouted and 0 violations).
+2026-12-14 10:01:35.935 INFO   [2D5125\78C2E0] Auto-routing pass #7 on board 'fb7f16031c64bcbb830811296d345672' was completed in 24.22 seconds with score 812.57 (44 unrouted and 0 violations).
+2026-12-14 10:02:02.013 INFO   [2D5125\78C2E0] Auto-routing pass #8 on board 'd99dba0a45692a63264b835e3f8eba7d' was completed in 26.00 seconds with score 838.13 (38 unrouted and 0 violations).
+2026-12-14 10:02:27.061 INFO   [2D5125\78C2E0] Auto-routing pass #9 on board 'db87de26b23f758731c6f87de05a93af' was completed in 24.99 seconds with score 838.13 (38 unrouted and 0 violations).
+2026-12-14 10:02:49.312 INFO   [2D5125\78C2E0] Auto-routing pass #10 on board '555197973765f4bafd95414e7c1ad844' was completed in 22.18 seconds with score 850.91 (35 unrouted and 0 violations).
+2026-12-14 10:03:14.192 INFO   [2D5125\78C2E0] Auto-routing pass #11 on board '929645abad1906f20fa77dfc72fad079' was completed in 24.82 seconds with score 829.61 (40 unrouted and 0 violations).
+2026-12-14 10:03:42.210 INFO   [2D5125\78C2E0] Auto-routing pass #12 on board '929645abad1906f20fa77dfc72fad079' was completed in 27.93 seconds with score 850.91 (35 unrouted and 0 violations).
+2026-12-14 10:03:58.931 INFO   [2D5125\78C2E0] Auto-routing pass #13 on board '929645abad1906f20fa77dfc72fad079' was completed in 16.71 seconds with score 846.65 (36 unrouted and 0 violations).
+2026-12-14 10:04:17.394 INFO   [2D5125\78C2E0] Auto-routing pass #14 on board '944fb258c08fc83aeb5267f10882575f' was completed in 18.41 seconds with score 867.94 (31 unrouted and 0 violations).
+2026-12-14 10:04:35.241 INFO   [2D5125\78C2E0] Auto-routing pass #15 on board 'd88666a9ecc292fee24bfee027be78b7' was completed in 17.79 seconds with score 876.46 (29 unrouted and 0 violations).
+2026-12-14 10:04:54.259 INFO   [2D5125\78C2E0] Auto-routing pass #16 on board '7905b96f981a6a75dde669cf6bf94753' was completed in 18.96 seconds with score 876.46 (29 unrouted and 0 violations).
+2026-12-14 10:05:09.946 INFO   [2D5125\78C2E0] Auto-routing pass #17 on board '7905b96f981a6a75dde669cf6bf94753' was completed in 15.67 seconds with score 863.68 (32 unrouted and 0 violations).
+2026-12-14 10:05:26.255 INFO   [2D5125\78C2E0] Auto-routing pass #18 on board 'ca9370764a22c6374a807166b95e42b8' was completed in 16.26 seconds with score 855.17 (34 unrouted and 0 violations).
+2026-12-14 10:05:44.792 INFO   [2D5125\78C2E0] Auto-routing pass #19 on board '21b246be816745091e423799c781469d' was completed in 18.48 seconds with score 872.20 (30 unrouted and 0 violations).
+2026-12-14 10:06:02.088 INFO   [2D5125\78C2E0] Auto-routing pass #20 on board '2044461320862007f170a0408504885f' was completed in 17.24 seconds with score 889.24 (26 unrouted and 0 violations).
+2026-12-14 10:06:20.149 INFO   [2D5125\78C2E0] Auto-routing pass #21 on board '15547ed6f9c75684c93bced42d1d2c6c' was completed in 18.00 seconds with score 872.20 (30 unrouted and 0 violations).
+2026-12-14 10:06:36.322 INFO   [2D5125\78C2E0] Auto-routing pass #22 on board '7d82e9552f482fa6014f61bf186e3c31' was completed in 16.12 seconds with score 876.46 (29 unrouted and 0 violations).
+2026-12-14 10:06:53.992 INFO   [2D5125\78C2E0] Auto-routing pass #23 on board '8d3c0af755887fc0839644c1a3a687e4' was completed in 17.62 seconds with score 863.68 (32 unrouted and 0 violations).
+2026-12-14 10:07:12.193 INFO   [2D5125\78C2E0] Auto-routing pass #24 on board 'edd9787e077116b4c788c22ee71cdff1' was completed in 18.14 seconds with score 889.24 (26 unrouted and 0 violations).
+2026-12-14 10:07:32.480 INFO   [2D5125\78C2E0] Auto-routing pass #25 on board '542111af28f7d41dddd1c2a76e00aae7' was completed in 20.24 seconds with score 872.20 (30 unrouted and 0 violations).
+2026-12-14 10:07:52.389 INFO   [2D5125\78C2E0] Auto-routing pass #26 on board '8fe0bdf46d493bf8ffebbb7fe18d1852' was completed in 19.85 seconds with score 893.50 (25 unrouted and 0 violations).
+2026-12-14 10:08:10.457 INFO   [2D5125\78C2E0] Auto-routing pass #27 on board '0c99b0d478b04568f49b886e86e0cb59' was completed in 18.01 seconds with score 889.24 (26 unrouted and 0 violations).
+2026-12-14 10:08:29.291 INFO   [2D5125\78C2E0] Auto-routing pass #28 on board '0c99b0d478b04568f49b886e86e0cb59' was completed in 18.78 seconds with score 893.50 (25 unrouted and 0 violations).
+2026-12-14 10:08:42.526 INFO   [2D5125\78C2E0] Auto-routing pass #29 on board '0c99b0d478b04568f49b886e86e0cb59' was completed in 13.22 seconds with score 897.76 (24 unrouted and 0 violations).
+2026-12-14 10:08:46.928 INFO   [2D5125\78C2E0] Auto-routing pass #30 on board 'd29bcf86c3365e1f9396f04026e6653d' was completed in 4.35 seconds with score 906.28 (22 unrouted and 0 violations).
+2026-12-14 10:08:47.032 INFO   [2D5125\78C2E0] Auto-routing stage completed with timeout: started with 131 unrouted nets, completed in 600.13 seconds, final score: 906.28 (22 unrouted and 0 violations), using 0.00 total CPU seconds, 0.00 GB total allocated, and 1131.4 MB peak heap usage.
+2026-12-14 10:08:47.040 INFO   [2D5125\78C2E0] Job '2D5125\78C2E0' finished with state: TIMED_OUT (elapsed: 10 minutes 0.21 seconds, finished at UTC: 2026-12-14T02:08:47.040403626Z).
+2026-12-14 10:08:47.042 INFO   Saving output file '/home/iauser/Documents/kane/pcb-mcu-board/output/revc-1214-rebuild-routed/route.ses' (SES)...
+2026-12-14 10:08:47.042 INFO   Successfully saved output file '/home/iauser/Documents/kane/pcb-mcu-board/output/revc-1214-rebuild-routed/route.ses' (183901 bytes).

@@ -1,0 +1,29 @@
+USB_3V3 5 ok
+USB_3V3 4 ok
+USB_3V3 3 ok
+USB_3V3 2 ok
+USB_RST_N 2 ok
+USB_ACTIVE 3 ok
+USB_ACTIVE 2 ok
+{"net": "USB_VBUS_SENSE", "sourcePins": ["U2.8"], "targetPins": ["R12.1", "R11.2"], "reachable": {"TopLayer": {"count": 1159, "boundsMm": [-12.240000000000244, 5.619999999999472, -10.840000000000273, 7.57999999999943], "viaSites": 0}}}
+USB_VBUS_SENSE 3 ok
+{"net": "USB_VBUS_SENSE", "sourcePins": ["U2.8"], "targetPins": ["R11.2", "R12.1"], "reachable": {"TopLayer": {"count": 1159, "boundsMm": [-12.240000000000244, 5.619999999999472, -10.840000000000273, 7.57999999999943], "viaSites": 0}}}
+USB_VBUS_SENSE 2 no path after 1159 nodes
+{"net": "VBUS_USB", "sourcePins": ["U2.7"], "targetPins": ["C13.1", "C14.1", "J3.B4A9", "J3.A4B9", "U3.5", "U5.1", "C18.1", "R11.1"], "reachable": {"TopLayer": {"count": 1335, "boundsMm": [-12.200000000000244, 5.659999999999471, -10.880000000000273, 8.01999999999942], "viaSites": 0}}}
+VBUS_USB 5 ok
+{"net": "VBUS_USB", "sourcePins": ["U2.7"], "targetPins": ["C13.1", "C14.1", "J3.B4A9", "J3.A4B9", "R11.1", "U3.5", "U5.1", "C18.1"], "reachable": {"TopLayer": {"count": 1335, "boundsMm": [-12.200000000000244, 5.659999999999471, -10.880000000000273, 8.01999999999942], "viaSites": 0}}}
+VBUS_USB 4 ok
+{"net": "VBUS_USB", "sourcePins": ["U2.7"], "targetPins": ["C13.1", "C14.1", "C18.1", "J3.B4A9", "J3.A4B9", "R11.1", "U3.5", "U5.1"], "reachable": {"TopLayer": {"count": 1335, "boundsMm": [-12.200000000000244, 5.659999999999471, -10.880000000000273, 8.01999999999942], "viaSites": 0}}}
+{"net": "VBUS_USB", "sourcePins": ["U5.1"], "targetPins": ["C13.1", "C14.1", "C18.1", "J3.B4A9", "J3.A4B9", "R11.1", "U3.5", "U2.7"], "reachable": {"BottomLayer": {"count": 1762, "boundsMm": [-14.120000000000203, 1.8599999999995518, -12.44000000000024, 3.859999999999509], "viaSites": 0}}}
+VBUS_USB 3 no path after 1762 nodes
+MCU_CON_RX 2 ok
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["SW3.1", "SW3.2", "R8.2"], "reachable": {"TopLayer": {"count": 6255, "boundsMm": [-12.120000000000246, 0.3399999999995842, -5.600000000000385, 7.09999999999944], "viaSites": 75}, "Inner2": {"count": 35121, "boundsMm": [-17.04000000000014, -0.8600000000003902, -6.200000000000372, 12.69999999999932], "viaSites": 82}, "BottomLayer": {"count": 3521, "boundsMm": [-12.920000000000229, 0.13999999999958845, -4.600000000000406, 4.699999999999491], "viaSites": 82}}}
+USER_BTN 4 ok
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["R8.2", "SW3.1", "SW3.2"], "reachable": {"TopLayer": {"count": 6255, "boundsMm": [-12.120000000000246, 0.3399999999995842, -5.600000000000385, 7.09999999999944], "viaSites": 75}, "Inner2": {"count": 35121, "boundsMm": [-17.04000000000014, -0.8600000000003902, -6.200000000000372, 12.69999999999932], "viaSites": 82}, "BottomLayer": {"count": 3521, "boundsMm": [-12.920000000000229, 0.13999999999958845, -4.600000000000406, 4.699999999999491], "viaSites": 82}}}
+USER_BTN 3 ok
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["R8.2", "SW3.1", "SW3.2"], "reachable": {"TopLayer": {"count": 6255, "boundsMm": [-12.120000000000246, 0.3399999999995842, -5.600000000000385, 7.09999999999944], "viaSites": 75}, "Inner2": {"count": 35121, "boundsMm": [-17.04000000000014, -0.8600000000003902, -6.200000000000372, 12.69999999999932], "viaSites": 82}, "BottomLayer": {"count": 3521, "boundsMm": [-12.920000000000229, 0.13999999999958845, -4.600000000000406, 4.699999999999491], "viaSites": 82}}}
+USER_BTN 2 no path after 44897 nodes
+MCU_CON_TX 3 ok
+{"net": "MCU_CON_TX", "sourcePins": ["U1.70"], "targetPins": ["R15.1", "U4.5"], "reachable": {"TopLayer": {"count": 6277, "boundsMm": [-12.120000000000246, 0.3399999999995842, -5.600000000000385, 7.09999999999944], "viaSites": 75}, "Inner2": {"count": 35083, "boundsMm": [-17.04000000000014, -0.8600000000003902, -6.200000000000372, 12.69999999999932], "viaSites": 75}, "BottomLayer": {"count": 3465, "boundsMm": [-12.920000000000229, 0.13999999999958845, -4.600000000000406, 4.699999999999491], "viaSites": 75}}}
+MCU_CON_TX 2 no path after 44825 nodes
+SYS_EN 2 ok

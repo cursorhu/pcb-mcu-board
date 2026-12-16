@@ -1,0 +1,14 @@
+CP2102N-ground-escape 2.049
+CP2102N-unused-DCD 3.023
+CP2102N-ground-pad 2.608
+USB-ESD-power-escape 1.34
+U3-GND 1.095
+USB-DP-ESD-flow 2.299
+USB-DM-ESD-flow 2.299
+USB-DP-bridge 21.482
+Traceback (most recent call last):
+  File "/home/iauser/Documents/kane/pcb-mcu-board/scripts/build-revc-critical-routes.py", line 254, in <module>
+    route('USB-DM-bridge','USB_DM',1,5.5,'U3.1','U2.5')
+  File "/home/iauser/Documents/kane/pcb-mcu-board/scripts/build-revc-critical-routes.py", line 176, in route
+    raise ValueError(f'No local route: {name}')
+ValueError: No local route: USB-DM-bridge

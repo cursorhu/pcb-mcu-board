@@ -1,0 +1,10 @@
+{
+  "revision": "RevC",
+  "usbDifferentialTargetOhms": 90,
+  "nominalOuterReference": {"top": "Inner1", "bottom": "Inner2"},
+  "usbMainCoupledSectionMm": [-22.62, -17.13],
+  "usbPrimaryWidthMil": 6.65,
+  "usbLaunchWidthMil": 5.5,
+  "usbReturnStitchMaxDistanceMm": 1.5,
+  "fabricationGate": "Use the selected fabricator's 90 ohm stack-up and field-solved or coupon-verified geometry; nominal sizing is not release evidence."
+}

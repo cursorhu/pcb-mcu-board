@@ -31,64 +31,64 @@
         "name": "MCU Peripheral Board",
         "board": "973e915e3dc03620",
         "source": "",
-        "version": "1796887514692",
-        "updateTime": 1796887514692
+        "version": "1797404750006",
+        "updateTime": 1797404750006
       }
     },
     "sheets": {
       "88852289654435b6": {
         "uuid": "88852289654435b6",
-        "title": "P1",
+        "title": "MCU Clock Debug",
         "schematic_uuid": "9b1ef864e3e9bf8c",
         "zIndex": 1,
         "source": "",
-        "version": "1796886109401",
-        "updateTime": 1796886109401
+        "version": "1797403169410",
+        "updateTime": 1797403169410
       },
       "0c4b45e51b94865e": {
         "uuid": "0c4b45e51b94865e",
-        "title": "P2",
+        "title": "USB Console",
         "schematic_uuid": "9b1ef864e3e9bf8c",
         "zIndex": 2,
         "source": "",
-        "version": "1796815576812",
-        "updateTime": 1796815576812
+        "version": "1797403285962",
+        "updateTime": 1797403285962
       },
       "1c137eda970d2d24": {
         "uuid": "1c137eda970d2d24",
-        "title": "P3",
+        "title": "Power Tree",
         "schematic_uuid": "9b1ef864e3e9bf8c",
         "zIndex": 3,
         "source": "",
-        "version": "1796815578251",
-        "updateTime": 1796815578251
+        "version": "1797403292800",
+        "updateTime": 1797403292800
       },
       "69a845838e77b41d": {
         "uuid": "69a845838e77b41d",
-        "title": "P4",
+        "title": "CAN and LIN",
         "schematic_uuid": "9b1ef864e3e9bf8c",
         "zIndex": 4,
         "source": "",
-        "version": "1796815706992",
-        "updateTime": 1796815706992
+        "version": "1797403299573",
+        "updateTime": 1797403299573
       },
       "7fb9cbcac0222e84": {
         "uuid": "7fb9cbcac0222e84",
-        "title": "P5",
+        "title": "Peripheral Signals",
         "schematic_uuid": "9b1ef864e3e9bf8c",
         "zIndex": 5,
         "source": "",
-        "version": "1796886005530",
-        "updateTime": 1796886005530
+        "version": "1797404396974",
+        "updateTime": 1797404396974
       },
       "a62a886564f8dda5": {
         "uuid": "a62a886564f8dda5",
-        "title": "P6",
+        "title": "Expansion Headers",
         "schematic_uuid": "9b1ef864e3e9bf8c",
         "zIndex": 6,
         "source": "",
-        "version": "1796887514692",
-        "updateTime": 1796887514692
+        "version": "1797404750006",
+        "updateTime": 1797404750006
       }
     },
     "pcbs": {
@@ -98,8 +98,8 @@
         "board": "973e915e3dc03620",
         "parent_uuid": "",
         "source": "",
-        "version": "1796897125225",
-        "updateTime": 1796897125225
+        "version": "1797405339377",
+        "updateTime": 1797405339377
       }
     },
     "panels": {

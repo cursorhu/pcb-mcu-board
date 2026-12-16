@@ -1,0 +1,15 @@
+{
+  "revision": "RevC",
+  "purpose": "Project engineering review triggers; manufacturer limits remain in fabrication-rules.json",
+  "minimumTrackWidthMm": 0.1397,
+  "shortSegmentReviewMm": 0.2,
+  "pointToPointDetourReviewRatio": 1.8,
+  "pointToPointViaReviewCount": 2,
+  "criticalReturnViaReviewDistanceMm": 2.0,
+  "referencePlaneGeometryReviewRequired": true,
+  "criticalNetPattern": "USB_D[PM]|SPI_SCK|SWCLK|OSC_|CAN_[HL]$",
+  "powerAndPlaneNets": ["GND", "+3V3", "+5V_SYS", "+5V_DUT", "VBUS_USB", "USB_3V3", "VDDA_3V3", "VREF_3V3", "LIN_VSUP", "LIN_12V_IN", "BUCK_SW", "BUCK_VOS"],
+  "nativeVerificationRequired": true,
+  "humanVisualReviewRequired": true,
+  "fabricatorStackupConfirmationRequired": true
+}

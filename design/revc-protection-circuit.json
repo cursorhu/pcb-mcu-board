@@ -1,0 +1,39 @@
+{
+  "sheet": "P7",
+  "title": "USB-C / LIN INPUT PROTECTION",
+  "usbPortsToRename": ["2581c1bc35a7ece2", "027442534da22845"],
+  "linPortToRename": "76ab5a9833e7d402",
+  "rdReplacement": "C313783",
+  "devices": [
+    ["U10", "C2155767", 380, 840, {"8":"VBUS_RAW","9":"VBUS_RAW","10":"USB_EF_UV","12":"USB_EF_OV","13":"USB_EF_MODE","15":"USB_EF_RTN","17":"GND","19":"USB_EF_ILIM","20":"USB_EF_SLEW","23":"VBUS_USB","24":"VBUS_USB","25":"USB_EF_RTN"}],
+    ["D8", "C135061", 300, 650, {"1":"VBUS_RAW","2":"GND"}],
+    ["D9", "C20345401", 415, 230, {"1":"USB_CC1","2":"USB_CC2","3":"GND"}],
+    ["C30", "C1591", 545, 650, {"1":"VBUS_RAW","2":"GND"}],
+    ["C31", "C1589", 545, 295, {"1":"USB_EF_SLEW","2":"USB_EF_RTN"}],
+    ["R41", "C861352", 300, 575, {"1":"VBUS_RAW","2":"USB_EF_OV"}],
+    ["R42", "C95204", 545, 575, {"1":"USB_EF_OV","2":"USB_EF_RTN"}],
+    ["R43", "C23352", 300, 505, {"1":"VBUS_RAW","2":"USB_EF_UV"}],
+    ["R44", "C95204", 545, 505, {"1":"USB_EF_UV","2":"USB_EF_RTN"}],
+    ["R45", "C23352", 300, 435, {"1":"USB_EF_ILIM","2":"USB_EF_RTN"}],
+    ["R46", "C23048", 545, 435, {"1":"USB_EF_MODE","2":"USB_EF_RTN"}],
+    ["U11", "C2155767", 1110, 840, {"8":"LIN_12V_IN","9":"LIN_12V_IN","10":"LIN_EF_UV","12":"LIN_EF_OV","13":"LIN_EF_MODE","15":"LIN_EF_RTN","17":"GND","19":"LIN_EF_ILIM","20":"LIN_EF_SLEW","23":"LIN_FUSED","24":"LIN_FUSED","25":"LIN_EF_RTN"}],
+    ["D10", "C135061", 1030, 650, {"1":"LIN_12V_IN","2":"GND"}],
+    ["C32", "C1591", 1275, 650, {"1":"LIN_12V_IN","2":"GND"}],
+    ["C33", "C1589", 1275, 295, {"1":"LIN_EF_SLEW","2":"LIN_EF_RTN"}],
+    ["R47", "C22807", 1030, 575, {"1":"LIN_12V_IN","2":"LIN_EF_OV"}],
+    ["R48", "C95204", 1275, 575, {"1":"LIN_EF_OV","2":"LIN_EF_RTN"}],
+    ["R49", "C23184", 1030, 505, {"1":"LIN_12V_IN","2":"LIN_EF_UV"}],
+    ["R50", "C95204", 1275, 505, {"1":"LIN_EF_UV","2":"LIN_EF_RTN"}],
+    ["R51", "C25806", 1030, 435, {"1":"LIN_EF_ILIM","2":"LIN_EF_RTN"}],
+    ["R52", "C23048", 1275, 435, {"1":"LIN_EF_MODE","2":"LIN_EF_RTN"}]
+  ],
+  "notes": [
+    [180, 1000, "USB-C VBUS and CC"],
+    [910, 1000, "LIN 9-16 V bench supply"],
+    [180, 345, "CC: two independent 5.1 k Rd at J3; no USB-PD or EPR"],
+    [910, 345, "J7.3 protected sense only; do not drive externally"],
+    [180, 160, "U10/U11 RTN and EP are isolated from PCB GND. Overload latch: remove input to reset."],
+    [180, 130, "D8/D10 protect raw input transients; eFuses switch off sustained overvoltage."],
+    [180, 100, "System ESD and hot-plug peak require first-article verification."]
+  ]
+}

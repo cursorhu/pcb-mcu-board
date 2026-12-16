@@ -1,0 +1,1 @@
+{"ok":false,"error":{"code":"EXECUTION_ERROR","message":"PCB not closed; ratlines remain enabled (page=1, DRC=44, failed=0)","cause":{"name":"Error"}}}

@@ -1,0 +1,191 @@
+{
+  "base": "output/revc-routing-standard/mixed.dsn",
+  "session": "output/revc-routing-last/route.ses",
+  "sourceSha256": "7bf9df1b4df6f7dbf891cdeffb32eff10db6905163a691253b3ca33f88b36ee5",
+  "resultSha256": "b198f95caebf5e458ebae2edc1f100bd7f501cb059fc06b0adf96a89a54546d1",
+  "movableWires": 345,
+  "movableVias": 125,
+  "droppedNets": [
+    "GND",
+    "VBUS_USB",
+    "USB_3V3"
+  ],
+  "rejectedVias": [
+    {
+      "net": "+3V3",
+      "padstack": "via0",
+      "x": 486.534,
+      "y": 765.352,
+      "type": null
+    },
+    {
+      "net": "+3V3",
+      "padstack": "via0",
+      "x": 927.102,
+      "y": 1106.237,
+      "type": null
+    },
+    {
+      "net": "+3V3",
+      "padstack": "via0",
+      "x": 1381.811,
+      "y": 835.7810000000001,
+      "type": null
+    },
+    {
+      "net": "+3V3",
+      "padstack": "via0",
+      "x": 1320.945,
+      "y": 969.0120000000001,
+      "type": null
+    },
+    {
+      "net": "NRST",
+      "padstack": "via0",
+      "x": 494.301,
+      "y": 515.692,
+      "type": null
+    },
+    {
+      "net": "NRST",
+      "padstack": "via0",
+      "x": 1021.075,
+      "y": 1226.895,
+      "type": null
+    },
+    {
+      "net": "+5V_SYS",
+      "padstack": "via0",
+      "x": 267.023,
+      "y": 875.98,
+      "type": null
+    },
+    {
+      "net": "+5V_SYS",
+      "padstack": "via0",
+      "x": 1109.919,
+      "y": 524.564,
+      "type": null
+    },
+    {
+      "net": "LIN_VSUP",
+      "padstack": "via0",
+      "x": 1508.54,
+      "y": 503.471,
+      "type": null
+    },
+    {
+      "net": "LED_A",
+      "padstack": "via0",
+      "x": 1746.304,
+      "y": 1169.026,
+      "type": null
+    },
+    {
+      "net": "JTDI",
+      "padstack": "via0",
+      "x": 485.003,
+      "y": 443.378,
+      "type": null
+    },
+    {
+      "net": "SWCLK_TCK",
+      "padstack": "via0",
+      "x": 379.13,
+      "y": 432.92,
+      "type": null
+    },
+    {
+      "net": "SWDIO_TMS",
+      "padstack": "via0",
+      "x": 684.684,
+      "y": 952.798,
+      "type": null
+    },
+    {
+      "net": "BOOT0",
+      "padstack": "via0",
+      "x": 566.107,
+      "y": 580.932,
+      "type": null
+    },
+    {
+      "net": "BOOT0",
+      "padstack": "via0",
+      "x": 736.22,
+      "y": 1154.53,
+      "type": null
+    },
+    {
+      "net": "USER_BTN",
+      "padstack": "via0",
+      "x": 1353.849,
+      "y": 1098.667,
+      "type": null
+    },
+    {
+      "net": "USER_BTN",
+      "padstack": "via0",
+      "x": 866.14,
+      "y": 977.578,
+      "type": null
+    },
+    {
+      "net": "DUT_ILIM",
+      "padstack": "via0",
+      "x": 1174.724,
+      "y": 568.339,
+      "type": null
+    },
+    {
+      "net": "DUT_FAULT_N",
+      "padstack": "via0",
+      "x": 1155.0040000000001,
+      "y": 617.4540000000001,
+      "type": null
+    },
+    {
+      "net": "SPI_SCK",
+      "padstack": "via0",
+      "x": 1476.412,
+      "y": 730.061,
+      "type": null
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "padstack": "via0",
+      "x": 565.716,
+      "y": 501.97,
+      "type": null
+    },
+    {
+      "net": "I2C_SDA",
+      "padstack": "via0",
+      "x": 715.107,
+      "y": 590.5500000000001,
+      "type": null
+    },
+    {
+      "net": "CAN_TX",
+      "padstack": "via0",
+      "x": 1401.38,
+      "y": 1165.3500000000001,
+      "type": null
+    },
+    {
+      "net": "MCU_CON_RX",
+      "padstack": "via0",
+      "x": 701.796,
+      "y": 978.6220000000001,
+      "type": null
+    },
+    {
+      "net": "PWR_LED_A",
+      "padstack": "via0",
+      "x": 1684.7630000000001,
+      "y": 1215.9750000000001,
+      "type": null
+    }
+  ],
+  "fixedCopperPolicy": "Current native seed retained; only ordinary normal session copper appended"
+}

@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "case": "collinear_subdivision",
+      "passed": true,
+      "checks": [],
+      "exitCode": 0
+    },
+    {
+      "case": "short_zigzag",
+      "passed": true,
+      "checks": [
+        "short_zigzag_segment"
+      ],
+      "exitCode": 0
+    },
+    {
+      "case": "acute_joint",
+      "passed": true,
+      "checks": [
+        "acute_two_segment_joint"
+      ],
+      "exitCode": 0
+    },
+    {
+      "case": "fabrication_width",
+      "passed": true,
+      "checks": [
+        "track_below_fabrication_width"
+      ],
+      "exitCode": 1
+    }
+  ]
+}

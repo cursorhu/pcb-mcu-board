@@ -1,0 +1,24 @@
+{
+  "options": {
+    "state": "output/revc-final-closure/native-cli/current/state.json",
+    "template": "output/revc-final-closure/native-cli/usb-mcu-fixed-seed/native-base.ses",
+    "destination": "output/revc-final-closure/native-cli/usb-mcu-fixed-seed/usb-active-restore.ses",
+    "replace_session": null,
+    "replace_net": [],
+    "select_net": [
+      "USB_ACTIVE"
+    ],
+    "copper_type": "protect"
+  },
+  "selectedNets": [
+    "USB_ACTIVE"
+  ],
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/revc-final-closure/native-cli/current/state.json": "163e4d96643b91ebc516b1905bf01d50bf97f5c6d12079da8f7d2d20f5c9e92d",
+    "output/revc-final-closure/native-cli/usb-mcu-fixed-seed/native-base.ses": "8903881a001444c02130bd795e370482cab267534e9e0900146ecaee7b6d3cb4",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/native-revc-session.py": "9b0212bc3a0bef749aa4c01e0862aa9d6a1ce99c8e8e0910ada7e5ee47bf6832"
+  },
+  "sha256": "5a0cf431fb282c654a4135fb99a91d9f3284cc7c1c532a0fa408fc66e0ea446c"
+}

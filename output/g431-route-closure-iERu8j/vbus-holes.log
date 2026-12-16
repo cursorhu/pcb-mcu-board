@@ -1,0 +1,12 @@
+{"net": "VBUS_USB", "sourcePins": ["R11.1"], "targetPins": ["C13.1", "C14.1", "J3.B4A9", "U2.7", "U3.5", "U5.1"], "reachable": {"TopLayer": {"count": 947, "boundsMm": [-5.800000000000381, 6.059999999999462, -3.880000000000422, 7.659999999999428], "viaSites": 0}}}
+{"net": "VBUS_USB", "sourcePins": ["R11.1"], "targetPins": ["C13.1", "C14.1", "J3.B4A9", "U2.7", "U3.5", "U5.1"], "reachable": {"TopLayer": {"count": 947, "boundsMm": [-5.800000000000381, 6.059999999999462, -3.880000000000422, 7.659999999999428], "viaSites": 0}}}
+{"net": "VBUS_USB", "sourcePins": ["C18.1"], "targetPins": ["C13.1", "C14.1", "J3.B4A9", "U2.7", "U3.5", "U5.1"], "reachable": {"BottomLayer": {"count": 1146, "boundsMm": [-13.400000000000219, -1.2600000000003817, -10.08000000000029, 0.6999999999995765], "viaSites": 0}}}
+{"net": "VBUS_USB", "sourcePins": ["C18.1"], "targetPins": ["C13.1", "C14.1", "J3.B4A9", "U2.7", "U3.5", "U5.1"], "reachable": {"BottomLayer": {"count": 1146, "boundsMm": [-13.400000000000219, -1.2600000000003817, -10.08000000000029, 0.6999999999995765], "viaSites": 0}}}
+{"net": "VBUS_USB", "sourcePins": ["J3.A4B9"], "targetPins": ["C13.1", "C14.1", "J3.B4A9", "U2.7", "U3.5", "U5.1"], "reachable": {"TopLayer": {"count": 644, "boundsMm": [-19.080000000000098, 10.459999999999368, -16.760000000000147, 11.459999999999347], "viaSites": 0}}}
+VBUS_USB 4 ok
+ripup VBUS_USB ['USB_CC1']
+{"net": "VBUS_USB", "sourcePins": ["R11.1"], "targetPins": ["C13.1", "C14.1", "J3.B4A9", "J3.A4B9", "U2.7", "U3.5", "U5.1"], "reachable": {"TopLayer": {"count": 947, "boundsMm": [-5.800000000000381, 6.059999999999462, -3.880000000000422, 7.659999999999428], "viaSites": 0}}}
+{"net": "VBUS_USB", "sourcePins": ["R11.1"], "targetPins": ["C13.1", "C14.1", "J3.B4A9", "J3.A4B9", "U2.7", "U3.5", "U5.1"], "reachable": {"TopLayer": {"count": 947, "boundsMm": [-5.800000000000381, 6.059999999999462, -3.880000000000422, 7.659999999999428], "viaSites": 0}}}
+{"net": "VBUS_USB", "sourcePins": ["C18.1"], "targetPins": ["C13.1", "C14.1", "J3.B4A9", "J3.A4B9", "U2.7", "U3.5", "U5.1"], "reachable": {"BottomLayer": {"count": 1146, "boundsMm": [-13.400000000000219, -1.2600000000003817, -10.08000000000029, 0.6999999999995765], "viaSites": 0}}}
+{"net": "VBUS_USB", "sourcePins": ["C18.1"], "targetPins": ["C13.1", "C14.1", "J3.B4A9", "J3.A4B9", "U2.7", "U3.5", "U5.1"], "reachable": {"BottomLayer": {"count": 1146, "boundsMm": [-13.400000000000219, -1.2600000000003817, -10.08000000000029, 0.6999999999995765], "viaSites": 0}}}
+VBUS_USB 3 no path after 1146 nodes

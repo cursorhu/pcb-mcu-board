@@ -1,0 +1,51 @@
+{
+  "passed": false,
+  "session": "output/g431-escape-first-Db8Dpq/j3-b7-seed.ses",
+  "wires": 1723,
+  "vias": 209,
+  "issueCounts": {
+    "foreign_copper_clearance": 2
+  },
+  "issues": [
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1616,
+      "secondKind": "via",
+      "second": 198,
+      "net": "USB_DM",
+      "otherNet": "USB_DP",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.105233,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1617,
+      "secondKind": "via",
+      "second": 198,
+      "net": "USB_DM",
+      "otherNet": "USB_DP",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.084938,
+      "requiredMm": 0.1524
+    }
+  ],
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/g431-escape-first-Db8Dpq/j3-b7-seed.ses": "c099cb6ce5223ede3746bea3d959ddd220ece9e3a07c5b33f5ad6b1982d9d3af",
+    "reports/revc-board-model.json": "f5ca3689d215c88bec28a9c4e55d33079f9e3e38722dbbef2b0bf2ec46f13224",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "2ee947d83883b924d4244ef4c634008ff14a236000e5989d3b3b6353832300a9",
+    "reports/g431-current-native-state.json": "c07ae49071b440be02fb97a9cb8ec3d7e21675cd177cef5a81b13df05778c2cd",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "c9c07e1ab0256ac7e2adea8f3c57f3ff21e1b4c7b6d9021ea3fcb04f53334c34"
+  }
+}

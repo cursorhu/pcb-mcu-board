@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "session": "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-fanout-XCO605/main.ses",
+  "wires": 1735,
+  "vias": 211,
+  "issueCounts": {},
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-fanout-XCO605/main.ses": "35d4ee050533854ea8f8ac5a24562e2dd94d41d8eddac676097bcefff1108bcc",
+    "reports/revc-board-model.json": "da82c3b59df6ef0e762b69ece4a2af1ea4bc691b0171506b3ef3fb46acb79be6",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "8c8a850bab536a0dd4f9af9f45c2b4f39fcf3a33306a299a93daa488ce9f5cca",
+    "reports/g431-current-native-state.json": "6b79e19a0ae94a4e74e06fcf07cd7043964b5a437cfc7c61e1a1d01681b86228",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "62dbdf9698b25010deca3cdc26a9b0b2caa188005a2d5fe1db5944e4a58de08d"
+  }
+}

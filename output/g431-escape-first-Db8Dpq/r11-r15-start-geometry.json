@@ -1,0 +1,51 @@
+{
+  "passed": false,
+  "session": "output/g431-escape-first-Db8Dpq/main.ses",
+  "wires": 1733,
+  "vias": 210,
+  "issueCounts": {
+    "foreign_copper_clearance": 2
+  },
+  "issues": [
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 673,
+      "secondKind": "pad",
+      "second": "R11.2",
+      "net": "GND",
+      "otherNet": "USB_VBUS_SENSE",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1223,
+      "secondKind": "pad",
+      "second": "R11.1",
+      "net": "MCU_CON_TX",
+      "otherNet": "VBUS_USB",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    }
+  ],
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/g431-escape-first-Db8Dpq/main.ses": "189e0aaf1d4aae2c3d25df124ff61db3277c0fbaad88e32bb6cfbbdfd5607bbb",
+    "output/g431-escape-first-Db8Dpq/r11-r15-swap-model.json": "e0733101f2455cd9abf9361bd7d0b94cc0ee57291bab9e5c81f12bd87fb1efdd",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "5b32541c7e0e1bcea79bd91c1b4b83e678e4bb0d2bcfb99c18db81204562eed1",
+    "reports/g431-current-native-state.json": "c64ba6a322691d0c9eabd432adbbb86fc51737424f62b4ce731233b4cca76d52",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "62dbdf9698b25010deca3cdc26a9b0b2caa188005a2d5fe1db5944e4a58de08d"
+  }
+}

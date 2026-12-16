@@ -1,0 +1,38 @@
+USER_BTN 2 ok
+USB_RST_N 2 ok
+ripup USB_RST_N ['BOOT0', 'GPIO_PC10', 'GPIO_PD2', 'MCU_CON_TX', 'SPI_MOSI', 'USB_ACTIVE', 'USB_VBUS_SENSE']
+MCU_CON_TX 3 ok
+MCU_CON_TX 2 ok
+SYS_FAULT_N 2 ok
+ripup SYS_FAULT_N ['BOOT0', 'CAN_TX', 'CP_TX', 'GPIO_PD7', 'MCU_CON_TX', 'STATUS_LED', 'SWCLK_TCK']
+SPI_SCK 2 ok
+ripup SPI_SCK ['GPIO_PE7', 'GPIO_PE8', 'GPIO_PE9', 'LIN_EN', 'SPI_MOSI_MCU']
+UART_RTS 2 ok
+ripup UART_RTS ['GPIO_PB9', 'I2C_SDA', 'NRST', 'SYS_EN', 'UART_CTS', 'USB_ACTIVE']
+UART_RTS_MCU 2 ok
+ripup UART_RTS_MCU ['NRST', 'UART_TX_MCU']
+GPIO_PC12 2 no path after 83 nodes
+GPIO_PC11 2 no path after 50 nodes
+GPIO_PA11 2 ok
+MCU_CON_RX 2 no path after 572058 nodes
+GPIO_PC7 2 no path after 63 nodes
+GPIO_PC6 2 no path after 59 nodes
+GPIO_PB10 2 ok
+ripup GPIO_PB10 ['GPIO_PE14']
+GPIO_PE13 2 ok
+GPIO_PE11 2 ok
+GPIO_PE10 2 no path after 45 nodes
+GPIO_PC4 2 ok
+ripup GPIO_PC4 ['DUT_FAULT_N', 'DUT_ILIM', 'SPI_MOSI_MCU']
+CP_RX 2 ok
+ripup CP_RX ['CP_TX', 'MCU_CON_TX', 'SWDIO_TMS', 'USB_ACTIVE']
+USB_VBUS_SENSE 2 no path after 69 nodes
+SPI_MOSI 2 ok
+BOOT0 3 ok
+BOOT0 2 ok
+USB_ACTIVE 4 ok
+USB_ACTIVE 2 ok
+GPIO_PC10 2 ok
+ripup GPIO_PC10 ['CAN_TX', 'GPIO_PA12', 'GPIO_PD2', 'NRST', 'USB_ACTIVE']
+GPIO_PD2 2 ok
+ripup GPIO_PD2 ['CAN_STB', 'GPIO_PB11', 'GPIO_PE12', 'GPIO_PE14', 'LIN_TX', 'PWR_LED_A', 'SPI_MOSI', 'STATUS_LED']

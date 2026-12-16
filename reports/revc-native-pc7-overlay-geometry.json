@@ -1,0 +1,166 @@
+{
+  "passed": false,
+  "session": "output/revc-native-pc7-overlay/route.ses",
+  "wires": 3114,
+  "vias": 219,
+  "issueCounts": {
+    "foreign_copper_clearance": 10
+  },
+  "issues": [
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1057,
+      "secondKind": "via",
+      "second": 104,
+      "net": "GPIO_PC12",
+      "otherNet": "GPIO_PC7",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1058,
+      "secondKind": "via",
+      "second": 104,
+      "net": "GPIO_PC12",
+      "otherNet": "GPIO_PC7",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1059,
+      "secondKind": "via",
+      "second": 104,
+      "net": "GPIO_PC12",
+      "otherNet": "GPIO_PC7",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1060,
+      "secondKind": "via",
+      "second": 104,
+      "net": "GPIO_PC12",
+      "otherNet": "GPIO_PC7",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1061,
+      "secondKind": "via",
+      "second": 104,
+      "net": "GPIO_PC12",
+      "otherNet": "GPIO_PC7",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1062,
+      "secondKind": "via",
+      "second": 104,
+      "net": "GPIO_PC12",
+      "otherNet": "GPIO_PC7",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1063,
+      "secondKind": "via",
+      "second": 104,
+      "net": "GPIO_PC12",
+      "otherNet": "GPIO_PC7",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.023114,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1136,
+      "secondKind": "via",
+      "second": 105,
+      "net": "GPIO_PC8",
+      "otherNet": "GPIO_PC7",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 3010,
+      "secondKind": "via",
+      "second": 104,
+      "net": "USER_BTN",
+      "otherNet": "GPIO_PC7",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.114495,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "via",
+      "first": 104,
+      "secondKind": "via",
+      "second": 212,
+      "net": "GPIO_PC7",
+      "otherNet": "USER_BTN",
+      "layers": [
+        1,
+        2,
+        15,
+        16
+      ],
+      "actualMm": 0.090427,
+      "requiredMm": 0.1524
+    }
+  ],
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/revc-native-pc7-overlay/route.ses": "b9adb96ae5099b9e9ed8b78ccfc5d5a3f48e8002b7288786ecfa97161656395d",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "a6190e130266572054ff25608a985d975ba1705d9b3a52a109ba7ffa8e9d1838",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "9beda31dac69e0e356bc34c8cac6a46579bc360a42e49268a4f758ae96532eed",
+    "reports/revc-native-width-fixed-state.json": "aeaad4ac663d402575c81fb88d292b79110e343e69faa4e8eca9d50f37f644a5",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "835be5cc03f038ca72e8f7706f80acb9edcd360ffae40260d8ea98ccf2477d14"
+  }
+}

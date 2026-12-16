@@ -1,0 +1,67 @@
+(session route
+  (base_design route)
+  (placement
+    (resolution mil 1000)
+    (component u1
+      (place u1 0 0 front 0)
+    )
+  )
+  (was_is
+  )
+  (routes 
+    (resolution mil 1000)
+    (parser
+      (host_cad "EasyEDA Pro")
+      (host_version "4.1.126")
+    )
+    (library_out 
+      (padstack via0
+        (shape
+          (circle TopLayer 24000 0 0)
+        )
+        (shape
+          (circle Inner1 24000 0 0)
+        )
+        (shape
+          (circle Inner2 24000 0 0)
+        )
+        (shape
+          (circle BottomLayer 24000 0 0)
+        )
+      )
+    )
+    (network_out
+      (net "USB_ACTIVE"
+        (wire (path BottomLayer 6000 704700 1213600 687000 1231300) (type protect))
+        (wire (path BottomLayer 6000 687000 1231300 687000 1275600) (type protect))
+        (wire (path BottomLayer 6000 687000 1275600 660400 1302200) (type protect))
+        (wire (path BottomLayer 6000 490200 1360200 490200 1388800) (type protect))
+        (wire (path BottomLayer 6000 490200 1388800 464600 1414400) (type protect))
+        (wire (path BottomLayer 6000 290400 1378900 290400 1350400) (type protect))
+        (wire (path BottomLayer 6000 290400 1350400 250000 1310000) (type protect))
+        (wire (path BottomLayer 6000 93500 1219500 93500 891700) (type protect))
+        (wire (path BottomLayer 6000 93500 891700 35400 833700) (type protect))
+        (wire (path TopLayer 6000 35400 833700 21700 819900) (type protect))
+        (wire (path TopLayer 6000 21700 469500 66900 424200) (type protect))
+        (wire (path TopLayer 6000 66900 424200 78700 424200) (type protect))
+        (wire (path TopLayer 6000 78700 424200 122000 380900) (type protect))
+        (wire (path TopLayer 6000 122000 380900 122000 268700) (type protect))
+        (wire (path TopLayer 6000 265700 246100 269700 250000) (type protect))
+        (wire (path BottomLayer 6000 464600 1414400 325800 1414400) (type protect))
+        (wire (path BottomLayer 6000 325800 1414400 290400 1378900) (type protect))
+        (wire (path BottomLayer 6000 250000 1310000 184100 1310000) (type protect))
+        (wire (path BottomLayer 6000 184100 1310000 93500 1219500) (type protect))
+        (wire (path TopLayer 6000 21700 819900 21700 469500) (type protect))
+        (wire (path TopLayer 6000 122000 268700 144700 246100) (type protect))
+        (wire (path TopLayer 6000 144700 246100 265700 246100) (type protect))
+        (wire (path BottomLayer 6000 502201 1348199 490200 1360200) (type protect))
+        (wire (path BottomLayer 5500 574729 1302200 558071 1302200) (type protect))
+        (wire (path BottomLayer 6000 574729 1302200 660400 1302200) (type protect))
+        (wire (path BottomLayer 5500 533465 1326772 558071 1302165) (type protect))
+        (wire (path BottomLayer 5500 533465 1326772 523622 1326772) (type protect))
+        (wire (path BottomLayer 5500 523622 1326772 503937 1346457) (type protect))
+        (via via0 35400 833700 (type protect))
+      )
+    )
+  )
+)

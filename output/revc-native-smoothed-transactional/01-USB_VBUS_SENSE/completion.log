@@ -1,0 +1,17 @@
+USB_VBUS_SENSE 2 ok
+ripup USB_VBUS_SENSE ['CP_TX', 'MCU_CON_TX', 'SWDIO_TMS', 'USB_RST_N']
+SWDIO_TMS 2 ok
+ripup SWDIO_TMS ['CP_TX', 'GPIO_PD2', 'MCU_CON_TX']
+USB_RST_N 2 ok
+ripup USB_RST_N ['CP_RX']
+MCU_CON_TX 3 ok
+CP_TX 3 no legal grid terminal
+GPIO_PD2 2 ok
+CP_RX 2 ok
+ripup CP_RX ['CP_TX', 'GPIO_PC10', 'MCU_CON_TX', 'SWDIO_TMS']
+GPIO_PC10 2 ok
+ripup GPIO_PC10 ['CP_RX']
+SWDIO_TMS 2 ok
+MCU_CON_TX 2 ok
+CP_TX 3 no legal grid terminal
+CP_RX 2 ok

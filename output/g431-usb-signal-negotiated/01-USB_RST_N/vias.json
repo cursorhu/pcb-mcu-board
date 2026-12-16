@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "session": "output/g431-usb-signal-negotiated/01-USB_RST_N/route.ses",
+  "viaCount": 201,
+  "issues": [],
+  "minimumClearance": {
+    "via": 122,
+    "net": "NRST",
+    "pad": "C12.1",
+    "copperToPadMm": 0.05119,
+    "holeToPadMm": 0.20359
+  },
+  "drillMapping": "via0 requires 24mil copper / 12mil drill; actual native imported dimensions remain mandatory",
+  "sourceHashes": {
+    "output/g431-usb-signal-negotiated/01-USB_RST_N/route.ses": "917a3e4faf6b7f28d97134cf5093fc6c16910727c62d95f294f83724ab1df564",
+    "reports/revc-board-model.json": "69c29878f55fdd6aa253c9a56d43f3b05ac5106b0ba7364a59c93196340aa2e6",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37"
+  }
+}

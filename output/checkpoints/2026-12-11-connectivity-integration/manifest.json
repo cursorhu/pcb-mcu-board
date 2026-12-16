@@ -1,0 +1,13 @@
+{
+  "mcu-peripheral-test-board/eprj3-intro.md": "562c143f175d6d8f86f9566f28444a5154caa9d4c01ee4d57eea092910486c5f",
+  "mcu-peripheral-test-board/MCU Peripheral Test Board.eprj3": "a81ba29e1bb1d76ba3b999f8d305a70477faaffe2bfb6f211b30a4d2a2ec05b9",
+  "mcu-peripheral-test-board/panel/Panel1.epan2": "e0035aa1c6a11fb88d484b7e1f77fc89603655fe2076cc987227ceed6e674cbd",
+  "mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "0ed20815ad6919e32d6ccebc07f34a47c54e12924a8032c33ad8b2991b63c91b",
+  "mcu-peripheral-test-board/sch/MCU Peripheral Board/P3.esch2": "a9d3681705980459b84aac40c3c52fb7e11ede82e0d565105b10fec6a794ebf0",
+  "mcu-peripheral-test-board/sch/MCU Peripheral Board/P4.esch2": "1f284c8a54473d8fc356fe08e08e11743880ea4d491fa1054722249fe222922a",
+  "mcu-peripheral-test-board/sch/MCU Peripheral Board/P1.esch2": "8b29d5b5db74d646dd32317888de1988b55368f45b815eaa85c61acda8d04be3",
+  "mcu-peripheral-test-board/sch/MCU Peripheral Board/MCU Peripheral Board.ecfg": "3d4248eef6c96dd970fdb3a7698af5783d421245de4ba7f8c952b1f81b9217ed",
+  "mcu-peripheral-test-board/sch/MCU Peripheral Board/P6.esch2": "6d3ec12fd9e8460498a259438f10472842b556835cf6c919e790bea49055dba6",
+  "mcu-peripheral-test-board/sch/MCU Peripheral Board/P2.esch2": "5213872fec97ecc223174ec1df3c9a80a3b4a5c0b52d1630532314a525b464c9",
+  "mcu-peripheral-test-board/sch/MCU Peripheral Board/P5.esch2": "3bb3af6c9fe6d53040169f7fbbf68ec9951fda98e23624bb73f03f76dad7a625"
+}

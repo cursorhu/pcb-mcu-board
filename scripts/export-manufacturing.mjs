@@ -1,11 +1,13 @@
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 
-const prefix = 'MCU_RevB_REVIEW_ONLY';
-const outDir = resolve('output/manufacturing-review');
+const revision = JSON.parse(readFileSync('design/board-design.json','utf8')).revision;
+if (!/^Rev[A-Z][0-9]*$/.test(revision)) throw new Error('Unsupported manufacturing revision');
+const prefix = `MCU_${revision}_REVIEW_ONLY`;
+const outDir = resolve(process.env.EDA_FAB_OUTPUT ?? 'output/manufacturing-review');
 mkdirSync(outDir, { recursive:true });
 const files = [];
 function invoke(argumentFile, argumentsObject) {
@@ -18,7 +20,9 @@ function invoke(argumentFile, argumentsObject) {
   if (!result.ok) throw new Error(`Fabrication invocation failed: ${argumentsObject.kind}`);
   return result.value;
 }
-for (const [kind, suffix] of [['gerber','Gerber.zip'], ['bom','BOM.csv'], ['cpl','CPL.csv'], ['ibom','iBOM.html']]) {
+const artifacts = [['gerber','Gerber.zip'], ['bom','BOM.csv'], ['cpl','CPL.csv']];
+if (process.env.EDA_EXPORT_IBOM !== '0') artifacts.push(['ibom','iBOM.html']);
+for (const [kind, suffix] of artifacts) {
   const argumentFile = join(tmpdir(), `mcu-fab-${process.pid}-${kind}.json`);
   const staged = invoke(argumentFile,{kind,prefix});
   if (staged.kind !== kind || !staged.staged || !staged.size) throw new Error(`Export failed: ${kind}`);

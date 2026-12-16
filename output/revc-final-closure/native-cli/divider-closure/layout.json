@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-15",
+  "revision": "RevC",
+  "passed": true,
+  "issues": [],
+  "checkedComponents": 100,
+  "checkedPins": 462,
+  "boardSizeMm": [
+    48,
+    39
+  ],
+  "headerArrangement": "two centrally symmetric 2x15 GPIO headers and one left-edge 2x6 peripheral header",
+  "headers": {
+    "J11": {
+      "xMm": 0.0,
+      "yMm": 16.56,
+      "rotation": 180,
+      "pins": 30
+    },
+    "J12": {
+      "xMm": 0.0,
+      "yMm": -16.56,
+      "rotation": 0,
+      "pins": 30
+    },
+    "J13": {
+      "xMm": -21.17,
+      "yMm": -5.9,
+      "rotation": -90.00000000000001,
+      "pins": 12
+    }
+  },
+  "gpioCount": 54,
+  "canLinPorts": [
+    "J5",
+    "J7"
+  ],
+  "buttonRowY": 12.04999876,
+  "minimumPadCopperEdge": {
+    "reference": "J3",
+    "pin": "2",
+    "clearanceMm": 0.3259
+  },
+  "nativeDrcCounts": {
+    "No Connection": 16
+  },
+  "componentEnvelopeOverlaps": [],
+  "routingCompleted": false,
+  "humanVisualReview": "pending_required_before_fabrication",
+  "sourceHashes": {
+    "output/revc-final-closure/native-cli/divider-closure/model.json": "6e6c8102db8fd44e16cb67511b50795ec5d62ce7b8e29e4ae745b38898d331d7",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "a66d484d50e154191f3305a5ccd1fd3b8a3669c74cde374343ef14cea962b023",
+    "output/revc-final-closure/native-cli/divider-closure/state.json": "74da36f2914e9d98eea4b76acba150762c4be713b73e38c5e46c26cbde70a76a",
+    "design/board-design.json": "4ea02f35ca0d0c0e4907835d6647028fda67064bec88eafbe9a229decbf6f59f"
+  }
+}

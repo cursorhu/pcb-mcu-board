@@ -1,5 +1,7 @@
 const tab = await eda.dmt_EditorControl.openDocument('d8438260eac7ffc6');
 if (!await eda.dmt_EditorControl.waitForDocumentReady(tab, 30000)) throw new Error('PCB unavailable');
+const projectId = (await eda.dmt_Project.getCurrentProjectInfo())?.uuid;
+if (!projectId) throw new Error('PCB project unavailable');
 const lines = await eda.pcb_PrimitiveLine.getAll();
 const vias = await eda.pcb_PrimitiveVia.getAll();
 const arcs = await eda.pcb_PrimitiveArc.getAll();
@@ -13,7 +15,7 @@ for (const pour of await eda.pcb_PrimitivePour.getAll()) {
 }
 const drc = await eda.pcb_Drc.checkDetailed({includeGroups:true});
 await eda.pcb_Document.save();
-const persist = await eda.sch_SourceDocument.waitForPersistReady({projectId:'ad395ee9ae9d921754318377aadfd6fb2fd4b11ac6f386887febb6194c9d6bbe',timeoutMs:60000});
+const persist = await eda.sch_SourceDocument.waitForPersistReady({projectId,timeoutMs:60000});
 if (!persist.ok) throw new Error('PCB check persistence failed');
 return {
   unit:'mil',

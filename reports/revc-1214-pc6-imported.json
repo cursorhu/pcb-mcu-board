@@ -1,0 +1,1 @@
+{"ok":true,"value":{"nets":["GPIO_PC12","GPIO_PC6","GPIO_PC8","GPIO_PC9","MCU_CON_RX","MCU_CON_TX","USER_BTN"],"deleted":{"lines":238,"vias":16},"imported":true,"persist":{"ok":true,"value":{"waitedMs":0,"pendingDocs":[]}}},"logs":[],"durationMs":945}

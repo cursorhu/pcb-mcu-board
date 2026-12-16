@@ -1,0 +1,13 @@
+{
+  "place": {
+    "R11": [-11.4,1.65,0,1],
+    "R12": [-10.75,4.45,270,1],
+    "R13": [-9.06,5.16,90,1],
+    "R14": [-5.28,9.62,270,1],
+    "R15": [-5.5,7.45,90,1],
+    "C15": [-13.0,4.38,90,1]
+  },
+  "drop": ["MCU_CON_TX", "USB_VBUS_SENSE", "USB_ACTIVE", "USB_RST_N", "USER_BTN"],
+  "remove": ["60a092709a068ee0","03a87e2f07bb9831","2080320002e485ad"],
+  "release": ["USER_BTN", "GPIO_PC5", "I2C_SDA", "I2C_SCL", "GPIO_PC10", "GPIO_PC11", "GND", "USB_3V3", "VBUS_USB"]
+}

@@ -1,0 +1,89 @@
+{
+  "results": [
+    {
+      "net": "GND",
+      "components": 19,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 18,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 16,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 15,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 14,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 13,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 12,
+      "message": "no path after 3624 nodes"
+    }
+  ],
+  "wires": 1805,
+  "vias": 224,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/g431-joint-CFO0ma/native.ses",
+    "analysis": "output/g431-close-1214/analysis/report.json",
+    "destination": "output/g431-joint-CFO0ma/ground.ses",
+    "negotiate": false,
+    "pitch": 0.044,
+    "net": [
+      "GND"
+    ],
+    "drop_normal_net": [],
+    "drop_net": [],
+    "iterations": 55,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": false,
+    "move_net": [],
+    "lock_net": [],
+    "native_rules_state": "output/g431-joint-CFO0ma/native-state.json",
+    "power_spec": "design/g431-power-pours.json",
+    "try_all_clusters": true,
+    "diagnostics": true,
+    "model": "output/g431-joint-CFO0ma/native-model.json",
+    "ground_backbone": true,
+    "ground_pours": "output/g431-joint-CFO0ma/native-pours.json",
+    "prune_orphans": false,
+    "signal_width_mm": 0.1524,
+    "grid_engine": "output/g431-joint-CFO0ma/grid.so",
+    "via_cost_mm": 2.75,
+    "move_window": null,
+    "connect_nearest": false,
+    "congestion_memory": false
+  },
+  "sourceHashes": {
+    "output/g431-joint-CFO0ma/native.ses": "f6689206b3f9506b3379040fc0b09b7b3f26dc3ac45bb4457be39fbe138d1e60",
+    "output/g431-close-1214/analysis/report.json": "0ae46c4b9e1464300ed4d27e735adfe2cc8084d2f359f68ee7b0c59d8f89c1ba",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-CFO0ma/complete-revc-session.py": "b19a58c0d197359741aab5edc9f94cc3fd6f48aab30b1458bded236ecbbd1ad5",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-CFO0ma/pcb_drill_geometry.py": "b20a067ef0869ea49daa29769ad3d405bcfb1a86c8775963da9c1ad3c7735d36",
+    "output/g431-joint-CFO0ma/native-model.json": "a5569295fd937c4a4565c1524d186e1b1cc8bacfff92ed5778fc314b9caebf02",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "output/g431-joint-CFO0ma/native-state.json": "f8264513c201df4a38f1f243762f2d6d7df28d323ebe761dbe51dc7c2749fe8a",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "8c8a850bab536a0dd4f9af9f45c2b4f39fcf3a33306a299a93daa488ce9f5cca"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "b135557fc372df527ff652cb71430d26d06de0bdf01e0999bfb367ff5e38a161"
+}

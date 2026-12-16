@@ -1,0 +1,14 @@
+{
+  "source": "output/revc-mature-local-completion/route.ses",
+  "sourceSha256": "ee3f47a9a4de895c2652db6c8e13abb3bbef7f45360edf63eb91fe8c4f78021b",
+  "repairs": [
+    {
+      "via": 148,
+      "net": "LIN_TX",
+      "status": "fixed_or_unqualified"
+    }
+  ],
+  "sessionSha256": "3e1298655a147c7ec929e0e3a632e263eb9f0d20535b9f86d735e1af47a3bf17",
+  "nativeImportPerformed": false,
+  "fabricationReleased": false
+}

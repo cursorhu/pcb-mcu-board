@@ -1,0 +1,21 @@
+Title:           Datasheet - STM32G474xB STM32G474xC STM32G474xE - Arm® Cortex®-M4 32b MCU+FPU, up to 512KB Flash, 170MHz / 213DMIPS, 128KB SRAM, Analog rich, Math accelerator, 184ps 12ch Hi-Res timer
+Subject:         The STM32G474xx devices are based on the high-performance Arm® Cortex®-M4 32-bit RISC core. They operate at a frequency of up to 170MHz. .
+Author:          STMICROELECTRONICS
+Creator:         C2 v4.2.0220 build 670 - c2_rendition_config : Techlit_Active
+Producer:        Acrobat Distiller 11.0 (Windows); modified using iText 2.1.7 by 1T3XT
+CreationDate:    Fri Oct 18 23:02:03 2019 CST
+ModDate:         Sat Jul  4 12:48:01 2020 CST
+Custom Metadata: yes
+Metadata Stream: yes
+Tagged:          yes
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           223
+Encrypted:       no
+Page size:       595 x 842 pts (A4)
+Page rot:        0
+File size:       2778166 bytes
+Optimized:       no
+PDF version:     1.3

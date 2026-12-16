@@ -1,0 +1,9 @@
+{"net": "MCU_CON_RX", "sourcePins": ["U4.6"], "targetPins": ["U1.71"], "reachable": {"BottomLayer": {"count": 3546, "boundsMm": [-10.549999999999816, 6.35000000000036, -4.649999999999732, 11.20000000000043], "viaSites": 0}}}
+MCU_CON_RX 2 no path after 3546 nodes
+MCU_CON_TX 2 ok
+{"net": "CP_TX", "sourcePins": ["U4.2"], "targetPins": ["U2.26"], "reachable": {"BottomLayer": {"count": 1786, "boundsMm": [-12.499999999999844, 9.500000000000405, -8.249999999999783, 12.00000000000044], "viaSites": 0}}}
+CP_TX 2 no path after 1786 nodes
+{"net": "CP_RX", "sourcePins": ["U4.3"], "targetPins": ["U2.25"], "reachable": {"BottomLayer": {"count": 1787, "boundsMm": [-12.499999999999844, 9.500000000000405, -8.249999999999783, 12.00000000000044], "viaSites": 0}}}
+CP_RX 2 no path after 1787 nodes
+{"net": "+3V3", "sourcePins": ["U4.8"], "targetPins": ["C1.1", "C2.1", "C3.1", "C4.1", "C5.1", "C6.1", "C11.1", "C17.1", "C22.1", "C23.1", "C27.1", "J1.1", "L1.2", "R1.1", "R4.1", "R6.2", "R8.1", "R18.2", "R19.2", "R22.2", "R23.2", "R26.2", "R37.1", "R38.1", "R39.1", "U6.6", "U8.5", "Y1.1", "Y1.4", "R40.1", "J11.2", "J12.2", "SW2.1", "SW2.2", "U1.100", "U1.75", "U1.64", "U1.49", "U1.24", "U1.6"], "reachable": {"BottomLayer": {"count": 3638, "boundsMm": [-10.549999999999816, 6.35000000000036, -4.649999999999732, 11.20000000000043], "viaSites": 0}}}
++3V3 2 no path after 3638 nodes

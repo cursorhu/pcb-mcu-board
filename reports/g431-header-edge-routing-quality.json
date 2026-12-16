@@ -1,0 +1,354 @@
+{
+  "revision": "RevC",
+  "candidate": "reports/g431-header-edge-native-state.json",
+  "reviewTriggers": {
+    "revision": "RevC",
+    "purpose": "Project engineering review triggers; manufacturer limits remain in fabrication-rules.json",
+    "minimumTrackWidthMm": 0.1397,
+    "shortSegmentReviewMm": 0.2,
+    "pointToPointDetourReviewRatio": 1.8,
+    "pointToPointViaReviewCount": 2,
+    "criticalReturnViaReviewDistanceMm": 2.0,
+    "referencePlaneGeometryReviewRequired": true,
+    "criticalNetPattern": "USB_D[PM]|SPI_SCK|SWCLK|OSC_|CAN_[HL]$",
+    "powerAndPlaneNets": [
+      "GND",
+      "+3V3",
+      "+5V_SYS",
+      "+5V_DUT",
+      "VBUS_USB",
+      "USB_3V3",
+      "VDDA_3V3",
+      "VREF_3V3",
+      "LIN_VSUP",
+      "LIN_12V_IN",
+      "BUCK_SW",
+      "BUCK_VOS"
+    ],
+    "nativeVerificationRequired": true,
+    "humanVisualReviewRequired": true,
+    "fabricatorStackupConfirmationRequired": true
+  },
+  "metrics": {
+    "totalLengthMm": 195.96,
+    "segments": 170,
+    "vias": 39
+  },
+  "analyzerMetrics": null,
+  "findings": [
+    {
+      "severity": "review",
+      "check": "acute_two_segment_joint",
+      "net": "+3V3",
+      "joints": [
+        {
+          "layer": 2,
+          "positionMm": [
+            -12.7,
+            6.0503
+          ],
+          "insideAngleDegrees": 45.0
+        },
+        {
+          "layer": 1,
+          "positionMm": [
+            -1.25,
+            -10.7
+          ],
+          "insideAngleDegrees": 73.6
+        },
+        {
+          "layer": 1,
+          "positionMm": [
+            -5.85,
+            4.15
+          ],
+          "insideAngleDegrees": 10.23
+        }
+      ]
+    },
+    {
+      "severity": "review",
+      "check": "acute_two_segment_joint",
+      "net": "GND",
+      "joints": [
+        {
+          "layer": 1,
+          "positionMm": [
+            -9.35,
+            0.6
+          ],
+          "insideAngleDegrees": 67.18
+        }
+      ]
+    },
+    {
+      "severity": "review",
+      "check": "acute_two_segment_joint",
+      "net": "HSE_CLK",
+      "joints": [
+        {
+          "layer": 2,
+          "positionMm": [
+            5.05,
+            -6.25
+          ],
+          "insideAngleDegrees": 43.08
+        }
+      ]
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "HSE_CLK",
+      "count": 1
+    },
+    {
+      "severity": "review",
+      "check": "point_to_point_detour",
+      "net": "HSE_CLK",
+      "ratio": 10.871
+    },
+    {
+      "severity": "review",
+      "check": "acute_two_segment_joint",
+      "net": "HSE_SRC",
+      "joints": [
+        {
+          "layer": 2,
+          "positionMm": [
+            6.15,
+            -7.35
+          ],
+          "insideAngleDegrees": 42.71
+        }
+      ]
+    },
+    {
+      "severity": "review",
+      "check": "critical_transition_ground_distance",
+      "net": "USB_DP",
+      "positionMm": [
+        -16.5,
+        7.4
+      ],
+      "nearestGroundThroughContactMm": 2.61
+    },
+    {
+      "severity": "review",
+      "check": "acute_two_segment_joint",
+      "net": "VREF_3V3",
+      "joints": [
+        {
+          "layer": 1,
+          "positionMm": [
+            4.6,
+            0.45
+          ],
+          "insideAngleDegrees": 40.11
+        },
+        {
+          "layer": 2,
+          "positionMm": [
+            4.6152,
+            1.3513
+          ],
+          "insideAngleDegrees": 85.18
+        },
+        {
+          "layer": 2,
+          "positionMm": [
+            4.6,
+            1.35
+          ],
+          "insideAngleDegrees": 40.18
+        }
+      ]
+    },
+    {
+      "severity": "review",
+      "check": "short_zigzag_segment",
+      "net": "VREF_3V3",
+      "count": 1
+    },
+    {
+      "severity": "block",
+      "check": "native_drc",
+      "count": 384
+    }
+  ],
+  "perNet": {
+    "+3V3": {
+      "lengthMm": 52.7844,
+      "vias": 6,
+      "segments": 43,
+      "bends": 28,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "+5V_SYS": {
+      "lengthMm": 8.2818,
+      "vias": 0,
+      "segments": 4,
+      "bends": 0,
+      "shortZigzagSegments": 0,
+      "layers": [
+        2
+      ]
+    },
+    "BUCK_PG": {
+      "lengthMm": 3.232,
+      "vias": 0,
+      "segments": 1,
+      "bends": 0,
+      "shortZigzagSegments": 0,
+      "layers": [
+        2
+      ],
+      "pointToPointCopperOverStraightRatio": 1.0,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "BUCK_SW": {
+      "lengthMm": 2.4516,
+      "vias": 0,
+      "segments": 1,
+      "bends": 0,
+      "shortZigzagSegments": 0,
+      "layers": [
+        2
+      ]
+    },
+    "GND": {
+      "lengthMm": 44.6705,
+      "vias": 27,
+      "segments": 47,
+      "bends": 14,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "HSE_CLK": {
+      "lengthMm": 6.1903,
+      "vias": 1,
+      "segments": 12,
+      "bends": 10,
+      "shortZigzagSegments": 1,
+      "layers": [
+        1,
+        2
+      ],
+      "pointToPointCopperOverStraightRatio": 10.871,
+      "endpointLayerTransitionLowerBound": 1
+    },
+    "HSE_SRC": {
+      "lengthMm": 5.0628,
+      "vias": 0,
+      "segments": 5,
+      "bends": 4,
+      "shortZigzagSegments": 0,
+      "layers": [
+        2
+      ],
+      "pointToPointCopperOverStraightRatio": 1.092,
+      "endpointLayerTransitionLowerBound": 0
+    },
+    "LIN_VSUP": {
+      "lengthMm": 4.149,
+      "vias": 0,
+      "segments": 5,
+      "bends": 4,
+      "shortZigzagSegments": 0,
+      "layers": [
+        2
+      ]
+    },
+    "USB_3V3": {
+      "lengthMm": 4.343,
+      "vias": 0,
+      "segments": 3,
+      "bends": 2,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ]
+    },
+    "USB_DM": {
+      "lengthMm": 9.0742,
+      "vias": 0,
+      "segments": 7,
+      "bends": 4,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ]
+    },
+    "USB_DP": {
+      "lengthMm": 15.6456,
+      "vias": 2,
+      "segments": 16,
+      "bends": 10,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "VBUS_USB": {
+      "lengthMm": 14.2934,
+      "vias": 1,
+      "segments": 7,
+      "bends": 5,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1
+      ]
+    },
+    "VDDA_3V3": {
+      "lengthMm": 11.415,
+      "vias": 1,
+      "segments": 6,
+      "bends": 2,
+      "shortZigzagSegments": 0,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "VREF_3V3": {
+      "lengthMm": 14.3658,
+      "vias": 1,
+      "segments": 13,
+      "bends": 10,
+      "shortZigzagSegments": 1,
+      "layers": [
+        1,
+        2
+      ]
+    }
+  },
+  "pendingMandatoryChecks": [
+    "actual_reference_copper_continuity",
+    "usb_coupled_geometry_and_fabricator_impedance",
+    "critical_power_loop_and_kelvin_native_guards",
+    "native_full_connectivity_and_drc",
+    "via_drill_and_smd_clearance",
+    "human_visual_review"
+  ],
+  "geometricBlockersAbsent": false,
+  "qualityReviewClosed": false,
+  "fabricationReleased": false,
+  "measurementScope": "Copper-over-straight ratio applies only to two-pad nets, includes branches and ignores via barrel length. Transition lower bound excludes obstacles. Ground distance is a review trigger, not proof of return continuity. Short zigzags count only bends at both ends; collinear subdivisions excluded.",
+  "sourceHashes": {
+    "design/revc-routing-quality-policy.json": "b622affaccd66b22d70ee021343c2e4891d0c787423ba9fb79577f7ae8d6d890",
+    "reports/revc-board-model.json": "69c29878f55fdd6aa253c9a56d43f3b05ac5106b0ba7364a59c93196340aa2e6",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-routing-quality.py": "f7deaf44f6fa01161829cd4f780cdf0bf5f92519703cad3a613d5cfe9b126da0",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "6daf733500904116f30862cbecf17edaaeeea74761e39d6678969561ac66e0f0",
+    "reports/g431-header-edge-native-state.json": "b0e747ad799899bf2c708a9110f08b31f3dc83ac11ca873e2b14befb8fe7602a"
+  }
+}

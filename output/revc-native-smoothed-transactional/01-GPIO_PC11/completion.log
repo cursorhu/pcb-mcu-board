@@ -1,0 +1,17 @@
+GPIO_PC11 2 ok
+ripup GPIO_PC11 ['BOOT0', 'CP_TX', 'GPIO_PA11', 'GPIO_PC10', 'GPIO_PD2', 'JTDI', 'MCU_CON_TX', 'NRST', 'USB_RST_N']
+GPIO_PC10 3 no legal grid terminal
+MCU_CON_TX 3 ok
+ripup MCU_CON_TX ['SWDIO_TMS']
+MCU_CON_TX 2 ok
+NRST 2 ok
+GPIO_PD2 2 ok
+ripup GPIO_PD2 ['LIN_RX']
+CP_TX 2 ok
+BOOT0 2 ok
+USB_RST_N 2 ok
+GPIO_PA11 2 ok
+ripup GPIO_PA11 ['BOOT0']
+SWDIO_TMS 2 ok
+LIN_RX 2 ok
+BOOT0 2 ok

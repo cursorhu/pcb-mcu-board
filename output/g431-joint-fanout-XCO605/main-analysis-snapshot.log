@@ -1,0 +1,16 @@
+{
+  "nativeState": "reports/g431-current-native-state.json",
+  "nativeExport": "reports/g431-current-dsn-export.json",
+  "segments": 1735,
+  "vias": 211,
+  "sourceHashes": {
+    "reports/g431-current-native-state.json": "6b79e19a0ae94a4e74e06fcf07cd7043964b5a437cfc7c61e1a1d01681b86228",
+    "reports/g431-current-dsn-export.json": "907a6cda74cc20d559d4ea6f6e4cd945a851fc341aad2f080f03e3f8c021a521",
+    "reports/revc-board-model.json": "da82c3b59df6ef0e762b69ece4a2af1ea4bc691b0171506b3ef3fb46acb79be6",
+    "output/pcb-work/work/board.json": "3a2aa804e0d9e107a60e3de0ddbb8f6d3f08baba0a6781d8e1b43ce9334dae08",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "8c8a850bab536a0dd4f9af9f45c2b4f39fcf3a33306a299a93daa488ce9f5cca",
+    "output/pcb-work/work/tracks.json": "b18c4d30e9c643a310c92feae75f3c6ff7fe0777ceb2a5074bdedcad0609285d",
+    "output/pcb-work/work/analyze.dsn": "92d266a499d3c76dd0bec846ceff272e5efbf4590409fbf5c2fe044cd0b3b986"
+  },
+  "scope": "Current native centerline snapshot; analytical planes still require actual fill verification"
+}

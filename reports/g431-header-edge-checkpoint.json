@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-14",
+  "scope": "Header alignment and unchanged protected native copper",
+  "fabricationReleased": false,
+  "nativeCounts": {
+    "lines": 170,
+    "vias": 39,
+    "pours": 4
+  },
+  "hashes": {
+    "reports/g431-header-edge-native-state.json": "b0e747ad799899bf2c708a9110f08b31f3dc83ac11ca873e2b14befb8fe7602a",
+    "reports/g431-perimeter-audit.json": "e141bec3f25bc12243cc8ffb78cc3e5c4c988185f8d9adf9dd0a6437bff1afa6",
+    "reports/g431-rotation-comparison.json": "681f895d2d9aaeec57782407e3af1b2f3c89a811ae37083decf8e6e90604ce39",
+    "reports/g431-header-edge-routing-audit.json": "7593501c7db282643a13ab68e9f3938adb22e00405711fbbd2155939531c20f3",
+    "reports/g431-header-edge-usb-audit.json": "c558443797a12b9cf8b8dca332247af1ac34a737cc85ecf221ea314b753009d7",
+    "reports/g431-header-edge-routing-quality.json": "fca6cf54942dc29dec5712489c3a429fb8f3983a21f6153f6f8d58ff36d1fe0a",
+    "reports/release-status.json": "d10dc943f7767a6965fae7074d12e4890341ed03f16e76de5f428663f9218261",
+    "output/review/revc-routing-review.html": "2850542ad9a47117a70c202ed92008c61004939ca4e1f279b9a89d2b4c2cc3c7",
+    "output/review/revc-modular-placement.svg": "851cd4d51c23b4264a58582ff30772c3dea4c1ea658a45255b045e331076abd5",
+    "design/placement.json": "0285b8770e24890bd8c3f6fbc33246db72e2e9854545e887caeb1bafff884c11",
+    "design/g431-placement.json": "0285b8770e24890bd8c3f6fbc33246db72e2e9854545e887caeb1bafff884c11"
+  }
+}

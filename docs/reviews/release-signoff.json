@@ -9,6 +9,7 @@
     "native_source_format_compatibility": {"status": "pending", "reviewer": null, "date": null, "evidence": []},
     "factory_cam_dfm": {"status": "pending", "reviewer": null, "date": null, "evidence": []},
     "purchasing_assembly_configuration": {"status": "pending", "reviewer": null, "date": null, "evidence": []},
-    "electrical_design_review": {"status": "pending", "reviewer": null, "date": null, "evidence": []}
+    "electrical_design_review": {"status": "pending", "reviewer": null, "date": null, "evidence": []},
+    "routing_quality_review": {"status": "pending", "reviewer": null, "date": null, "evidence": []}
   }
 }

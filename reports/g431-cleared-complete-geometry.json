@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "session": "output/g431-cleared-usb-neighbors/complete.ses",
+  "wires": 675,
+  "vias": 192,
+  "issueCounts": {},
+  "issues": [],
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/g431-cleared-usb-neighbors/complete.ses": "08c4b009c9c2c0d97a92134ab85b25c99e9bacc597c54a86ddaa18e53905887c",
+    "reports/revc-board-model.json": "69c29878f55fdd6aa253c9a56d43f3b05ac5106b0ba7364a59c93196340aa2e6",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "815a0c5ea6220d92ee5b48dd5a16762bbd2a1f7d62a5c1bb418001fa72a52060",
+    "reports/g431-post-router-state.json": "0f5b61105a88fe7402e659d6c645f4b7908a73aa98e44e0e0500b4674ce28b7c",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "6dbce950085865c253b38ed6f90ef9ace628700894dec4ac7a5a1fc9ac36aec2"
+  }
+}

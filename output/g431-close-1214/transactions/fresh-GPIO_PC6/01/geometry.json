@@ -1,0 +1,401 @@
+{
+  "passed": false,
+  "session": "output/g431-close-1214/transactions/fresh-GPIO_PC6/01/route.ses",
+  "wires": 1712,
+  "vias": 210,
+  "issueCounts": {
+    "foreign_copper_clearance": 27
+  },
+  "issues": [
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 418,
+      "secondKind": "via",
+      "second": 107,
+      "net": "DUT_EN",
+      "otherNet": "GPIO_PC6",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 418,
+      "secondKind": "wire",
+      "second": 906,
+      "net": "DUT_EN",
+      "otherNet": "GPIO_PC6",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 435,
+      "secondKind": "wire",
+      "second": 906,
+      "net": "DUT_EN",
+      "otherNet": "GPIO_PC6",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 439,
+      "secondKind": "wire",
+      "second": 906,
+      "net": "DUT_EN",
+      "otherNet": "GPIO_PC6",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 458,
+      "secondKind": "wire",
+      "second": 906,
+      "net": "DUT_FAULT_N",
+      "otherNet": "GPIO_PC6",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 459,
+      "secondKind": "wire",
+      "second": 906,
+      "net": "DUT_FAULT_N",
+      "otherNet": "GPIO_PC6",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 488,
+      "secondKind": "wire",
+      "second": 908,
+      "net": "GND",
+      "otherNet": "GPIO_PC6",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 524,
+      "secondKind": "via",
+      "second": 107,
+      "net": "GND",
+      "otherNet": "GPIO_PC6",
+      "layers": [
+        15
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 798,
+      "secondKind": "wire",
+      "second": 906,
+      "net": "GPIO_PB15",
+      "otherNet": "GPIO_PC6",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 800,
+      "secondKind": "wire",
+      "second": 906,
+      "net": "GPIO_PB15",
+      "otherNet": "GPIO_PC6",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 841,
+      "secondKind": "wire",
+      "second": 906,
+      "net": "GPIO_PC10",
+      "otherNet": "GPIO_PC6",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 842,
+      "secondKind": "via",
+      "second": 107,
+      "net": "GPIO_PC10",
+      "otherNet": "GPIO_PC6",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.147904,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 842,
+      "secondKind": "wire",
+      "second": 906,
+      "net": "GPIO_PC10",
+      "otherNet": "GPIO_PC6",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 906,
+      "secondKind": "via",
+      "second": 45,
+      "net": "GPIO_PC6",
+      "otherNet": "DUT_FAULT_N",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 906,
+      "secondKind": "via",
+      "second": 35,
+      "net": "GPIO_PC6",
+      "otherNet": "DUT_EN",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0476,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 906,
+      "secondKind": "via",
+      "second": 51,
+      "net": "GPIO_PC6",
+      "otherNet": "GND",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 906,
+      "secondKind": "via",
+      "second": 201,
+      "net": "GPIO_PC6",
+      "otherNet": "USER_BTN",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.046888,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 906,
+      "secondKind": "via",
+      "second": 91,
+      "net": "GPIO_PC6",
+      "otherNet": "GPIO_PB12",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.145285,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 906,
+      "secondKind": "via",
+      "second": 34,
+      "net": "GPIO_PC6",
+      "otherNet": "CP_TX",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 906,
+      "secondKind": "wire",
+      "second": 1479,
+      "net": "GPIO_PC6",
+      "otherNet": "SYS_FAULT_N",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 906,
+      "secondKind": "via",
+      "second": 33,
+      "net": "GPIO_PC6",
+      "otherNet": "CP_RX",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 906,
+      "secondKind": "via",
+      "second": 179,
+      "net": "GPIO_PC6",
+      "otherNet": "SYS_FAULT_N",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 907,
+      "secondKind": "wire",
+      "second": 1649,
+      "net": "GPIO_PC6",
+      "otherNet": "USER_BTN",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.146553,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 907,
+      "secondKind": "wire",
+      "second": 1648,
+      "net": "GPIO_PC6",
+      "otherNet": "USER_BTN",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.006477,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 908,
+      "secondKind": "via",
+      "second": 59,
+      "net": "GPIO_PC6",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1648,
+      "secondKind": "via",
+      "second": 106,
+      "net": "USER_BTN",
+      "otherNet": "GPIO_PC6",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1649,
+      "secondKind": "via",
+      "second": 106,
+      "net": "USER_BTN",
+      "otherNet": "GPIO_PC6",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    }
+  ],
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/g431-close-1214/transactions/fresh-GPIO_PC6/01/route.ses": "cd69c6cde86fb1d54612947eaca09ae347dc8767579339e225eae3c3ab5eebfd",
+    "reports/revc-board-model.json": "e1a150843a66bc36a6a1d1cbb73e95efd9fedaa63558e192dd1773cc7894ee44",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "71e94798e1ed01f462b4c70d0e95db4948257dda140545f006e9bfe6c4b78275",
+    "reports/g431-current-native-state.json": "7037977aef6a95258e17bad8da1e8b4f99b2f22f038a91d8cda29112a4c1d4bc",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "c9c07e1ab0256ac7e2adea8f3c57f3ff21e1b4c7b6d9021ea3fcb04f53334c34"
+  }
+}

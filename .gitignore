@@ -3,4 +3,7 @@ __pycache__/
 *.pyc
 *.core
 output/tools/python-deps/
+output/tools/eext-freerouting-intergration/
+output/tools/freerouting-source/
+output/tools/extension-test-deps/
 

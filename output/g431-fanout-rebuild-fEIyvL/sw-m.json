@@ -1,0 +1,824 @@
+{
+  "results": [
+    {
+      "net": "UART_TX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB6",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SWO_JTDO",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "SWO_JTDO",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "BOOT0",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD2",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_TX",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "UART_TX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_TX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 2,
+      "message": "new via drill spacing check failed"
+    },
+    {
+      "net": "UART_RX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB6",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "BOOT0",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SWO_JTDO",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "SWO_JTDO",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_TX",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "UART_TX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_TX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD2",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB7",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 5,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 2,
+      "message": "new via drill spacing check failed"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 2,
+      "message": "new via drill spacing check failed"
+    },
+    {
+      "net": "GPIO_PB6",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 5,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PE0",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PE1",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "BOOT0",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "BOOT0",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "components": 5,
+      "message": "ok"
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "components": 2,
+      "message": "no legal grid terminal"
+    },
+    {
+      "net": "SWO_JTDO",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "SWO_JTDO",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_TX",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "UART_TX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB9",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 5,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 2,
+      "message": "new via drill spacing check failed"
+    },
+    {
+      "net": "GPIO_PE0",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB6",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "BOOT0",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB7",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SWO_JTDO",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "components": 2,
+      "message": "no legal grid terminal"
+    },
+    {
+      "net": "GPIO_PE1",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_TX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB9",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 2,
+      "message": "new via drill spacing check failed"
+    },
+    {
+      "net": "UART_TX",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "UART_TX",
+      "components": 2,
+      "message": "new via drill spacing check failed"
+    },
+    {
+      "net": "GPIO_PB6",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 5,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "BOOT0",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SWO_JTDO",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 2,
+      "message": "new via drill spacing check failed"
+    },
+    {
+      "net": "GPIO_PD2",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "components": 6,
+      "message": "ok"
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "components": 5,
+      "message": "ok"
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "UART_CTS_MCU",
+      "components": 2,
+      "message": "no legal grid terminal"
+    },
+    {
+      "net": "GPIO_PE1",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB6",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_TX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "BOOT0",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "BOOT0",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB9",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_TX",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "UART_TX",
+      "components": 2,
+      "message": "new via drill spacing check failed"
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PE0",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 2,
+      "message": "new via drill spacing check failed"
+    },
+    {
+      "net": "UART_RX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SWO_JTDO",
+      "components": 2,
+      "message": "ok"
+    }
+  ],
+  "wires": 1750,
+  "vias": 248,
+  "pendingNets": [
+    "GPIO_PE1",
+    "GPIO_PB6",
+    "JNTRST",
+    "GPIO_PD2",
+    "UART_RTS_MCU",
+    "UART_CTS_MCU",
+    "SPI_CS1",
+    "UART_TX",
+    "BOOT0"
+  ],
+  "ripCounts": {
+    "UART_TX": 11,
+    "UART_RX": 0,
+    "SWO_JTDO": 14,
+    "JNTRST": 16,
+    "UART_RX_MCU": 6,
+    "BOOT0": 9,
+    "GPIO_PE0": 4,
+    "SPI_CS1": 9,
+    "GPIO_PE1": 6,
+    "UART_CTS_MCU": 18,
+    "GPIO_PB7": 2,
+    "GPIO_PD2": 5,
+    "GPIO_PB9": 3,
+    "UART_RTS_MCU": 18,
+    "UART_TX_MCU": 4,
+    "SPI_CS1_MCU": 17,
+    "GPIO_PB6": 9,
+    "GPIO_PD7": 11
+  },
+  "options": {
+    "session": "output/g431-fanout-rebuild-fEIyvL/base.ses",
+    "analysis": "output/g431-close-1214/analysis/report.json",
+    "destination": "output/g431-fanout-rebuild-fEIyvL/sw-m.ses",
+    "negotiate": true,
+    "pitch": 0.055,
+    "net": [
+      "UART_TX_MCU",
+      "SPI_CS1_MCU",
+      "GPIO_PB6",
+      "GPIO_PD7",
+      "UART_RX_MCU",
+      "JNTRST",
+      "SWO_JTDO",
+      "BOOT0",
+      "GPIO_PB7",
+      "UART_RTS_MCU",
+      "UART_CTS_MCU",
+      "GPIO_PD2",
+      "SPI_CS1",
+      "SPI_CS0_MCU",
+      "GPIO_PE0",
+      "GPIO_PB9",
+      "GPIO_PE1",
+      "UART_RX",
+      "UART_TX"
+    ],
+    "drop_normal_net": [],
+    "drop_net": [],
+    "iterations": 90,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": false,
+    "move_net": [
+      "UART_TX_MCU",
+      "SPI_CS1_MCU",
+      "GPIO_PB6",
+      "GPIO_PD7",
+      "UART_RX_MCU",
+      "JNTRST",
+      "SWO_JTDO",
+      "BOOT0",
+      "GPIO_PB7",
+      "UART_RTS_MCU",
+      "UART_CTS_MCU",
+      "GPIO_PD2",
+      "SPI_CS1",
+      "SPI_CS0_MCU",
+      "GPIO_PE0",
+      "GPIO_PB9",
+      "GPIO_PE1",
+      "UART_RX",
+      "UART_TX"
+    ],
+    "native_rules_state": "reports/g431-current-native-state.json",
+    "power_spec": "design/g431-power-pours.json",
+    "try_all_clusters": true,
+    "diagnostics": true,
+    "model": "reports/revc-board-model.json",
+    "ground_backbone": false,
+    "prune_orphans": false,
+    "signal_width_mm": 0.1397,
+    "grid_engine": "output/g431-fanout-rebuild-fEIyvL/grid.so",
+    "via_cost_mm": 2.5,
+    "move_window": [
+      -19.0,
+      -15.0,
+      1.0,
+      -1.0
+    ],
+    "connect_nearest": true,
+    "congestion_memory": true
+  },
+  "sourceHashes": {
+    "output/g431-fanout-rebuild-fEIyvL/base.ses": "35d4ee050533854ea8f8ac5a24562e2dd94d41d8eddac676097bcefff1108bcc",
+    "output/g431-close-1214/analysis/report.json": "0ae46c4b9e1464300ed4d27e735adfe2cc8084d2f359f68ee7b0c59d8f89c1ba",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "63bd4b6149566b3f9f17045ccf49ad28cf60ff3bd268429b7fb17949db623db7",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/pcb_drill_geometry.py": "b20a067ef0869ea49daa29769ad3d405bcfb1a86c8775963da9c1ad3c7735d36",
+    "reports/revc-board-model.json": "da82c3b59df6ef0e762b69ece4a2af1ea4bc691b0171506b3ef3fb46acb79be6",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "reports/g431-current-native-state.json": "6b79e19a0ae94a4e74e06fcf07cd7043964b5a437cfc7c61e1a1d01681b86228",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "8c8a850bab536a0dd4f9af9f45c2b4f39fcf3a33306a299a93daa488ce9f5cca"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "2fd9b71d1cfd6eb97ab3ba4a74d299b72befcca7ccbe2f20ac75115b21797431"
+}

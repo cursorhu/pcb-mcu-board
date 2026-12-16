@@ -1,0 +1,11 @@
+{
+  "report": "reports/g431-current-routing-quality.json",
+  "metrics": {
+    "totalLengthMm": 3061.466,
+    "segments": 1893,
+    "vias": 232
+  },
+  "findings": 67,
+  "blockers": 1,
+  "qualityReviewClosed": false
+}

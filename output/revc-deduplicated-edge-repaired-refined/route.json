@@ -1,0 +1,45 @@
+{
+  "source": "output/revc-deduplicated-via-repaired/route.ses",
+  "sourceSha256": "af75c4819314b38794d6f37f78ef633074d87291cfb07788c6d48c75a8c18262",
+  "repairs": [
+    {
+      "via": 139,
+      "net": "SPI_MISO",
+      "status": "shifted",
+      "oldMm": [
+        18.6676546,
+        -19.4350786
+      ],
+      "newMm": [
+        18.6906,
+        -19.3796
+      ],
+      "layers": [
+        "Inner2",
+        "BottomLayer"
+      ],
+      "method": "endpoint_reroute"
+    },
+    {
+      "via": 143,
+      "net": "SPI_MOSI",
+      "status": "shifted",
+      "oldMm": [
+        -14.024152,
+        19.423898800000003
+      ],
+      "newMm": [
+        -14.0433,
+        19.3777
+      ],
+      "layers": [
+        "Inner2",
+        "TopLayer"
+      ],
+      "method": "endpoint_reroute"
+    }
+  ],
+  "sessionSha256": "641aa4339c874bd8478637e3372835a665f9c3e2f31de9e7fe9cf6b17fd2a357",
+  "nativeImportPerformed": false,
+  "fabricationReleased": false
+}

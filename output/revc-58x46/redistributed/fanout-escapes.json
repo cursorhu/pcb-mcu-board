@@ -1,0 +1,8 @@
+{
+  "moves": {"wires":{"833":"BOOT0","834":"BOOT0","835":"BOOT0","1105":"GPIO_PE1","1144":"GPIO_PE0"},"vias":{"114":"SWO_JTDO","138":"BOOT0","265":"GPIO_PE1"}},
+  "drops":[
+    {"pin":"U1.89","net":"GPIO_PD7","pointsMm":[[-4.136,-5.843]]},
+    {"pin":"U1.92","net":"SPI_CS1_MCU","pointsMm":[[-3.183,-7.081]]},
+    {"pin":"U1.96","net":"GPIO_PB9","pointsMm":[[-1.096,-7.753]]}
+  ]
+}

@@ -1,0 +1,9 @@
+GPIO_PB14 58 -> 57 ACCEPT
+GPIO_PC6 57 -> 81 reject
+GPIO_PC7 57 -> 80 reject
+GPIO_PD7 57 -> 84 reject
+GPIO_PB6 57 -> 58 reject
+GPIO_PC6 57 -> 59 reject
+GPIO_PC7 TIMEOUT
+GPIO_PD7 57 -> 73 reject
+GPIO_PB6 57 -> 57 reject

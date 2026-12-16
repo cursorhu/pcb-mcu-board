@@ -1,0 +1,357 @@
+{
+  "unit": "mm_for_waypoints_mil_for_width",
+  "routes": [
+    {
+      "name": "C15-GND",
+      "net": "GND",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "C15.2",
+        "C15-GND"
+      ]
+    },
+    {
+      "name": "C16-GND",
+      "net": "GND",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "C16.2",
+        "C16-GND"
+      ]
+    },
+    {
+      "name": "CP2102N-ground-escape",
+      "net": "GND",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "U2.1",
+        "CP2102N_EP_GND"
+      ]
+    },
+    {
+      "name": "CP2102N-unused-DCD",
+      "net": "GND",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "U2.1",
+        [
+          -10.95,
+          10.95
+        ],
+        "U2.29"
+      ]
+    },
+    {
+      "name": "CP2102N-ground-pad",
+      "net": "GND",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "U2.3",
+        [
+          -9.95,
+          9.95
+        ],
+        "U2.29"
+      ]
+    },
+    {
+      "name": "USB-ESD-power-escape",
+      "net": "VBUS_USB",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "U3.5",
+        "USB_ESD_VBUS"
+      ]
+    },
+    {
+      "name": "U3-GND",
+      "net": "GND",
+      "layer": 1,
+      "widthMil": 8,
+      "path": [
+        "U3.2",
+        "U3-GND"
+      ]
+    },
+    {
+      "name": "USB-DM-B7",
+      "net": "USB_DM",
+      "layer": 1,
+      "widthMil": 5.5,
+      "path": [
+        "J3.B7",
+        [
+          -18.7,
+          9.35
+        ],
+        [
+          -19.15,
+          9.8
+        ],
+        "USB_DM_B7"
+      ]
+    },
+    {
+      "name": "USB-DM-bottom",
+      "net": "USB_DM",
+      "layer": 2,
+      "widthMil": 5.5,
+      "path": [
+        "USB_DM_B7",
+        "USB_DM_FLOW"
+      ]
+    },
+    {
+      "name": "USB-DM-return",
+      "net": "USB_DM",
+      "layer": 1,
+      "widthMil": 5.5,
+      "path": [
+        "USB_DM_FLOW",
+        "J3.A7"
+      ]
+    },
+    {
+      "name": "USB-DP-ESD-flow",
+      "net": "USB_DP",
+      "layer": 1,
+      "widthMil": 5.5,
+      "path": [
+        "U3.4",
+        "U3.3"
+      ]
+    },
+    {
+      "name": "USB-DM-ESD-flow",
+      "net": "USB_DM",
+      "layer": 1,
+      "widthMil": 5.5,
+      "path": [
+        "U3.6",
+        [
+          -15.5,
+          8.95096
+        ],
+        [
+          -15.2,
+          8.65096
+        ],
+        [
+          -15.2,
+          7.6098
+        ],
+        [
+          -14.8,
+          7.6098
+        ],
+        [
+          -14.8,
+          8.65096
+        ],
+        [
+          -14.5,
+          8.95096
+        ],
+        "U3.1"
+      ]
+    },
+    {
+      "name": "USB-DP-bridge",
+      "net": "USB_DP",
+      "layer": 1,
+      "widthMil": 5.5,
+      "path": [
+        "U3.3",
+        [
+          -13.4,
+          10.85
+        ],
+        [
+          -12.6,
+          10.05
+        ],
+        [
+          -12.6,
+          9.45
+        ],
+        "U2.4"
+      ]
+    },
+    {
+      "name": "USB-DM-bridge",
+      "net": "USB_DM",
+      "layer": 1,
+      "widthMil": 5.5,
+      "path": [
+        "U3.1",
+        "U2.5"
+      ]
+    },
+    {
+      "name": "USB-DP-A6",
+      "net": "USB_DP",
+      "layer": 1,
+      "widthMil": 5.5,
+      "path": [
+        "J3.A6",
+        [
+          -16.9,
+          8.85
+        ],
+        [
+          -16.9,
+          10.25
+        ],
+        [
+          -16.3,
+          10.85
+        ],
+        "U3.4"
+      ]
+    },
+    {
+      "name": "USB-DP-B6",
+      "net": "USB_DP",
+      "layer": 1,
+      "widthMil": 5.5,
+      "path": [
+        "J3.B6",
+        [
+          -18.85,
+          7.85
+        ],
+        "USB_DP_B6"
+      ]
+    },
+    {
+      "name": "USB-DP-duplicate",
+      "net": "USB_DP",
+      "layer": 2,
+      "widthMil": 5.5,
+      "path": [
+        "USB_DP_B6",
+        [
+          -18.682414068711928,
+          7.4
+        ],
+        [
+          -18.382414068711928,
+          7.7
+        ],
+        [
+          -18.382414068711928,
+          8.8
+        ],
+        [
+          -18.682414068711928,
+          9.1
+        ],
+        "USB_DP_FLOW"
+      ]
+    },
+    {
+      "name": "USB-DP-flow-via",
+      "net": "USB_DP",
+      "layer": 1,
+      "widthMil": 5.5,
+      "path": [
+        "USB_DP_FLOW",
+        "J3.A6"
+      ]
+    },
+    {
+      "name": "USB-DM-A7",
+      "net": "USB_DM",
+      "layer": 1,
+      "widthMil": 5.5,
+      "path": [
+        "J3.A7",
+        [
+          -16.6,
+          8.35
+        ],
+        "U3.6"
+      ]
+    }
+  ],
+  "vias": [
+    {
+      "name": "C15-GND",
+      "net": "GND",
+      "xMm": -11.2998,
+      "yMm": 3.9997,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "C16-GND",
+      "net": "GND",
+      "xMm": -15.699,
+      "yMm": 4.7988,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "CP2102N_EP_GND",
+      "net": "GND",
+      "xMm": -12.05,
+      "yMm": 11.7,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "USB_ESD_VBUS",
+      "net": "VBUS_USB",
+      "xMm": -15.02,
+      "yMm": 9.5,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "U3-GND",
+      "net": "GND",
+      "xMm": -14.72,
+      "yMm": 10.3,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "USB_DP_B6",
+      "net": "USB_DP",
+      "xMm": -19.3,
+      "yMm": 7.4,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "USB_DP_FLOW",
+      "net": "USB_DP",
+      "xMm": -19.3,
+      "yMm": 9.1,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "USB_DM_B7",
+      "net": "USB_DM",
+      "xMm": -20.1,
+      "yMm": 9.8,
+      "diameterMil": 24,
+      "drillMil": 12
+    },
+    {
+      "name": "USB_DM_FLOW",
+      "net": "USB_DM",
+      "xMm": -20.1,
+      "yMm": 8.2,
+      "diameterMil": 24,
+      "drillMil": 12
+    }
+  ]
+}

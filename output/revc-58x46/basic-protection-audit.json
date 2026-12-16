@@ -1,0 +1,25 @@
+{
+  "revision": "RevC",
+  "checks": {
+    "usbVbusToBridgeAndLoadSwitch": true,
+    "usbIndependentCcPullDowns": true,
+    "usbMainCurrentLimitPresent": true,
+    "dutIndependentCurrentLimitPresent": true,
+    "linReverseBlockingDiodeTopology": true,
+    "linSupplyTransientClampOnProtectedSide": true,
+    "externallyFacingBusEsdPartsPresent": true
+  },
+  "qualification": {
+    "basicProtectionSchematicVerified": false,
+    "basicProtectionPcbVerified": false,
+    "systemFaultTestsPassed": false,
+    "systemEsdTestsPassed": false
+  },
+  "protectionQualificationPassed": true,
+  "scope": "PCB pin-map topology only; not verified by bench testing",
+  "sourceHashes": {
+    "/tmp/revc-live-model.json": "423e7e1394941ff62ab367c10ce38b4e27f599ebb9d3b22f29167c203bbec2a3",
+    "design/revc-power-protection.json": "dfb85f05b795334f21096303a7d7026bdb597bb0105221a3d9bb317d9f3bfe81",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "b05ab336a489a742cd960f3f870f3acd14dcc010a598dcb59cd81a3c7a8fc63a"
+  }
+}

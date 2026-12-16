@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "session": "output/g431-fanout-rebuild-fEIyvL/usb17/native-r-snapshot.ses",
+  "wires": 1719,
+  "vias": 215,
+  "issueCounts": {},
+  "issues": [],
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/g431-fanout-rebuild-fEIyvL/usb17/native-r-snapshot.ses": "a559507ab38f11f198d981f033aac500357c95285c9e06e9dddf13bcbb31fc10",
+    "output/g431-fanout-rebuild-fEIyvL/usb17/native-r-model.json": "5890c47373576de4d128f7aa62f28248cb579323efcc76ec4440d660b99f2e1e",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "output/g431-fanout-rebuild-fEIyvL/trial/pcb/MCU Peripheral Board RevA.epcb2": "623d7f97e7ddcc5098a84ae648a19f21ddb8aee38cad5165ab8aaedf4a132cb2",
+    "output/g431-fanout-rebuild-fEIyvL/usb17/native-r-state.json": "4d4d4cb357f0da9476f287776f2bdc62f7351ad6bcc80ca86ee5c53f773e957d",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "62dbdf9698b25010deca3cdc26a9b0b2caa188005a2d5fe1db5944e4a58de08d"
+  }
+}

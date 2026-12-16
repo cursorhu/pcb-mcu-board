@@ -1,0 +1,21 @@
+USB_RST_N 2 ok
+{"net": "USB_ACTIVE", "sourcePins": ["U2.11"], "targetPins": ["JP1.1", "R14.1"], "reachable": {"TopLayer": {"count": 105, "boundsMm": [-9.549999999999802, 6.500000000000362, -9.349999999999799, 7.500000000000377], "viaSites": 0}}}
+USB_ACTIVE 2 no path after 105 nodes
+{"net": "USB_VBUS_SENSE", "sourcePins": ["U2.8"], "targetPins": ["R11.2"], "reachable": {"TopLayer": {"count": 1331, "boundsMm": [-12.24999999999984, 4.300000000000331, -10.499999999999815, 7.550000000000377], "viaSites": 0}}}
+{"net": "USB_VBUS_SENSE", "sourcePins": ["R12.1"], "targetPins": ["R11.2"], "reachable": {"TopLayer": {"count": 993, "boundsMm": [-13.549999999999859, 2.6500000000003077, -10.299999999999812, 4.300000000000331], "viaSites": 0}}}
+USB_VBUS_SENSE 3 no path after 993 nodes
+{"net": "VBUS_USB", "sourcePins": ["U2.7"], "targetPins": ["C13.1", "C14.1", "C18.1", "J3.B4A9", "J3.A4B9", "U3.5", "U5.1"], "reachable": {"TopLayer": {"count": 1139, "boundsMm": [-12.24999999999984, 4.350000000000332, -10.549999999999816, 8.000000000000384], "viaSites": 0}}}
+{"net": "VBUS_USB", "sourcePins": ["R11.1"], "targetPins": ["C13.1", "C14.1", "C18.1", "J3.B4A9", "J3.A4B9", "U3.5", "U5.1"], "reachable": {"TopLayer": {"count": 5569, "boundsMm": [-9.249999999999797, 2.7000000000003084, -2.749999999999705, 10.400000000000418], "viaSites": 0}}}
+VBUS_USB 3 no path after 5569 nodes
+{"net": "USB_3V3", "sourcePins": ["R13.1"], "targetPins": ["C15.1", "C16.1", "U2.6"], "reachable": {"TopLayer": {"count": 6155, "boundsMm": [-10.84999999999982, 2.600000000000307, -2.749999999999705, 10.400000000000418], "viaSites": 0}}}
+USB_3V3 2 no path after 6155 nodes
+MCU_CON_TX 2 ok
+{"net": "MCU_CON_RX", "sourcePins": ["U4.6"], "targetPins": ["U1.71"], "reachable": {"BottomLayer": {"count": 198, "boundsMm": [-11.649999999999832, 9.600000000000406, -10.649999999999817, 10.050000000000413], "viaSites": 0}}}
+MCU_CON_RX 2 no path after 198 nodes
+{"net": "GPIO_PC6", "sourcePins": ["U1.65"], "targetPins": ["J11.24"], "reachable": {"TopLayer": {"count": 5154, "boundsMm": [-9.299999999999798, 2.600000000000307, -2.749999999999705, 10.400000000000418], "viaSites": 0}}}
+GPIO_PC6 2 no path after 5154 nodes
+{"net": "GPIO_PC7", "sourcePins": ["U1.66"], "targetPins": ["J11.27"], "reachable": {"TopLayer": {"count": 178, "boundsMm": [-7.3499999999997705, 2.8500000000003105, -5.949999999999751, 4.150000000000329], "viaSites": 0}}}
+GPIO_PC7 2 no path after 178 nodes
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["R8.2", "SW3.1", "SW3.2"], "reachable": {"TopLayer": {"count": 305, "boundsMm": [-8.099999999999781, 1.0000000000002842, -6.349999999999756, 2.8500000000003105], "viaSites": 0}}}
+USER_BTN 2 no path after 305 nodes
+SYS_FAULT_N 2 ok

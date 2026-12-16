@@ -1,0 +1,10 @@
+{
+  "unit": "mm_for_waypoints_mil_for_width",
+  "routes": [],
+  "vias": [],
+  "source": "USB geometry is included in revc-critical-routes.json",
+  "status": "native_geometry_and_return_paths_pending_audit",
+  "coreWidthMil": 5.5,
+  "coreGapMil": 6,
+  "endpointLengthMismatchMaxMm": 0.254
+}

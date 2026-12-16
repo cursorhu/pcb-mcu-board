@@ -1,20 +1,19 @@
 {
-  "revision": "RevB",
+  "revision": "RevC",
   "projectUuid": "ad395ee9ae9d921754318377aadfd6fb2fd4b11ac6f386887febb6194c9d6bbe",
   "pages": [
     {
       "uuid": "88852289654435b6",
       "title": "MCU / CLOCK / DEBUG",
       "notes": [
-        "STM32G474VET6 | 3.3V logic | 8MHz HSE bypass",
-        "USART1 console; USART2 external; USART3 LIN; SPI1; I2C1; FDCAN1",
-        "Cortex-10: SWD or JTAG; PB4/nTRST exposed separately"
+        "STM32G431VBT6 | 3.3 V logic | 8 MHz HSE bypass",
+        "Cortex-10 SWD/JTAG | PB4 is nTRST | PWR indicates 3.3 V; RUN is firmware-controlled"
       ],
       "components": [
         {
           "ref": "U1",
-          "lcsc": "C431632",
-          "x": 550,
+          "lcsc": "C529359",
+          "x": 785,
           "y": 720,
           "rotation": 0,
           "nets": {
@@ -44,8 +43,8 @@
             "64": "+3V3",
             "65": "GPIO_PC6",
             "66": "GPIO_PC7",
-            "67": "GPIO_PC8",
-            "68": "GPIO_PC9",
+            "67": "I2C_SCL",
+            "68": "I2C_SDA",
             "69": "USER_BTN",
             "70": "MCU_CON_TX",
             "71": "MCU_CON_RX",
@@ -63,8 +62,8 @@
             "90": "SWO_JTDO",
             "91": "JNTRST",
             "92": "SPI_CS1_MCU",
-            "93": "I2C_SCL",
-            "94": "I2C_SDA",
+            "93": "GPIO_PB6",
+            "94": "GPIO_PB7",
             "95": "BOOT0",
             "99": "GND",
             "100": "+3V3",
@@ -119,14 +118,14 @@
             "97": "GPIO_PE0",
             "98": "GPIO_PE1"
           },
-          "role": "MCU LQFP100"
+          "role": "STM32G431VBT6 LQFP100, 45-degree placement"
         },
         {
           "ref": "C1",
           "lcsc": "C14663",
-          "x": 175,
-          "y": 340,
-          "rotation": 90,
+          "x": 190,
+          "y": 315,
+          "rotation": 270,
           "nets": {
             "1": "+3V3",
             "2": "GND"
@@ -136,9 +135,9 @@
         {
           "ref": "C2",
           "lcsc": "C14663",
-          "x": 285,
-          "y": 340,
-          "rotation": 90,
+          "x": 315,
+          "y": 315,
+          "rotation": 270,
           "nets": {
             "1": "+3V3",
             "2": "GND"
@@ -148,9 +147,9 @@
         {
           "ref": "C3",
           "lcsc": "C14663",
-          "x": 395,
-          "y": 340,
-          "rotation": 90,
+          "x": 440,
+          "y": 315,
+          "rotation": 270,
           "nets": {
             "1": "+3V3",
             "2": "GND"
@@ -160,9 +159,9 @@
         {
           "ref": "C4",
           "lcsc": "C14663",
-          "x": 505,
-          "y": 340,
-          "rotation": 90,
+          "x": 565,
+          "y": 315,
+          "rotation": 270,
           "nets": {
             "1": "+3V3",
             "2": "GND"
@@ -172,9 +171,9 @@
         {
           "ref": "C5",
           "lcsc": "C14663",
-          "x": 615,
-          "y": 340,
-          "rotation": 90,
+          "x": 690,
+          "y": 315,
+          "rotation": 270,
           "nets": {
             "1": "+3V3",
             "2": "GND"
@@ -184,9 +183,9 @@
         {
           "ref": "C6",
           "lcsc": "C19666",
-          "x": 725,
-          "y": 340,
-          "rotation": 90,
+          "x": 815,
+          "y": 315,
+          "rotation": 270,
           "nets": {
             "1": "+3V3",
             "2": "GND"
@@ -196,8 +195,8 @@
         {
           "ref": "R1",
           "lcsc": "C22859",
-          "x": 1030,
-          "y": 940,
+          "x": 205,
+          "y": 610,
           "rotation": 0,
           "nets": {
             "1": "+3V3",
@@ -208,9 +207,9 @@
         {
           "ref": "C7",
           "lcsc": "C15849",
-          "x": 1125,
-          "y": 870,
-          "rotation": 90,
+          "x": 245,
+          "y": 530,
+          "rotation": 270,
           "nets": {
             "1": "VDDA_3V3",
             "2": "GND"
@@ -220,9 +219,9 @@
         {
           "ref": "C8",
           "lcsc": "C1589",
-          "x": 1250,
-          "y": 870,
-          "rotation": 90,
+          "x": 320,
+          "y": 530,
+          "rotation": 270,
           "nets": {
             "1": "VDDA_3V3",
             "2": "GND"
@@ -232,8 +231,8 @@
         {
           "ref": "R2",
           "lcsc": "C21189",
-          "x": 1030,
-          "y": 750,
+          "x": 400,
+          "y": 610,
           "rotation": 0,
           "nets": {
             "1": "VDDA_3V3",
@@ -244,9 +243,9 @@
         {
           "ref": "C9",
           "lcsc": "C15849",
-          "x": 1125,
-          "y": 680,
-          "rotation": 90,
+          "x": 445,
+          "y": 530,
+          "rotation": 270,
           "nets": {
             "1": "VREF_3V3",
             "2": "GND"
@@ -256,9 +255,9 @@
         {
           "ref": "C10",
           "lcsc": "C14663",
-          "x": 1250,
-          "y": 680,
-          "rotation": 90,
+          "x": 520,
+          "y": 530,
+          "rotation": 270,
           "nets": {
             "1": "VREF_3V3",
             "2": "GND"
@@ -268,8 +267,8 @@
         {
           "ref": "Y1",
           "lcsc": "C6277872",
-          "x": 1120,
-          "y": 500,
+          "x": 270,
+          "y": 865,
           "rotation": 0,
           "nets": {
             "1": "+3V3",
@@ -282,8 +281,8 @@
         {
           "ref": "R3",
           "lcsc": "C23140",
-          "x": 1370,
-          "y": 505,
+          "x": 425,
+          "y": 860,
           "rotation": 0,
           "nets": {
             "1": "HSE_SRC",
@@ -294,9 +293,9 @@
         {
           "ref": "C11",
           "lcsc": "C1589",
-          "x": 1120,
-          "y": 350,
-          "rotation": 90,
+          "x": 425,
+          "y": 930,
+          "rotation": 270,
           "nets": {
             "1": "+3V3",
             "2": "GND"
@@ -306,9 +305,9 @@
         {
           "ref": "R4",
           "lcsc": "C25804",
-          "x": 170,
-          "y": 1010,
-          "rotation": 90,
+          "x": 105,
+          "y": 825,
+          "rotation": 270,
           "nets": {
             "1": "+3V3",
             "2": "NRST"
@@ -318,9 +317,9 @@
         {
           "ref": "C12",
           "lcsc": "C14663",
-          "x": 170,
-          "y": 890,
-          "rotation": 90,
+          "x": 245,
+          "y": 740,
+          "rotation": 270,
           "nets": {
             "1": "NRST",
             "2": "GND"
@@ -329,9 +328,9 @@
         },
         {
           "ref": "SW1",
-          "lcsc": "C318884",
-          "x": 170,
-          "y": 750,
+          "lcsc": "C139797",
+          "x": 410,
+          "y": 725,
           "rotation": 0,
           "nets": {
             "1": "NRST",
@@ -344,9 +343,9 @@
         {
           "ref": "R5",
           "lcsc": "C25804",
-          "x": 170,
-          "y": 600,
-          "rotation": 90,
+          "x": 1130,
+          "y": 865,
+          "rotation": 270,
           "nets": {
             "1": "BOOT0",
             "2": "GND"
@@ -355,9 +354,9 @@
         },
         {
           "ref": "SW2",
-          "lcsc": "C318884",
-          "x": 170,
-          "y": 490,
+          "lcsc": "C139797",
+          "x": 1280,
+          "y": 935,
           "rotation": 0,
           "nets": {
             "1": "+3V3",
@@ -370,8 +369,8 @@
         {
           "ref": "J1",
           "lcsc": "C5155080",
-          "x": 1420,
-          "y": 990,
+          "x": 1235,
+          "y": 430,
           "rotation": 0,
           "nets": {
             "1": "+3V3",
@@ -388,22 +387,10 @@
           "role": "Cortex debug SWD/JTAG"
         },
         {
-          "ref": "J2",
-          "lcsc": "C124375",
-          "x": 1420,
-          "y": 780,
-          "rotation": 0,
-          "nets": {
-            "1": "JNTRST",
-            "2": "GND"
-          },
-          "role": "Optional nTRST"
-        },
-        {
           "ref": "R6",
           "lcsc": "C25804",
-          "x": 930,
-          "y": 270,
+          "x": 1400,
+          "y": 780,
           "rotation": 90,
           "nets": {
             "1": "JNTRST",
@@ -414,8 +401,8 @@
         {
           "ref": "R7",
           "lcsc": "C4190",
-          "x": 1090,
-          "y": 270,
+          "x": 1120,
+          "y": 590,
           "rotation": 0,
           "nets": {
             "1": "STATUS_LED",
@@ -426,9 +413,9 @@
         {
           "ref": "D1",
           "lcsc": "C2286",
-          "x": 1270,
-          "y": 270,
-          "rotation": 0,
+          "x": 1275,
+          "y": 590,
+          "rotation": 180,
           "nets": {
             "1": "LED_A",
             "2": "GND"
@@ -438,9 +425,9 @@
         {
           "ref": "R8",
           "lcsc": "C25804",
-          "x": 1420,
-          "y": 560,
-          "rotation": 90,
+          "x": 1140,
+          "y": 700,
+          "rotation": 270,
           "nets": {
             "1": "+3V3",
             "2": "USER_BTN"
@@ -449,9 +436,9 @@
         },
         {
           "ref": "SW3",
-          "lcsc": "C318884",
-          "x": 1420,
-          "y": 400,
+          "lcsc": "C139797",
+          "x": 1300,
+          "y": 680,
           "rotation": 0,
           "nets": {
             "1": "USER_BTN",
@@ -460,6 +447,30 @@
             "4": "GND"
           },
           "role": "USER"
+        },
+        {
+          "ref": "R40",
+          "lcsc": "C4190",
+          "x": 1120,
+          "y": 545,
+          "rotation": 0,
+          "nets": {
+            "1": "+3V3",
+            "2": "PWR_LED_A"
+          },
+          "role": "PWR LED 2.2k series resistor"
+        },
+        {
+          "ref": "D7",
+          "lcsc": "C2289",
+          "x": 1275,
+          "y": 545,
+          "rotation": 0,
+          "nets": {
+            "1": "PWR_LED_A",
+            "2": "GND"
+          },
+          "role": "PWR yellow-green 0603 LED"
         }
       ]
     },
@@ -467,17 +478,16 @@
       "uuid": "0c4b45e51b94865e",
       "title": "USB TYPE-C / CONSOLE",
       "notes": [
-        "USB 2.0 device | CC1/CC2 independent 5.1k Rd | no USB-PD",
-        "CP2102N: program MaxPower=500mA before fitting JP1 RUN jumper",
-        "USB UART buffer powered by MCU rail; Ioff prevents unpowered-domain injection"
+        "5 V USB 2.0 device | CC1 and CC2 have independent Rd | no USB-PD",
+        "Program and verify CP2102N MaxPower = 500 mA before fitting JP1"
       ],
       "components": [
         {
           "ref": "J3",
           "lcsc": "C165948",
-          "x": 220,
+          "x": 170,
           "y": 900,
-          "rotation": 0,
+          "rotation": 180,
           "nets": {
             "A1B12": "GND",
             "A4B9": "VBUS_USB",
@@ -501,9 +511,9 @@
         {
           "ref": "R9",
           "lcsc": "C23186",
-          "x": 160,
-          "y": 670,
-          "rotation": 90,
+          "x": 220,
+          "y": 730,
+          "rotation": 270,
           "nets": {
             "1": "USB_CC1",
             "2": "GND"
@@ -513,8 +523,8 @@
         {
           "ref": "R10",
           "lcsc": "C23186",
-          "x": 310,
-          "y": 670,
+          "x": 410,
+          "y": 990,
           "rotation": 90,
           "nets": {
             "1": "USB_CC2",
@@ -525,11 +535,11 @@
         {
           "ref": "U2",
           "lcsc": "C1550553",
-          "x": 820,
-          "y": 860,
+          "x": 960,
+          "y": 875,
           "rotation": 0,
           "nets": {
-            "1": null,
+            "1": "GND",
             "2": null,
             "3": "GND",
             "4": "USB_DP",
@@ -564,9 +574,9 @@
         {
           "ref": "U3",
           "lcsc": "C7519",
-          "x": 450,
-          "y": 890,
-          "rotation": 0,
+          "x": 475,
+          "y": 775,
+          "rotation": 90,
           "nets": {
             "1": "USB_DM",
             "2": "GND",
@@ -580,9 +590,9 @@
         {
           "ref": "R11",
           "lcsc": "C25961",
-          "x": 480,
-          "y": 620,
-          "rotation": 90,
+          "x": 735,
+          "y": 750,
+          "rotation": 270,
           "nets": {
             "1": "VBUS_USB",
             "2": "USB_VBUS_SENSE"
@@ -592,9 +602,9 @@
         {
           "ref": "R12",
           "lcsc": "C23061",
-          "x": 480,
-          "y": 480,
-          "rotation": 90,
+          "x": 735,
+          "y": 640,
+          "rotation": 270,
           "nets": {
             "1": "USB_VBUS_SENSE",
             "2": "GND"
@@ -604,8 +614,8 @@
         {
           "ref": "R13",
           "lcsc": "C21190",
-          "x": 1020,
-          "y": 590,
+          "x": 915,
+          "y": 760,
           "rotation": 90,
           "nets": {
             "1": "USB_3V3",
@@ -616,9 +626,9 @@
         {
           "ref": "R14",
           "lcsc": "C25804",
-          "x": 660,
-          "y": 460,
-          "rotation": 90,
+          "x": 795,
+          "y": 625,
+          "rotation": 270,
           "nets": {
             "1": "USB_ACTIVE",
             "2": "GND"
@@ -628,9 +638,9 @@
         {
           "ref": "C13",
           "lcsc": "C19666",
-          "x": 170,
-          "y": 290,
-          "rotation": 90,
+          "x": 550,
+          "y": 710,
+          "rotation": 270,
           "nets": {
             "1": "VBUS_USB",
             "2": "GND"
@@ -640,9 +650,9 @@
         {
           "ref": "C14",
           "lcsc": "C14663",
-          "x": 300,
-          "y": 290,
-          "rotation": 90,
+          "x": 625,
+          "y": 710,
+          "rotation": 270,
           "nets": {
             "1": "VBUS_USB",
             "2": "GND"
@@ -652,9 +662,9 @@
         {
           "ref": "C15",
           "lcsc": "C19666",
-          "x": 810,
-          "y": 290,
-          "rotation": 90,
+          "x": 910,
+          "y": 640,
+          "rotation": 270,
           "nets": {
             "1": "USB_3V3",
             "2": "GND"
@@ -664,9 +674,9 @@
         {
           "ref": "C16",
           "lcsc": "C14663",
-          "x": 940,
-          "y": 290,
-          "rotation": 90,
+          "x": 1000,
+          "y": 640,
+          "rotation": 270,
           "nets": {
             "1": "USB_3V3",
             "2": "GND"
@@ -677,7 +687,7 @@
           "ref": "U4",
           "lcsc": "C206035",
           "x": 1300,
-          "y": 860,
+          "y": 910,
           "rotation": 0,
           "nets": {
             "1": "GND",
@@ -694,9 +704,9 @@
         {
           "ref": "C17",
           "lcsc": "C14663",
-          "x": 1300,
-          "y": 590,
-          "rotation": 90,
+          "x": 1450,
+          "y": 980,
+          "rotation": 270,
           "nets": {
             "1": "+3V3",
             "2": "GND"
@@ -706,9 +716,9 @@
         {
           "ref": "R15",
           "lcsc": "C25803",
-          "x": 1440,
-          "y": 400,
-          "rotation": 90,
+          "x": 1450,
+          "y": 750,
+          "rotation": 270,
           "nets": {
             "1": "MCU_CON_TX",
             "2": "GND"
@@ -721,17 +731,16 @@
       "uuid": "1c137eda970d2d24",
       "title": "USB POWER / DUT POWER",
       "notes": [
-        "JP1 open during CP2102N programming; close after descriptor verification",
-        "Main limiter 68k: calculate tolerance range; DUT limiter 220k; EN default off",
-        "TPS62162 fixed 3.3V | FB to GND | VOS Kelvin sense | keep SW loop compact"
+        "VBUS to 5V_SYS to 3V3; 5V_DUT is an independently enabled branch",
+        "JP1 open during USB configuration | 5V_DUT default OFF, 100 mA design load"
       ],
       "components": [
         {
           "ref": "JP1",
           "lcsc": "C124375",
-          "x": 200,
-          "y": 990,
-          "rotation": 0,
+          "x": 220,
+          "y": 885,
+          "rotation": 180,
           "nets": {
             "1": "USB_ACTIVE",
             "2": "SYS_EN"
@@ -741,9 +750,9 @@
         {
           "ref": "R16",
           "lcsc": "C25804",
-          "x": 200,
-          "y": 840,
-          "rotation": 90,
+          "x": 380,
+          "y": 815,
+          "rotation": 270,
           "nets": {
             "1": "SYS_EN",
             "2": "GND"
@@ -769,9 +778,9 @@
         {
           "ref": "R17",
           "lcsc": "C23231",
-          "x": 480,
-          "y": 740,
-          "rotation": 90,
+          "x": 625,
+          "y": 815,
+          "rotation": 270,
           "nets": {
             "1": "SYS_ILIM",
             "2": "GND"
@@ -781,8 +790,8 @@
         {
           "ref": "R18",
           "lcsc": "C25804",
-          "x": 680,
-          "y": 740,
+          "x": 675,
+          "y": 980,
           "rotation": 90,
           "nets": {
             "1": "SYS_FAULT_N",
@@ -793,9 +802,9 @@
         {
           "ref": "C18",
           "lcsc": "C14663",
-          "x": 360,
-          "y": 570,
-          "rotation": 90,
+          "x": 300,
+          "y": 800,
+          "rotation": 270,
           "nets": {
             "1": "VBUS_USB",
             "2": "GND"
@@ -805,9 +814,9 @@
         {
           "ref": "C19",
           "lcsc": "C15850",
-          "x": 560,
-          "y": 570,
-          "rotation": 90,
+          "x": 725,
+          "y": 815,
+          "rotation": 270,
           "nets": {
             "1": "+5V_SYS",
             "2": "GND"
@@ -817,7 +826,7 @@
         {
           "ref": "U6",
           "lcsc": "C40256",
-          "x": 1050,
+          "x": 1130,
           "y": 920,
           "rotation": 0,
           "nets": {
@@ -836,7 +845,7 @@
         {
           "ref": "L1",
           "lcsc": "C913207",
-          "x": 1340,
+          "x": 1350,
           "y": 960,
           "rotation": 0,
           "nets": {
@@ -848,9 +857,9 @@
         {
           "ref": "R19",
           "lcsc": "C25803",
-          "x": 1350,
-          "y": 760,
-          "rotation": 90,
+          "x": 1020,
+          "y": 755,
+          "rotation": 0,
           "nets": {
             "1": "BUCK_PG",
             "2": "+3V3"
@@ -860,9 +869,9 @@
         {
           "ref": "C20",
           "lcsc": "C15850",
-          "x": 910,
-          "y": 600,
-          "rotation": 90,
+          "x": 880,
+          "y": 830,
+          "rotation": 270,
           "nets": {
             "1": "+5V_SYS",
             "2": "GND"
@@ -872,9 +881,9 @@
         {
           "ref": "C21",
           "lcsc": "C14663",
-          "x": 1060,
-          "y": 600,
-          "rotation": 90,
+          "x": 970,
+          "y": 830,
+          "rotation": 270,
           "nets": {
             "1": "+5V_SYS",
             "2": "GND"
@@ -884,9 +893,9 @@
         {
           "ref": "C22",
           "lcsc": "C45783",
-          "x": 1230,
-          "y": 600,
-          "rotation": 90,
+          "x": 1395,
+          "y": 790,
+          "rotation": 270,
           "nets": {
             "1": "+3V3",
             "2": "GND"
@@ -896,9 +905,9 @@
         {
           "ref": "C23",
           "lcsc": "C45783",
-          "x": 1390,
-          "y": 600,
-          "rotation": 90,
+          "x": 1480,
+          "y": 790,
+          "rotation": 270,
           "nets": {
             "1": "+3V3",
             "2": "GND"
@@ -908,8 +917,8 @@
         {
           "ref": "U7",
           "lcsc": "C55266",
-          "x": 540,
-          "y": 330,
+          "x": 530,
+          "y": 520,
           "rotation": 0,
           "nets": {
             "1": "+5V_SYS",
@@ -924,9 +933,9 @@
         {
           "ref": "R20",
           "lcsc": "C22961",
-          "x": 250,
-          "y": 260,
-          "rotation": 90,
+          "x": 625,
+          "y": 430,
+          "rotation": 270,
           "nets": {
             "1": "DUT_ILIM",
             "2": "GND"
@@ -936,9 +945,9 @@
         {
           "ref": "R21",
           "lcsc": "C25803",
-          "x": 250,
-          "y": 410,
-          "rotation": 90,
+          "x": 360,
+          "y": 430,
+          "rotation": 270,
           "nets": {
             "1": "DUT_EN",
             "2": "GND"
@@ -948,8 +957,8 @@
         {
           "ref": "R22",
           "lcsc": "C25804",
-          "x": 790,
-          "y": 410,
+          "x": 675,
+          "y": 570,
           "rotation": 90,
           "nets": {
             "1": "DUT_FAULT_N",
@@ -960,9 +969,9 @@
         {
           "ref": "C24",
           "lcsc": "C14663",
-          "x": 790,
-          "y": 220,
-          "rotation": 90,
+          "x": 245,
+          "y": 430,
+          "rotation": 270,
           "nets": {
             "1": "+5V_SYS",
             "2": "GND"
@@ -972,26 +981,14 @@
         {
           "ref": "C25",
           "lcsc": "C15850",
-          "x": 850,
-          "y": 240,
-          "rotation": 90,
+          "x": 725,
+          "y": 435,
+          "rotation": 270,
           "nets": {
             "1": "+5V_DUT",
             "2": "GND"
           },
           "role": "DUT output 10uF"
-        },
-        {
-          "ref": "J4",
-          "lcsc": "C2908600",
-          "x": 1280,
-          "y": 330,
-          "rotation": 0,
-          "nets": {
-            "1": "+5V_DUT",
-            "2": "GND"
-          },
-          "role": "Switched DUT 5V"
         }
       ]
     },
@@ -999,16 +996,15 @@
       "uuid": "69a845838e77b41d",
       "title": "CAN / LIN PHYSICAL INTERFACES",
       "notes": [
-        "CAN: STB default HIGH; JP2 enables 120R end termination",
-        "LIN: external 9-16V supply; JP3 enables master diode + 1k pullup",
-        "LIN and CAN grounds common to USB ground; insulated bench supply recommended"
+        "2.50 mm keyed XH headers: CAN 3-pin, LIN 4-pin; common signal ground",
+        "CAN: JP2 at the end of the bus only | LIN: JP3 for commander only; use isolated bench supply"
       ],
       "components": [
         {
           "ref": "U8",
           "lcsc": "C124014",
-          "x": 340,
-          "y": 920,
+          "x": 285,
+          "y": 890,
           "rotation": 0,
           "nets": {
             "1": "CAN_TX",
@@ -1025,8 +1021,8 @@
         {
           "ref": "R23",
           "lcsc": "C25804",
-          "x": 150,
-          "y": 690,
+          "x": 420,
+          "y": 970,
           "rotation": 90,
           "nets": {
             "1": "CAN_STB",
@@ -1037,9 +1033,9 @@
         {
           "ref": "C26",
           "lcsc": "C14663",
-          "x": 340,
-          "y": 690,
-          "rotation": 90,
+          "x": 145,
+          "y": 760,
+          "rotation": 270,
           "nets": {
             "1": "+5V_SYS",
             "2": "GND"
@@ -1049,9 +1045,9 @@
         {
           "ref": "C27",
           "lcsc": "C14663",
-          "x": 510,
-          "y": 690,
-          "rotation": 90,
+          "x": 315,
+          "y": 730,
+          "rotation": 270,
           "nets": {
             "1": "+3V3",
             "2": "GND"
@@ -1061,9 +1057,9 @@
         {
           "ref": "D2",
           "lcsc": "C151237",
-          "x": 670,
-          "y": 940,
-          "rotation": 0,
+          "x": 470,
+          "y": 765,
+          "rotation": 180,
           "nets": {
             "1": "CAN_H",
             "2": "CAN_L",
@@ -1073,23 +1069,22 @@
         },
         {
           "ref": "J5",
-          "lcsc": "C2904944",
-          "x": 900,
-          "y": 940,
+          "lcsc": "C2908601",
+          "x": 680,
+          "y": 890,
           "rotation": 0,
           "nets": {
             "1": "CAN_H",
             "2": "CAN_L",
-            "3": "GND",
-            "4": null
+            "3": "GND"
           },
-          "role": "CAN cable"
+          "role": "CAN XH-3A 2.50mm keyed header"
         },
         {
           "ref": "R24",
           "lcsc": "C22787",
-          "x": 680,
-          "y": 690,
+          "x": 420,
+          "y": 650,
           "rotation": 0,
           "nets": {
             "1": "CAN_H",
@@ -1100,8 +1095,8 @@
         {
           "ref": "JP2",
           "lcsc": "C124375",
-          "x": 900,
-          "y": 690,
+          "x": 560,
+          "y": 645,
           "rotation": 0,
           "nets": {
             "1": "CAN_TERM",
@@ -1110,22 +1105,10 @@
           "role": "CAN terminator jumper"
         },
         {
-          "ref": "J6",
-          "lcsc": "C2908600",
-          "x": 1300,
-          "y": 980,
-          "rotation": 0,
-          "nets": {
-            "1": "LIN_12V_IN",
-            "2": "GND"
-          },
-          "role": "LIN 9-16V input"
-        },
-        {
           "ref": "D3",
           "lcsc": "C2480",
-          "x": 1300,
-          "y": 790,
+          "x": 1400,
+          "y": 660,
           "rotation": 0,
           "nets": {
             "1": "LIN_VSUP",
@@ -1136,9 +1119,9 @@
         {
           "ref": "D4",
           "lcsc": "C330065",
-          "x": 1450,
-          "y": 630,
-          "rotation": 0,
+          "x": 1300,
+          "y": 590,
+          "rotation": 270,
           "nets": {
             "1": "LIN_VSUP",
             "2": "GND"
@@ -1148,8 +1131,8 @@
         {
           "ref": "U9",
           "lcsc": "C3235076",
-          "x": 360,
-          "y": 380,
+          "x": 1000,
+          "y": 880,
           "rotation": 0,
           "nets": {
             "1": "LIN_RX",
@@ -1166,9 +1149,9 @@
         {
           "ref": "R25",
           "lcsc": "C25804",
-          "x": 160,
-          "y": 530,
-          "rotation": 90,
+          "x": 855,
+          "y": 745,
+          "rotation": 270,
           "nets": {
             "1": "LIN_EN",
             "2": "GND"
@@ -1178,8 +1161,8 @@
         {
           "ref": "R26",
           "lcsc": "C25804",
-          "x": 160,
-          "y": 190,
+          "x": 950,
+          "y": 755,
           "rotation": 90,
           "nets": {
             "1": "LIN_TX",
@@ -1190,9 +1173,9 @@
         {
           "ref": "C28",
           "lcsc": "C14663",
-          "x": 570,
-          "y": 190,
-          "rotation": 90,
+          "x": 1170,
+          "y": 605,
+          "rotation": 270,
           "nets": {
             "1": "LIN_VSUP",
             "2": "GND"
@@ -1202,9 +1185,9 @@
         {
           "ref": "C29",
           "lcsc": "C13585",
-          "x": 760,
-          "y": 190,
-          "rotation": 90,
+          "x": 1240,
+          "y": 605,
+          "rotation": 270,
           "nets": {
             "1": "LIN_VSUP",
             "2": "GND"
@@ -1214,9 +1197,9 @@
         {
           "ref": "D5",
           "lcsc": "C20345390",
-          "x": 700,
-          "y": 380,
-          "rotation": 0,
+          "x": 1370,
+          "y": 800,
+          "rotation": 270,
           "nets": {
             "1": "LIN_BUS",
             "2": "GND"
@@ -1225,23 +1208,24 @@
         },
         {
           "ref": "J7",
-          "lcsc": "C2908601",
-          "x": 970,
-          "y": 380,
+          "lcsc": "C2904944",
+          "x": 1510,
+          "y": 865,
           "rotation": 0,
           "nets": {
             "1": "LIN_BUS",
             "2": "GND",
-            "3": "LIN_VSUP"
+            "3": "LIN_VSUP",
+            "4": "LIN_12V_IN"
           },
-          "role": "LIN cable"
+          "role": "LIN cable and 9-16V input; pin 3 protected VSUP, pin 4 input"
         },
         {
           "ref": "D6",
           "lcsc": "C3024449",
-          "x": 1080,
-          "y": 550,
-          "rotation": 0,
+          "x": 1040,
+          "y": 500,
+          "rotation": 180,
           "nets": {
             "1": "LIN_PULLUP",
             "2": "LIN_VSUP"
@@ -1251,8 +1235,8 @@
         {
           "ref": "R27",
           "lcsc": "C175051",
-          "x": 1290,
-          "y": 450,
+          "x": 1180,
+          "y": 500,
           "rotation": 0,
           "nets": {
             "1": "LIN_PULLUP",
@@ -1263,8 +1247,8 @@
         {
           "ref": "JP3",
           "lcsc": "C124375",
-          "x": 1300,
-          "y": 260,
+          "x": 1420,
+          "y": 495,
           "rotation": 0,
           "nets": {
             "1": "LIN_MASTER_JP",
@@ -1275,9 +1259,9 @@
         {
           "ref": "R39",
           "lcsc": "C23162",
-          "x": 550,
-          "y": 500,
-          "rotation": 90,
+          "x": 875,
+          "y": 970,
+          "rotation": 270,
           "nets": {
             "1": "+3V3",
             "2": "LIN_RX"
@@ -1290,35 +1274,15 @@
       "uuid": "7fb9cbcac0222e84",
       "title": "3.3V PERIPHERAL PORTS",
       "notes": [
-        "All digital ports: 3.3V logic | SPI series termination 33R | I2C pullups 2.2k",
-        "DUT supply is available at J4 only; external devices share board ground",
-        "SPI master pins: SCK/MOSI/CS outputs, MISO input; UART TX/RTS outputs",
-        "PC6-PC9 moved to J13; J11-J13 expose all 50 formerly unused GPIO"
+        "All signals are 3.3 V; J13 is the external peripheral header",
+        "SCK/MOSI/CS and TX/RTS drive out; MISO and RX/CTS are driven by the DUT"
       ],
       "components": [
         {
-          "ref": "J8",
-          "lcsc": "C2908606",
-          "x": 580,
-          "y": 890,
-          "rotation": 0,
-          "nets": {
-            "1": "GND",
-            "2": "SPI_SCK",
-            "3": "GND",
-            "4": "SPI_MOSI",
-            "5": "GND",
-            "6": "SPI_MISO",
-            "7": "SPI_CS0",
-            "8": "SPI_CS1"
-          },
-          "role": "SPI1 3.3V"
-        },
-        {
           "ref": "R28",
           "lcsc": "C23140",
-          "x": 250,
-          "y": 1020,
+          "x": 235,
+          "y": 965,
           "rotation": 0,
           "nets": {
             "1": "SPI_SCK_MCU",
@@ -1329,8 +1293,8 @@
         {
           "ref": "R29",
           "lcsc": "C23140",
-          "x": 200,
-          "y": 940,
+          "x": 235,
+          "y": 900,
           "rotation": 0,
           "nets": {
             "1": "SPI_MOSI_MCU",
@@ -1341,8 +1305,8 @@
         {
           "ref": "R30",
           "lcsc": "C23140",
-          "x": 250,
-          "y": 860,
+          "x": 235,
+          "y": 835,
           "rotation": 0,
           "nets": {
             "1": "SPI_MISO_MCU",
@@ -1353,8 +1317,8 @@
         {
           "ref": "R31",
           "lcsc": "C23140",
-          "x": 200,
-          "y": 780,
+          "x": 235,
+          "y": 770,
           "rotation": 0,
           "nets": {
             "1": "SPI_CS0_MCU",
@@ -1365,8 +1329,8 @@
         {
           "ref": "R32",
           "lcsc": "C23140",
-          "x": 250,
-          "y": 700,
+          "x": 235,
+          "y": 705,
           "rotation": 0,
           "nets": {
             "1": "SPI_CS1_MCU",
@@ -1375,26 +1339,10 @@
           "role": "SPI CS1 33R"
         },
         {
-          "ref": "J9",
-          "lcsc": "C2908604",
-          "x": 1120,
-          "y": 900,
-          "rotation": 0,
-          "nets": {
-            "1": "GND",
-            "2": "UART_TX",
-            "3": "UART_RX",
-            "4": "UART_RTS",
-            "5": "UART_CTS",
-            "6": "GND"
-          },
-          "role": "UART2 3.3V"
-        },
-        {
           "ref": "R33",
           "lcsc": "C23140",
-          "x": 800,
-          "y": 1020,
+          "x": 760,
+          "y": 965,
           "rotation": 0,
           "nets": {
             "1": "UART_TX_MCU",
@@ -1405,8 +1353,8 @@
         {
           "ref": "R34",
           "lcsc": "C23140",
-          "x": 850,
-          "y": 940,
+          "x": 760,
+          "y": 900,
           "rotation": 0,
           "nets": {
             "1": "UART_RX_MCU",
@@ -1417,8 +1365,8 @@
         {
           "ref": "R35",
           "lcsc": "C23140",
-          "x": 800,
-          "y": 860,
+          "x": 760,
+          "y": 835,
           "rotation": 0,
           "nets": {
             "1": "UART_RTS_MCU",
@@ -1429,8 +1377,8 @@
         {
           "ref": "R36",
           "lcsc": "C23140",
-          "x": 850,
-          "y": 780,
+          "x": 760,
+          "y": 770,
           "rotation": 0,
           "nets": {
             "1": "UART_CTS_MCU",
@@ -1439,25 +1387,11 @@
           "role": "UART CTS 33R"
         },
         {
-          "ref": "J10",
-          "lcsc": "C2904944",
-          "x": 720,
-          "y": 410,
-          "rotation": 0,
-          "nets": {
-            "1": "GND",
-            "2": "I2C_SCL",
-            "3": "I2C_SDA",
-            "4": "GND"
-          },
-          "role": "I2C1 3.3V"
-        },
-        {
           "ref": "R37",
           "lcsc": "C4190",
-          "x": 500,
-          "y": 520,
-          "rotation": 90,
+          "x": 1200,
+          "y": 915,
+          "rotation": 270,
           "nets": {
             "1": "+3V3",
             "2": "I2C_SCL"
@@ -1467,9 +1401,9 @@
         {
           "ref": "R38",
           "lcsc": "C4190",
-          "x": 600,
-          "y": 520,
-          "rotation": 90,
+          "x": 1420,
+          "y": 915,
+          "rotation": 270,
           "nets": {
             "1": "+3V3",
             "2": "I2C_SDA"
@@ -1480,102 +1414,113 @@
     },
     {
       "uuid": "a62a886564f8dda5",
-      "title": "MCU GPIO EXPANSION / 3.3V",
+      "title": "2.54mm GPIO / UART / SPI / I2C / DUT POWER",
       "notes": [
-        "J11-J13: 2x10 2.54mm through-hole headers; 3.3V logic; no 5V connection",
-        "50 additional GPIO plus PC6-PC9; PF1 available with HSE bypass; PC14/PC15 available without LSE",
-        "+3V3 header pins are powered outputs; total USB and 3.3V rail budgets apply"
+        "J11/J12: 2x15, J13: 2x6 | pitch 2.54 mm | 54 GPIO, all 3.3 V logic",
+        "J12.30 is switched 5V_DUT, 100 mA design load; all external interfaces share GND"
       ],
       "components": [
         {
           "ref": "J11",
-          "lcsc": "C193453",
-          "x": 350,
-          "y": 650,
+          "lcsc": "C19630943",
+          "x": 280,
+          "y": 880,
           "rotation": 0,
           "nets": {
             "1": "GND",
             "2": "+3V3",
             "3": "GPIO_PC4",
-            "4": "GPIO_PC5",
+            "4": "GPIO_PA3",
             "5": "GPIO_PB0",
-            "6": "GPIO_PB1",
-            "7": "GPIO_PB2",
-            "8": "GPIO_PE7",
-            "9": "GPIO_PE8",
-            "10": "GPIO_PE9",
-            "11": "GPIO_PE10",
-            "12": "GPIO_PE11",
+            "6": "GPIO_PA2",
+            "7": "GPIO_PB1",
+            "8": "GPIO_PC5",
+            "9": "GPIO_PE7",
+            "10": "GPIO_PB2",
+            "11": "GPIO_PE9",
+            "12": "GPIO_PE8",
             "13": "GPIO_PE12",
-            "14": "GPIO_PE13",
-            "15": "GPIO_PE14",
-            "16": "GPIO_PE15",
+            "14": "GPIO_PE10",
+            "15": "GPIO_PE13",
+            "16": "GPIO_PE11",
             "17": "GPIO_PB10",
-            "18": "GPIO_PB11",
-            "19": "GPIO_PB14",
-            "20": "GPIO_PB15"
+            "18": "GPIO_PE14",
+            "19": "GPIO_PB11",
+            "20": "GPIO_PE15",
+            "21": "GPIO_PB12",
+            "22": "GPIO_PB13",
+            "23": "GPIO_PB14",
+            "24": "GPIO_PC6",
+            "25": "GPIO_PB15",
+            "26": "GPIO_PC11",
+            "27": "GPIO_PC7",
+            "28": "GPIO_PC10",
+            "29": "GPIO_PA11",
+            "30": "GPIO_PA12"
           },
-          "role": "GPIO expansion 2x10 2.54mm 3.3V"
+          "role": "2.54mm GPIO and peripheral expansion J11"
         },
         {
           "ref": "J12",
-          "lcsc": "C193453",
-          "x": 850,
-          "y": 650,
+          "lcsc": "C19630943",
+          "x": 790,
+          "y": 880,
           "rotation": 0,
           "nets": {
             "1": "GND",
             "2": "+3V3",
-            "3": "GPIO_PE2",
-            "4": "GPIO_PE3",
-            "5": "GPIO_PE4",
-            "6": "GPIO_PE5",
-            "7": "GPIO_PE6",
-            "8": "GPIO_PC13",
-            "9": "GPIO_PC14",
-            "10": "GPIO_PC15",
-            "11": "GPIO_PF9",
-            "12": "GPIO_PF10",
-            "13": "GPIO_PC10",
-            "14": "GPIO_PC11",
-            "15": "GPIO_PC12",
-            "16": "GPIO_PD2",
-            "17": "GPIO_PD7",
-            "18": "GPIO_PB9",
-            "19": "GPIO_PE0",
-            "20": "GPIO_PE1"
+            "3": "GPIO_PD7",
+            "4": "GPIO_PC12",
+            "5": "GPIO_PB6",
+            "6": "GPIO_PD2",
+            "7": "GPIO_PB9",
+            "8": "GPIO_PB7",
+            "9": "GPIO_PE1",
+            "10": "GPIO_PE0",
+            "11": "GPIO_PE2",
+            "12": "GPIO_PE3",
+            "13": "GPIO_PE4",
+            "14": "GPIO_PE5",
+            "15": "GPIO_PE6",
+            "16": "GPIO_PC13",
+            "17": "GPIO_PC14",
+            "18": "GPIO_PC15",
+            "19": "GPIO_PF9",
+            "20": "GPIO_PF10",
+            "21": "GPIO_PF1",
+            "22": "GPIO_PC1",
+            "23": "GPIO_PC0",
+            "24": "GPIO_PC2",
+            "25": "GPIO_PC3",
+            "26": "GPIO_PF2",
+            "27": "GPIO_PA0",
+            "28": "GPIO_PA1",
+            "29": "JNTRST",
+            "30": "+5V_DUT"
           },
-          "role": "GPIO expansion 2x10 2.54mm 3.3V"
+          "role": "2.54mm GPIO and peripheral expansion J12"
         },
         {
           "ref": "J13",
-          "lcsc": "C193453",
-          "x": 1350,
-          "y": 650,
+          "lcsc": "C19630934",
+          "x": 1300,
+          "y": 880,
           "rotation": 0,
           "nets": {
-            "1": "GND",
-            "2": "+3V3",
-            "3": "GPIO_PF1",
-            "4": "GPIO_PC0",
-            "5": "GPIO_PC1",
-            "6": "GPIO_PC2",
-            "7": "GPIO_PC3",
-            "8": "GPIO_PF2",
-            "9": "GPIO_PA0",
-            "10": "GPIO_PA1",
-            "11": "GPIO_PA2",
-            "12": "GPIO_PA3",
-            "13": "GPIO_PB12",
-            "14": "GPIO_PB13",
-            "15": "GPIO_PA11",
-            "16": "GPIO_PA12",
-            "17": "GPIO_PC6",
-            "18": "GPIO_PC7",
-            "19": "GPIO_PC8",
-            "20": "GPIO_PC9"
+            "1": "SPI_SCK",
+            "2": "SPI_MOSI",
+            "3": "SPI_MISO",
+            "4": "SPI_CS0",
+            "5": "SPI_CS1",
+            "6": "GND",
+            "7": "UART_TX",
+            "8": "UART_RX",
+            "9": "UART_RTS",
+            "10": "UART_CTS",
+            "11": "I2C_SCL",
+            "12": "I2C_SDA"
           },
-          "role": "GPIO expansion 2x10 2.54mm 3.3V"
+          "role": "2.54mm GPIO and peripheral expansion J13"
         }
       ]
     }

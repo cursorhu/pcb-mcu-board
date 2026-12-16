@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-10",
+  "pythonSyntaxFiles": 21,
+  "edaAsyncFunctionSyntaxFiles": 25,
+  "nodeModuleSyntaxFiles": 4,
+  "shellSyntaxFiles": 6,
+  "whitespaceIssues": [],
+  "programmaticChecksPassed": true,
+  "releaseGateExitCode": 1,
+  "fabricationReleased": false,
+  "note": "EDA invocation scripts parsed as async function bodies; standalone node --check rejects their top-level return syntax."
+}

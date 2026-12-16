@@ -1,0 +1,247 @@
+{
+  "grid": {
+    "pitch": 1.1,
+    "maxNodes": 3900000,
+    "alignTo": "U1"
+  },
+  "rules": {
+    "clearance": 6,
+    "padClearance": 6,
+    "edge": 24,
+    "holeToHole": 12,
+    "width": 5.5,
+    "via": {
+      "d": 24,
+      "h": 12
+    },
+    "viaPadGap": 2.2
+  },
+  "layers": [
+    {
+      "id": 1,
+      "use": "signal",
+      "dir": "H"
+    },
+    {
+      "id": 15,
+      "use": "none"
+    },
+    {
+      "id": 16,
+      "use": "signal",
+      "dir": "V"
+    },
+    {
+      "id": 2,
+      "use": "signal",
+      "dir": "H"
+    }
+  ],
+  "pours": [],
+  "power": {
+    "decouple": false
+  },
+  "ground": {
+    "pattern": "^$",
+    "epVias": {
+      "max": 0
+    }
+  },
+  "classes": [
+    {
+      "name": "vbus-sense-feed",
+      "nets": [
+        "VBUS_USB"
+      ],
+      "width": 8,
+      "neck": 8,
+      "priority": 30,
+      "layers": [
+        1,
+        16,
+        2
+      ]
+    },
+    {
+      "name": "closed-pcb-open-inner2",
+      "nets": [
+        "GPIO_PC6",
+        "GPIO_PC7",
+        "GPIO_PD7",
+        "MCU_CON_RX",
+        "SPI_CS1_MCU",
+        "UART_TX_MCU",
+        "USB_ACTIVE",
+        "USB_RST_N",
+        "USB_VBUS_SENSE"
+      ],
+      "width": 5.5,
+      "neck": 5.5,
+      "layers": [
+        1,
+        16,
+        2
+      ]
+    },
+    {
+      "name": "other-open",
+      "nets": [
+        "GPIO_PC6",
+        "GPIO_PC7",
+        "GPIO_PD7",
+        "MCU_CON_RX",
+        "SPI_CS1_MCU",
+        "UART_TX_MCU",
+        "USB_ACTIVE",
+        "USB_RST_N",
+        "USB_VBUS_SENSE"
+      ],
+      "width": 5.5,
+      "neck": 5.5,
+      "layers": [
+        1,
+        2
+      ]
+    }
+  ],
+  "skipNets": [
+    "+3V3",
+    "+5V_DUT",
+    "+5V_SYS",
+    "BOOT0",
+    "BUCK_PG",
+    "BUCK_SW",
+    "CAN_H",
+    "CAN_L",
+    "CAN_RX",
+    "CAN_STB",
+    "CAN_TERM",
+    "CAN_TX",
+    "CP_RX",
+    "CP_TX",
+    "DUT_EN",
+    "DUT_FAULT_N",
+    "DUT_ILIM",
+    "GND",
+    "GPIO_PA0",
+    "GPIO_PA1",
+    "GPIO_PA11",
+    "GPIO_PA12",
+    "GPIO_PA2",
+    "GPIO_PA3",
+    "GPIO_PB0",
+    "GPIO_PB1",
+    "GPIO_PB10",
+    "GPIO_PB11",
+    "GPIO_PB12",
+    "GPIO_PB13",
+    "GPIO_PB14",
+    "GPIO_PB15",
+    "GPIO_PB2",
+    "GPIO_PB6",
+    "GPIO_PB7",
+    "GPIO_PB9",
+    "GPIO_PC0",
+    "GPIO_PC1",
+    "GPIO_PC10",
+    "GPIO_PC11",
+    "GPIO_PC12",
+    "GPIO_PC13",
+    "GPIO_PC14",
+    "GPIO_PC15",
+    "GPIO_PC2",
+    "GPIO_PC3",
+    "GPIO_PC4",
+    "GPIO_PC5",
+    "GPIO_PD2",
+    "GPIO_PE0",
+    "GPIO_PE1",
+    "GPIO_PE10",
+    "GPIO_PE11",
+    "GPIO_PE12",
+    "GPIO_PE13",
+    "GPIO_PE14",
+    "GPIO_PE15",
+    "GPIO_PE2",
+    "GPIO_PE3",
+    "GPIO_PE4",
+    "GPIO_PE5",
+    "GPIO_PE6",
+    "GPIO_PE7",
+    "GPIO_PE8",
+    "GPIO_PE9",
+    "GPIO_PF1",
+    "GPIO_PF10",
+    "GPIO_PF2",
+    "GPIO_PF9",
+    "HSE_CLK",
+    "HSE_SRC",
+    "I2C_SCL",
+    "I2C_SDA",
+    "JNTRST",
+    "JTDI",
+    "LED_A",
+    "LIN_12V_IN",
+    "LIN_BUS",
+    "LIN_EN",
+    "LIN_MASTER_JP",
+    "LIN_PULLUP",
+    "LIN_RX",
+    "LIN_TX",
+    "LIN_VSUP",
+    "MCU_CON_TX",
+    "NRST",
+    "PWR_LED_A",
+    "SPI_CS0",
+    "SPI_CS0_MCU",
+    "SPI_CS1",
+    "SPI_MISO",
+    "SPI_MISO_MCU",
+    "SPI_MOSI",
+    "SPI_MOSI_MCU",
+    "SPI_SCK",
+    "SPI_SCK_MCU",
+    "STATUS_LED",
+    "SWCLK_TCK",
+    "SWDIO_TMS",
+    "SWO_JTDO",
+    "SYS_EN",
+    "SYS_FAULT_N",
+    "SYS_ILIM",
+    "UART_CTS",
+    "UART_CTS_MCU",
+    "UART_RTS",
+    "UART_RTS_MCU",
+    "UART_RX",
+    "UART_RX_MCU",
+    "UART_TX",
+    "USB_3V3",
+    "USB_CC1",
+    "USB_CC2",
+    "USB_DM",
+    "USB_DP",
+    "USER_BTN",
+    "VDDA_3V3",
+    "VREF_3V3"
+  ],
+  "requiredSeedNets": [
+    "USB_DP",
+    "USB_DM",
+    "BUCK_SW",
+    "VREF_3V3",
+    "HSE_SRC",
+    "HSE_CLK"
+  ],
+  "keepExisting": true,
+  "cost": {
+    "via": 12,
+    "turn45": 1
+  },
+  "rounds": 10,
+  "pfPasses": 6,
+  "cluster": [
+    35,
+    70
+  ],
+  "clusterTries": 3
+}

@@ -1,0 +1,41 @@
+classes rewritten: 128, no barrier keepout, npth expanded: 2
+planes: GND@Inner1 (power), GND@Inner2 (power)
+{
+  "sourceExport": "output/g431-critical-dsn.json",
+  "sourceSha256": "9eaaebc066e14a04418f6e9891dbd186ce655a97824bb3ea7118c63db004a200",
+  "preparedSha256": "e5f942ea73bb02c8056c660db9caa65cadcfaaa0edf1efc38f1b0aafde8fdeac",
+  "preservedWiringSha256": "e5b19d6b0e0fef995d01b253a1f4c7b1361713e441051769ea4f5cec5e6bbb04",
+  "movableSignalPrimitiveCount": 0,
+  "movableByNet": {},
+  "protectedNets": [
+    "+3V3",
+    "+5V_DUT",
+    "+5V_SYS",
+    "BUCK_PG",
+    "BUCK_SW",
+    "CAN_H",
+    "CAN_L",
+    "CAN_RX",
+    "GND",
+    "HSE_CLK",
+    "HSE_SRC",
+    "LIN_12V_IN",
+    "LIN_BUS",
+    "LIN_VSUP",
+    "USB_DM",
+    "USB_DP",
+    "VBUS_USB",
+    "VDDA_3V3",
+    "VREF_3V3"
+  ],
+  "releaseExistingSignals": false,
+  "signalLayers": [
+    "TopLayer",
+    "BottomLayer"
+  ],
+  "groundPlaneLayers": [
+    "Inner1",
+    "Inner2"
+  ],
+  "preparedDsn": "output/g431-routing/prepared.dsn"
+}

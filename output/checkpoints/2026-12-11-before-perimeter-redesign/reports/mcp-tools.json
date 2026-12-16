@@ -1,0 +1,1894 @@
+{
+  "tools": [
+    {
+      "name": "eda_call",
+      "title": "Call any eda.* method",
+      "description": "Invoke any EasyEDA Pro extension API method: window._EXTAPI_ROOT_[namespace][method](...args). Covers all ~700 methods (sch_*, pcb_*, lib_*, dmt_*, sys_*). Use eda_list_api to discover. args must be a JSON array of the method's positional arguments.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "namespace": {
+            "type": "string",
+            "description": "e.g. \"sch_PrimitiveComponent\", \"dmt_Project\", \"pcb_Net\""
+          },
+          "method": {
+            "type": "string",
+            "description": "e.g. \"getAll\", \"create\", \"getCurrentProjectInfo\""
+          },
+          "args": {
+            "type": "array",
+            "description": "positional args array (default [])"
+          }
+        },
+        "required": [
+          "namespace",
+          "method"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "eda_list_api",
+      "title": "List eda.* namespaces and methods",
+      "description": "Introspect the eda.* API. Without namespace: lists all namespaces + method counts. With namespace: lists that namespace's method names.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "namespace": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "project_info",
+      "title": "Current project info",
+      "description": "dmt_Project.getCurrentProjectInfo()",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "project_create",
+      "title": "Create + open project",
+      "description": "Create a new project and open it. Returns new projectUuid + current project info.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "friendlyName": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string",
+            "description": "a-zA-Z0-9- only"
+          },
+          "description": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "friendlyName",
+          "name"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "open_document",
+      "title": "Open a document (schematic page / PCB)",
+      "description": "dmt_EditorControl.openDocument(documentUuid), waiting until the editor reports it open. The first open of a new project's PCB can take tens of seconds; past timeoutMs the call fails with 'still running' while the editor keeps loading, and calling it again joins that open instead of starting another.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "documentUuid": {
+            "type": "string"
+          },
+          "timeoutMs": {
+            "type": "number",
+            "description": "how long to wait for the document to open (default 45000 ms)"
+          }
+        },
+        "required": [
+          "documentUuid"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "lib_get_by_lcsc",
+      "title": "Resolve devices by LCSC id",
+      "description": "lib_Device.getByLcscIds([...]) -> device descriptors (uuid, libraryUuid, symbol/footprint).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "lcscIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "lcscIds"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "lib_inspect_pinout",
+      "title": "Inspect exact symbol pinout & polarity from library",
+      "description": "Fetch a device by LCSC ID, unpack its .elibu symbol file in-browser, and return exact pins (num, name, x, y, rot, type), footprint, manufacturer, datasheet, and diode/LED polarity hint. diodeHint {anodePin, cathodePin, source} comes from the symbol's triangle (source 'symbol') or, failing that, from pin names such as +/-, A/K, Anode/Cathode (source 'pinName'); null when neither identifies the polarity.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "lcsc": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "lcsc"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "lib_search",
+      "title": "Search device library",
+      "description": "lib_Device.search(term). Returns up to `limit` candidates (name, lcsc, footprint, uuid).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "term": {
+            "type": "string"
+          },
+          "limit": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "term"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "sch_place_component",
+      "title": "Place a component on the schematic",
+      "description": "Resolve device by LCSC id, place at (x,y), set designator. For multi-part symbols pass subPartName (e.g. 'FT4232HL-Reel.4'). Returns {primitiveId, designator}.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "lcsc": {
+            "type": "string"
+          },
+          "x": {
+            "type": "number"
+          },
+          "y": {
+            "type": "number"
+          },
+          "designator": {
+            "type": "string"
+          },
+          "subPartName": {
+            "type": "string"
+          },
+          "rotation": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "lcsc",
+          "x",
+          "y"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "sch_get_components",
+      "title": "List schematic components + pins",
+      "description": "All placed components (componentType 'part') with designator, subPartName, and pins (num,name,x,y,rotation). Set withPins=false for a lighter list.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "withPins": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "sch_get_pins",
+      "title": "Get a component's pins",
+      "description": "getAllPinsByPrimitiveId(primitiveId) -> [{num,name,x,y,rot}]",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "primitiveId": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "primitiveId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "sch_nc_audit",
+      "title": "Audit no-connect (NC) marks",
+      "description": "Reads pin.noConnected across all components. Returns pins WITH an NC mark, and a count, per component. (Read-only: placing/removing NC marks is a UI-only action; this verifies them.)",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "sch_modify_component",
+      "title": "Modify a schematic component (safe partial update)",
+      "description": "sch_PrimitiveComponent.modify with READ-MERGE-WRITE: omitted identity/BOM fields (supplierId,supplier,manufacturer,manufacturerId,name,designator,uniqueId) are read back from the component and re-sent, so a partial update never lets the API re-derive/wipe them (e.g. supplierId reverting to the device default when you only change name). Caller props win. The result includes _autoCarried listing the fields auto-preserved. props may include x,y,rotation,mirror,designator,name,uniqueId,manufacturer,manufacturerId,supplier,supplierId.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "primitiveId": {
+            "type": "string"
+          },
+          "props": {
+            "type": "object",
+            "additionalProperties": {}
+          }
+        },
+        "required": [
+          "primitiveId",
+          "props"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_modify_component",
+      "title": "Modify a PCB component (safe partial update)",
+      "description": "pcb_PrimitiveComponent.modify with the same READ-MERGE-WRITE supplierId-preserving guard as sch_modify_component. Activate the PCB document first (open_document). props may include x,y,rotation,layer,designator,name,manufacturer,manufacturerId,supplier,supplierId.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "primitiveId": {
+            "type": "string"
+          },
+          "props": {
+            "type": "object",
+            "additionalProperties": {}
+          }
+        },
+        "required": [
+          "primitiveId",
+          "props"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "sch_create_wire",
+      "title": "Create a wire",
+      "description": "sch_PrimitiveWire.create(line, net?). line = flat [x1,y1,x2,y2,...]. Endpoints touching a pin bond to it. Optional net name.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "line": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          },
+          "net": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "line"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "sch_create_net_flag",
+      "title": "Create a net flag (power/ground)",
+      "description": "createNetFlag(type, net, x, y, rotation?, mirror?). type: 'Ground' | 'Power' | 'AnalogGround' | 'ProtectGround'. Same-named flags merge into one net globally. Place at a pin/wire endpoint to bond.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "Ground",
+              "Power",
+              "AnalogGround",
+              "ProtectGround"
+            ]
+          },
+          "net": {
+            "type": "string"
+          },
+          "x": {
+            "type": "number"
+          },
+          "y": {
+            "type": "number"
+          },
+          "rotation": {
+            "type": "number"
+          },
+          "mirror": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "type",
+          "net",
+          "x",
+          "y"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "sch_create_net_port",
+      "title": "Create a net port (named signal)",
+      "description": "createNetPort(direction, net, x, y, rotation?, mirror?). direction: 'BI'|'IN'|'OUT'. Use rotation=180 for leftward stubs so the flag/label extends left cleanly. Place at a pin/wire endpoint to bond.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "direction": {
+            "type": "string",
+            "enum": [
+              "BI",
+              "IN",
+              "OUT"
+            ]
+          },
+          "net": {
+            "type": "string"
+          },
+          "x": {
+            "type": "number"
+          },
+          "y": {
+            "type": "number"
+          },
+          "rotation": {
+            "type": "number"
+          },
+          "mirror": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "direction",
+          "net",
+          "x",
+          "y"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "sch_delete",
+      "title": "Delete a schematic primitive",
+      "description": "Delete by primitiveId. kind: 'component' (default), 'wire', 'rectangle', or 'text'.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "primitiveId": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "component",
+              "wire",
+              "rectangle",
+              "text"
+            ]
+          }
+        },
+        "required": [
+          "primitiveId"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "sch_save",
+      "title": "Save the active schematic document",
+      "description": "Call sch_Document.save() on the active schematic.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "sch_wire_batch",
+      "title": "Batch create wires + net flags/ports with orientation & 2D overlap guard",
+      "description": "Validate wire segments have zero distinct-net intersections, auto-orient leftward ports (rotation=180) and flags, suppress duplicate wire net text by default (showWireNet=false), and avoid 2D bounding-box collisions with nearby pins, wires, and other labels.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "px": {
+                  "type": "number"
+                },
+                "py": {
+                  "type": "number"
+                },
+                "ex": {
+                  "type": "number"
+                },
+                "ey": {
+                  "type": "number"
+                },
+                "net": {
+                  "type": "string"
+                },
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "ground",
+                    "power",
+                    "port"
+                  ]
+                },
+                "rotation": {
+                  "type": "number"
+                },
+                "mirror": {
+                  "type": "boolean"
+                },
+                "showWireNet": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "px",
+                "py",
+                "ex",
+                "ey",
+                "net"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "showWireNet": {
+            "type": "boolean"
+          },
+          "avoidOverlaps": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "items"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "sch_connect_pins",
+      "title": "Connect schematic pins with collision-checked orthogonal direct wires and shared rails",
+      "description": "Route direct orthogonal point-to-point wires between Ref.Pin pairs and/or build shared X/Y power/ground rails with optional single flag/port, checking 5-unit segment occupancy so distinct nets never overlap or short.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "connections": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "from": {
+                  "type": "string",
+                  "description": "Source pin as Ref.Pin e.g. 'D5.1'"
+                },
+                "to": {
+                  "type": "string",
+                  "description": "Target pin as Ref.Pin e.g. 'U7.1'"
+                },
+                "net": {
+                  "type": "string",
+                  "description": "Net name"
+                },
+                "style": {
+                  "type": "string",
+                  "enum": [
+                    "auto",
+                    "HV",
+                    "VH",
+                    "HVH",
+                    "VHV"
+                  ]
+                },
+                "jogOffset": {
+                  "type": "number"
+                },
+                "stubLen": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "from",
+                "to",
+                "net"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "rails": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "net": {
+                  "type": "string"
+                },
+                "axis": {
+                  "type": "string",
+                  "enum": [
+                    "x",
+                    "y"
+                  ],
+                  "description": "'y' for horizontal rail at y=coord, 'x' for vertical rail at x=coord"
+                },
+                "coord": {
+                  "type": "number",
+                  "description": "Fixed X (if axis='x') or Y (if axis='y') rail coordinate"
+                },
+                "pins": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "description": "List of Ref.Pin attached to this rail"
+                },
+                "spanExtra": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  },
+                  "description": "Optional extra coordinate(s) along the rail axis to extend backbone to"
+                },
+                "flag": {
+                  "type": "object",
+                  "properties": {
+                    "type": {
+                      "type": "string",
+                      "enum": [
+                        "Ground",
+                        "Power",
+                        "Port"
+                      ]
+                    },
+                    "direction": {
+                      "type": "string",
+                      "enum": [
+                        "BI",
+                        "IN",
+                        "OUT"
+                      ]
+                    },
+                    "at": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "enum": [
+                            "start",
+                            "end"
+                          ]
+                        },
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "rotation": {
+                      "type": "number"
+                    },
+                    "mirror": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "type"
+                  ],
+                  "additionalProperties": false
+                },
+                "showWireNet": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "net",
+                "axis",
+                "coord",
+                "pins"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "clearExistingWires": {
+            "type": "boolean"
+          },
+          "showWireNet": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "sch_draw_section",
+      "title": "Draw schematic section boxes and titles",
+      "description": "Draw framed module boxes and title labels on the active schematic using sch_PrimitiveRectangle and sch_PrimitiveText. Coordinates use EasyEDA schematic Y-up space (x1 < x2, y1 < y2).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "sections": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string"
+                },
+                "x1": {
+                  "type": "number"
+                },
+                "y1": {
+                  "type": "number"
+                },
+                "x2": {
+                  "type": "number"
+                },
+                "y2": {
+                  "type": "number"
+                },
+                "strokeColor": {
+                  "type": "string"
+                },
+                "fillColor": {
+                  "type": "string"
+                },
+                "strokeWidth": {
+                  "type": "number"
+                },
+                "strokeStyle": {
+                  "type": "number",
+                  "description": "0=solid, 1=dashed (default 1)"
+                },
+                "cornerRadius": {
+                  "type": "number"
+                },
+                "fontSize": {
+                  "type": "number"
+                },
+                "titleColor": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "title",
+                "x1",
+                "y1",
+                "x2",
+                "y2"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "clearExisting": {
+            "type": "boolean",
+            "description": "Delete existing sch_PrimitiveRectangle and sch_PrimitiveText primitives first"
+          }
+        },
+        "required": [
+          "sections"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "sch_run_drc",
+      "title": "Run schematic DRC",
+      "description": "sch_Drc.check(strict, false, verbose). Defaults strict=false, verbose=true so detailed rule violations/warnings return directly over MCP.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "strict": {
+            "type": "boolean"
+          },
+          "verbose": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "sch_update_to_pcb",
+      "title": "Update schematic changes to PCB (headless with UI confirmation handling)",
+      "description": "Saves the active schematic, opens the project's PCB, calls pcb_Document.importChanges(), auto-clicks the '应用修改 / Apply Changes' modal confirmation if shown, waits for pads to load, saves the PCB, and returns pad/net summary. Opening the PCB and the import each wait up to openTimeoutMs; past that the call fails with 'still running' while the editor keeps working (the first open of a new project's PCB can take tens of seconds). Calling the tool again then joins the pending open / import instead of starting it twice, so a repeat call never imports twice.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "autoConfirm": {
+            "type": "boolean"
+          },
+          "waitMs": {
+            "type": "number",
+            "description": "after the import, wait up to this long for the pad count to settle (default 3500 ms); not a timeout"
+          },
+          "openTimeoutMs": {
+            "type": "number",
+            "description": "how long to wait for the PCB to open, and again for importChanges (default 45000 ms each)"
+          }
+        },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_net_summary",
+      "title": "PCB net summary (connectivity ground-truth)",
+      "description": "Opens the project's PCB, then counts pads per net via pcb_PrimitivePad.getAll(). Best way to verify schematic connectivity after 'update to PCB'.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "sch_build_netlist",
+      "title": "Build schematic netlist from primitives (replaces broken getNetlist)",
+      "description": "Reconstruct connectivity WITHOUT sch_Netlist.getNetlist (which hangs) or sch_Net.getAllNets (returns []). Reads wires (.net + polyline), net labels/ports/flags (components with .net + coord) and pins, union-finds coincident coordinates, and merges same-named nets globally. Returns { summary, nets: {net:[designator.pin]}, localNets: unnamed-but-wired pin groups, floatingPins: isolated pins }. Set includePins=false for counts only. Open the schematic page first (works on the active doc).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "includePins": {
+            "type": "boolean",
+            "description": "include full pin lists (default true); false = counts only"
+          }
+        },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "inventory_check",
+      "title": "Check if an LCSC part is in my inventory",
+      "description": "Look up an LCSC code in my owned-parts inventory (synced from szlcsc orders). Returns owned qty + which shipment boxes (SO order codes) contain it. Use BEFORE choosing a part, to prefer what I already have.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "lcsc": {
+            "type": "string",
+            "description": "LCSC code, e.g. C56742"
+          }
+        },
+        "required": [
+          "lcsc"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "inventory_search",
+      "title": "Search my owned parts",
+      "description": "Fuzzy-search the owned-parts inventory by space-separated terms matched (AND) with value/unit normalization (e.g. '0603 22R' matches 22Ω, '0603 100nF' matches 0.1uF/104, 'LDO 3.3', 'USB-C'). Returns owned candidates with qty + boxes.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string"
+          },
+          "limit": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "inventory_sync",
+      "title": "Sync LCSC order history into owned-parts inventory",
+      "description": "Runs inventory/sync_orders.py (or --reprocess) to refresh inventory.json and boxes.json, clears the MCP cache, and returns the updated inventory counts.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "reprocessOnly": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_setup_board",
+      "title": "Configure PCB layers, board outline, net classes, and differential pairs",
+      "description": "Configure copper layer count (2, 4, 6...), draw/replace Board Outline (Layer 11) in mm (centered or bottom-left origin, optional corner radius), create/update DRC net classes and differential pairs, and save the active PCB.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "widthMm": {
+            "type": "number"
+          },
+          "heightMm": {
+            "type": "number"
+          },
+          "cornerRadiusMm": {
+            "type": "number"
+          },
+          "origin": {
+            "type": "string",
+            "enum": [
+              "center",
+              "bottom_left"
+            ]
+          },
+          "layers": {
+            "type": "integer"
+          },
+          "netClasses": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "nets": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "color": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "name",
+                "nets"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "diffPairs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "pos": {
+                  "type": "string"
+                },
+                "neg": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "name",
+                "pos",
+                "neg"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "rulePreset": {
+            "type": "string",
+            "description": "Optional base DRC rule configuration name to clone (e.g. 'JLCPCB Capability(Multiple Layers Board)')."
+          },
+          "ruleName": {
+            "type": "string",
+            "description": "Custom DRC rule configuration name when updating DRC parameters (default 'Custom-MCP-DRC')."
+          },
+          "diffPairLenToleranceMm": {
+            "type": "number",
+            "description": "Update active DRC differential pair length tolerance max (mm), e.g. 60 for CAN-FD / USB-FS."
+          },
+          "save": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "inventory_check_bom",
+      "title": "Annotate a BOM (LCSC list) with what I own",
+      "description": "Given a list of LCSC codes, mark each as owned/not and show owned qty + boxes. Use to see how much of a board's BOM I can build from stock and where the parts are.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "lcscList": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "lcscList"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_flow_read_board",
+      "title": "Snapshot PCB components",
+      "description": "Write <workDir>/work/board.json: every component's designator, footprint, pose, bbox and pins (with nets). Open the PCB first.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workDir": {
+            "type": "string",
+            "description": "board work directory holding floorplan.json (written with defaults from the board outline if missing); outputs go to <workDir>/work/"
+          }
+        },
+        "required": [
+          "workDir"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_flow_place_optimize",
+      "title": "Optimise placement (simulated annealing)",
+      "description": "Re-read work/board.json from the PCB, then run the isolation-aware SA placer on it + floorplan.json for several seeds. Cost = HPWL + ratsnest crossings, hard limits for overlap, board edge and domain side of the barrier. Writes work/candidates.json; returns top candidates' costs. Moves nothing in the editor. If floorplan.json is missing, a default one is written from the board outline and returned as floorplanCreated; if board.json cannot be re-read, the existing one is used and a warning says so (with either, the result is { floorplanCreated?, warning?, candidates }).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workDir": {
+            "type": "string",
+            "description": "board work directory holding floorplan.json (written with defaults from the board outline if missing); outputs go to <workDir>/work/"
+          },
+          "seeds": {
+            "type": "number"
+          },
+          "iters": {
+            "type": "number"
+          },
+          "top": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "workDir"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_flow_apply_placement",
+      "title": "Apply a placement candidate",
+      "description": "Delete all tracks/vias/pours, then move components to candidate `seed` from work/candidates.json, and re-read work/board.json so it holds the new placement (returned as board).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workDir": {
+            "type": "string",
+            "description": "board work directory holding floorplan.json (written with defaults from the board outline if missing); outputs go to <workDir>/work/"
+          },
+          "seed": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "workDir",
+          "seed"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_flow_router_setup",
+      "title": "Install / check the autorouters",
+      "description": "Download (first use only) and verify the pinned autorouter release, then report version and path for each router. Freerouting 2.6 native CLI is the default (installed by this call); fastroute only when engine='fastroute'. Install dir: %LOCALAPPDATA%/easyeda-mcp/routers (Windows) or ~/.local/share/easyeda-mcp/routers; override a binary with FREEROUTING_CLI / FASTROUTE. No editor needed. Other autoroute tools install on demand too, so calling this is optional.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "engine": {
+            "type": "string",
+            "enum": [
+              "freerouting",
+              "fastroute",
+              "freerouting-cli"
+            ],
+            "description": "autorouter: freerouting = Freerouting 2.6 native CLI (default, no Java), fastroute = Rust port (optional); freerouting-cli is an old alias of freerouting. Default: floorplan.json \"router\", env PCB_FLOW_ROUTER, else freerouting. The pinned release is downloaded from GitHub and SHA256-checked on first use (see pcb_flow_router_setup)."
+          },
+          "download": {
+            "type": "boolean",
+            "description": "false = only report, never download (default true)"
+          }
+        },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_flow_route_dsn",
+      "title": "Route a Specctra DSN file (no editor)",
+      "description": "Run the autorouter on any Specctra .dsn (EasyEDA, KiCad, ...) and write the .ses next to it (or to `ses`). Returns unrouted connections, vias, new clearance violations (pre-existing ones inside footprints are counted separately), and the SES / log paths. Declare power/ground pours as (plane ...) in the DSN, or they are routed as traces.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "dsn": {
+            "type": "string",
+            "description": "absolute path of the .dsn"
+          },
+          "ses": {
+            "type": "string",
+            "description": "output .ses path (default <dsn>.ses)"
+          },
+          "passes": {
+            "type": "number",
+            "description": "max autorouter passes (default 30)"
+          },
+          "timeoutSec": {
+            "type": "number",
+            "description": "time budget; the router stops and keeps its best result (default 150)"
+          },
+          "optimize": {
+            "type": "boolean",
+            "description": "run the optimizer within timeoutSec (default true); false = route only, ~1 min on RC4, deterministic"
+          },
+          "engine": {
+            "type": "string",
+            "enum": [
+              "freerouting",
+              "fastroute",
+              "freerouting-cli"
+            ],
+            "description": "autorouter: freerouting = Freerouting 2.6 native CLI (default, no Java), fastroute = Rust port (optional); freerouting-cli is an old alias of freerouting. Default: floorplan.json \"router\", env PCB_FLOW_ROUTER, else freerouting. The pinned release is downloaded from GitHub and SHA256-checked on first use (see pcb_flow_router_setup)."
+          },
+          "seeds": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 16,
+            "description": "freerouting: route this many times in parallel with different routing orders and keep the best (default 1). Results vary a lot with the order; 4-8 seeds cost about one run's time on a multi-core machine. autoroute/explore rank the runs with the free-router score, route_dsn by unrouted / violations / vias"
+          },
+          "routerParams": {
+            "type": "object",
+            "additionalProperties": {
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ]
+            },
+            "description": "extra Freerouting 2.6 settings, passed as --router.<key>=<value>, e.g. {\"scoring.via_costs\": 50, \"autorouter.priority_net_classes\": \"USB_DP,USB_DM\"} (dsn_prep gives every net its own class). Defaults: scoring.default_undesired_direction_trace_cost=1.25, automatic_neckdown=false; floorplan.json \"router_params\" applies first"
+          }
+        },
+        "required": [
+          "dsn"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_flow_autoroute",
+      "title": "Autoroute (Freerouting 2.6 / fastroute)",
+      "description": "Export Specctra DSN, inject floorplan net_rules, barrier keepout and the pours as planes (floorplan dsn_planes: solid | shared | off), run the autorouter headless, import the SES and re-apply net widths. Returns unrouted count, vias, clearance violations; with seeds > 1 (or score=true) also the free-router quality score (lower is better; same metrics as `free-router bench`) and every run. Set doImport=false to only score. Importing first deletes the existing copper tracks/arcs and all vias (the router routed the board from scratch, so its result replaces them; pours, outline and silkscreen stay), so calling it again re-routes instead of stacking copper. imported.cleared counts what was removed. Re-run pcb_flow_stitch / pcb_flow_pours afterwards if you used them.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workDir": {
+            "type": "string",
+            "description": "board work directory holding floorplan.json (written with defaults from the board outline if missing); outputs go to <workDir>/work/"
+          },
+          "doImport": {
+            "type": "boolean"
+          },
+          "keepExisting": {
+            "type": "boolean",
+            "description": "true = import on top of the existing tracks/vias without deleting them (default false)"
+          },
+          "score": {
+            "type": "boolean",
+            "description": "score a single run with free-router too (needs free-router; reads the board first)"
+          },
+          "passes": {
+            "type": "number",
+            "description": "max autorouter passes (default 30)"
+          },
+          "timeoutSec": {
+            "type": "number",
+            "description": "time budget; the router stops and keeps its best result (default 150)"
+          },
+          "optimize": {
+            "type": "boolean",
+            "description": "run the optimizer within timeoutSec (default true); false = route only, ~1 min on RC4, deterministic"
+          },
+          "engine": {
+            "type": "string",
+            "enum": [
+              "freerouting",
+              "fastroute",
+              "freerouting-cli"
+            ],
+            "description": "autorouter: freerouting = Freerouting 2.6 native CLI (default, no Java), fastroute = Rust port (optional); freerouting-cli is an old alias of freerouting. Default: floorplan.json \"router\", env PCB_FLOW_ROUTER, else freerouting. The pinned release is downloaded from GitHub and SHA256-checked on first use (see pcb_flow_router_setup)."
+          },
+          "seeds": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 16,
+            "description": "freerouting: route this many times in parallel with different routing orders and keep the best (default 1). Results vary a lot with the order; 4-8 seeds cost about one run's time on a multi-core machine. autoroute/explore rank the runs with the free-router score, route_dsn by unrouted / violations / vias"
+          },
+          "routerParams": {
+            "type": "object",
+            "additionalProperties": {
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ]
+            },
+            "description": "extra Freerouting 2.6 settings, passed as --router.<key>=<value>, e.g. {\"scoring.via_costs\": 50, \"autorouter.priority_net_classes\": \"USB_DP,USB_DM\"} (dsn_prep gives every net its own class). Defaults: scoring.default_undesired_direction_trace_cost=1.25, automatic_neckdown=false; floorplan.json \"router_params\" applies first"
+          }
+        },
+        "required": [
+          "workDir"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_flow_explore",
+      "title": "Route all placement candidates, keep the best",
+      "description": "For every candidate in work/candidates.json: apply, route `trials` times, keep the best run; rank candidates by (unrouted, free-router score, vias, HPWL; the score only if free-router is installed); re-apply the winner and import its winning SES. Tip: optimize=false for fast ranking.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workDir": {
+            "type": "string",
+            "description": "board work directory holding floorplan.json (written with defaults from the board outline if missing); outputs go to <workDir>/work/"
+          },
+          "trials": {
+            "type": "number",
+            "description": "routing runs per candidate (default 1; the router is deterministic without the optimizer)"
+          },
+          "passes": {
+            "type": "number",
+            "description": "max autorouter passes (default 30)"
+          },
+          "timeoutSec": {
+            "type": "number",
+            "description": "time budget; the router stops and keeps its best result (default 150)"
+          },
+          "optimize": {
+            "type": "boolean",
+            "description": "run the optimizer within timeoutSec (default true); false = route only, ~1 min on RC4, deterministic"
+          },
+          "engine": {
+            "type": "string",
+            "enum": [
+              "freerouting",
+              "fastroute",
+              "freerouting-cli"
+            ],
+            "description": "autorouter: freerouting = Freerouting 2.6 native CLI (default, no Java), fastroute = Rust port (optional); freerouting-cli is an old alias of freerouting. Default: floorplan.json \"router\", env PCB_FLOW_ROUTER, else freerouting. The pinned release is downloaded from GitHub and SHA256-checked on first use (see pcb_flow_router_setup)."
+          },
+          "seeds": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 16,
+            "description": "freerouting: route this many times in parallel with different routing orders and keep the best (default 1). Results vary a lot with the order; 4-8 seeds cost about one run's time on a multi-core machine. autoroute/explore rank the runs with the free-router score, route_dsn by unrouted / violations / vias"
+          },
+          "routerParams": {
+            "type": "object",
+            "additionalProperties": {
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ]
+            },
+            "description": "extra Freerouting 2.6 settings, passed as --router.<key>=<value>, e.g. {\"scoring.via_costs\": 50, \"autorouter.priority_net_classes\": \"USB_DP,USB_DM\"} (dsn_prep gives every net its own class). Defaults: scoring.default_undesired_direction_trace_cost=1.25, automatic_neckdown=false; floorplan.json \"router_params\" applies first"
+          }
+        },
+        "required": [
+          "workDir"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_flow_pours",
+      "title": "Create domain pours + rebuild",
+      "description": "Replace all pours with floorplan.pours (each on top+bottom, clipped by board outline), then rebuild copper (Shift+B) and wait for fills.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workDir": {
+            "type": "string",
+            "description": "board work directory holding floorplan.json (written with defaults from the board outline if missing); outputs go to <workDir>/work/"
+          }
+        },
+        "required": [
+          "workDir"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_flow_rebuild_pours",
+      "title": "Rebuild all copper pours",
+      "description": "No API exists for this: focuses the PCB canvas and sends the Shift+B hotkey, then waits until every pour has a fill.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_flow_silk",
+      "title": "Auto-place silkscreen labels",
+      "description": "Normalise designators + free top-silk strings to 0°, measure real text extents, and place each so it never covers a pad or another label (bottom silk as fallback for connector pin labels, see floorplan.silk.pin_label_connector).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workDir": {
+            "type": "string",
+            "description": "board work directory holding floorplan.json (written with defaults from the board outline if missing); outputs go to <workDir>/work/"
+          }
+        },
+        "required": [
+          "workDir"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_flow_stitch",
+      "title": "Add stitching vias",
+      "description": "Place floorplan.stitch vias for each pour net at legal sites nearest that net's pads (clear of pads/tracks/vias/bodies/edge), then rebuild the pours so they clear the new vias.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workDir": {
+            "type": "string",
+            "description": "board work directory holding floorplan.json (written with defaults from the board outline if missing); outputs go to <workDir>/work/"
+          }
+        },
+        "required": [
+          "workDir"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_flow_drc",
+      "title": "DRC summary",
+      "description": "Run pcb_Drc.check and return error categories with counts and up to 3 example messages each, with the real values filled in: objects (type, net, id), actual vs required distance, position in mil, layer and the primitive ids, e.g. 'Track(+5V): e188 to Slot Region: e1e40 distance is 0.5mil, should be >= 11.8mil @ (-397.2, 51.4) mil, Top Layer [ids …]'.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_flow_metrics",
+      "title": "Routing metrics",
+      "description": "Track segments, length per layer (mm), width histogram, vias per net.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_flow_snapshot",
+      "title": "Render PCB view to PNG",
+      "description": "Save the current editor view to <workDir>/img/<name>.png. hideLayers temporarily hides layer ids (1 top cu, 3 top silk, 5/7/9 top mask/paste/assembly).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workDir": {
+            "type": "string",
+            "description": "board work directory holding floorplan.json (written with defaults from the board outline if missing); outputs go to <workDir>/work/"
+          },
+          "name": {
+            "type": "string"
+          },
+          "hideLayers": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          }
+        },
+        "required": [
+          "workDir"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_flow_save",
+      "title": "Save the active PCB",
+      "description": "pcb_Document.save() on the active PCB document.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_flow_analyze",
+      "title": "Routability feedback for placement (free-router)",
+      "description": "Snapshot the live PCB (board, tracks, DSN, and best-effort the schematic parts -> work/sch.json) and run the free-router analyser (with its global router). Returns a Markdown summary for the placement agent: metrics (crossings, vias, unrouted, congestion, global-route estimate, decap/crystal distance, diff-pair skew) and issues with region, nets, blamed components + why, and suggested moves (from pose -> to {ref,x,y,rot}) whose gain was verified on a copy (proxy screen, then incremental global routing; negative gain = better; conflicts across issues are flagged), a recommended bundle of moves that are jointly legal (JSON array, pass it straight to `moves` / pcb_flow_apply_moves), plus proposed persistent rules (near, orient, keepout, reserve_channel, diff_pair, plane_fanout) to fold into floorplan.json. Decap ownership comes from the schematic when work/sch.json exists. Loop: analyze -> pick moves -> analyze with `moves` (offline what-if, nothing written to the editor) -> pcb_flow_apply_moves -> re-route -> analyze with compareTo='previous'. Units: mil, board centre origin, y up. Report files go to <workDir>/work/analysis/<run>/ (report.json, summary.md, overlay.png).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workDir": {
+            "type": "string",
+            "description": "board work directory holding floorplan.json (written with defaults from the board outline if missing); outputs go to <workDir>/work/"
+          },
+          "refresh": {
+            "type": "boolean",
+            "description": "re-read board/tracks/DSN from the editor first (default true; false = reuse work/ files, no editor needed)"
+          },
+          "preroute": {
+            "type": "boolean",
+            "description": "ignore existing tracks: placement-only analysis"
+          },
+          "moves": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "type": "string"
+                },
+                "x": {
+                  "type": "number"
+                },
+                "y": {
+                  "type": "number"
+                },
+                "rot": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "ref",
+                "x",
+                "y"
+              ],
+              "additionalProperties": false
+            },
+            "description": "hypothetical moves applied offline before analysis (always pre-route; omitted rot = keep)"
+          },
+          "compareTo": {
+            "type": "string",
+            "description": "'previous' or a run directory: append a diff (resolved/new/worse issues, metric deltas)"
+          },
+          "top": {
+            "type": "number",
+            "description": "issues in the summary (default 12)"
+          },
+          "whatif": {
+            "type": "boolean",
+            "description": "evaluate move suggestions (default true; false is faster)"
+          }
+        },
+        "required": [
+          "workDir"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_flow_apply_moves",
+      "title": "Apply component moves in the editor",
+      "description": "Move components by designator to absolute {x, y, rot} (mil, as in pcb_flow_analyze suggestions; omitted rot keeps the current rotation). Wipes tracks/vias/pours (routing is invalid after a placement change) and refreshes work/board.json. Re-route afterwards.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workDir": {
+            "type": "string",
+            "description": "board work directory holding floorplan.json (written with defaults from the board outline if missing); outputs go to <workDir>/work/"
+          },
+          "moves": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ref": {
+                  "type": "string"
+                },
+                "x": {
+                  "type": "number"
+                },
+                "y": {
+                  "type": "number"
+                },
+                "rot": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "ref",
+                "x",
+                "y"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "workDir",
+          "moves"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_flow_optimize",
+      "title": "Optimise placement for routing (free-router, verified with Freerouting)",
+      "description": "Search better placements headless and verify them with the real router. Snapshots the live board (refresh=true), then free-router: (1) simulated annealing on a fast routability proxy (air-wire length + crossings), half the chains free, half limited to `maxMoves` moved parts; decaps / crystal / TVS-to-connector / inductor / diff-pair series parts may not get farther apart, fixed parts, connectors, keys, LEDs, holes and test points stay put (floorplan optimize.lock / optimize.free adjust that); (2) global-router screening; (3) the base and the best candidates (plus the pcb_flow_analyze bundle) routed with Freerouting over several seeds. A candidate wins only if its mean routed score beats the base by more than the seed noise (5 points) with the gate held. Nothing is written to the editor: apply `bestMoves` (best overall) or `bestMovesSmall` (best within maxMoves parts) with pcb_flow_apply_moves, then re-route. Takes minutes (about 4-6 on a 4-layer board with ~90 parts). Results in <workDir>/work/optimize/<run>/ (summary.md, optimize.json).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workDir": {
+            "type": "string",
+            "description": "board work directory holding floorplan.json (written with defaults from the board outline if missing); outputs go to <workDir>/work/"
+          },
+          "refresh": {
+            "type": "boolean",
+            "description": "re-read board, raw DSN and schematic from the editor first (default true)"
+          },
+          "maxMoves": {
+            "type": "number",
+            "description": "move limit of the limited chains (default 8; 0 = all chains unlimited)"
+          },
+          "iters": {
+            "type": "number",
+            "description": "annealing steps per chain (default 4000)"
+          },
+          "chains": {
+            "type": "number",
+            "description": "search chains (default 8)"
+          },
+          "finalists": {
+            "type": "number",
+            "description": "candidates of each kind (free / limited) routed with Freerouting (default 2)"
+          },
+          "seeds": {
+            "type": "number",
+            "description": "routing-order seeds per routed layout (default 4)"
+          },
+          "lock": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "designators the search must not move"
+          },
+          "moveUi": {
+            "type": "boolean",
+            "description": "allow moving keys, LEDs, holes, test points (default false)"
+          },
+          "timeoutSec": {
+            "type": "number",
+            "description": "hard limit for the whole run (default 1800)"
+          }
+        },
+        "required": [
+          "workDir"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_flow_verify_moves",
+      "title": "Verify move sets with Freerouting (several seeds)",
+      "description": "Route the current layout and each candidate move set headless with Freerouting over several routing-order seeds and compare mean routed scores (free-router bench metrics). A set counts as better only beyond the seed noise (5 points) and with the gate held. Use before applying moves that only the estimate has seen (e.g. the pcb_flow_analyze bundle: on the RC4 boards it routed worse). Nothing is written to the editor. Takes minutes.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workDir": {
+            "type": "string",
+            "description": "board work directory holding floorplan.json (written with defaults from the board outline if missing); outputs go to <workDir>/work/"
+          },
+          "candidates": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "ref": {
+                    "type": "string"
+                  },
+                  "x": {
+                    "type": "number"
+                  },
+                  "y": {
+                    "type": "number"
+                  },
+                  "rot": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "ref",
+                  "x",
+                  "y"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "description": "{name: [{ref, x, y, rot}]}: one or more move sets"
+          },
+          "refresh": {
+            "type": "boolean",
+            "description": "re-read board, raw DSN and schematic from the editor first (default true)"
+          },
+          "seeds": {
+            "type": "number",
+            "description": "routing-order seeds per layout (default 4)"
+          },
+          "timeoutSec": {
+            "type": "number",
+            "description": "hard limit for the whole run (default 1800)"
+          }
+        },
+        "required": [
+          "workDir",
+          "candidates"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_flow_accept_rules",
+      "title": "Accept proposed placement rules (free-router constraints)",
+      "description": "Copy rules from the latest pcb_flow_analyze report (rules_proposed, ids R1, R2 ...) into floorplan.json \"constraints\" (a .bak is written first; duplicates of accepted rules are skipped). From then on pcb_flow_analyze reports violations as `constraint` issues and drops move suggestions that would break them, and pcb_flow_optimize never makes them worse. dryRun=true only lists what would be added.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "workDir": {
+            "type": "string",
+            "description": "board work directory holding floorplan.json (written with defaults from the board outline if missing); outputs go to <workDir>/work/"
+          },
+          "ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "rule ids from rules_proposed, e.g. ['R1','R4']"
+          },
+          "types": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "near",
+                "orient",
+                "keepout",
+                "reserve_channel",
+                "diff_pair",
+                "plane_fanout"
+              ]
+            },
+            "description": "accept every proposed rule of these types"
+          },
+          "report": {
+            "type": "string",
+            "description": "analysis run dir or report.json (default: the latest real-board analysis)"
+          },
+          "dryRun": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "workDir"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_flow_native_autoroute",
+      "title": "Autoroute using the EasyEDA Pro built-in engine",
+      "description": "Run EasyEDA Pro V4.1+ pcb_Document.startAutoRouting (ultraFast in-browser or balanced/quality server job) and poll until done.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "mode": {
+            "type": "string",
+            "enum": [
+              "ultraFast",
+              "balanced",
+              "quality"
+            ],
+            "description": "Routing engine mode (default ultraFast)"
+          },
+          "keepExisting": {
+            "type": "boolean",
+            "description": "Keep existing tracks/vias (default false)"
+          },
+          "timeoutSec": {
+            "type": "number",
+            "description": "Timeout seconds (default 180)"
+          },
+          "layers": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "description": "Optional copper layer IDs e.g. [1,2,15,16]"
+          }
+        },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_export_fab",
+      "title": "Export PCB fabrication files (Gerber ZIP, BOM, CPL, iBOM, optional STEP)",
+      "description": "Export Gerber (.zip), BOM (.csv), Pick-and-Place CPL (.csv), Interactive BOM (.html), and optional 3D STEP (.step) from the active PCB document into outDir.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "outDir": {
+            "type": "string",
+            "description": "Output directory path where exported manufacturing files will be saved."
+          },
+          "prefix": {
+            "type": "string",
+            "description": "Filename prefix (default 'PCB_Fab')."
+          },
+          "includeStep": {
+            "type": "boolean",
+            "description": "Also export 3D STEP model (best-effort, default false)."
+          }
+        },
+        "required": [
+          "outDir"
+        ],
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    },
+    {
+      "name": "pcb_order_jlc",
+      "title": "Generate one-click JLCPCB / LCSC order transfer links (free PCB / SMT / BOM)",
+      "description": "Generate direct EasyEDA Pro -> JLCPCB PCB order URL (supports monthly JLCPCB free PCB prototyping coupons), JLCPCB SMT BOM URL, and LCSC component BOM URL via pcb_ManufactureData. Optionally trigger EasyEDA Pro's native placePcbOrder() checkout dialog.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "openPcbOrder": {
+            "type": "boolean",
+            "description": "Also open JLCPCB PCB order page in EasyEDA Pro via placePcbOrder() (default false)."
+          }
+        },
+        "additionalProperties": false,
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "passed": false,
+  "session": "output/revc-connectivity-integration/route.ses",
+  "wires": 841,
+  "vias": 218,
+  "issueCounts": {
+    "track_width": 40,
+    "copper_to_mechanical_hole": 2,
+    "copper_to_board_edge": 1,
+    "via_drill_spacing": 1
+  },
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/revc-connectivity-integration/route.ses": "5e774322e16583d15d9eab33a938b70779aa7485ddb46e561787fccb1da075b1",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "a6190e130266572054ff25608a985d975ba1705d9b3a52a109ba7ffa8e9d1838",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "73695f9354b5bda291578ecd1c5aa2e455f583cc317ab85c7b8aaea6491a3bb5",
+    "reports/revc-native-width-fixed-state.json": "aeaad4ac663d402575c81fb88d292b79110e343e69faa4e8eca9d50f37f644a5",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "882f19723a5babb85966ee5c697d3a5ab84013d0053be6a54e0922aa1c3a401d"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "programmaticChecksPassed": false,
+  "counts": {
+    "tracks": 1893,
+    "vias": 232,
+    "pours": 6
+  },
+  "nativeDrcCounts": {
+    "No Connection": 23
+  },
+  "issues": [
+    "native_drc_zero"
+  ]
+}

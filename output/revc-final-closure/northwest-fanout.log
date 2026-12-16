@@ -1,0 +1,24 @@
+{"net": "GPIO_PC7", "sourcePins": ["U1.66"], "targetPins": ["J11.27"], "reachable": {"TopLayer": {"count": 289, "boundsMm": [-6.991999999999987, 2.852000000000018, -5.903999999999986, 3.876000000000019], "viaSites": 0}}}
+{"net": "GPIO_PC7", "sourcePins": ["U1.66"], "targetPins": ["J11.27"], "reachable": {"TopLayer": {"count": 17441, "boundsMm": [-10.86399999999999, 1.4440000000000168, -2.703999999999983, 10.436000000000025], "viaSites": 0}}}
+GPIO_PC7 2 no path after 17441 nodes
+{"net": "GPIO_PC6", "sourcePins": ["U1.65"], "targetPins": ["J11.24"], "reachable": {"TopLayer": {"count": 1643, "boundsMm": [-6.703999999999986, 3.0440000000000182, -5.6159999999999854, 6.948000000000022], "viaSites": 0}}}
+GPIO_PC6 2 ok
+ripup GPIO_PC6 ['DUT_EN', 'GPIO_PA11', 'GPIO_PC10', 'GPIO_PC11', 'I2C_SDA', 'USER_BTN']
+{"net": "I2C_SDA", "sourcePins": ["U1.68"], "targetPins": ["R38.2", "J13.12"], "reachable": {"TopLayer": {"count": 1043, "boundsMm": [-8.303999999999988, 2.2440000000000175, -6.7679999999999865, 4.164000000000019], "viaSites": 0}}}
+I2C_SDA 2 ok
+ripup I2C_SDA ['USER_BTN']
+DUT_EN 2 ok
+ripup DUT_EN ['STATUS_LED']
+{"net": "GPIO_PC10", "sourcePins": ["U1.79"], "targetPins": ["J11.28"], "reachable": {"TopLayer": {"count": 51454, "boundsMm": [-9.199999999999989, -7.227999999999991, 6.608000000000025, 5.764000000000021], "viaSites": 2224}, "Inner2": {"count": 34546, "boundsMm": [-6.223999999999986, -7.067999999999991, 7.152000000000026, 5.956000000000021], "viaSites": 2209}, "BottomLayer": {"count": 52279, "boundsMm": [-5.487999999999985, -7.099999999999991, 14.480000000000032, 6.820000000000022], "viaSites": 2206}}}
+{"net": "GPIO_PC10", "sourcePins": ["U1.79"], "targetPins": ["J11.28"], "reachable": {"TopLayer": {"count": 58891, "boundsMm": [-9.199999999999989, -7.227999999999991, 6.608000000000025, 5.796000000000021], "viaSites": 2233}, "Inner2": {"count": 40769, "boundsMm": [-6.223999999999986, -7.067999999999991, 7.152000000000026, 9.924000000000024], "viaSites": 2218}, "BottomLayer": {"count": 55295, "boundsMm": [-5.487999999999985, -7.099999999999991, 14.480000000000032, 6.820000000000022], "viaSites": 2217}}}
+GPIO_PC10 2 no path after 154955 nodes
+GPIO_PA11 2 ok
+{"net": "GPIO_PC11", "sourcePins": ["U1.80"], "targetPins": ["J11.26"], "reachable": {"TopLayer": {"count": 1963, "boundsMm": [-9.071999999999989, -4.411999999999988, -5.6159999999999854, -1.819999999999986], "viaSites": 0}, "Inner2": {"count": 6877, "boundsMm": [-7.375999999999987, -6.17199999999999, -4.047999999999984, 2.2440000000000175], "viaSites": 0}, "BottomLayer": {"count": 10755, "boundsMm": [-10.44799999999999, -7.131999999999991, -5.839999999999986, -1.1799999999999855], "viaSites": 0}}}
+{"net": "GPIO_PC11", "sourcePins": ["U1.80"], "targetPins": ["J11.26"], "reachable": {"TopLayer": {"count": 1963, "boundsMm": [-9.071999999999989, -4.411999999999988, -5.6159999999999854, -1.819999999999986], "viaSites": 0}, "Inner2": {"count": 6848, "boundsMm": [-7.375999999999987, -6.17199999999999, -4.047999999999984, 2.2440000000000175], "viaSites": 0}, "BottomLayer": {"count": 10755, "boundsMm": [-10.44799999999999, -7.131999999999991, -5.839999999999986, -1.1799999999999855], "viaSites": 0}}}
+GPIO_PC11 2 no path after 19566 nodes
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["R8.2", "SW3.1", "SW3.2"], "reachable": {"TopLayer": {"count": 564, "boundsMm": [-8.303999999999988, 0.9960000000000164, -6.351999999999986, 3.1400000000000183], "viaSites": 0}}}
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["R8.2", "SW3.1", "SW3.2"], "reachable": {"TopLayer": {"count": 3652, "boundsMm": [-10.63999999999999, 0.9960000000000164, -6.351999999999986, 5.18800000000002], "viaSites": 0}}}
+USER_BTN 2 no path after 3652 nodes
+{"net": "STATUS_LED", "sourcePins": ["U1.62"], "targetPins": ["R7.1"], "reachable": {"TopLayer": {"count": 5161, "boundsMm": [-10.86399999999999, 3.972000000000019, -4.5599999999999845, 7.556000000000022], "viaSites": 0}}}
+{"net": "STATUS_LED", "sourcePins": ["U1.62"], "targetPins": ["R7.1"], "reachable": {"TopLayer": {"count": 14110, "boundsMm": [-10.86399999999999, 3.972000000000019, -2.703999999999983, 10.436000000000025], "viaSites": 0}}}
+STATUS_LED 2 no path after 14110 nodes

@@ -1,0 +1,339 @@
+{
+  "passed": false,
+  "session": "output/revc-connectivity-integration/route.ses",
+  "wires": 841,
+  "vias": 218,
+  "issueCounts": {
+    "track_width": 40,
+    "copper_to_mechanical_hole": 2,
+    "copper_to_board_edge": 1,
+    "via_drill_spacing": 1
+  },
+  "issues": [
+    {
+      "check": "track_width",
+      "wire": 191,
+      "net": "CAN_TERM",
+      "actualMm": 0.15239999999999998,
+      "requiredMm": 0.254
+    },
+    {
+      "check": "track_width",
+      "wire": 555,
+      "net": "LIN_PULLUP",
+      "actualMm": 0.15239999999999998,
+      "requiredMm": 0.254
+    },
+    {
+      "check": "track_width",
+      "wire": 556,
+      "net": "LIN_PULLUP",
+      "actualMm": 0.15239999999999998,
+      "requiredMm": 0.254
+    },
+    {
+      "check": "track_width",
+      "wire": 557,
+      "net": "LIN_PULLUP",
+      "actualMm": 0.15239999999999998,
+      "requiredMm": 0.254
+    },
+    {
+      "check": "track_width",
+      "wire": 558,
+      "net": "LIN_PULLUP",
+      "actualMm": 0.15239999999999998,
+      "requiredMm": 0.254
+    },
+    {
+      "check": "track_width",
+      "wire": 559,
+      "net": "LIN_PULLUP",
+      "actualMm": 0.15239999999999998,
+      "requiredMm": 0.254
+    },
+    {
+      "check": "track_width",
+      "wire": 732,
+      "net": "USB_DM",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 733,
+      "net": "USB_DM",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 734,
+      "net": "USB_DM",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 735,
+      "net": "USB_DM",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 736,
+      "net": "USB_DM",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 737,
+      "net": "USB_DM",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 738,
+      "net": "USB_DM",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 739,
+      "net": "USB_DM",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 740,
+      "net": "USB_DM",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 741,
+      "net": "USB_DM",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 742,
+      "net": "USB_DM",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 743,
+      "net": "USB_DM",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 744,
+      "net": "USB_DM",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 745,
+      "net": "USB_DM",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 746,
+      "net": "USB_DM",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 747,
+      "net": "USB_DP",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 748,
+      "net": "USB_DP",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 749,
+      "net": "USB_DP",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 750,
+      "net": "USB_DP",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 751,
+      "net": "USB_DP",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 752,
+      "net": "USB_DP",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 753,
+      "net": "USB_DP",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 754,
+      "net": "USB_DP",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 755,
+      "net": "USB_DP",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 756,
+      "net": "USB_DP",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 757,
+      "net": "USB_DP",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 758,
+      "net": "USB_DP",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 759,
+      "net": "USB_DP",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 760,
+      "net": "USB_DP",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 761,
+      "net": "USB_DP",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 762,
+      "net": "USB_DP",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 763,
+      "net": "USB_DP",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 764,
+      "net": "USB_DP",
+      "actualMm": 0.1397,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "track_width",
+      "wire": 813,
+      "net": "VREF_3V3",
+      "actualMm": 0.15239999999999998,
+      "requiredMm": 0.2032
+    },
+    {
+      "check": "copper_to_mechanical_hole",
+      "kind": "wire",
+      "identity": 638,
+      "net": "SPI_MOSI",
+      "hole": "J3_HOLE_1",
+      "actualMm": 0.229422,
+      "requiredMm": 0.3
+    },
+    {
+      "check": "copper_to_mechanical_hole",
+      "kind": "wire",
+      "identity": 833,
+      "net": "GPIO_PB9",
+      "hole": "J3_HOLE_0",
+      "actualMm": 0.236801,
+      "requiredMm": 0.3
+    },
+    {
+      "check": "copper_to_board_edge",
+      "kind": "via",
+      "identity": 164,
+      "net": "SPI_SCK"
+    },
+    {
+      "check": "via_drill_spacing",
+      "first": 165,
+      "second": 166,
+      "net": "SPI_SCK_MCU",
+      "otherNet": "SPI_SCK_MCU",
+      "actualMm": 0.295199,
+      "requiredMm": 0.3
+    }
+  ],
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/revc-connectivity-integration/route.ses": "5e774322e16583d15d9eab33a938b70779aa7485ddb46e561787fccb1da075b1",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "a6190e130266572054ff25608a985d975ba1705d9b3a52a109ba7ffa8e9d1838",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "73695f9354b5bda291578ecd1c5aa2e455f583cc317ab85c7b8aaea6491a3bb5",
+    "reports/revc-native-width-fixed-state.json": "aeaad4ac663d402575c81fb88d292b79110e343e69faa4e8eca9d50f37f644a5",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "882f19723a5babb85966ee5c697d3a5ab84013d0053be6a54e0922aa1c3a401d"
+  }
+}

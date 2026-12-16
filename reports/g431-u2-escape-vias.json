@@ -1,0 +1,60 @@
+{
+  "passed": false,
+  "session": "output/g431-u2-escape/route.ses",
+  "viaCount": 165,
+  "issues": [
+    {
+      "check": "via_to_smd_clearance",
+      "via": 33,
+      "net": "CP_RX",
+      "pad": "U2.24",
+      "copperToPadMm": 0.02112,
+      "holeToPadMm": 0.17352
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 34,
+      "net": "CP_TX",
+      "pad": "U2.27",
+      "copperToPadMm": 0.02112,
+      "holeToPadMm": 0.17352
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 149,
+      "net": "USB_ACTIVE",
+      "pad": "L1.1",
+      "copperToPadMm": 0,
+      "holeToPadMm": 0
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 157,
+      "net": "USB_RST_N",
+      "pad": "L1.1",
+      "copperToPadMm": 0,
+      "holeToPadMm": 0
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 158,
+      "net": "USB_VBUS_SENSE",
+      "pad": "L1.2",
+      "copperToPadMm": 0,
+      "holeToPadMm": 0.04796
+    }
+  ],
+  "minimumClearance": {
+    "via": 149,
+    "net": "USB_ACTIVE",
+    "pad": "L1.1",
+    "copperToPadMm": 0,
+    "holeToPadMm": 0
+  },
+  "drillMapping": "via0 requires 24mil copper / 12mil drill; actual native imported dimensions remain mandatory",
+  "sourceHashes": {
+    "output/g431-u2-escape/route.ses": "f608b827d6544310c17c0e26f7e6e75057014d5cddef8fa198fe00571682d3bc",
+    "reports/g431-u2-up-model.json": "a7cedc795d7519dd45a6eca27c5bbe6be69e803d6be5cbfebb40ab6f79bd83d1",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37"
+  }
+}

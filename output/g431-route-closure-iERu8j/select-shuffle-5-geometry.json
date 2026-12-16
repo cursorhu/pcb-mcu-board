@@ -1,0 +1,302 @@
+{
+  "passed": false,
+  "session": "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-route-closure-iERu8j/select-shuffle-5.ses",
+  "wires": 1723,
+  "vias": 210,
+  "issueCounts": {
+    "foreign_copper_clearance": 19,
+    "via_drill_spacing": 1
+  },
+  "issues": [
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 915,
+      "secondKind": "wire",
+      "second": 1657,
+      "net": "GPIO_PC6",
+      "otherNet": "USER_BTN",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 915,
+      "secondKind": "wire",
+      "second": 1656,
+      "net": "GPIO_PC6",
+      "otherNet": "USER_BTN",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 915,
+      "secondKind": "wire",
+      "second": 1655,
+      "net": "GPIO_PC6",
+      "otherNet": "USER_BTN",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 915,
+      "secondKind": "wire",
+      "second": 1654,
+      "net": "GPIO_PC6",
+      "otherNet": "USER_BTN",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 917,
+      "secondKind": "wire",
+      "second": 1250,
+      "net": "GPIO_PC7",
+      "otherNet": "MCU_CON_TX",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 917,
+      "secondKind": "wire",
+      "second": 1251,
+      "net": "GPIO_PC7",
+      "otherNet": "MCU_CON_TX",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 917,
+      "secondKind": "wire",
+      "second": 1252,
+      "net": "GPIO_PC7",
+      "otherNet": "MCU_CON_TX",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 917,
+      "secondKind": "wire",
+      "second": 1253,
+      "net": "GPIO_PC7",
+      "otherNet": "MCU_CON_TX",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 917,
+      "secondKind": "wire",
+      "second": 1228,
+      "net": "GPIO_PC7",
+      "otherNet": "MCU_CON_TX",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 917,
+      "secondKind": "wire",
+      "second": 1246,
+      "net": "GPIO_PC7",
+      "otherNet": "MCU_CON_TX",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 917,
+      "secondKind": "wire",
+      "second": 1258,
+      "net": "GPIO_PC7",
+      "otherNet": "MCU_CON_TX",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 917,
+      "secondKind": "wire",
+      "second": 1247,
+      "net": "GPIO_PC7",
+      "otherNet": "MCU_CON_TX",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 917,
+      "secondKind": "wire",
+      "second": 1248,
+      "net": "GPIO_PC7",
+      "otherNet": "MCU_CON_TX",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 917,
+      "secondKind": "wire",
+      "second": 1249,
+      "net": "GPIO_PC7",
+      "otherNet": "MCU_CON_TX",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 917,
+      "secondKind": "wire",
+      "second": 1660,
+      "net": "GPIO_PC7",
+      "otherNet": "USER_BTN",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 917,
+      "secondKind": "wire",
+      "second": 1659,
+      "net": "GPIO_PC7",
+      "otherNet": "USER_BTN",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 917,
+      "secondKind": "wire",
+      "second": 1227,
+      "net": "GPIO_PC7",
+      "otherNet": "MCU_CON_TX",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1654,
+      "secondKind": "via",
+      "second": 106,
+      "net": "USER_BTN",
+      "otherNet": "GPIO_PC6",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "via_drill_spacing",
+      "first": 106,
+      "second": 201,
+      "net": "GPIO_PC6",
+      "otherNet": "USER_BTN",
+      "actualMm": 0.2359,
+      "requiredMm": 0.3
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "via",
+      "first": 106,
+      "secondKind": "via",
+      "second": 201,
+      "net": "GPIO_PC6",
+      "otherNet": "USER_BTN",
+      "layers": [
+        1,
+        2,
+        15,
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    }
+  ],
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-route-closure-iERu8j/select-shuffle-5.ses": "10d44037abae0af359de0821b8597fb29e06e733d4c8179c5c35be17f69a3a61",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-route-closure-iERu8j/c18-v3-model.json": "92bb92fca8ec1c1433adaf61fafb7a624bdd4482aabeffc50d82c952f6bcf266",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "98c83aaaa1f5c0cd3bc9f9d120eb45ec01d608fa490bd6120aef3e23b97cb5f1",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-route-closure-iERu8j/ground-r12-r15-state.json": "be9682c50470f209c45ff53a2d3bc791257b77b141d6b5ba92bc16037787eaa5",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "c9c07e1ab0256ac7e2adea8f3c57f3ff21e1b4c7b6d9021ea3fcb04f53334c34"
+  }
+}

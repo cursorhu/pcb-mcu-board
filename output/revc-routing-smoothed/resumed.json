@@ -1,0 +1,251 @@
+{
+  "base": "output/revc-routing-smoothed/mixed.dsn",
+  "session": "output/revc-routing-quality-resume/route.ses",
+  "sourceSha256": "3dd602fd6b8c28570f0ed96055f515ffce5a5f71854333bbb9d302b9f37b38cd",
+  "resultSha256": "ceaf8469b661697731b2eaa353011ee029fec704323987281857439a06828a6e",
+  "movableWires": 491,
+  "movableVias": 158,
+  "droppedNets": [
+    "CAN_RX"
+  ],
+  "rejectedVias": [
+    {
+      "net": "GND",
+      "padstack": "via0",
+      "x": 438.51300000000003,
+      "y": 754.3770000000001,
+      "type": null
+    },
+    {
+      "net": "GND",
+      "padstack": "via0",
+      "x": 883.027,
+      "y": 743.874,
+      "type": null
+    },
+    {
+      "net": "GND",
+      "padstack": "via0",
+      "x": 526.214,
+      "y": 912.469,
+      "type": null
+    },
+    {
+      "net": "+3V3",
+      "padstack": "via0",
+      "x": 738.563,
+      "y": 1050.807,
+      "type": null
+    },
+    {
+      "net": "SPI_SCK_MCU",
+      "padstack": "via0",
+      "x": 1446.207,
+      "y": 748.3100000000001,
+      "type": null
+    }
+  ],
+  "rejectedFixedCopperOverlaps": [
+    {
+      "kind": "wires",
+      "net": "GND",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "+3V3",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "+3V3",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "+3V3",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "+3V3",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "NRST",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "SWCLK_TCK",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "BOOT0",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "STATUS_LED",
+      "conflicts": 2
+    },
+    {
+      "kind": "wires",
+      "net": "STATUS_LED",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "USB_RST_N",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "USB_RST_N",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "MCU_CON_TX",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "DUT_EN",
+      "conflicts": 2
+    },
+    {
+      "kind": "wires",
+      "net": "UART_CTS_MCU",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "LIN_RX",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "GPIO_PD7",
+      "conflicts": 2
+    },
+    {
+      "kind": "wires",
+      "net": "GPIO_PC12",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "GPIO_PC12",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "GPIO_PC11",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "GPIO_PC11",
+      "conflicts": 4
+    },
+    {
+      "kind": "wires",
+      "net": "GPIO_PC10",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "GPIO_PA11",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "GPIO_PA11",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "GPIO_PC7",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "GPIO_PB11",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "GPIO_PB10",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "GPIO_PE15",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "GPIO_PE13",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "GPIO_PE12",
+      "conflicts": 2
+    },
+    {
+      "kind": "wires",
+      "net": "GPIO_PE11",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "GPIO_PE7",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "GPIO_PB2",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "GPIO_PE5",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "GPIO_PE4",
+      "conflicts": 1
+    },
+    {
+      "kind": "vias",
+      "net": "GND",
+      "conflicts": 6
+    },
+    {
+      "kind": "vias",
+      "net": "STATUS_LED",
+      "conflicts": 1
+    },
+    {
+      "kind": "vias",
+      "net": "STATUS_LED",
+      "conflicts": 6
+    },
+    {
+      "kind": "vias",
+      "net": "USER_BTN",
+      "conflicts": 1
+    },
+    {
+      "kind": "vias",
+      "net": "CAN_STB",
+      "conflicts": 1
+    }
+  ],
+  "fixedCopperPolicy": "Current native seed retained; only ordinary normal session copper appended"
+}

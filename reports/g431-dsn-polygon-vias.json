@@ -1,0 +1,8 @@
+{
+  "viaKeepouts": 373,
+  "source": "output/g431-routing/layers.dsn",
+  "destination": "output/g431-routing/vias-polygon.dsn",
+  "padEnvelopeExpansionMm": -0.10239999999999999,
+  "clearancePolicy": "Compensated router keepout clearance; independent via and native audits remain mandatory",
+  "sha256": "fca7d6a5a8b2a77679a7432bdf466112968b774498bbd76a02721e217f1ec397"
+}

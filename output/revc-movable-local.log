@@ -1,0 +1,20 @@
+JTDI 2 no path after 800470 nodes
+SWCLK_TCK 2 ok
+USB_ACTIVE 3 no path after 110 nodes
+BOOT0 3 ok
+BOOT0 2 no path after 1830 nodes
+STATUS_LED 2 ok
+USB_VBUS_SENSE 2 no path after 726072 nodes
+MCU_CON_TX 3 ok
+MCU_CON_TX 2 no path after 1763 nodes
+SPI_SCK_MCU 2 no path after 1344 nodes
+UART_RTS 2 no path after 1631 nodes
+UART_RTS_MCU 2 no path after 1710 nodes
+I2C_SCL 2 no path after 6767 nodes
+GPIO_PA11 2 no path after 186 nodes
+GPIO_PE15 2 no path after 248 nodes
+GPIO_PE10 2 no path after 232 nodes
+GPIO_PE7 2 ok
+GPIO_PB2 2 no path after 28515 nodes
+GPIO_PB1 2 no path after 28518 nodes
+GPIO_PC5 2 ok

@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "transport": "native_cli",
+  "prefix": "MCU_RevC_REVIEW_ONLY",
+  "files": [
+    {
+      "kind": "gerber",
+      "path": "/home/iauser/Documents/kane/pcb-mcu-board/output/manufacturing-review/MCU_RevC_REVIEW_ONLY_Gerber.zip",
+      "bytes": 366614,
+      "sha256": "a347a2d7c0ac703ac4411c148b2eda731bf92fa1b4388687ed31e2ecfed00ff4"
+    },
+    {
+      "kind": "bom",
+      "path": "/home/iauser/Documents/kane/pcb-mcu-board/output/manufacturing-review/MCU_RevC_REVIEW_ONLY_BOM.csv",
+      "bytes": 8022,
+      "sha256": "8e5c69dda9a0584a68299ca5fc7c82a98968041199496988090f507455055b05"
+    },
+    {
+      "kind": "cpl",
+      "path": "/home/iauser/Documents/kane/pcb-mcu-board/output/manufacturing-review/MCU_RevC_REVIEW_ONLY_CPL.csv",
+      "bytes": 41544,
+      "sha256": "40c7e62ed4cd43be063c53468b819300edfafc53e2141d4d0610eaa1c10c2dcd"
+    }
+  ],
+  "errors": []
+}

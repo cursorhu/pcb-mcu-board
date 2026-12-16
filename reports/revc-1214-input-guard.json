@@ -1,0 +1,21 @@
+{
+  "source": "output/revc-1214-unique/route.dsn",
+  "inputSha256": "a0fb97686f9d0df801a5f7e354831caeb487e168030a7b511194fd431db86008",
+  "output": "output/revc-1214-unique/guarded.dsn",
+  "outputSha256": "f1821cbde2e40f7f88fed51a2a8fff0c292e6b0fec72110489159d9d2ff621c6",
+  "copperCounts": {
+    "wire": 3111,
+    "via": 217
+  },
+  "exactDuplicateObjects": 0,
+  "alignedClearanceNets": [
+    "CAN_H",
+    "CAN_L",
+    "LIN_BUS"
+  ],
+  "clearanceMm": 0.1524,
+  "edgeCopperClearanceMm": 0.3,
+  "fixedInputDrcRequired": true,
+  "nativeImportPerformed": false,
+  "fabricationReleased": false
+}

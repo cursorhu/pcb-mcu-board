@@ -1,0 +1,13 @@
+GND 12 ok
+GND 11 no path after 22547 nodes
+VBUS_USB 2 no path after 2195 nodes
+USB_VBUS_SENSE 3 no path after 3015 nodes
+USB_RST_N 2 no path after 4301 nodes
+USB_ACTIVE 2 no path after 4362 nodes
+MCU_CON_RX 2 no path after 764 nodes
+SPI_CS1_MCU 2 no path after 8304 nodes
+UART_TX_MCU 2 no path after 2294 nodes
+GPIO_PC6 2 no path after 2347 nodes
+GPIO_PC7 2 no path after 454 nodes
+GPIO_PD7 2 no path after 7246 nodes
+GPIO_PB6 2 no path after 7468 nodes

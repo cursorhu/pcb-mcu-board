@@ -1,0 +1,27 @@
+2026-12-11 18:00:10.910 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-11 18:00:10.911 INFO   Hardware: 24 CPU cores, 32742 MB RAM
+2026-12-11 18:00:11.170 INFO   [ACE89C\0C322A] Loading board file 'route.dsn'...
+2026-12-11 18:00:11.275 INFO   Auto-detected differential pair: USB (USB_DP, USB_DM)
+2026-12-11 18:00:11.277 INFO   [ACE89C\0C322A] Job 'ACE89C\0C322A' started at 2026-12-11T10:00:11.277504833Z.
+2026-12-11 18:00:11.304 INFO   [ACE89C\0C322A] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-11 18:00:11.341 INFO   [ACE89C\0C322A] Auto-routing stage started on board '3d24c71452035960d379edab60efc009' with baseline score 181.04 for 228 unrouted items.
+2026-12-11 18:00:31.647 INFO   [ACE89C\0C322A] Auto-routing pass #1 on board '3d24c71452035960d379edab60efc009' was completed in 20.28 seconds with score 582.53 (98 unrouted and 0 violations).
+2026-12-11 18:00:45.128 INFO   [ACE89C\0C322A] Auto-routing pass #2 on board '816de718f1acb3235cc057f498f490b8' was completed in 13.44 seconds with score 671.99 (77 unrouted and 0 violations).
+2026-12-11 18:01:00.779 INFO   [ACE89C\0C322A] Auto-routing pass #3 on board '4c4972f9646d0b5c44680be218d08cc1' was completed in 15.61 seconds with score 740.15 (61 unrouted and 0 violations).
+2026-12-11 18:01:19.824 INFO   [ACE89C\0C322A] Auto-routing pass #4 on board '0b5aedbc331c3d563df61f59d3f19908' was completed in 19.00 seconds with score 752.93 (58 unrouted and 0 violations).
+2026-12-11 18:01:39.263 INFO   [ACE89C\0C322A] Auto-routing pass #5 on board 'd93fbf65d0bbcc713be8dee7073156cb' was completed in 19.39 seconds with score 782.75 (51 unrouted and 0 violations).
+2026-12-11 18:02:00.271 INFO   [ACE89C\0C322A] Auto-routing pass #6 on board '0ae55fa33eb778c598cc29268243a386' was completed in 20.97 seconds with score 782.75 (51 unrouted and 0 violations).
+2026-12-11 18:02:21.801 INFO   [ACE89C\0C322A] Auto-routing pass #7 on board '84d56a237bbe9cb18ab106e8c181f3eb' was completed in 21.48 seconds with score 833.87 (39 unrouted and 0 violations).
+2026-12-11 18:02:42.005 INFO   [ACE89C\0C322A] Auto-routing pass #8 on board '6c9ea62a171811d0cb2aacff844f1cba' was completed in 20.15 seconds with score 842.39 (37 unrouted and 0 violations).
+2026-12-11 18:03:02.553 INFO   [ACE89C\0C322A] Auto-routing pass #9 on board '7b1388f87be91cf90c485761a1f7bfa7' was completed in 20.50 seconds with score 850.91 (35 unrouted and 0 violations).
+2026-12-11 18:03:20.837 INFO   [ACE89C\0C322A] Auto-routing pass #10 on board '9a429211e8a74b710016d4a4df911d0b' was completed in 18.24 seconds with score 846.65 (36 unrouted and 0 violations).
+2026-12-11 18:03:44.378 INFO   [ACE89C\0C322A] Auto-routing pass #11 on board '22d4bc3e0f70958bbe737b2e261e62b7' was completed in 23.49 seconds with score 846.65 (36 unrouted and 0 violations).
+2026-12-11 18:04:01.997 INFO   [ACE89C\0C322A] Auto-routing pass #12 on board '9308b761029563418f37c84b5379cd9d' was completed in 17.57 seconds with score 850.91 (35 unrouted and 0 violations).
+2026-12-11 18:04:23.521 INFO   [ACE89C\0C322A] Auto-routing pass #13 on board '42c306df452a23987e08522773c1b589' was completed in 21.46 seconds with score 876.46 (29 unrouted and 0 violations).
+2026-12-11 18:04:42.265 INFO   [ACE89C\0C322A] Auto-routing pass #14 on board '0cc8525cd38c88b59b1a420dcf127a2a' was completed in 18.69 seconds with score 863.68 (32 unrouted and 0 violations).
+2026-12-11 18:05:00.694 INFO   [ACE89C\0C322A] Auto-routing pass #15 on board '76c7be0b2ca2b681a804d930133d64e1' was completed in 18.38 seconds with score 872.20 (30 unrouted and 0 violations).
+2026-12-11 18:05:11.763 INFO   [ACE89C\0C322A] Auto-routing pass #16 on board '0cc8525cd38c88b59b1a420dcf127a2a' was completed in 11.01 seconds with score 876.46 (29 unrouted and 0 violations).
+2026-12-11 18:05:11.852 INFO   [ACE89C\0C322A] Auto-routing stage completed with timeout: started with 228 unrouted nets, completed in 300.52 seconds, final score: 876.46 (29 unrouted and 0 violations), using 0.00 total CPU seconds, 0.00 GB total allocated, and 1054.4 MB peak heap usage.
+2026-12-11 18:05:11.859 INFO   [ACE89C\0C322A] Job 'ACE89C\0C322A' finished with state: TIMED_OUT (elapsed: 5 minutes 0.58 seconds, finished at UTC: 2026-12-11T10:05:11.859161668Z).
+2026-12-11 18:05:11.884 INFO   Saving output file '/home/iauser/Documents/kane/pcb-mcu-board/output/revc-completion-no-ground-fanout-routed/route.ses' (SES)...
+2026-12-11 18:05:11.884 INFO   Successfully saved output file '/home/iauser/Documents/kane/pcb-mcu-board/output/revc-completion-no-ground-fanout-routed/route.ses' (133157 bytes).

@@ -1,0 +1,17 @@
+{
+  "allowNets": [
+    "CP_TX",
+    "DUT_EN",
+    "DUT_FAULT_N",
+    "GND",
+    "GPIO_PC12",
+    "GPIO_PC4",
+    "LIN_TX",
+    "NRST",
+    "SWDIO_TMS",
+    "SWO_JTDO",
+    "SYS_FAULT_N",
+    "UART_CTS_MCU",
+    "UART_RX_MCU"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"namespace\": \"pcb_PrimitivePad\",\n  \"methods\": [\n    \"create\",\n    \"delete\",\n    \"get\",\n    \"getAll\",\n    \"getAllPrimitiveId\",\n    \"modify\"\n  ]\n}"
+    }
+  ]
+}

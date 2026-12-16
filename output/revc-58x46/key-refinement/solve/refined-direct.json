@@ -1,0 +1,94 @@
+{
+  "results": [
+    {
+      "net": "BOOT0",
+      "components": 2,
+      "message": "no path after 1665 nodes"
+    },
+    {
+      "net": "JNTRST",
+      "components": 2,
+      "message": "no path after 134895 nodes"
+    },
+    {
+      "net": "SPI_CS1",
+      "components": 2,
+      "message": "no path after 1426 nodes"
+    },
+    {
+      "net": "CAN_RX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PA2",
+      "components": 2,
+      "message": "no path after 667 nodes"
+    },
+    {
+      "net": "GPIO_PB6",
+      "components": 2,
+      "message": "no path after 132606 nodes"
+    },
+    {
+      "net": "GPIO_PB9",
+      "components": 2,
+      "message": "no path after 1157 nodes"
+    },
+    {
+      "net": "GPIO_PB7",
+      "components": 2,
+      "message": "no path after 132466 nodes"
+    }
+  ],
+  "wires": 2785,
+  "vias": 296,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/revc-58x46/key-refinement/solve/refined.ses",
+    "analysis": "/tmp/revc-key-opens.json",
+    "destination": "output/revc-58x46/key-refinement/solve/refined-direct.ses",
+    "negotiate": false,
+    "pitch": 0.04,
+    "net": [
+      "BOOT0",
+      "JNTRST",
+      "SPI_CS1",
+      "CAN_RX",
+      "GPIO_PA2",
+      "GPIO_PB6",
+      "GPIO_PB9",
+      "GPIO_PB7"
+    ],
+    "drop_normal_net": [],
+    "drop_net": [],
+    "iterations": 55,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": false,
+    "move_net": [],
+    "native_rules_state": "output/revc-58x46/key-refinement/seed-state.json",
+    "power_spec": "design/revc-power-pours.json",
+    "try_all_clusters": true,
+    "diagnostics": false,
+    "model": "output/revc-58x46/key-refinement/model.json",
+    "ground_backbone": false,
+    "prune_orphans": false,
+    "signal_width_mm": 0.1524
+  },
+  "sourceHashes": {
+    "output/revc-58x46/key-refinement/solve/refined.ses": "392eb455b6dcbb83ab6e213c12d9e9f8736f612cd1cebd37a562eefcdb63276b",
+    "/tmp/revc-key-opens.json": "32a45b2a0dfc651ccd5a8355d6f4cb56b8a6b1bc10cbd8281506e37622317d19",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "e17a6cabcc4be0eb4b8353fe32b456af5d1cdddf222e3afb1f4aa3f796805eb8",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/pcb_drill_geometry.py": "b20a067ef0869ea49daa29769ad3d405bcfb1a86c8775963da9c1ad3c7735d36",
+    "output/revc-58x46/key-refinement/model.json": "05097bfcf0d2040b047c79b35e345c74cc0ea2db170086ccf8756937074d760b",
+    "design/board-geometry.json": "cdf0b3735a35c0729790aaadfd52de2a271b35e0f2924dab1d9222328ac9e7e4",
+    "design/revc-power-pours.json": "f71f9b948408f3273aa8f5405534a34b3f03813326bbdef1bd7912d5fdf557d6",
+    "output/revc-58x46/key-refinement/seed-state.json": "9832c0f00c5c3da4ed775c46bfd3e73d213977aca3f88dec8702c3268e413a10",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "4eef6f8f3a32bcb1ed678bf57fabbea227827c14dc07c2de2b072f0e8148229d"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "e0e20f53ab15abb1d94dddc06c83de3a83cb0c23611f37051cc7fb75c716126c"
+}

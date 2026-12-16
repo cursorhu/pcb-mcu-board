@@ -1,0 +1,8 @@
+{"net": "SPI_CS1_MCU", "sourcePins": ["U1.92"], "targetPins": ["R32.1"], "reachable": {"TopLayer": {"count": 226, "boundsMm": [-4.880000000000507, -8.6000000000003, -3.6400000000005335, -7.360000000000326], "viaSites": 0}}}
+SPI_CS1_MCU 2 no path after 226 nodes
+I2C_SCL 2 ok
+GPIO_PC10 2 ok
+{"net": "GPIO_PD7", "sourcePins": ["U1.89"], "targetPins": ["J12.3"], "reachable": {"TopLayer": {"count": 1807, "boundsMm": [-5.5600000000004925, -7.400000000000325, -2.0800000000005667, -4.280000000000392], "viaSites": 0}}}
+GPIO_PD7 2 no path after 1807 nodes
+{"net": "GPIO_PB9", "sourcePins": ["U1.96"], "targetPins": ["J12.7"], "reachable": {"TopLayer": {"count": 6624, "boundsMm": [-6.000000000000483, -15.000000000000163, 1.399999999999359, -8.880000000000294], "viaSites": 0}}}
+GPIO_PB9 2 no path after 6624 nodes

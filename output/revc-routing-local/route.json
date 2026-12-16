@@ -1,0 +1,87 @@
+{
+  "results": [
+    {
+      "net": "USB_3V3",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "USB_3V3",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SWO_JTDO",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SYS_FAULT_N",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "SYS_FAULT_N",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_TX_MCU",
+      "components": 2,
+      "message": "no path after 765939 nodes"
+    },
+    {
+      "net": "UART_RTS",
+      "components": 2,
+      "message": "no path after 1179 nodes"
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "components": 2,
+      "message": "no path after 765936 nodes"
+    },
+    {
+      "net": "GPIO_PB9",
+      "components": 2,
+      "message": "no path after 701 nodes"
+    },
+    {
+      "net": "CAN_TX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "CAN_RX",
+      "components": 2,
+      "message": "no path after 227 nodes"
+    },
+    {
+      "net": "GPIO_PA11",
+      "components": 2,
+      "message": "no path after 179 nodes"
+    },
+    {
+      "net": "GPIO_PE11",
+      "components": 2,
+      "message": "no path after 115 nodes"
+    },
+    {
+      "net": "GPIO_PE8",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB2",
+      "components": 2,
+      "message": "no path after 127 nodes"
+    },
+    {
+      "net": "GPIO_PC5",
+      "components": 2,
+      "message": "no path after 4797 nodes"
+    }
+  ],
+  "wires": 26,
+  "vias": 19,
+  "sha256": "3e86cc0ff6683749794a856e41b1ac5d79f0262c3fbe4317f5a4bb2947e93e2e"
+}

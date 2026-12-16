@@ -1,0 +1,17 @@
+{
+  "place": {
+    "R20": {"x": -31.240962992125972, "y": -452.8441, "rot": 0, "layer": 2}
+  },
+  "routes": [
+    {
+      "name": "R20-ground",
+      "net": "GND",
+      "layer": 2,
+      "widthMil": 6,
+      "path": [[-0.0405, -11.5011], [-0.385, -11.8456], "R20-ground-via"]
+    }
+  ],
+  "vias": [
+    {"name": "R20-ground-via", "net": "GND", "xMm": -0.385, "yMm": -12.3326, "diameterMil": 24, "drillMil": 12}
+  ]
+}

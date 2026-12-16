@@ -1,0 +1,49 @@
+{
+  "sourceExport": "reports/revc-completion-native-dsn-export.json",
+  "sourceSha256": "cf45280b492e6b0c88412a5007663107b05acb7ea3b089d13adb011766b7346b",
+  "preparedSha256": "db67a330725508bfcfd4f8ff16412bffd34103653f6ce96e4d2b8b30de4a1d57",
+  "preservedWiringSha256": "85f1a08e919fa19e824c0ff92b0408c8f1965a68e4f0620b732e4cf9ae0e37a0",
+  "movableSignalPrimitiveCount": 28,
+  "movableByNet": {
+    "USB_3V3": 3,
+    "SWCLK_TCK": 2,
+    "JTDI": 3,
+    "GPIO_PC10": 5,
+    "GPIO_PD2": 3,
+    "GPIO_PE7": 2,
+    "GPIO_PE9": 2,
+    "GPIO_PB0": 2,
+    "GPIO_PB1": 6
+  },
+  "protectedNets": [
+    "+3V3",
+    "+5V_DUT",
+    "+5V_SYS",
+    "BUCK_PG",
+    "BUCK_SW",
+    "CAN_H",
+    "CAN_L",
+    "CAN_RX",
+    "GND",
+    "HSE_CLK",
+    "HSE_SRC",
+    "LIN_12V_IN",
+    "LIN_BUS",
+    "LIN_VSUP",
+    "USB_DM",
+    "USB_DP",
+    "VBUS_USB",
+    "VDDA_3V3",
+    "VREF_3V3"
+  ],
+  "releaseExistingSignals": true,
+  "signalLayers": [
+    "TopLayer",
+    "BottomLayer"
+  ],
+  "groundPlaneLayers": [
+    "Inner1",
+    "Inner2"
+  ],
+  "preparedDsn": "output/revc-routing-native-completion/route.dsn"
+}

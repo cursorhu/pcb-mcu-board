@@ -1,0 +1,108 @@
+{
+  "base": "output/revc-routing-inner-fanout/mixed.dsn",
+  "session": "output/revc-routing-inner-fanout/route.ses",
+  "sourceSha256": "b2b4a0199814e5c79f80c08733bf05ad28529562da2c01a0f839396145abec29",
+  "resultSha256": "138406addaf4bee2fe464857b90f125f85fe259bab91148daec3567f1db19a63",
+  "movableWires": 476,
+  "movableVias": 146,
+  "droppedNets": [],
+  "rejectedVias": [
+    {
+      "net": "GND",
+      "padstack": "via0",
+      "x": 437.318,
+      "y": 754.3770000000001,
+      "type": null
+    },
+    {
+      "net": "GND",
+      "padstack": "via0",
+      "x": 808.227,
+      "y": 741.989,
+      "type": null
+    }
+  ],
+  "rejectedFixedCopperOverlaps": [
+    {
+      "kind": "wires",
+      "net": "+3V3",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "NRST",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "+5V_SYS",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "+5V_SYS",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "SWDIO_TMS",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "JNTRST",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "MCU_CON_TX",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "LIN_EN",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "LIN_TX",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "GPIO_PD7",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "GPIO_PD2",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "GPIO_PC12",
+      "conflicts": 2
+    },
+    {
+      "kind": "wires",
+      "net": "GPIO_PE10",
+      "conflicts": 1
+    },
+    {
+      "kind": "wires",
+      "net": "GPIO_PE5",
+      "conflicts": 1
+    },
+    {
+      "kind": "vias",
+      "net": "MCU_CON_TX",
+      "conflicts": 4
+    },
+    {
+      "kind": "vias",
+      "net": "LIN_TX",
+      "conflicts": 4
+    }
+  ],
+  "fixedCopperPolicy": "Current native seed retained; only ordinary normal session copper appended"
+}

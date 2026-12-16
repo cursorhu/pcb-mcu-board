@@ -1,0 +1,95 @@
+2026-12-11 14:45:19.322 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-11 14:45:19.323 INFO   Hardware: 24 CPU cores, 32742 MB RAM
+2026-12-11 14:45:19.582 INFO   [CCB471\F6F351] Loading board file 'route.dsn'...
+2026-12-11 14:45:19.794 INFO   The board's own vias decide: router.autorouter.via_touching_pad = true.
+2026-12-11 14:45:19.804 INFO   Auto-detected differential pair: USB (USB_DP, USB_DM)
+2026-12-11 14:45:19.804 INFO   [CCB471\F6F351] Job 'CCB471\F6F351' started at 2026-12-11T06:45:19.804882406Z.
+2026-12-11 14:45:19.860 WARN   Design Warning: Board has 199 pre-existing clearance violation(s) in the loaded design (before routing):
+  - 0 unfixable violation(s)
+  - 199 potentially fixable violation(s) (involving unfixed traces/vias, first 5 shown):
+      - Via#3125 [net GPIO_PE10] <-> FixedVia#2350 [net GPIO_PE9]
+      - Via#3125 [net GPIO_PE10] <-> FixedTrace#2272 [net GPIO_PE9]
+      - Via#3125 [net GPIO_PE10] <-> FixedTrace#2271 [net GPIO_PE9]
+      - Via#3125 [net GPIO_PE10] <-> FixedTrace#2270 [net GPIO_PE9]
+      - Via#3125 [net GPIO_PE10] <-> FixedTrace#2269 [net GPIO_PE9]
+      ... and 194 more
+Notice: Freerouting will attempt to resolve potentially fixable violations by ripping up and rerouting traces/vias.
+2026-12-11 14:45:19.879 INFO   [CCB471\F6F351] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-11 14:45:19.985 INFO   [CCB471\F6F351] Auto-routing stage started on board '57fd944ad4cdd02055273b362f0bae26' with baseline score 923.20 for 16 unrouted items.
+2026-12-11 14:45:22.614 INFO   [CCB471\F6F351] Auto-routing pass #1 on board '57fd944ad4cdd02055273b362f0bae26' was completed in 2.57 seconds with score 887.81 (25 unrouted and 133 violations).
+2026-12-11 14:45:27.213 INFO   [CCB471\F6F351] Auto-routing pass #2 on board '27c2d6d72fba21467a839069e5f47883' was completed in 4.53 seconds with score 863.77 (31 unrouted and 96 violations).
+2026-12-11 14:45:35.383 INFO   [CCB471\F6F351] Auto-routing pass #3 on board 'f96af7ba0a9eb03dc47800103bd52f92' was completed in 8.10 seconds with score 842.71 (36 unrouted and 90 violations).
+2026-12-11 14:45:50.068 INFO   [CCB471\F6F351] Auto-routing pass #4 on board '99550a944320ff7255eef666f5c94b0c' was completed in 14.62 seconds with score 851.73 (34 unrouted and 79 violations).
+2026-12-11 14:46:02.309 INFO   [CCB471\F6F351] Auto-routing pass #5 on board 'f00a4eaba78e0f8e7d5c2ed4f01b8f3e' was completed in 12.17 seconds with score 894.33 (24 unrouted and 79 violations).
+2026-12-11 14:46:13.506 INFO   [CCB471\F6F351] Auto-routing pass #6 on board '2da2ae2710b2444aa6c0b250dfd60b62' was completed in 11.12 seconds with score 890.07 (25 unrouted and 79 violations).
+2026-12-11 14:46:22.679 INFO   [CCB471\F6F351] Auto-routing pass #7 on board '69f515cb90e97e0c380d3c8c544925b2' was completed in 9.10 seconds with score 911.37 (20 unrouted and 79 violations).
+2026-12-11 14:46:33.873 INFO   [CCB471\F6F351] Auto-routing pass #8 on board '57fd944ad4cdd02055273b362f0bae26' was completed in 11.12 seconds with score 923.20 (16 unrouted and 199 violations).
+2026-12-11 14:46:38.033 INFO   [CCB471\F6F351] Auto-routing pass #9 on board '57fd944ad4cdd02055273b362f0bae26' was completed in 4.14 seconds with score 939.32 (13 unrouted and 124 violations).
+2026-12-11 14:46:46.043 INFO   [CCB471\F6F351] Auto-routing pass #10 on board 'a6f5294409c9d6f179103c69c6dc582f' was completed in 7.94 seconds with score 922.81 (17 unrouted and 112 violations).
+2026-12-11 14:46:52.549 INFO   [CCB471\F6F351] Auto-routing pass #11 on board '6bc0cadff973e668733c515b8e28c409' was completed in 6.44 seconds with score 931.34 (15 unrouted and 112 violations).
+2026-12-11 14:46:59.131 INFO   [CCB471\F6F351] Auto-routing pass #12 on board 'a6f5294409c9d6f179103c69c6dc582f' was completed in 6.52 seconds with score 939.32 (13 unrouted and 124 violations).
+2026-12-11 14:47:05.688 INFO   [CCB471\F6F351] Auto-routing pass #13 on board 'a6f5294409c9d6f179103c69c6dc582f' was completed in 6.54 seconds with score 931.36 (15 unrouted and 111 violations).
+2026-12-11 14:47:10.774 INFO   [CCB471\F6F351] Auto-routing pass #14 on board 'ad0e0b3f02f63fc396999d809f4be456' was completed in 5.02 seconds with score 935.62 (14 unrouted and 111 violations).
+2026-12-11 14:47:16.000 INFO   [CCB471\F6F351] Auto-routing pass #15 on board '4060ceea7387cc7641ab9870a63b41fb' was completed in 5.15 seconds with score 918.61 (18 unrouted and 110 violations).
+2026-12-11 14:47:23.441 INFO   [CCB471\F6F351] Auto-routing pass #16 on board 'a6f5294409c9d6f179103c69c6dc582f' was completed in 7.37 seconds with score 939.32 (13 unrouted and 124 violations).
+2026-12-11 14:47:31.672 INFO   [CCB471\F6F351] Auto-routing pass #17 on board 'a6f5294409c9d6f179103c69c6dc582f' was completed in 8.21 seconds with score 944.11 (12 unrouted and 112 violations).
+2026-12-11 14:47:39.236 INFO   [CCB471\F6F351] Auto-routing pass #18 on board '9b99002712c22bc4c5fb3fd126fe473e' was completed in 7.49 seconds with score 922.83 (17 unrouted and 111 violations).
+2026-12-11 14:47:50.120 INFO   [CCB471\F6F351] Auto-routing pass #19 on board 'f92f4b0a3d9924be2688676e822fb219' was completed in 10.81 seconds with score 914.31 (19 unrouted and 111 violations).
+2026-12-11 14:47:58.850 INFO   [CCB471\F6F351] Auto-routing pass #20 on board '9b99002712c22bc4c5fb3fd126fe473e' was completed in 8.67 seconds with score 944.11 (12 unrouted and 112 violations).
+2026-12-11 14:48:04.890 INFO   [CCB471\F6F351] Auto-routing pass #21 on board '9b99002712c22bc4c5fb3fd126fe473e' was completed in 6.02 seconds with score 922.83 (17 unrouted and 111 violations).
+2026-12-11 14:48:14.077 INFO   [CCB471\F6F351] Auto-routing pass #22 on board '95d8d2e527aac116d5244297641406af' was completed in 9.12 seconds with score 910.05 (20 unrouted and 111 violations).
+2026-12-11 14:48:23.092 INFO   [CCB471\F6F351] Auto-routing pass #23 on board '8cc43bad1a5f2a7e261b559692962670' was completed in 8.95 seconds with score 918.57 (18 unrouted and 111 violations).
+2026-12-11 14:48:29.831 INFO   [CCB471\F6F351] Auto-routing pass #24 on board '9b99002712c22bc4c5fb3fd126fe473e' was completed in 6.67 seconds with score 944.11 (12 unrouted and 112 violations).
+2026-12-11 14:48:35.988 INFO   [CCB471\F6F351] Auto-routing pass #25 on board '9b99002712c22bc4c5fb3fd126fe473e' was completed in 6.14 seconds with score 927.12 (16 unrouted and 110 violations).
+2026-12-11 14:48:44.792 INFO   [CCB471\F6F351] Auto-routing pass #26 on board 'aea55dfbc95727ecc31399e98888de9d' was completed in 8.74 seconds with score 927.13 (16 unrouted and 110 violations).
+2026-12-11 14:48:51.351 INFO   [CCB471\F6F351] Auto-routing pass #27 on board '932943d2b2bd7c26b1c7df01c8bd1760' was completed in 6.48 seconds with score 931.39 (15 unrouted and 110 violations).
+2026-12-11 14:48:51.381 INFO   [CCB471\F6F351] The router's best score (944.11) has not improved by more than 0.5 points since pass #17. Stopping the auto-router after 27 passes (12 items still unconnected).
+The following connections could not be routed -- please review your design (e.g. check pad clearances, trace width rules, and available routing space):
+  Net 'VBUS_USB' (2 unrouted connections):
+    - u1-9c8d91743d93049e11  ->  u1-6ad6c878d1cfc05a38
+    - u1-803f8f77af4d066e8  ->  u1-a283daf7d948574148
+  Net 'SWO_JTDO' (1 unrouted connection):
+    - u1-098b57511cd64f9e220  ->  u1-5b229c34486da39021
+  Net 'SWCLK_TCK' (1 unrouted connection):
+    - u1-098b57511cd64f9e233  ->  u1-5b229c34486da39023
+  Net 'SWDIO_TMS' (1 unrouted connection):
+    - u1-098b57511cd64f9e234  ->  u1-5b229c34486da39025
+  Net 'USB_ACTIVE' (1 unrouted connection):
+    - u1-a283daf7d948574152  ->  u1-570a6b59fd58b3ae8
+  Net 'BOOT0' (1 unrouted connection):
+    - u1-098b57511cd64f9e215  ->  u1-6a464c62491122bf13
+  Net 'JNTRST' (1 unrouted connection):
+    - u1-695758d1d2a022fa8  ->  u1-098b57511cd64f9e219
+  Net 'USB_VBUS_SENSE' (2 unrouted connections):
+    - u1-803f8f77af4d066e7  ->  u1-2b5c75997f59cba78
+    - u1-803f8f77af4d066e7  ->  u1-a283daf7d948574149
+  Net 'USB_RST_N' (1 unrouted connection):
+    - u1-a283daf7d948574150  ->  u1-764ff4d266250ca17
+  Net 'SPI_MOSI_MCU' (1 unrouted connection):
+    - u1-098b57511cd64f9e281  ->  u1-6acd7191cc3309a18
+  Net 'GPIO_PB9' (1 unrouted connection):
+    - u1-4a96931c42b78f0e67  ->  u1-098b57511cd64f9e214
+  Net 'GPIO_PB10' (1 unrouted connection):
+    - u1-4a96931c42b78f0e42  ->  u1-098b57511cd64f9e263
+  Net 'GPIO_PE7' (1 unrouted connection):
+    - u1-098b57511cd64f9e272  ->  u1-4a96931c42b78f0e53
+2026-12-11 14:48:51.609 INFO   [CCB471\F6F351] Routing fallback: the default configuration stopped at stagnation with 12 unrouted, 49 new violations (112 total), score 944.11; trying 1 alternative strategy.
+2026-12-11 14:48:51.639 INFO   [CCB471\F6F351] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-11 14:48:51.739 INFO   [CCB471\F6F351] Auto-routing stage started on board '57fd944ad4cdd02055273b362f0bae26' with baseline score 923.20 for 16 unrouted items.
+2026-12-11 14:48:53.971 INFO   [CCB471\F6F351] Auto-routing pass #1 [continue-auto-neck] on board '57fd944ad4cdd02055273b362f0bae26' was completed in 2.18 seconds with score 887.81 (25 unrouted and 133 violations).
+2026-12-11 14:48:58.224 INFO   Necked retry routed net 'UART_RX_MCU' at 150.0 um trace width.
+2026-12-11 14:49:02.335 INFO   [CCB471\F6F351] Auto-routing pass #2 [continue-auto-neck] on board 'c8ab2fe1f874bc523b93cc365a4afebd' was completed in 8.30 seconds with score 850.99 (34 unrouted and 96 violations).
+2026-12-11 14:49:08.207 INFO   Necked retry routed net 'SPI_SCK_MCU' at 150.0 um trace width.
+2026-12-11 14:49:09.217 INFO   Necked retry routed net 'I2C_SDA' at 150.0 um trace width.
+2026-12-11 14:49:16.327 INFO   [CCB471\F6F351] Auto-routing pass #3 [continue-auto-neck] on board '6a9efd8f71c385bc12fd412072469ac1' was completed in 13.93 seconds with score 847.44 (35 unrouted and 79 violations).
+2026-12-11 14:49:39.529 INFO   [CCB471\F6F351] Auto-routing pass #4 [continue-auto-neck] on board '097687acee3bc64f1b46b9c37abb4b24' was completed in 23.14 seconds with score 873.00 (29 unrouted and 79 violations).
+2026-12-11 14:49:57.838 INFO   [CCB471\F6F351] Auto-routing pass #5 [continue-auto-neck] on board '8e7f94bc22d8128926a38f0ec2bc4501' was completed in 18.25 seconds with score 873.00 (29 unrouted and 79 violations).
+2026-12-11 14:50:13.214 INFO   [CCB471\F6F351] Auto-routing pass #6 [continue-auto-neck] on board '07e8fd4bd968c7a37febf492933255be' was completed in 15.31 seconds with score 898.56 (23 unrouted and 79 violations).
+2026-12-11 14:50:20.262 INFO   [CCB471\F6F351] Auto-routing pass #7 [continue-auto-neck] on board '57fd944ad4cdd02055273b362f0bae26' was completed in 6.96 seconds with score 923.20 (16 unrouted and 199 violations).
+2026-12-11 14:50:20.352 INFO   [CCB471\F6F351] Start necked: 12 connection(s) of nets that needed the neck before routed at the neck width without a class-width search, 3 did not route.
+2026-12-11 14:50:20.437 INFO   [CCB471\F6F351] Routing fallback 'continue-auto-neck': 16 unrouted, 0 new violations (199 total), score 923.20 after cancelled.
+2026-12-11 14:50:20.452 INFO   [CCB471\F6F351] Routing fallback chose 'default': 12 unrouted, 49 new violations (112 total), score 944.11.
+2026-12-11 14:50:20.487 INFO   [CCB471\F6F351] Auto-routing stage completed with timeout: started with 16 unrouted nets, completed in 300.57 seconds, final score: 944.11 (12 unrouted and 112 violations), using 0.00 total CPU seconds, 0.00 GB total allocated, and 751.0 MB peak heap usage.
+2026-12-11 14:50:20.504 INFO   [CCB471\F6F351] Job 'CCB471\F6F351' finished with state: TIMED_OUT (elapsed: 5 minutes 0.70 seconds, finished at UTC: 2026-12-11T06:50:20.504825880Z).
+2026-12-11 14:50:20.553 INFO   Saving output file '/home/iauser/Documents/kane/pcb-mcu-board/output/revc-routing-fanout/route.ses' (SES)...
+2026-12-11 14:50:20.553 INFO   Successfully saved output file '/home/iauser/Documents/kane/pcb-mcu-board/output/revc-routing-fanout/route.ses' (221513 bytes).

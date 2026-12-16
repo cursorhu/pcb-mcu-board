@@ -1,0 +1,34 @@
+{
+  "status":"impedance_geometry_pending_fabricator_confirmation",
+  "unit":"mm_for_waypoints_mil_for_width",
+  "coreWidthMil":5.5,
+  "coreGapMil":6,
+  "endpointLengthMismatchMaxMm":0.254,
+  "coupledCoreLengthMismatchMaxMm":0.01,
+  "branchedNetTotalCopperMismatchMaxMm":1,
+  "vias":[
+    {"name":"DM_A7","net":"USB_DM","xMm":-42.3,"yMm":15.7,"diameterMil":24,"drillMil":12},
+    {"name":"DM_B7","net":"USB_DM","xMm":-42.3,"yMm":16.9,"diameterMil":24,"drillMil":12},
+    {"name":"DM_ESD","net":"USB_DM","xMm":-41.15,"yMm":15.0495,"diameterMil":24,"drillMil":12},
+    {"name":"DP_TYPEC","net":"USB_DP","xMm":-41.7,"yMm":16.2509,"diameterMil":24,"drillMil":12},
+    {"name":"DP_ESD","net":"USB_DP","xMm":-41.15,"yMm":16.9494,"diameterMil":24,"drillMil":12},
+    {"name":"USB_RETURN_LOW","net":"GND","xMm":-42,"yMm":14.2,"diameterMil":24,"drillMil":12},
+    {"name":"USB_RETURN_HIGH","net":"GND","xMm":-42,"yMm":17.8,"diameterMil":24,"drillMil":12},
+    {"name":"USB_RETURN_ESD","net":"GND","xMm":-40.4,"yMm":14.1,"diameterMil":24,"drillMil":12}
+  ],
+  "routes":[
+    {"name":"TypeC-DP-main","net":"USB_DP","layer":1,"widthMil":5.5,"path":["J3.A6","DP_TYPEC"]},
+    {"name":"TypeC-DP-to-ESD","net":"USB_DP","layer":2,"widthMil":5.5,"path":["DP_TYPEC",[-41.15,16.8009],"DP_ESD"]},
+    {"name":"TypeC-DP-ESD-rise","net":"USB_DP","layer":1,"widthMil":5.5,"path":["DP_ESD","U3.4"]},
+    {"name":"TypeC-DP-duplicate","net":"USB_DP","layer":1,"widthMil":5.5,"path":["J3.B6",[-43.3162,15.14],[-41.7,15.14],[-41.7,16.2509]]},
+    {"name":"TypeC-DM-A7-drop","net":"USB_DM","layer":1,"widthMil":5.5,"path":["J3.A7",[-42.3505,15.7505],"DM_A7"]},
+    {"name":"TypeC-DM-B7-drop","net":"USB_DM","layer":1,"widthMil":5.5,"path":["J3.B7",[-42.4487,16.7513],"DM_B7"]},
+    {"name":"TypeC-DM-duplicate","net":"USB_DM","layer":2,"widthMil":5.5,"path":["DM_B7","DM_A7"]},
+    {"name":"TypeC-DM-to-ESD","net":"USB_DM","layer":2,"widthMil":5.5,"path":["DM_A7",[-41.6495,15.0495],"DM_ESD"]},
+    {"name":"TypeC-DM-ESD-rise","net":"USB_DM","layer":1,"widthMil":5.5,"path":["DM_ESD","U3.6"]},
+    {"name":"ESD-DP-flow","net":"USB_DP","layer":1,"widthMil":5.5,"path":["U3.4","U3.3"]},
+    {"name":"ESD-DM-flow","net":"USB_DM","layer":1,"widthMil":5.5,"path":["U3.6","U3.1"]},
+    {"name":"USB-DP-coupled-core","net":"USB_DP","layer":1,"widthMil":5.5,"path":["U3.3",[-37.3,16.9494],[-36.3917,16.0411],[-35,16.0411],[-34.9584,15.9995],"U2.4"]},
+    {"name":"USB-DM-coupled-core","net":"USB_DM","layer":1,"widthMil":5.5,"path":["U3.1",[-37.3,15.0495],[-36.6005,15.749],[-35.3,15.749],[-35.0501,15.4991],"U2.5"]}
+  ]
+}

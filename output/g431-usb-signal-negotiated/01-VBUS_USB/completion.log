@@ -1,0 +1,72 @@
+VBUS_USB 4 ok
+ripup VBUS_USB ['GPIO_PC10', 'GPIO_PC11', 'SYS_FAULT_N', 'USER_BTN']
+VBUS_USB 3 ok
+ripup VBUS_USB ['GPIO_PA12', 'SYS_EN']
+VBUS_USB 2 ok
+ripup VBUS_USB ['SYS_FAULT_N', 'USB_CC1', 'USB_CC2']
+USER_BTN 2 ok
+ripup USER_BTN ['GPIO_PA11', 'MCU_CON_TX']
+SYS_FAULT_N 3 ok
+ripup SYS_FAULT_N ['MCU_CON_TX']
+SYS_FAULT_N 2 ok
+GPIO_PC11 2 ok
+GPIO_PC10 2 ok
+SYS_EN 3 ok
+ripup SYS_EN ['SWDIO_TMS', 'SYS_FAULT_N', 'SYS_ILIM']
+SYS_EN 2 no path after 1147 nodes
+GPIO_PA12 2 ok
+ripup GPIO_PA12 ['JTDI', 'SYS_EN']
+USB_CC1 2 no path after 151 nodes
+USB_CC2 2 ok
+MCU_CON_TX 3 ok
+ripup MCU_CON_TX ['DUT_EN', 'GPIO_PA12', 'GPIO_PC10', 'I2C_SCL', 'I2C_SDA']
+MCU_CON_TX 2 no path after 3261 nodes
+GPIO_PA11 2 ok
+ripup GPIO_PA11 ['BOOT0', 'DUT_EN', 'GPIO_PB14', 'GPIO_PB15', 'USER_BTN']
+SYS_ILIM 2 ok
+ripup SYS_ILIM ['DUT_EN', 'GPIO_PA12', 'GPIO_PC11']
+SWDIO_TMS 2 ok
+ripup SWDIO_TMS ['I2C_SDA', 'SPI_CS0', 'UART_RTS']
+SYS_FAULT_N 2 ok
+JTDI 2 ok
+ripup JTDI ['GPIO_PC12', 'JNTRST', 'NRST', 'UART_RTS_MCU', 'UART_RX_MCU']
+SYS_EN 3 ok
+SYS_EN 2 no path after 1147 nodes
+I2C_SDA 4 ok
+I2C_SDA 3 ok
+I2C_SDA 2 ok
+I2C_SCL 2 no path after 129 nodes
+DUT_EN 2 ok
+GPIO_PC10 2 no path after 120 nodes
+GPIO_PA12 2 ok
+BOOT0 2 ok
+GPIO_PB15 2 ok
+ripup GPIO_PB15 ['GPIO_PB12', 'SPI_MISO', 'SPI_SCK']
+GPIO_PB14 2 ok
+ripup GPIO_PB14 ['BOOT0', 'GPIO_PB10', 'GPIO_PB12']
+USER_BTN 2 ok
+ripup USER_BTN ['BOOT0', 'GPIO_PB12', 'SYS_FAULT_N', 'USB_ACTIVE']
+GPIO_PC11 2 ok
+ripup GPIO_PC11 ['GPIO_PC12']
+UART_RTS 2 ok
+ripup UART_RTS ['DUT_EN', 'NRST', 'UART_CTS_MCU']
+SPI_CS0 2 ok
+ripup SPI_CS0 ['I2C_SCL', 'SWO_JTDO']
+UART_RTS_MCU 2 ok
+ripup UART_RTS_MCU ['CAN_TX', 'GPIO_PD2', 'JTDI', 'NRST', 'SWO_JTDO']
+UART_RX_MCU 2 new via drill spacing check failed
+NRST 3 ok
+NRST 2 ok
+JNTRST 2 no path after 6759 nodes
+GPIO_PC12 2 new via drill spacing check failed
+SPI_MISO 2 new via drill spacing check failed
+GPIO_PB12 2 ok
+ripup GPIO_PB12 ['GPIO_PB11', 'GPIO_PB13']
+SPI_SCK 2 ok
+ripup SPI_SCK ['GPIO_PB13', 'GPIO_PE15', 'MCU_CON_TX', 'SYS_FAULT_N']
+GPIO_PB10 2 ok
+BOOT0 3 ok
+ripup BOOT0 ['CAN_TX', 'GPIO_PB11', 'GPIO_PB13', 'GPIO_PE10', 'GPIO_PE11', 'GPIO_PE12', 'GPIO_PE13', 'GPIO_PE14', 'GPIO_PE8']
+BOOT0 2 ok
+USB_ACTIVE 3 ok
+USB_ACTIVE 2 no path after 2730 nodes

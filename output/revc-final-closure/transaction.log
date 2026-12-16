@@ -1,0 +1,63 @@
+Rolled back GND unable to restore ['CP_TX']
+Transaction blocked GND 11 no path after 307 nodes
+Committed GND 12 restored ['DUT_EN', 'SWO_JTDO']
+Rolled back GND unable to restore ['CP_TX']
+Transaction blocked GND 10 no path after 307 nodes
+Rolled back GND unable to restore ['UART_RTS']
+Rolled back GND unable to restore ['I2C_SDA']
+Committed GND 11 restored ['GPIO_PC12', 'NRST', 'UART_RX_MCU']
+Rolled back GND unable to restore ['CP_TX']
+Transaction blocked GND 9 no path after 307 nodes
+Committed GND 10 restored ['GPIO_PC4', 'LIN_TX', 'NRST']
+Rolled back GND unable to restore ['CP_TX']
+Transaction blocked GND 8 no path after 307 nodes
+Rolled back GND unable to restore ['MCU_CON_TX']
+Transaction blocked GND 7 no path after 1371 nodes
+Rolled back GND unable to restore ['SWCLK_TCK']
+Committed GND 9 restored []
+Rolled back GND unable to restore ['CP_TX']
+Transaction blocked GND 7 no path after 307 nodes
+Rolled back GND unable to restore ['MCU_CON_TX']
+Transaction blocked GND 6 no path after 1371 nodes
+Rolled back GND unable to restore ['GPIO_PD2']
+Rolled back GND unable to restore ['SWO_JTDO']
+Rolled back GND unable to restore ['I2C_SCL']
+Committed GND 8 restored ['DUT_FAULT_N', 'UART_CTS_MCU']
+Rolled back GND unable to restore ['CP_TX']
+Transaction blocked GND 6 no path after 307 nodes
+Rolled back GND unable to restore ['MCU_CON_TX']
+Transaction blocked GND 5 no path after 1371 nodes
+Rolled back GND unable to restore ['DUT_ILIM']
+Transaction blocked GND 4 no path after 1418 nodes
+Rolled back GND unable to restore ['UART_TX']
+Rolled back GND unable to restore ['SPI_CS1']
+Rolled back GND unable to restore ['SYS_FAULT_N']
+Committed GND 7 restored ['SWDIO_TMS', 'SYS_FAULT_N']
+Rolled back VBUS_USB unable to restore ['SYS_FAULT_N']
+Transaction blocked VBUS_USB 1 no path after 960 nodes
+Rolled back USB_VBUS_SENSE unable to restore ['SYS_FAULT_N']
+Rolled back USB_VBUS_SENSE unable to restore ['USER_BTN']
+Transaction blocked USB_VBUS_SENSE 2 no path after 2296 nodes
+Rolled back USB_VBUS_SENSE unable to restore ['GPIO_PA11']
+Transaction blocked USB_VBUS_SENSE 1 no path after 1364 nodes
+Rolled back USB_RST_N unable to restore ['USB_ACTIVE']
+Rolled back USB_RST_N unable to restore ['USER_BTN']
+Transaction blocked USB_RST_N 1 no path after 2008 nodes
+Rolled back USB_ACTIVE unable to restore ['USER_BTN']
+Transaction blocked USB_ACTIVE 1 no path after 1962 nodes
+Rolled back MCU_CON_RX unable to restore ['GPIO_PC10']
+Rolled back SPI_CS1_MCU unable to restore ['JNTRST']
+Rolled back GPIO_PC6 unable to restore ['USB_ACTIVE']
+Rolled back GPIO_PC6 unable to restore ['GPIO_PC10']
+Rolled back GPIO_PC6 unable to restore ['GPIO_PA11']
+Rolled back GPIO_PC7 unable to restore ['USB_ACTIVE']
+Rolled back GPIO_PC7 unable to restore ['USER_BTN']
+Transaction blocked GPIO_PC7 1 no path after 186 nodes
+Rolled back GPIO_PD7 unable to restore ['JNTRST']
+Rolled back GPIO_PD7 unable to restore ['BOOT0']
+Rolled back GPIO_PD7 unable to restore ['DUT_FAULT_N']
+Rolled back GPIO_PD7 unable to restore ['JTDI']
+Rolled back GPIO_PB6 unable to restore ['BOOT0']
+Rolled back GPIO_PB6 unable to restore ['JNTRST']
+Rolled back GPIO_PB6 unable to restore ['DUT_FAULT_N']
+Rolled back GPIO_PB6 unable to restore ['I2C_SCL']

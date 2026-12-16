@@ -1,0 +1,14 @@
+{"net": "USB_ACTIVE", "sourcePins": ["U2.11"], "targetPins": ["JP1.1", "R14.1"], "reachable": {"TopLayer": {"count": 619, "boundsMm": [-9.999999999999737, 5.500000000000398, -7.949999999999708, 7.500000000000426], "viaSites": 0}}}
+USB_ACTIVE 2 no path after 619 nodes
+{"net": "USB_RST_N", "sourcePins": ["U2.9"], "targetPins": ["R13.2"], "reachable": {"TopLayer": {"count": 91, "boundsMm": [-10.549999999999745, 6.6000000000004135, -10.349999999999742, 7.500000000000426], "viaSites": 0}}}
+USB_RST_N 2 no path after 91 nodes
+{"net": "SPI_CS1_MCU", "sourcePins": ["U1.92"], "targetPins": ["R32.1"], "reachable": {"TopLayer": {"count": 1348, "boundsMm": [-5.9499999999996795, -8.949999999999807, -1.5999999999996177, -6.599999999999774], "viaSites": 0}}}
+SPI_CS1_MCU 2 no path after 1348 nodes
+{"net": "UART_TX_MCU", "sourcePins": ["U1.87"], "targetPins": ["R33.1"], "reachable": {"TopLayer": {"count": 600, "boundsMm": [-6.449999999999687, -6.99999999999978, -4.3999999999996575, -4.999999999999751], "viaSites": 0}}}
+UART_TX_MCU 2 no path after 600 nodes
+{"net": "MCU_CON_RX", "sourcePins": ["U4.6"], "targetPins": ["U1.71"], "reachable": {"BottomLayer": {"count": 198, "boundsMm": [-11.64999999999976, 9.600000000000456, -10.649999999999746, 10.050000000000459], "viaSites": 0}}}
+MCU_CON_RX 2 no path after 198 nodes
+{"net": "GPIO_PC7", "sourcePins": ["U1.66"], "targetPins": ["J11.27"], "reachable": {"TopLayer": {"count": 210, "boundsMm": [-7.799999999999706, 2.8500000000003602, -5.899999999999679, 4.100000000000378], "viaSites": 0}}}
+GPIO_PC7 2 no path after 210 nodes
+{"net": "GPIO_PD7", "sourcePins": ["U1.89"], "targetPins": ["J12.3"], "reachable": {"TopLayer": {"count": 1177, "boundsMm": [-5.9499999999996795, -8.949999999999807, -4.3999999999996575, -4.999999999999751], "viaSites": 0}}}
+GPIO_PD7 2 no path after 1177 nodes

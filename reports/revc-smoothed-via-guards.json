@@ -1,0 +1,8 @@
+{
+  "viaKeepouts": 373,
+  "source": "output/revc-routing-smoothed/resumed.dsn",
+  "destination": "output/revc-routing-smoothed/route.dsn",
+  "padEnvelopeExpansionMm": 0.05,
+  "clearancePolicy": "Conservative expanded SMD envelopes; retain native via and soldering audits",
+  "sha256": "1c70a657bbff8e21ce396aca16e0cb685483f7f6b4a005bf037d22757d1428c1"
+}

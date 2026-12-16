@@ -1,0 +1,45 @@
+{
+  "sourceExport": "output/revc-native-dsn.json",
+  "sourceSha256": "5fa2e962e052119d9b205b59f34d287d6dce30e5d90c90b15906024a58b18848",
+  "preparedSha256": "d74cbba01b05b7e40d3f9a8e4ca87435678b2de6b7b9ca96844bb8713590f0e7",
+  "preservedWiringSha256": "05c64ac1eec8001c3fc00624bffc8e98f6349b5045427225e5ef89525f3b99dd",
+  "movableSignalPrimitiveCount": 0,
+  "protectedNets": [
+    "+3V3",
+    "+5V_DUT",
+    "+5V_SYS",
+    "BUCK_PG",
+    "BUCK_SW",
+    "CAN_H",
+    "CAN_L",
+    "GND",
+    "GPIO_PB0",
+    "GPIO_PB1",
+    "GPIO_PC10",
+    "GPIO_PD2",
+    "GPIO_PE7",
+    "GPIO_PE9",
+    "HSE_CLK",
+    "HSE_SRC",
+    "JTDI",
+    "LIN_12V_IN",
+    "LIN_BUS",
+    "LIN_VSUP",
+    "SWCLK_TCK",
+    "USB_3V3",
+    "USB_DM",
+    "USB_DP",
+    "VBUS_USB",
+    "VDDA_3V3",
+    "VREF_3V3"
+  ],
+  "signalLayers": [
+    "TopLayer",
+    "BottomLayer"
+  ],
+  "groundPlaneLayers": [
+    "Inner1",
+    "Inner2"
+  ],
+  "preparedDsn": "output/revc-routing-fanout/base.dsn"
+}

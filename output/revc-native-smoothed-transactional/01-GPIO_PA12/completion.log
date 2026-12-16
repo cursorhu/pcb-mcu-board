@@ -1,0 +1,16 @@
+GPIO_PA12 2 ok
+ripup GPIO_PA12 ['BOOT0', 'GPIO_PA11', 'GPIO_PC10', 'GPIO_PC12', 'GPIO_PD2', 'NRST']
+NRST 2 ok
+GPIO_PA11 2 ok
+ripup GPIO_PA11 ['BOOT0', 'GPIO_PC12', 'GPIO_PC8', 'MCU_CON_RX', 'MCU_CON_TX']
+GPIO_PC12 3 ok
+GPIO_PC12 2 ok
+ripup GPIO_PC12 ['GPIO_PC10']
+GPIO_PD2 2 ok
+ripup GPIO_PD2 ['LIN_RX']
+GPIO_PC10 3 no legal grid terminal
+BOOT0 2 ok
+GPIO_PC8 2 ok
+MCU_CON_TX 2 ok
+MCU_CON_RX 2 no path after 167 nodes
+LIN_RX 2 ok

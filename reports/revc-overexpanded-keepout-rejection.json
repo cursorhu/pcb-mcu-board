@@ -1,0 +1,7 @@
+{
+  "candidate": "output/revc-completion-final-pass-routed",
+  "routerLogSha256": "2e195374b8c5c680ab115763a2e27edd1e17591abf9ef8a5bfb02efe71280302",
+  "preexistingUnfixableClearanceViolations": 408,
+  "status": "rejected_before_routing_import",
+  "reason": "via keepout expansion conflicts with fixed seed copper"
+}

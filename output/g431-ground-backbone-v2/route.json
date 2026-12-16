@@ -1,0 +1,288 @@
+{
+  "results": [
+    {
+      "net": "GND",
+      "components": 78,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 76,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 75,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 72,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 71,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 69,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 68,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 66,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 65,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 63,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 61,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 60,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 59,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 58,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 56,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 54,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 53,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 50,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 49,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 48,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 47,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 46,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 45,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 44,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 43,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 42,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 41,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 40,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 39,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 38,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 37,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 36,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 35,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 33,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 32,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 31,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 30,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 29,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 28,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 27,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 26,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 25,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 24,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 23,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 22,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 21,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 20,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 19,
+      "message": "ok"
+    },
+    {
+      "net": "GND",
+      "components": 18,
+      "message": "no path after 3199 nodes"
+    }
+  ],
+  "wires": 749,
+  "vias": 210,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/g431-clean-negotiated/01-GPIO_PB14/route.ses",
+    "analysis": "output/g431-clean-negotiated/01-GPIO_PB14/analysis/report.json",
+    "destination": "output/g431-ground-backbone-v2/route.ses",
+    "negotiate": false,
+    "pitch": 0.05,
+    "net": [
+      "GND"
+    ],
+    "drop_normal_net": [],
+    "drop_net": [],
+    "iterations": 1,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": false,
+    "native_rules_state": "reports/g431-integrated-native-state.json",
+    "power_spec": "design/g431-power-pours.json",
+    "try_all_clusters": true,
+    "diagnostics": false,
+    "model": "reports/revc-board-model.json",
+    "ground_backbone": true
+  },
+  "sourceHashes": {
+    "output/g431-clean-negotiated/01-GPIO_PB14/route.ses": "917a3e4faf6b7f28d97134cf5093fc6c16910727c62d95f294f83724ab1df564",
+    "output/g431-clean-negotiated/01-GPIO_PB14/analysis/report.json": "64031bcf0a6692a4532b4cfc03af1ce58ed83314291266a177d4b26e1a2ae313",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "360288236990407e2e2d6142a94da34524f5633552e67166d969bff89757010a",
+    "reports/revc-board-model.json": "69c29878f55fdd6aa253c9a56d43f3b05ac5106b0ba7364a59c93196340aa2e6",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "reports/g431-integrated-native-state.json": "3219eee8707efec98208cbe1c14c6f6d5876f07282c6d4bf6c219196c02d2d0d",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "10f4135ce587f2b32720fab8a805c709ca00b9bc359369495e15ac4cee58e931"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "1fe40329f538d95fdd2bd1dda2f9c5a5985dfd4743622276af2daac1b896bd88"
+}

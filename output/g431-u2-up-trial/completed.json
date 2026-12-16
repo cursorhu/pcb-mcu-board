@@ -1,0 +1,90 @@
+{
+  "results": [
+    {
+      "net": "USB_ACTIVE",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USB_VBUS_SENSE",
+      "components": 3,
+      "message": "no path after 270 nodes"
+    },
+    {
+      "net": "USB_RST_N",
+      "components": 2,
+      "message": "no path after 90 nodes"
+    },
+    {
+      "net": "USB_3V3",
+      "components": 4,
+      "message": "no path after 27 nodes"
+    },
+    {
+      "net": "CP_RX",
+      "components": 2,
+      "message": "no path after 77 nodes"
+    },
+    {
+      "net": "CP_TX",
+      "components": 2,
+      "message": "no path after 75 nodes"
+    }
+  ],
+  "wires": 1453,
+  "vias": 189,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/g431-u2-up-trial/route.ses",
+    "analysis": "output/g431-cluster-completion/analysis/report.json",
+    "destination": "output/g431-u2-up-trial/completed.ses",
+    "negotiate": false,
+    "pitch": 0.05,
+    "net": [
+      "USB_ACTIVE",
+      "USB_RST_N",
+      "USB_VBUS_SENSE",
+      "USB_3V3",
+      "CP_RX",
+      "CP_TX"
+    ],
+    "drop_normal_net": [],
+    "drop_net": [
+      "USB_ACTIVE",
+      "USB_RST_N",
+      "USB_VBUS_SENSE",
+      "USB_3V3",
+      "CP_RX",
+      "CP_TX"
+    ],
+    "iterations": 10,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": false,
+    "native_rules_state": "reports/g431-integrated-native-state.json",
+    "power_spec": "design/g431-power-pours.json",
+    "try_all_clusters": false,
+    "diagnostics": true,
+    "model": "reports/g431-u2-up-model.json",
+    "ground_backbone": false
+  },
+  "sourceHashes": {
+    "output/g431-u2-up-trial/route.ses": "aa339d0ad2313a6e1e7bd6ff021be72867429229165f3125105c49e2767be3fa",
+    "output/g431-cluster-completion/analysis/report.json": "42b54b233abb5aa284dfcf9647c59ea8558ceaa9ba990fbfd4477e3d1f40575a",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "f2fc3a3f97e40121754c71584e78dd3f6b2ab2b2a287408247c7160af93472e1",
+    "reports/g431-u2-up-model.json": "a7cedc795d7519dd45a6eca27c5bbe6be69e803d6be5cbfebb40ab6f79bd83d1",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "reports/g431-integrated-native-state.json": "3219eee8707efec98208cbe1c14c6f6d5876f07282c6d4bf6c219196c02d2d0d",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "36dc7b3ebfcc00c2a6d14280c3f704657f449b54bf01babd7322a52404a5b645"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "be0d951ba1224982382f89aeaf2b65d44d38f0711449a101df06cdc93025a50f"
+}

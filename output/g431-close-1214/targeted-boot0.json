@@ -1,0 +1,58 @@
+{
+  "options": {
+    "dsn": "output/g431-close-1214/exact-guarded.dsn",
+    "session": "output/g431-close-1214/repair-GPIO_PD7/01/final.ses",
+    "destination": "output/g431-close-1214/targeted-boot0.dsn",
+    "drop_normal_net": [],
+    "release_signals": false,
+    "release_net": [
+      "BOOT0",
+      "I2C_SCL",
+      "I2C_SDA",
+      "JTDI",
+      "SWO_JTDO"
+    ],
+    "native_rules_state": "reports/g431-current-native-state.json",
+    "mechanical_guards": true,
+    "restore_native_seed": null,
+    "replace_net": []
+  },
+  "counts": {
+    "protect": {
+      "wires": 1628,
+      "vias": 195
+    },
+    "normal": {
+      "wires": 81,
+      "vias": 13
+    }
+  },
+  "dropped": [],
+  "sourceHashes": {
+    "output/g431-close-1214/exact-guarded.dsn": "c1a5c6edebe2b77b56b85525c7bb9d6f367a2d8ee1b3789ba2f78d660144f995",
+    "output/g431-close-1214/repair-GPIO_PD7/01/final.ses": "388c174efd1b938b817737b67920808b7907f13f06ff1809d5242b2a3f301ae4",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/seed-revc-session-dsn.py": "36977f5d4e8dddc31adb9c981483ccb0de5b5ba8063662a4e14befdb271d052c",
+    "reports/g431-current-native-state.json": "7037977aef6a95258e17bad8da1e8b4f99b2f22f038a91d8cda29112a4c1d4bc"
+  },
+  "enforcedNativeMinimumWidthsMil": {
+    "+3V3": 5.999999999999999,
+    "VDDA_3V3": 8.0,
+    "VREF_3V3": 8.0,
+    "VBUS_USB": 8.0,
+    "+5V_SYS": 8.0,
+    "+5V_DUT": 8.0,
+    "LIN_VSUP": 8.0,
+    "CAN_H": 10.0,
+    "CAN_L": 10.0,
+    "LIN_12V_IN": 8.0,
+    "LIN_BUS": 10.0,
+    "LIN_PULLUP": 10.0,
+    "CAN_TERM": 10.0,
+    "BUCK_SW": 8.0
+  },
+  "mechanicalGuards": 2,
+  "restoredNativeSeed": null,
+  "sha256": "29296111af59d9d80991da8d1fe3a34c15e4efbdb3eb012412b6428e9ef76ccf",
+  "nativeImportPerformed": false,
+  "fabricationReleased": false
+}

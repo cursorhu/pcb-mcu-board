@@ -1,0 +1,14 @@
+const uuid = 'd8438260eac7ffc6';
+const tab = await eda.dmt_EditorControl.openDocument(uuid);
+await eda.dmt_EditorControl.activateDocument(tab);
+if (!await eda.dmt_EditorControl.waitForDocumentReady(tab, 30000)) throw new Error('PCB unavailable');
+const projectId = (await eda.dmt_Project.getCurrentProjectInfo())?.uuid;
+if (!projectId) throw new Error('PCB project unavailable');
+await eda.pcb_Document.save();
+const persist = await eda.sch_SourceDocument.waitForPersistReady({projectId, timeoutMs: 60000});
+if (!persist.ok) throw new Error('PCB persistence failed');
+if (!await eda.dmt_EditorControl.closeDocument(tab)) throw new Error('PCB close failed');
+const reopened = await eda.dmt_EditorControl.openDocument(uuid);
+await eda.dmt_EditorControl.activateDocument(reopened);
+if (!await eda.dmt_EditorControl.waitForDocumentReady(reopened, 30000)) throw new Error('PCB reopen failed');
+return {persist, reopened};

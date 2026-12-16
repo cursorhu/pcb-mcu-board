@@ -1,0 +1,75 @@
+{
+  "results": [
+    {
+      "net": "UART_RTS_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_TX",
+      "components": 2,
+      "message": "no path after 2288 nodes"
+    },
+    {
+      "net": "UART_TX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS",
+      "components": 2,
+      "message": "ok"
+    }
+  ],
+  "wires": 1695,
+  "vias": 208,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-route-closure-iERu8j/current-closure.ses",
+    "analysis": "output/g431-close-1214/analysis/report.json",
+    "destination": "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-route-closure-iERu8j/uart-order-0-1.ses",
+    "negotiate": false,
+    "pitch": 0.06,
+    "net": [
+      "UART_RTS_MCU",
+      "UART_TX",
+      "UART_TX_MCU",
+      "UART_RTS"
+    ],
+    "drop_normal_net": [],
+    "drop_net": [
+      "UART_RTS_MCU",
+      "UART_TX",
+      "UART_TX_MCU",
+      "UART_RTS"
+    ],
+    "iterations": 4,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": false,
+    "move_net": [],
+    "native_rules_state": "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-route-closure-iERu8j/c18-verified-state.json",
+    "power_spec": "design/g431-power-pours.json",
+    "try_all_clusters": true,
+    "diagnostics": false,
+    "model": "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-route-closure-iERu8j/uart-swap-0-model.json",
+    "ground_backbone": false,
+    "prune_orphans": false,
+    "signal_width_mm": 0.1397
+  },
+  "sourceHashes": {
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-route-closure-iERu8j/current-closure.ses": "0e1c1e8ec74f53a44f495f2c262e77653d56ab94814b9ade47260c1c1970f621",
+    "output/g431-close-1214/analysis/report.json": "0ae46c4b9e1464300ed4d27e735adfe2cc8084d2f359f68ee7b0c59d8f89c1ba",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "4703cb45c5e127baa5b83bc578fedf4fd9d1343d48724c7aba438c3d9fb2366f",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/pcb_drill_geometry.py": "b20a067ef0869ea49daa29769ad3d405bcfb1a86c8775963da9c1ad3c7735d36",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-route-closure-iERu8j/uart-swap-0-model.json": "d5ba4a3ac6e7fd986ec23afd1d43e9609eb5f8aae6f04cfc9c5a99b139e240a4",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-route-closure-iERu8j/c18-verified-state.json": "6829d2186e989a64c7571e69b29419b02b88653951194b686cfb68ba4b50060a",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "98c83aaaa1f5c0cd3bc9f9d120eb45ec01d608fa490bd6120aef3e23b97cb5f1"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "030b09f93a2b680e71245c1ef40dffa73f12cbbfab3dd50e653e44a5d0306842"
+}

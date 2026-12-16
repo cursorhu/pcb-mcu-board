@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"pcbUuid\": \"d8438260eac7ffc6\",\n  \"importReturned\": true,\n  \"modalConfirmed\": true,\n  \"pcbComps\": 104,\n  \"totalPads\": 474,\n  \"nets\": 127,\n  \"unconnectedPads\": 28,\n  \"saved\": true,\n  \"seconds\": {\n    \"openPcb\": 0,\n    \"importChanges\": 0.3\n  }\n}"
+    }
+  ]
+}

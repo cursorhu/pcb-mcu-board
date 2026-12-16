@@ -1,0 +1,940 @@
+{
+  "labels": [
+    {
+      "text": "GND",
+      "x": 17.779999999999998,
+      "y": 16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "3V3",
+      "x": 17.779999999999998,
+      "y": 15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PC4",
+      "x": 15.24,
+      "y": 16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PA3",
+      "x": 15.24,
+      "y": 15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PB0",
+      "x": 12.7,
+      "y": 16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PA2",
+      "x": 12.7,
+      "y": 15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PB1",
+      "x": 10.16,
+      "y": 16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PC5",
+      "x": 10.16,
+      "y": 15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PE7",
+      "x": 7.62,
+      "y": 16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PB2",
+      "x": 7.62,
+      "y": 15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PE9",
+      "x": 5.08,
+      "y": 16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PE8",
+      "x": 5.08,
+      "y": 15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PE12",
+      "x": 2.54,
+      "y": 16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PE10",
+      "x": 2.54,
+      "y": 15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PE13",
+      "x": 0.0,
+      "y": 16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PE11",
+      "x": 0.0,
+      "y": 15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PB10",
+      "x": -2.54,
+      "y": 16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PE14",
+      "x": -2.54,
+      "y": 15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PB11",
+      "x": -5.08,
+      "y": 16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PE15",
+      "x": -5.08,
+      "y": 15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PB12",
+      "x": -7.62,
+      "y": 16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PB13",
+      "x": -7.62,
+      "y": 15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PB14",
+      "x": -10.16,
+      "y": 16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PC6",
+      "x": -10.16,
+      "y": 15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PB15",
+      "x": -12.7,
+      "y": 16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PC11",
+      "x": -12.7,
+      "y": 15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PC7",
+      "x": -15.24,
+      "y": 16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PC10",
+      "x": -15.24,
+      "y": 15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PA11",
+      "x": -17.779999999999998,
+      "y": 16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PA12",
+      "x": -17.779999999999998,
+      "y": 15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "GND",
+      "x": -17.779999999999998,
+      "y": -16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "3V3",
+      "x": -17.779999999999998,
+      "y": -15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PD7",
+      "x": -15.24,
+      "y": -16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PC12",
+      "x": -15.24,
+      "y": -15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PB6",
+      "x": -12.7,
+      "y": -16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PD2",
+      "x": -12.7,
+      "y": -15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PB9",
+      "x": -10.16,
+      "y": -16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PB7",
+      "x": -10.16,
+      "y": -15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PE1",
+      "x": -7.62,
+      "y": -16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PE0",
+      "x": -7.62,
+      "y": -15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PE2",
+      "x": -5.08,
+      "y": -16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PE3",
+      "x": -5.08,
+      "y": -15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PE4",
+      "x": -2.54,
+      "y": -16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PE5",
+      "x": -2.54,
+      "y": -15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PE6",
+      "x": 0.0,
+      "y": -16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PC13",
+      "x": 0.0,
+      "y": -15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PC14",
+      "x": 2.54,
+      "y": -16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PC15",
+      "x": 2.54,
+      "y": -15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PF9",
+      "x": 5.08,
+      "y": -16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PF10",
+      "x": 5.08,
+      "y": -15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PF1",
+      "x": 7.62,
+      "y": -16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PC1",
+      "x": 7.62,
+      "y": -15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PC0",
+      "x": 10.16,
+      "y": -16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PC2",
+      "x": 10.16,
+      "y": -15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PC3",
+      "x": 12.7,
+      "y": -16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PF2",
+      "x": 12.7,
+      "y": -15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PA0",
+      "x": 15.24,
+      "y": -16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PA1",
+      "x": 15.24,
+      "y": -15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "TRST",
+      "x": 17.779999999999998,
+      "y": -16.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "5VD",
+      "x": 17.779999999999998,
+      "y": -15.61000052,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "12 SDA",
+      "x": 3.2,
+      "y": 7.300000000000001,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 4,
+      "mirror": true
+    },
+    {
+      "text": "12",
+      "x": -23.800000999999998,
+      "y": -12.25042,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "11 SCL",
+      "x": -3.2,
+      "y": 7.300000000000001,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 4,
+      "mirror": true
+    },
+    {
+      "text": "10 CTS",
+      "x": 3.2,
+      "y": 8.3,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 4,
+      "mirror": true
+    },
+    {
+      "text": "10",
+      "x": -23.800000999999998,
+      "y": -9.71042,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "9 RTS",
+      "x": -3.2,
+      "y": 8.3,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 4,
+      "mirror": true
+    },
+    {
+      "text": "8 RX",
+      "x": 3.2,
+      "y": 9.3,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 4,
+      "mirror": true
+    },
+    {
+      "text": "8",
+      "x": -23.800000999999998,
+      "y": -7.17042,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "7 TX",
+      "x": -3.2,
+      "y": 9.3,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 4,
+      "mirror": true
+    },
+    {
+      "text": "6 GND",
+      "x": 3.2,
+      "y": 10.3,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 4,
+      "mirror": true
+    },
+    {
+      "text": "6",
+      "x": -23.800000999999998,
+      "y": -4.63042,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "5 CS1",
+      "x": -3.2,
+      "y": 10.3,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 4,
+      "mirror": true
+    },
+    {
+      "text": "4 CS0",
+      "x": 3.2,
+      "y": 11.3,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 4,
+      "mirror": true
+    },
+    {
+      "text": "4",
+      "x": -23.800000999999998,
+      "y": -2.09042,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "3 MISO",
+      "x": -3.2,
+      "y": 11.3,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 4,
+      "mirror": true
+    },
+    {
+      "text": "2 MOSI",
+      "x": 3.2,
+      "y": 12.3,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 4,
+      "mirror": true
+    },
+    {
+      "text": "2",
+      "x": -23.800000999999998,
+      "y": 0.44958,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "1 SCK",
+      "x": -3.2,
+      "y": 12.3,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 4,
+      "mirror": true
+    },
+    {
+      "text": "BOOT",
+      "x": -3.7000002199999997,
+      "y": 9.74999876,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "RESET",
+      "x": 4.29999902,
+      "y": 9.74999876,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "USER",
+      "x": 12.300000800000001,
+      "y": 9.74999876,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "PWR",
+      "x": 14.00000056,
+      "y": 11.20000046,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "RUN",
+      "x": 14.00000056,
+      "y": 9.19999938,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "CAN",
+      "x": 26.00000134,
+      "y": 13,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "LIN",
+      "x": 25.200000399999997,
+      "y": 2.4,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "4: 9-16V IN",
+      "x": 24.200000399999997,
+      "y": -15.2,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "3: VSUP OUT",
+      "x": 24.200000399999997,
+      "y": -16.4,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 3
+    },
+    {
+      "text": "Designed by cursorhu",
+      "x": 2.8,
+      "y": 5.5,
+      "height": 0.85,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 4,
+      "mirror": true
+    },
+    {
+      "text": "MCU 58x46",
+      "x": 2.8,
+      "y": 4.1,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 4,
+      "mirror": true
+    },
+    {
+      "text": "J13 3V3 IO",
+      "x": 0,
+      "y": 13.5,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 4,
+      "mirror": true
+    },
+    {
+      "text": "SWD/JTAG",
+      "x": -14.1,
+      "y": -11.7,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 0,
+      "align": 5,
+      "layer": 4,
+      "mirror": true
+    },
+    {
+      "text": "USB",
+      "x": -28.3,
+      "y": 3,
+      "height": 0.8,
+      "stroke": 0.15,
+      "rotation": 90,
+      "align": 5,
+      "layer": 3
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "unit": "mm",
+  "routes": [
+    {"name":"buck-load-from-output-capacitor","net":"+3V3","layer":2,"widthMil":8,
+      "path":["C23.1",[-7.11302,2.64922],[-6.36224,3.4]]}
+  ],
+  "vias": []
+}

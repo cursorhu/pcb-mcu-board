@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "issues": [],
+  "boardSizeMm": [
+    48,
+    39
+  ],
+  "headers": {
+    "J11": {
+      "edge": "top",
+      "centerMm": [
+        0.0,
+        16.559999899999998
+      ],
+      "rotation": 180,
+      "envelopeEdgeGapMm": 0.2984,
+      "minimumCopperToBoardEdgeMm": 0.76877,
+      "mountingKeepoutClearanceMm": 0.5484,
+      "parallelToEdge": true
+    },
+    "J12": {
+      "edge": "bottom",
+      "centerMm": [
+        0.0,
+        -16.559999899999998
+      ],
+      "rotation": 0,
+      "envelopeEdgeGapMm": 0.2984,
+      "minimumCopperToBoardEdgeMm": 0.76877,
+      "mountingKeepoutClearanceMm": 0.5484,
+      "parallelToEdge": true
+    },
+    "J13": {
+      "edge": "left",
+      "centerMm": [
+        -21.17000084,
+        -5.9000009
+      ],
+      "rotation": -90.00000000000001,
+      "envelopeEdgeGapMm": 0.303004,
+      "minimumCopperToBoardEdgeMm": 0.79964,
+      "mountingKeepoutClearanceMm": 0.823002,
+      "parallelToEdge": true
+    }
+  },
+  "gpioCount": 54,
+  "symmetryErrorMm": 0.0,
+  "gpioAirwireMetrics": {
+    "totalMm": 665.7423,
+    "maximumMm": 19.717538,
+    "crossings": 18
+  },
+  "scope": "Native footprint envelope, pad copper, mounting keepout, header alignment and unrouted airwire geometry",
+  "humanVisualReview": "pending_required_before_fabrication",
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/revc-final-closure/native-cli/divider-final/model.json": "c3eaf8b727d566f90b71c1266d04b90111a5a9119a4eb68ec04d095c21ad0c20",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-g431-perimeter.py": "223f6146e7534e9b507fff8088dcfb260e94b24b654895830692f981e4227819"
+  }
+}

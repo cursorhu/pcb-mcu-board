@@ -1,10 +1,12 @@
 {
-  "date": "2026-12-10",
-  "programmaticChecksPassed": true,
+  "date": "2026-12-15",
+  "revision": "RevC",
+  "programmaticChecksPassed": false,
   "fabricationReleased": false,
   "fabricationRelease": "pending",
-  "candidateSha256": "837dafcbdb6db02ec1df4a212235d80b3de6e0c983165f464b3cb0f2ab00bede",
+  "candidateSha256": "4204303369abee0e6e6b48800396b57c7c399a449fbcb5dc4ee77acb2f467fd1",
   "programmaticChecks": {
+    "manufacturing_revision_matches_current_design": false,
     "current_native_pad_centers_in_board": true,
     "saved_native_erc": true,
     "exact_netlist_audit": true,
@@ -17,9 +19,38 @@
     "electrical_limit_calculations": true,
     "archived_evidence_hashes": true,
     "native_source_compatibility": true,
-    "native_and_manufacturing_hash_bindings": true
+    "native_and_manufacturing_hash_bindings": false,
+    "revc_current_layout": true,
+    "revc_current_native_routing": false,
+    "revc_current_usb_geometry": true,
+    "revc_routing_quality_geometry": false,
+    "revc_report_hash_bindings": true,
+    "revc_standard_fabrication_only": true,
+    "revc_ordinary_via_pad_clearance": true,
+    "revc_usb_coupling_and_impedance": false,
+    "g431_current_perimeter_alignment": true,
+    "g431_current_copper_and_drill_geometry": true,
+    "g431_current_native_connectivity_closed": false
   },
-  "inputMismatches": [],
+  "inputMismatches": [
+    "reports/pcb-pad-audit.json",
+    "output/review/native-netlist.json",
+    "reports/pcb-assembly-inventory.json",
+    "output/easyeda-pro/mcu-peripheral-test-board/MCU Peripheral Test Board.eprj3",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P1.esch2",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P2.esch2",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P3.esch2",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P4.esch2",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P5.esch2",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P6.esch2",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2",
+    "reports/schematic-erc-raw.json",
+    "reports/pcb-pad-audit.json",
+    "reports/pcb-assembly-inventory.json",
+    "output/review/native-netlist.json",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2",
+    "output/review/native-netlist.json"
+  ],
   "mandatoryGates": {
     "human_visual_review": {
       "complete": false,
@@ -92,6 +123,15 @@
         "date": null,
         "evidence": []
       }
+    },
+    "routing_quality_review": {
+      "complete": false,
+      "record": {
+        "status": "pending",
+        "reviewer": null,
+        "date": null,
+        "evidence": []
+      }
     }
   },
   "strictSourceValidation": {
@@ -106,12 +146,12 @@
   "reportHashes": {
     "reports/pcb-programmatic-audit.json": "a9bbabc78527344a88a82bdd92da4796e0fc1e1ff9c82a0fbdc96e9ab2489172",
     "reports/manufacturing-programmatic-audit.json": "f1177cd6ad23cbcaa5d9e3455f726637c3dda007d3a94e15c8dae3867c41b03f",
-    "reports/schematic-erc-raw.json": "1d8a81a8a9e653f37a24a6c45114045619be9c8a5959b87832e6ac18a26056cc",
-    "reports/netlist-audit.json": "28def5001ccd41fe63163af367e600ecf0b7a42dfcdd546aeb9e55aa791bf511",
+    "reports/schematic-erc-raw.json": "b56028d6a2c9714a396656340ff8b334669ad86c79c816e52b8fe55db63cfe89",
+    "reports/netlist-audit.json": "07791009d2ee84b0eb1864a6001aaf4eecd073a88917a5c0adbdcd062a7d26a0",
     "reports/embedded-footprint-audit.json": "b7fb9ae579b6a71b25345e1e0d08958ba5ae99694cb8e9d481f0d0f52e679742",
-    "reports/footprint-qualification-inventory.json": "d613aee083689fd60ded6fc6b12619eb0e900db032d741e548ba58b84d430a59",
+    "reports/footprint-qualification-inventory.json": "e8a487c8401b64636e3906a32e96a59dffb06faa5e661b6ddf36ef75dcb9c660",
     "reports/u2-manufacturing-guard.json": "3f071651228c394fa7877e3a7d613ed72461e6ee6bdcdc264e03327b94f9b524",
-    "reports/electrical-limits.json": "481c9139f58ddd451236ca1ffcf2b49078ffe8e23c56d626fd583940025a45f7",
+    "reports/electrical-limits.json": "a0de4884544026dabaa18c66ba4749b5eeb73f7619b00133a5ead9a3ad997746",
     "reports/pcb-source-validation.json": "3404daf746bcda6ea4c9d52e1e7a4933f82585e9fe10b12ff059bcfab4c18913",
     "reports/pcb-source-compat-validation.json": "d6cb904f84a8f557ce8685a478738ba7505278ff3fc75f2c9bb49b11c98c2815",
     "reports/native-checkpoint.json": "744e836201d551d9271561cf67976b2524cc5dc88faa5261a21bc7cf292e5eec"

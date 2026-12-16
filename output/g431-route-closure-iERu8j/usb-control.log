@@ -1,0 +1,6 @@
+USB_ACTIVE 2 ok
+{"net": "USB_VBUS_SENSE", "sourcePins": ["U2.8"], "targetPins": ["R11.2"], "reachable": {"TopLayer": {"count": 962, "boundsMm": [-12.289999999999779, 4.300000000000459, -9.81999999999973, 7.550000000000523], "viaSites": 0}}}
+{"net": "USB_VBUS_SENSE", "sourcePins": ["R12.1"], "targetPins": ["R11.2"], "reachable": {"TopLayer": {"count": 106015, "boundsMm": [-23.6, -19.1, 23.590000000000927, 19.055000000000753], "viaSites": 20579}, "Inner2": {"count": 116886, "boundsMm": [-23.6, -19.1, 23.590000000000927, 19.055000000000753], "viaSites": 20579}, "BottomLayer": {"count": 101151, "boundsMm": [-23.6, -19.1, 23.590000000000927, 19.055000000000753], "viaSites": 20579}}}
+USB_VBUS_SENSE 3 no path after 324052 nodes
+{"net": "USB_RST_N", "sourcePins": ["U2.9"], "targetPins": ["R13.2"], "reachable": {"TopLayer": {"count": 891, "boundsMm": [-12.289999999999779, 4.300000000000459, -9.81999999999973, 7.550000000000523], "viaSites": 0}}}
+USB_RST_N 2 no path after 891 nodes

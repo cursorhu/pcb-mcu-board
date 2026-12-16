@@ -1,0 +1,18 @@
+{
+  "sourceSha256": "6ea086e0ef110351cf4caaac047084383027e9293ee9766c5c5bab383928b9ee",
+  "outputSha256": "f0700b61ee2932a0a60345a0ad4e2b07a05b6e4f7d6c6ead6955712c61e09407",
+  "restoredSeed": "reports/revc-native-short-detour-state.json",
+  "restoredCriticalCopper": true,
+  "restoredCopper": {
+    "wires": 3111,
+    "vias": 217
+  },
+  "classClearanceAligned": [
+    "CAN_H",
+    "CAN_L",
+    "LIN_BUS"
+  ],
+  "classClearanceMil": 6,
+  "ordinaryViaEdgeKeepoutMm": 0.2,
+  "fabricationReleased": false
+}

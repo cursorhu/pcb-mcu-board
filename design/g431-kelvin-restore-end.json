@@ -1,0 +1,19 @@
+{
+  "unit": "mm",
+  "routes": [
+    {
+      "name": "restore-kelvin-output-capacitor-end",
+      "net": "+3V3",
+      "layer": 2,
+      "widthMil": 6,
+      "path": [
+        "C23.1",
+        [
+          -8.74819942,
+          3.3995614
+        ]
+      ]
+    }
+  ],
+  "vias": []
+}

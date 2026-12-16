@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "issues": [],
+  "boardSizeMm": [
+    48,
+    39
+  ],
+  "headers": {
+    "J11": {
+      "edge": "top",
+      "centerMm": [
+        0.0,
+        16.56
+      ],
+      "rotation": 180,
+      "envelopeEdgeGapMm": 0.2984,
+      "minimumCopperToBoardEdgeMm": 0.77067,
+      "mountingKeepoutClearanceMm": 0.5484,
+      "parallelToEdge": true
+    },
+    "J12": {
+      "edge": "bottom",
+      "centerMm": [
+        0.0,
+        -16.56
+      ],
+      "rotation": 0,
+      "envelopeEdgeGapMm": 0.2984,
+      "minimumCopperToBoardEdgeMm": 0.77067,
+      "mountingKeepoutClearanceMm": 0.5484,
+      "parallelToEdge": true
+    },
+    "J13": {
+      "edge": "left",
+      "centerMm": [
+        -21.169999999999998,
+        -5.8999999999999995
+      ],
+      "rotation": 270,
+      "envelopeEdgeGapMm": 0.303005,
+      "minimumCopperToBoardEdgeMm": 0.79982,
+      "mountingKeepoutClearanceMm": 0.823003,
+      "parallelToEdge": true
+    }
+  },
+  "gpioCount": 54,
+  "symmetryErrorMm": 0.0,
+  "gpioAirwireMetrics": {
+    "totalMm": 665.651542,
+    "maximumMm": 19.715747,
+    "crossings": 18
+  },
+  "scope": "Native footprint envelope, pad copper, mounting keepout, header alignment and unrouted airwire geometry",
+  "humanVisualReview": "pending_required_before_fabrication",
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "reports/revc-board-model.json": "57e056b54452c6167e2948b00f367dbe1ac57582cb9d49b256af29c301655aad",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/g431-header-edge-patch.json": "9c3eac997f08ea56ec8479b22a9213e1265d8c7e25726072a61cddde05152ff1"
+  }
+}

@@ -1,0 +1,3033 @@
+{
+  "session": "output/revc-native-smoothed-transactional/01-GPIO_PC6/route.ses",
+  "analysis": "output/revc-native-smoothed-transactional/01-GPIO_PC6/analysis/report.json",
+  "sha256": "6f1ee36c5c5e939f41167a90f2f3f0370bea19a6fb978a361ca2510def49f0f6",
+  "records": [
+    {
+      "net": "SWO_JTDO",
+      "round": 1,
+      "accepted": false,
+      "previous": {
+        "segments": 3111,
+        "vias": 217,
+        "vias_signal": 156,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2807.0,
+        "per_layer_mm": {
+          "Bottom": 859.1,
+          "Inner2": 854.3,
+          "Top": 1093.5
+        },
+        "unrouted": 15,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.25,
+        "routed_peak": 2.22,
+        "routed_overflow": 79.94,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3196,
+        "vias": 248,
+        "vias_signal": 187,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2907.8,
+        "per_layer_mm": {
+          "Bottom": 924.5,
+          "Inner2": 915.7,
+          "Top": 1067.6
+        },
+        "unrouted": 30,
+        "dangling": 3,
+        "detour_p50": 1.44,
+        "detour_p90": 2.36,
+        "routed_peak": 2.22,
+        "routed_overflow": 93.67,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "SYS_FAULT_N",
+            10
+          ],
+          [
+            "GPIO_PB9",
+            8
+          ],
+          [
+            "JNTRST",
+            8
+          ],
+          [
+            "NRST",
+            8
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/01-SWO_JTDO"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "round": 1,
+      "accepted": false,
+      "previous": {
+        "segments": 3111,
+        "vias": 217,
+        "vias_signal": 156,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2807.0,
+        "per_layer_mm": {
+          "Bottom": 859.1,
+          "Inner2": 854.3,
+          "Top": 1093.5
+        },
+        "unrouted": 15,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.25,
+        "routed_peak": 2.22,
+        "routed_overflow": 79.94,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3111,
+        "vias": 217,
+        "vias_signal": 156,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2807.0,
+        "per_layer_mm": {
+          "Bottom": 859.1,
+          "Inner2": 854.4,
+          "Top": 1093.5
+        },
+        "unrouted": 15,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.25,
+        "routed_peak": 2.22,
+        "routed_overflow": 80.19,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/01-USB_ACTIVE"
+    },
+    {
+      "net": "USB_VBUS_SENSE",
+      "round": 1,
+      "accepted": false,
+      "previous": {
+        "segments": 3111,
+        "vias": 217,
+        "vias_signal": 156,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2807.0,
+        "per_layer_mm": {
+          "Bottom": 859.1,
+          "Inner2": 854.3,
+          "Top": 1093.5
+        },
+        "unrouted": 15,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.25,
+        "routed_peak": 2.22,
+        "routed_overflow": 79.94,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3144,
+        "vias": 218,
+        "vias_signal": 157,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2817.3,
+        "per_layer_mm": {
+          "Bottom": 867.0,
+          "Inner2": 849.1,
+          "Top": 1101.2
+        },
+        "unrouted": 15,
+        "dangling": 1,
+        "detour_p50": 1.42,
+        "detour_p90": 2.28,
+        "routed_peak": 2.22,
+        "routed_overflow": 80.36,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ],
+          [
+            "MCU_CON_TX",
+            4
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/01-USB_VBUS_SENSE"
+    },
+    {
+      "net": "SPI_MOSI_MCU",
+      "round": 1,
+      "accepted": false,
+      "previous": {
+        "segments": 3111,
+        "vias": 217,
+        "vias_signal": 156,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2807.0,
+        "per_layer_mm": {
+          "Bottom": 859.1,
+          "Inner2": 854.3,
+          "Top": 1093.5
+        },
+        "unrouted": 15,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.25,
+        "routed_peak": 2.22,
+        "routed_overflow": 79.94,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3167,
+        "vias": 241,
+        "vias_signal": 180,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2882.2,
+        "per_layer_mm": {
+          "Bottom": 899.7,
+          "Inner2": 912.6,
+          "Top": 1069.9
+        },
+        "unrouted": 32,
+        "dangling": 13,
+        "detour_p50": 1.42,
+        "detour_p90": 2.41,
+        "routed_peak": 2.22,
+        "routed_overflow": 88.9,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "LIN_EN",
+            8
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "GPIO_PE13",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PB2",
+            5
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PE7",
+            5
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/01-SPI_MOSI_MCU"
+    },
+    {
+      "net": "I2C_SCL",
+      "round": 1,
+      "accepted": false,
+      "previous": {
+        "segments": 3111,
+        "vias": 217,
+        "vias_signal": 156,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2807.0,
+        "per_layer_mm": {
+          "Bottom": 859.1,
+          "Inner2": 854.3,
+          "Top": 1093.5
+        },
+        "unrouted": 15,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.25,
+        "routed_peak": 2.22,
+        "routed_overflow": 79.94,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3111,
+        "vias": 217,
+        "vias_signal": 156,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2807.0,
+        "per_layer_mm": {
+          "Bottom": 859.1,
+          "Inner2": 854.4,
+          "Top": 1093.5
+        },
+        "unrouted": 15,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.25,
+        "routed_peak": 2.22,
+        "routed_overflow": 80.19,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/01-I2C_SCL"
+    },
+    {
+      "net": "I2C_SDA",
+      "round": 1,
+      "accepted": false,
+      "previous": {
+        "segments": 3111,
+        "vias": 217,
+        "vias_signal": 156,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2807.0,
+        "per_layer_mm": {
+          "Bottom": 859.1,
+          "Inner2": 854.3,
+          "Top": 1093.5
+        },
+        "unrouted": 15,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.25,
+        "routed_peak": 2.22,
+        "routed_overflow": 79.94,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3193,
+        "vias": 240,
+        "vias_signal": 179,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2971.1,
+        "per_layer_mm": {
+          "Bottom": 934.8,
+          "Inner2": 942.5,
+          "Top": 1093.8
+        },
+        "unrouted": 21,
+        "dangling": 8,
+        "detour_p50": 1.44,
+        "detour_p90": 2.35,
+        "routed_peak": 2.22,
+        "routed_overflow": 89.33,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "UART_CTS_MCU",
+            6
+          ],
+          [
+            "BOOT0",
+            5
+          ],
+          [
+            "GPIO_PB9",
+            5
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/01-I2C_SDA"
+    },
+    {
+      "net": "GPIO_PD7",
+      "round": 1,
+      "accepted": false,
+      "previous": {
+        "segments": 3111,
+        "vias": 217,
+        "vias_signal": 156,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2807.0,
+        "per_layer_mm": {
+          "Bottom": 859.1,
+          "Inner2": 854.3,
+          "Top": 1093.5
+        },
+        "unrouted": 15,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.25,
+        "routed_peak": 2.22,
+        "routed_overflow": 79.94,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3198,
+        "vias": 242,
+        "vias_signal": 181,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2929.7,
+        "per_layer_mm": {
+          "Bottom": 910.9,
+          "Inner2": 926.4,
+          "Top": 1092.4
+        },
+        "unrouted": 31,
+        "dangling": 11,
+        "detour_p50": 1.42,
+        "detour_p90": 2.28,
+        "routed_peak": 2.25,
+        "routed_overflow": 94.64,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "GPIO_PC12",
+            8
+          ],
+          [
+            "UART_CTS_MCU",
+            8
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "BOOT0",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "USB_RST_N",
+            6
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/01-GPIO_PD7"
+    },
+    {
+      "net": "GPIO_PC11",
+      "round": 1,
+      "accepted": false,
+      "previous": {
+        "segments": 3111,
+        "vias": 217,
+        "vias_signal": 156,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2807.0,
+        "per_layer_mm": {
+          "Bottom": 859.1,
+          "Inner2": 854.3,
+          "Top": 1093.5
+        },
+        "unrouted": 15,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.25,
+        "routed_peak": 2.22,
+        "routed_overflow": 79.94,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3200,
+        "vias": 222,
+        "vias_signal": 161,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2916.9,
+        "per_layer_mm": {
+          "Bottom": 905.4,
+          "Inner2": 905.9,
+          "Top": 1105.5
+        },
+        "unrouted": 15,
+        "dangling": 1,
+        "detour_p50": 1.42,
+        "detour_p90": 2.32,
+        "routed_peak": 2.22,
+        "routed_overflow": 84.79,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC11",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PD2",
+            4
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/01-GPIO_PC11"
+    },
+    {
+      "net": "GPIO_PA12",
+      "round": 1,
+      "accepted": false,
+      "previous": {
+        "segments": 3111,
+        "vias": 217,
+        "vias_signal": 156,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2807.0,
+        "per_layer_mm": {
+          "Bottom": 859.1,
+          "Inner2": 854.3,
+          "Top": 1093.5
+        },
+        "unrouted": 15,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.25,
+        "routed_peak": 2.22,
+        "routed_overflow": 79.94,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3188,
+        "vias": 225,
+        "vias_signal": 164,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2916.9,
+        "per_layer_mm": {
+          "Bottom": 900.7,
+          "Inner2": 918.8,
+          "Top": 1097.4
+        },
+        "unrouted": 16,
+        "dangling": 1,
+        "detour_p50": 1.42,
+        "detour_p90": 2.34,
+        "routed_peak": 2.22,
+        "routed_overflow": 85.27,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "MCU_CON_TX",
+            9
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PD2",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/01-GPIO_PA12"
+    },
+    {
+      "net": "GPIO_PC7",
+      "round": 1,
+      "accepted": false,
+      "previous": {
+        "segments": 3111,
+        "vias": 217,
+        "vias_signal": 156,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2807.0,
+        "per_layer_mm": {
+          "Bottom": 859.1,
+          "Inner2": 854.3,
+          "Top": 1093.5
+        },
+        "unrouted": 15,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.25,
+        "routed_peak": 2.22,
+        "routed_overflow": 79.94,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3192,
+        "vias": 225,
+        "vias_signal": 164,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2936.3,
+        "per_layer_mm": {
+          "Bottom": 918.9,
+          "Inner2": 907.9,
+          "Top": 1109.5
+        },
+        "unrouted": 18,
+        "dangling": 2,
+        "detour_p50": 1.45,
+        "detour_p90": 2.42,
+        "routed_peak": 2.22,
+        "routed_overflow": 84.95,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "GPIO_PC12",
+            6
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PD2",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/01-GPIO_PC7"
+    },
+    {
+      "net": "GPIO_PC6",
+      "round": 1,
+      "accepted": true,
+      "previous": {
+        "segments": 3111,
+        "vias": 217,
+        "vias_signal": 156,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2807.0,
+        "per_layer_mm": {
+          "Bottom": 859.1,
+          "Inner2": 854.3,
+          "Top": 1093.5
+        },
+        "unrouted": 15,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.25,
+        "routed_peak": 2.22,
+        "routed_overflow": 79.94,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3124,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2829.8,
+        "per_layer_mm": {
+          "Bottom": 859.7,
+          "Inner2": 868.6,
+          "Top": 1101.6
+        },
+        "unrouted": 14,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 82.2,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/01-GPIO_PC6"
+    },
+    {
+      "net": "GPIO_PE12",
+      "round": 1,
+      "accepted": false,
+      "previous": {
+        "segments": 3124,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2829.8,
+        "per_layer_mm": {
+          "Bottom": 859.7,
+          "Inner2": 868.6,
+          "Top": 1101.6
+        },
+        "unrouted": 14,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 82.2,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3143,
+        "vias": 249,
+        "vias_signal": 188,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2923.0,
+        "per_layer_mm": {
+          "Bottom": 914.6,
+          "Inner2": 918.1,
+          "Top": 1090.3
+        },
+        "unrouted": 26,
+        "dangling": 6,
+        "detour_p50": 1.47,
+        "detour_p90": 2.42,
+        "routed_peak": 2.22,
+        "routed_overflow": 92.03,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "LIN_EN",
+            10
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "GPIO_PE11",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            6
+          ],
+          [
+            "GPIO_PE15",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE13",
+            5
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/01-GPIO_PE12"
+    },
+    {
+      "net": "GPIO_PE8",
+      "round": 1,
+      "accepted": false,
+      "previous": {
+        "segments": 3124,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2829.8,
+        "per_layer_mm": {
+          "Bottom": 859.7,
+          "Inner2": 868.6,
+          "Top": 1101.6
+        },
+        "unrouted": 14,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 82.2,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3260,
+        "vias": 260,
+        "vias_signal": 199,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2998.6,
+        "per_layer_mm": {
+          "Bottom": 964.3,
+          "Inner2": 934.6,
+          "Top": 1099.8
+        },
+        "unrouted": 42,
+        "dangling": 17,
+        "detour_p50": 1.42,
+        "detour_p90": 2.6,
+        "routed_peak": 2.22,
+        "routed_overflow": 101.52,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "CAN_TX",
+            11
+          ],
+          [
+            "LIN_EN",
+            10
+          ],
+          [
+            "LIN_RX",
+            10
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "GPIO_PE11",
+            7
+          ],
+          [
+            "CAN_STB",
+            6
+          ],
+          [
+            "GPIO_PB13",
+            6
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/01-GPIO_PE8"
+    },
+    {
+      "net": "GPIO_PC4",
+      "round": 1,
+      "accepted": false,
+      "previous": {
+        "segments": 3124,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2829.8,
+        "per_layer_mm": {
+          "Bottom": 859.7,
+          "Inner2": 868.6,
+          "Top": 1101.6
+        },
+        "unrouted": 14,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 82.2,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3123,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2800.7,
+        "per_layer_mm": {
+          "Bottom": 853.5,
+          "Inner2": 863.2,
+          "Top": 1084.0
+        },
+        "unrouted": 21,
+        "dangling": 2,
+        "detour_p50": 1.37,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 81.27,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ],
+          [
+            "LIN_EN",
+            4
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/01-GPIO_PC4"
+    },
+    {
+      "net": "SWO_JTDO",
+      "round": 2,
+      "accepted": false,
+      "previous": {
+        "segments": 3124,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2829.8,
+        "per_layer_mm": {
+          "Bottom": 859.7,
+          "Inner2": 868.6,
+          "Top": 1101.6
+        },
+        "unrouted": 14,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 82.2,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3109,
+        "vias": 219,
+        "vias_signal": 158,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2819.2,
+        "per_layer_mm": {
+          "Bottom": 858.2,
+          "Inner2": 865.1,
+          "Top": 1095.9
+        },
+        "unrouted": 20,
+        "dangling": 3,
+        "detour_p50": 1.42,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 81.55,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/02-SWO_JTDO"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "round": 2,
+      "accepted": false,
+      "previous": {
+        "segments": 3124,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2829.8,
+        "per_layer_mm": {
+          "Bottom": 859.7,
+          "Inner2": 868.6,
+          "Top": 1101.6
+        },
+        "unrouted": 14,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 82.2,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3124,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2829.8,
+        "per_layer_mm": {
+          "Bottom": 859.7,
+          "Inner2": 868.6,
+          "Top": 1101.6
+        },
+        "unrouted": 14,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 82.2,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/02-USB_ACTIVE"
+    },
+    {
+      "net": "USB_VBUS_SENSE",
+      "round": 2,
+      "accepted": false,
+      "previous": {
+        "segments": 3124,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2829.8,
+        "per_layer_mm": {
+          "Bottom": 859.7,
+          "Inner2": 868.6,
+          "Top": 1101.6
+        },
+        "unrouted": 14,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 82.2,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3125,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2818.5,
+        "per_layer_mm": {
+          "Bottom": 857.8,
+          "Inner2": 857.8,
+          "Top": 1102.9
+        },
+        "unrouted": 17,
+        "dangling": 1,
+        "detour_p50": 1.42,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 81.2,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/02-USB_VBUS_SENSE"
+    },
+    {
+      "net": "SPI_MOSI_MCU",
+      "round": 2,
+      "accepted": false,
+      "previous": {
+        "segments": 3124,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2829.8,
+        "per_layer_mm": {
+          "Bottom": 859.7,
+          "Inner2": 868.6,
+          "Top": 1101.6
+        },
+        "unrouted": 14,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 82.2,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3121,
+        "vias": 222,
+        "vias_signal": 161,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2825.7,
+        "per_layer_mm": {
+          "Bottom": 861.1,
+          "Inner2": 867.7,
+          "Top": 1096.9
+        },
+        "unrouted": 18,
+        "dangling": 1,
+        "detour_p50": 1.42,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 82.54,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/02-SPI_MOSI_MCU"
+    },
+    {
+      "net": "I2C_SCL",
+      "round": 2,
+      "accepted": false,
+      "previous": {
+        "segments": 3124,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2829.8,
+        "per_layer_mm": {
+          "Bottom": 859.7,
+          "Inner2": 868.6,
+          "Top": 1101.6
+        },
+        "unrouted": 14,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 82.2,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3124,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2829.8,
+        "per_layer_mm": {
+          "Bottom": 859.7,
+          "Inner2": 868.6,
+          "Top": 1101.6
+        },
+        "unrouted": 14,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 82.2,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/02-I2C_SCL"
+    },
+    {
+      "net": "I2C_SDA",
+      "round": 2,
+      "accepted": false,
+      "previous": {
+        "segments": 3124,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2829.8,
+        "per_layer_mm": {
+          "Bottom": 859.7,
+          "Inner2": 868.6,
+          "Top": 1101.6
+        },
+        "unrouted": 14,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 82.2,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3116,
+        "vias": 222,
+        "vias_signal": 161,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2793.9,
+        "per_layer_mm": {
+          "Bottom": 847.5,
+          "Inner2": 851.5,
+          "Top": 1094.9
+        },
+        "unrouted": 21,
+        "dangling": 1,
+        "detour_p50": 1.42,
+        "detour_p90": 2.13,
+        "routed_peak": 2.22,
+        "routed_overflow": 81.69,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "I2C_SDA",
+            4
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/02-I2C_SDA"
+    },
+    {
+      "net": "GPIO_PD7",
+      "round": 2,
+      "accepted": false,
+      "previous": {
+        "segments": 3124,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2829.8,
+        "per_layer_mm": {
+          "Bottom": 859.7,
+          "Inner2": 868.6,
+          "Top": 1101.6
+        },
+        "unrouted": 14,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 82.2,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3103,
+        "vias": 218,
+        "vias_signal": 157,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2824.5,
+        "per_layer_mm": {
+          "Bottom": 868.2,
+          "Inner2": 865.2,
+          "Top": 1091.1
+        },
+        "unrouted": 24,
+        "dangling": 2,
+        "detour_p50": 1.42,
+        "detour_p90": 2.22,
+        "routed_peak": 2.22,
+        "routed_overflow": 80.88,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PD7",
+            5
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/02-GPIO_PD7"
+    },
+    {
+      "net": "GPIO_PC11",
+      "round": 2,
+      "accepted": false,
+      "previous": {
+        "segments": 3124,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2829.8,
+        "per_layer_mm": {
+          "Bottom": 859.7,
+          "Inner2": 868.6,
+          "Top": 1101.6
+        },
+        "unrouted": 14,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 82.2,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3128,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2814.2,
+        "per_layer_mm": {
+          "Bottom": 865.5,
+          "Inner2": 843.6,
+          "Top": 1105.1
+        },
+        "unrouted": 22,
+        "dangling": 1,
+        "detour_p50": 1.42,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 81.65,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC11",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/02-GPIO_PC11"
+    },
+    {
+      "net": "GPIO_PA12",
+      "round": 2,
+      "accepted": false,
+      "previous": {
+        "segments": 3124,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2829.8,
+        "per_layer_mm": {
+          "Bottom": 859.7,
+          "Inner2": 868.6,
+          "Top": 1101.6
+        },
+        "unrouted": 14,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 82.2,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3128,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2810.4,
+        "per_layer_mm": {
+          "Bottom": 859.7,
+          "Inner2": 850.8,
+          "Top": 1100.0
+        },
+        "unrouted": 19,
+        "dangling": 0,
+        "detour_p50": 1.42,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 81.02,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ],
+          [
+            "NRST",
+            4
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/02-GPIO_PA12"
+    },
+    {
+      "net": "GPIO_PC7",
+      "round": 2,
+      "accepted": false,
+      "previous": {
+        "segments": 3124,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2829.8,
+        "per_layer_mm": {
+          "Bottom": 859.7,
+          "Inner2": 868.6,
+          "Top": 1101.6
+        },
+        "unrouted": 14,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 82.2,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3124,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2829.8,
+        "per_layer_mm": {
+          "Bottom": 859.7,
+          "Inner2": 868.6,
+          "Top": 1101.6
+        },
+        "unrouted": 14,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 82.2,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/02-GPIO_PC7"
+    },
+    {
+      "net": "GPIO_PE12",
+      "round": 2,
+      "accepted": false,
+      "previous": {
+        "segments": 3124,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2829.8,
+        "per_layer_mm": {
+          "Bottom": 859.7,
+          "Inner2": 868.6,
+          "Top": 1101.6
+        },
+        "unrouted": 14,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 82.2,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3107,
+        "vias": 221,
+        "vias_signal": 160,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2793.0,
+        "per_layer_mm": {
+          "Bottom": 855.9,
+          "Inner2": 846.4,
+          "Top": 1090.7
+        },
+        "unrouted": 25,
+        "dangling": 1,
+        "detour_p50": 1.42,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 81.43,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "GPIO_PE14",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/02-GPIO_PE12"
+    },
+    {
+      "net": "GPIO_PE8",
+      "round": 2,
+      "accepted": false,
+      "previous": {
+        "segments": 3124,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2829.8,
+        "per_layer_mm": {
+          "Bottom": 859.7,
+          "Inner2": 868.6,
+          "Top": 1101.6
+        },
+        "unrouted": 14,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 82.2,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3116,
+        "vias": 217,
+        "vias_signal": 156,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2806.6,
+        "per_layer_mm": {
+          "Bottom": 846.3,
+          "Inner2": 860.2,
+          "Top": 1100.1
+        },
+        "unrouted": 23,
+        "dangling": 1,
+        "detour_p50": 1.41,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 80.42,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ],
+          [
+            "NRST",
+            4
+          ],
+          [
+            "SWDIO_TMS",
+            4
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/02-GPIO_PE8"
+    },
+    {
+      "net": "GPIO_PC4",
+      "round": 2,
+      "accepted": false,
+      "previous": {
+        "segments": 3124,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2829.8,
+        "per_layer_mm": {
+          "Bottom": 859.7,
+          "Inner2": 868.6,
+          "Top": 1101.6
+        },
+        "unrouted": 14,
+        "dangling": 0,
+        "detour_p50": 1.43,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 82.2,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "LIN_EN",
+            6
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ]
+        ]
+      },
+      "candidate": {
+        "segments": 3123,
+        "vias": 220,
+        "vias_signal": 159,
+        "vias_plane_fanout": 61,
+        "vias_stitch": 0,
+        "total_mm": 2800.7,
+        "per_layer_mm": {
+          "Bottom": 853.5,
+          "Inner2": 863.2,
+          "Top": 1084.0
+        },
+        "unrouted": 21,
+        "dangling": 2,
+        "detour_p50": 1.37,
+        "detour_p90": 2.24,
+        "routed_peak": 2.22,
+        "routed_overflow": 81.27,
+        "vias_by_net_top": [
+          [
+            "GND",
+            61
+          ],
+          [
+            "+3V3",
+            7
+          ],
+          [
+            "MCU_CON_TX",
+            6
+          ],
+          [
+            "GPIO_PE14",
+            5
+          ],
+          [
+            "GPIO_PC12",
+            4
+          ],
+          [
+            "GPIO_PE13",
+            4
+          ],
+          [
+            "JNTRST",
+            4
+          ],
+          [
+            "LIN_EN",
+            4
+          ]
+        ]
+      },
+      "trial": "output/revc-native-smoothed-transactional/02-GPIO_PC4"
+    }
+  ],
+  "nativeImportPerformed": false,
+  "fabricationReleased": false
+}

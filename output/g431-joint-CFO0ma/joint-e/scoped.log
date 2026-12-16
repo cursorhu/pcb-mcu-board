@@ -1,0 +1,141 @@
+MCU_CON_RX 2 ok
+MCU_CON_TX 2 ok
+CP_RX 2 ok
+ripup CP_RX ['GPIO_PA11']
+CP_TX 2 ok
+ripup CP_TX ['CP_RX', 'GPIO_PC10', 'SYS_FAULT_N']
+SYS_EN 2 ok
+USER_BTN 4 ok
+USER_BTN 3 ok
+USER_BTN 2 ok
+ripup USER_BTN ['DUT_EN']
+GPIO_PC6 2 ok
+ripup GPIO_PC6 ['CP_RX', 'SYS_FAULT_N']
+GPIO_PC7 2 ok
+ripup GPIO_PC7 ['CP_TX']
+GPIO_PD7 2 ok
+ripup GPIO_PD7 ['I2C_SCL', 'JNTRST', 'UART_RX_MCU']
+GPIO_PB6 2 ok
+ripup GPIO_PB6 ['DUT_FAULT_N', 'JNTRST']
+UART_TX_MCU 2 ok
+ripup UART_TX_MCU ['GPIO_PD7', 'UART_RTS_MCU']
+SPI_CS1_MCU 2 ok
+ripup SPI_CS1_MCU ['UART_RX_MCU', 'UART_TX_MCU']
++3V3 5 ok
++3V3 4 ok
++3V3 3 ok
++3V3 2 ok
+CAN_TX 2 ok
+ripup CAN_TX ['BOOT0']
+DUT_EN 3 ok
+DUT_EN 2 ok
+ripup DUT_EN ['GPIO_PD7']
+GPIO_PA11 2 no path after 180 nodes
+GPIO_PC10 2 ok
+ripup GPIO_PC10 ['CP_TX', 'DUT_EN', 'MCU_CON_TX', 'USER_BTN']
+I2C_SCL 2 ok
+ripup I2C_SCL ['+3V3', 'DUT_EN', 'GPIO_PC6', 'GPIO_PC7', 'SYS_EN']
+I2C_SDA 2 ok
+ripup I2C_SDA ['GPIO_PC10', 'SYS_EN', 'USER_BTN']
+JTDI 2 ok
+ripup JTDI ['DUT_EN', 'I2C_SDA', 'UART_RTS_MCU']
+STATUS_LED 2 ok
+SYS_FAULT_N 2 ok
+ripup SYS_FAULT_N ['I2C_SCL']
+CP_RX 2 ok
+CP_TX 3 ok
+CP_TX 2 ok
+ripup CP_TX ['CP_RX', 'DUT_EN', 'DUT_FAULT_N', 'GPIO_PB6', 'GPIO_PC7', 'GPIO_PD7', 'I2C_SCL', 'SWO_JTDO']
+JNTRST 3 ok
+ripup JNTRST ['DUT_EN', 'JTDI']
+JNTRST 2 ok
+UART_RX_MCU 2 ok
+ripup UART_RX_MCU ['CP_TX', 'DUT_EN', 'DUT_FAULT_N', 'JTDI', 'SWO_JTDO']
+DUT_FAULT_N 2 ok
+ripup DUT_FAULT_N ['BOOT0', 'GPIO_PB6', 'JNTRST', 'JTDI', 'UART_RX_MCU']
+UART_RTS_MCU 2 ok
+ripup UART_RTS_MCU ['JNTRST', 'JTDI']
+GPIO_PD7 2 ok
+ripup GPIO_PD7 ['BOOT0', 'DUT_EN', 'JNTRST', 'SPI_CS0', 'SPI_CS1_MCU']
+UART_TX_MCU 2 ok
+ripup UART_TX_MCU ['CP_TX', 'DUT_FAULT_N', 'GPIO_PD7', 'JNTRST', 'SWO_JTDO', 'UART_RX_MCU']
+BOOT0 3 ok
+BOOT0 2 ok
+USER_BTN 2 ok
+ripup USER_BTN ['CP_TX', 'I2C_SDA']
+MCU_CON_TX 2 ok
+DUT_EN 4 ok
+ripup DUT_EN ['CAN_TX', 'CP_TX', 'DUT_FAULT_N', 'UART_TX_MCU']
+DUT_EN 3 ok
+DUT_EN 2 ok
+ripup DUT_EN ['GPIO_PD7', 'UART_TX_MCU']
+GPIO_PC7 2 ok
+ripup GPIO_PC7 ['CP_RX', 'SYS_FAULT_N']
+GPIO_PC6 2 ok
+ripup GPIO_PC6 ['GPIO_PC7', 'I2C_SCL', 'I2C_SDA', 'SPI_CS0', 'SYS_EN']
+SYS_EN 3 ok
+SYS_EN 2 ok
+ripup SYS_EN ['GPIO_PC6']
++3V3 2 ok
+GPIO_PC10 2 ok
+ripup GPIO_PC10 ['CP_TX', 'DUT_EN', 'DUT_FAULT_N', 'JTDI']
+I2C_SDA 3 ok
+ripup I2C_SDA ['+3V3', 'I2C_SCL', 'SYS_EN', 'USER_BTN']
+I2C_SDA 2 ok
+I2C_SCL 2 ok
+ripup I2C_SCL ['GPIO_PC6', 'GPIO_PC7', 'I2C_SDA']
+SWO_JTDO 2 ok
+ripup SWO_JTDO ['BOOT0', 'DUT_EN', 'UART_TX_MCU']
+GPIO_PB6 2 ok
+ripup GPIO_PB6 ['BOOT0', 'JNTRST']
+CP_RX 2 ok
+ripup CP_RX ['BOOT0', 'CP_TX', 'GPIO_PC7', 'I2C_SCL']
+JTDI 2 ok
+ripup JTDI ['DUT_EN', 'GPIO_PC10', 'JNTRST', 'SWO_JTDO', 'UART_RTS_MCU']
+CP_TX 4 ok
+CP_TX 3 ok
+ripup CP_TX ['GPIO_PC10']
+CP_TX 2 ok
+ripup CP_TX ['GPIO_PB6']
+JNTRST 3 ok
+JNTRST 2 ok
+ripup JNTRST ['JTDI']
+UART_RX_MCU 2 ok
+ripup UART_RX_MCU ['UART_TX_MCU']
+SPI_CS1_MCU 2 ok
+ripup SPI_CS1_MCU ['SWO_JTDO', 'UART_RX_MCU']
+SPI_CS0 2 ok
+GPIO_PD7 2 ok
+ripup GPIO_PD7 ['DUT_EN', 'JTDI', 'SPI_CS0', 'SPI_CS1_MCU']
+DUT_FAULT_N 2 ok
+ripup DUT_FAULT_N ['CAN_TX', 'CP_TX', 'DUT_EN', 'DUT_ILIM', 'JNTRST']
+CAN_TX 2 ok
+ripup CAN_TX ['DUT_FAULT_N']
+UART_TX_MCU 2 ok
+ripup UART_TX_MCU ['UART_RTS_MCU']
+SYS_FAULT_N 2 ok
+ripup SYS_FAULT_N ['GPIO_PC6', 'I2C_SCL']
+GPIO_PC7 2 ok
+ripup GPIO_PC7 ['CP_RX', 'GPIO_PC6', 'I2C_SCL', 'SYS_FAULT_N']
+GPIO_PC6 2 ok
+ripup GPIO_PC6 ['CP_TX', 'GPIO_PC7']
+DUT_EN 3 ok
+ripup DUT_EN ['BOOT0', 'CAN_TX', 'CP_TX', 'DUT_FAULT_N']
+DUT_EN 2 ok
++3V3 2 ok
+USER_BTN 2 ok
+ripup USER_BTN ['I2C_SDA']
+SYS_EN 2 ok
+ripup SYS_EN ['+3V3', 'I2C_SCL', 'I2C_SDA']
+I2C_SDA 2 ok
+ripup I2C_SDA ['GPIO_PC6', 'GPIO_PC7', 'SYS_EN']
+BOOT0 4 ok
+ripup BOOT0 ['GPIO_PD7']
+BOOT0 3 ok
+ripup BOOT0 ['CP_TX', 'DUT_EN']
+BOOT0 2 ok
+ripup BOOT0 ['DUT_EN', 'GPIO_PB6', 'USER_BTN']
+I2C_SCL 2 ok
+ripup I2C_SCL ['SYS_EN', 'USER_BTN']
+UART_RTS_MCU 2 ok
+ripup UART_RTS_MCU ['JNTRST', 'UART_TX_MCU']

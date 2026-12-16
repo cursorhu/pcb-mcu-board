@@ -1,0 +1,455 @@
+{
+  "date": "2026-12-16",
+  "revision": "RevC",
+  "programmaticChecksPassed": true,
+  "fabricationRelease": "pending",
+  "visualReview": "not_performed_human_required",
+  "issues": [],
+  "checks": {
+    "bom_inventory_quantity_mpn": {
+      "passed": true,
+      "details": {
+        "designators": 100,
+        "groups": 47,
+        "issues": []
+      }
+    },
+    "cpl_inventory_origin_rotation": {
+      "passed": true,
+      "details": {
+        "designators": 100,
+        "issues": []
+      }
+    },
+    "zip_crc": {
+      "passed": true,
+      "details": [
+        "Gerber_TopLayer.GTL",
+        "Gerber_BottomLayer.GBL",
+        "Gerber_TopSilkscreenLayer.GTO",
+        "Gerber_BottomSilkscreenLayer.GBO",
+        "Gerber_TopSolderMaskLayer.GTS",
+        "Gerber_BottomSolderMaskLayer.GBS",
+        "Gerber_TopPasteMaskLayer.GTP",
+        "Gerber_BottomPasteMaskLayer.GBP",
+        "Gerber_BoardOutlineLayer.GKO",
+        "Gerber_DocumentLayer.GDL",
+        "Gerber_InnerLayer1.G1",
+        "Gerber_InnerLayer2.G2",
+        "Gerber_DrillDrawingLayer.GDD",
+        "Drill_PTH_Through.DRL",
+        "Drill_NPTH_Through.DRL",
+        "Drill_PTH_Through_Via.DRL",
+        "FlyingProbeTesting.json",
+        "PCB\u4e0b\u5355\u5fc5\u8bfb.txt"
+      ]
+    },
+    "required_manufacturing_layers": {
+      "passed": true,
+      "details": [
+        "Gerber_TopLayer.GTL",
+        "Gerber_InnerLayer1.G1",
+        "Gerber_InnerLayer2.G2",
+        "Gerber_BottomLayer.GBL",
+        "Gerber_TopSolderMaskLayer.GTS",
+        "Gerber_BottomSolderMaskLayer.GBS",
+        "Gerber_TopSilkscreenLayer.GTO",
+        "Gerber_BottomSilkscreenLayer.GBO",
+        "Gerber_TopPasteMaskLayer.GTP",
+        "Gerber_BottomPasteMaskLayer.GBP",
+        "Gerber_BoardOutlineLayer.GKO",
+        "Drill_PTH_Through.DRL",
+        "Drill_NPTH_Through.DRL",
+        "Drill_PTH_Through_Via.DRL"
+      ]
+    },
+    "gerber_format_headers": {
+      "passed": true,
+      "details": {
+        "Gerber_TopLayer.GTL": {
+          "mm": true,
+          "absolute45": true,
+          "terminated": true,
+          "regions": 53,
+          "flashes": 623
+        },
+        "Gerber_InnerLayer1.G1": {
+          "mm": true,
+          "absolute45": true,
+          "terminated": true,
+          "regions": 1,
+          "flashes": 398
+        },
+        "Gerber_InnerLayer2.G2": {
+          "mm": true,
+          "absolute45": true,
+          "terminated": true,
+          "regions": 41,
+          "flashes": 398
+        },
+        "Gerber_BottomLayer.GBL": {
+          "mm": true,
+          "absolute45": true,
+          "terminated": true,
+          "regions": 47,
+          "flashes": 546
+        },
+        "Gerber_TopSolderMaskLayer.GTS": {
+          "mm": true,
+          "absolute45": true,
+          "terminated": true,
+          "regions": 4,
+          "flashes": 314
+        },
+        "Gerber_BottomSolderMaskLayer.GBS": {
+          "mm": true,
+          "absolute45": true,
+          "terminated": true,
+          "regions": 0,
+          "flashes": 241
+        },
+        "Gerber_TopSilkscreenLayer.GTO": {
+          "mm": true,
+          "absolute45": true,
+          "terminated": true,
+          "regions": 6,
+          "flashes": 0
+        },
+        "Gerber_BottomSilkscreenLayer.GBO": {
+          "mm": true,
+          "absolute45": true,
+          "terminated": true,
+          "regions": 3,
+          "flashes": 0
+        },
+        "Gerber_TopPasteMaskLayer.GTP": {
+          "mm": true,
+          "absolute45": true,
+          "terminated": true,
+          "regions": 94,
+          "flashes": 138
+        },
+        "Gerber_BottomPasteMaskLayer.GBP": {
+          "mm": true,
+          "absolute45": true,
+          "terminated": true,
+          "regions": 56,
+          "flashes": 93
+        },
+        "Gerber_BoardOutlineLayer.GKO": {
+          "mm": true,
+          "absolute45": true,
+          "terminated": true,
+          "regions": 0,
+          "flashes": 0
+        }
+      }
+    },
+    "u2_qfn28_paste_geometry": {
+      "passed": true,
+      "details": {
+        "passed": true,
+        "actualCount": 32,
+        "expectedCount": 32,
+        "missingBoxesMm": [],
+        "unexpectedObjects": [],
+        "coordinateToleranceMm": 0.002,
+        "epWindowsMm": [
+          [
+            -14.799998500000001,
+            8.09999888,
+            -13.599998499999998,
+            9.299998879999999
+          ],
+          [
+            -14.799998500000001,
+            9.599998879999998,
+            -13.599998499999998,
+            10.79999888
+          ],
+          [
+            -13.299998500000001,
+            8.09999888,
+            -12.099998499999998,
+            9.299998879999999
+          ],
+          [
+            -13.299998500000001,
+            9.599998879999998,
+            -12.099998499999998,
+            10.79999888
+          ]
+        ],
+        "epPasteCoverageRatio": 0.5132546224103364,
+        "requiredStencilThicknessMm": 0.125,
+        "source": "CP2102N Rev1.5 Table6.2 p35 and notes p36; QFN28"
+      }
+    },
+    "u2_qfn28_nsmd_geometry": {
+      "passed": true,
+      "details": {
+        "passed": true,
+        "actualCount": 29,
+        "expectedCount": 29,
+        "missingBoxesMm": [],
+        "unexpectedObjects": [],
+        "coordinateToleranceMm": 0.002,
+        "nominalExpansionPerSideMm": 0.06
+      }
+    },
+    "u6_wson8_paste_geometry": {
+      "passed": true,
+      "details": {
+        "passed": true,
+        "actualCount": 10,
+        "expectedCount": 10,
+        "missingBoxesMm": [],
+        "unexpectedObjects": [],
+        "coordinateToleranceMm": 0.002,
+        "epWindowCount": 2,
+        "epWindowSizeMm": [
+          0.9,
+          0.7
+        ],
+        "epWindowPitchMm": 0.9,
+        "epPasteCoverageRatio": 0.875,
+        "requiredStencilThicknessMm": 0.125,
+        "source": "TPS62162 SLVSAM2E DSG0008A example stencil design, drawing4218900/E08/2022"
+      }
+    },
+    "u6_no_via_drills_in_ep": {
+      "passed": true,
+      "details": {
+        "epCenterMm": [
+          -12.9999994,
+          1.95000118
+        ],
+        "epSizeMm": [
+          0.9,
+          1.6
+        ],
+        "intersectingViaHoles": [],
+        "scope": "Via drill circles versus exposed copper rectangle; thermal qualification pending"
+      }
+    },
+    "closed_board_outline": {
+      "passed": true,
+      "details": {
+        "widthMm": 58.0,
+        "heightMm": 46.0,
+        "vertices": [
+          [
+            -28.5,
+            -23.0
+          ],
+          [
+            -29.0,
+            -22.5
+          ],
+          [
+            -29.0,
+            22.5
+          ],
+          [
+            -28.5,
+            23.0
+          ],
+          [
+            28.5,
+            23.0
+          ],
+          [
+            29.0,
+            22.5
+          ],
+          [
+            29.0,
+            -22.5
+          ],
+          [
+            28.5,
+            -23.0
+          ],
+          [
+            -28.5,
+            -23.0
+          ]
+        ]
+      }
+    },
+    "npth_mounting_holes": {
+      "passed": true,
+      "details": {
+        "toolsMm": {
+          "1": 0.6,
+          "2": 2.2
+        },
+        "holes": [
+          [
+            -24.09439,
+            11.49992,
+            0.6
+          ],
+          [
+            -24.09439,
+            5.70008,
+            0.6
+          ],
+          [
+            -26.7,
+            20.0,
+            2.2
+          ],
+          [
+            26.7,
+            20.0,
+            2.2
+          ],
+          [
+            -26.7,
+            -20.0,
+            2.2
+          ],
+          [
+            26.7,
+            -20.0,
+            2.2
+          ]
+        ],
+        "slots": []
+      }
+    },
+    "via_drill_geometry_parity": {
+      "passed": true,
+      "details": {
+        "exported": 305,
+        "native": 305,
+        "unmatched": []
+      }
+    },
+    "combined_pth_contains_vias": {
+      "passed": true,
+      "details": {
+        "viaOnlyCount": 305,
+        "combinedHoleCount": 390,
+        "slots": [
+          [
+            -27.774265,
+            4.27504,
+            0.8,
+            1.1999900000000026,
+            0.0
+          ],
+          [
+            -23.594340000000003,
+            4.27504,
+            0.8,
+            1.4999999999999993,
+            0.0
+          ],
+          [
+            -23.594365,
+            12.92496,
+            0.8,
+            1.4999899999999997,
+            0.0
+          ],
+          [
+            -27.774265,
+            12.92496,
+            0.8,
+            1.1999900000000026,
+            0.0
+          ]
+        ],
+        "fabricationInstruction": "Use Drill_PTH_Through.DRL plus Drill_NPTH_Through.DRL. Drill_PTH_Through_Via.DRL is a duplicate informational subset; exclude it from CAM drilling."
+      }
+    },
+    "full_through_drill_slot_parity": {
+      "passed": true,
+      "details": {
+        "roundCount": 390,
+        "slotCount": 4,
+        "missingRound": [],
+        "missingSlot": []
+      }
+    },
+    "full_npth_drill_parity": {
+      "passed": true,
+      "details": {
+        "total": 6,
+        "boardMounting": 4,
+        "componentLocators": 2,
+        "missing": []
+      }
+    },
+    "single_drilling_pass_cam_archive": {
+      "passed": true,
+      "details": [
+        "Gerber_TopLayer.GTL",
+        "Gerber_InnerLayer1.G1",
+        "Gerber_InnerLayer2.G2",
+        "Gerber_BottomLayer.GBL",
+        "Gerber_TopSolderMaskLayer.GTS",
+        "Gerber_BottomSolderMaskLayer.GBS",
+        "Gerber_TopSilkscreenLayer.GTO",
+        "Gerber_BottomSilkscreenLayer.GBO",
+        "Gerber_TopPasteMaskLayer.GTP",
+        "Gerber_BottomPasteMaskLayer.GBP",
+        "Gerber_BoardOutlineLayer.GKO",
+        "Drill_PTH_Through.DRL",
+        "Drill_NPTH_Through.DRL"
+      ]
+    }
+  },
+  "files": {
+    "MCU_RevC_REVIEW_ONLY_BOM_UTF8.csv": {
+      "bytes": 4322,
+      "sha256": "5ae2070c2d75236a92c417046620e26b68b34d2b62b53895a39c12ef84daaa4e"
+    },
+    "MCU_RevC_REVIEW_ONLY_Gerber.zip": {
+      "bytes": 371372,
+      "sha256": "018aff465dc2ab3a09f89d520da7b6131dc6ff1b3802bb5dee31450e93eda110"
+    },
+    "MCU_RevC_REVIEW_ONLY_CPL_UTF8.csv": {
+      "bytes": 17539,
+      "sha256": "4eeb2bd29b6304f18a83becf2103bca1040ff24fc83a372214f73017f845492e"
+    },
+    "MCU_RevC_REVIEW_ONLY_CAM.zip": {
+      "bytes": 305685,
+      "sha256": "904c29e2714d003f136e11976790d1866c0bd5cb87f1f816ac347a6714802266"
+    },
+    "MCU_RevC_REVIEW_ONLY_BOM.csv": {
+      "bytes": 7932,
+      "sha256": "86ad1c2a950e7cab64f31a581b9de4124f364af88d973228918bc6058c184ddf"
+    },
+    "MCU_RevC_REVIEW_ONLY_CPL.csv": {
+      "bytes": 41418,
+      "sha256": "2df8cdb7a203002d0579f13c35e57a7aec30857320ea0daced5bcbd4fd64ef8d"
+    }
+  },
+  "archiveMembers": {
+    "Gerber_TopLayer.GTL": "5da095caaf77f09cf685999f0912851216c3aef42c38a1b41a4033ce931a29ff",
+    "Gerber_BottomLayer.GBL": "2f7a984ba006f9e3acde0e339803af9e6986e297da99b14ed60673ce3e4359cf",
+    "Gerber_TopSilkscreenLayer.GTO": "36358d152a053c1c536d3b7383f847f415562e74ef112e68ed6f6c2446027607",
+    "Gerber_BottomSilkscreenLayer.GBO": "a8bfa92ecf1b3d2fe87052d14ac7527dc41ebfe3af74f05c2d8670e84e94bcaa",
+    "Gerber_TopSolderMaskLayer.GTS": "ee43e1831aab02c52c088e735263ebb14661ee0d26e0215fc5791cb2453f191c",
+    "Gerber_BottomSolderMaskLayer.GBS": "69f434fa882626b295d346d62be4ede995272216b955d92b9939a310f00b8116",
+    "Gerber_TopPasteMaskLayer.GTP": "5a4d4a04c87e30c4e7971f61a44447ac96071de440d8e6d55ef49b24876a60b1",
+    "Gerber_BottomPasteMaskLayer.GBP": "8e320fee8945cfeb80b76af59688dd8583e01fa8a857c90f980013cac9b03e36",
+    "Gerber_BoardOutlineLayer.GKO": "9cd61e258f4010334cc622a1856c00bdd450787129e566d638f10c4044b430f0",
+    "Gerber_DocumentLayer.GDL": "ecb25c7602fa3cc7bc67a51b7fc40875dddad53691a96bb184d19631a16594e1",
+    "Gerber_InnerLayer1.G1": "a2012e82762b846d944dddcde627f735cc7e7c4af369a7fec0338d4eb6bf7357",
+    "Gerber_InnerLayer2.G2": "1bed185f4ded6abefe0bf0887931ca4fac3b92dcdc5d9949e8b21c4c58f4559e",
+    "Gerber_DrillDrawingLayer.GDD": "20feb27e390f8cd181f803197592b4cdc4fd6cf1fcf5d4c1adee5cb632bde03d",
+    "Drill_PTH_Through.DRL": "cccf688eb7b433040149a0e5401fcc14ed1162d0c0283cb124e205a0a83939de",
+    "Drill_NPTH_Through.DRL": "88294482caa41ec3cc2d25ed9703d372dd02ec49a3c831a766c4762a4bddfdb5",
+    "Drill_PTH_Through_Via.DRL": "59a6519c41175e4a8ee2905b163ef3bb9d71ee8de7f4b80ae7a336e9ce73b0f0",
+    "FlyingProbeTesting.json": "870d20e4d07dc5f0a5c14ec56d18a087c04bb7bc3de40b824097345421195758",
+    "PCB\u4e0b\u5355\u5fc5\u8bfb.txt": "dcb3ee1c645c17a009d70726ad9ab708b68a074556fabcf75a4a059d3b43ec59"
+  },
+  "nativeBoardSha256": "a02a6834184cde695f25dfe7c1b7535cb609744d433fe2bbdc4d0fbab32dadac",
+  "netlistSha256": "9e71be8188c6da5f3a4cdb1745e5072e5199aa1f9a4abb8f6ef3399395131d7a",
+  "nativeStateSha256": "d67b531bef1512bddd4bf9fcbf27b99340671b28a4129559f3925813bfd51c51",
+  "nativeModelSha256": "e5d7371ca8cffbe46d913f0e7c7038f8a67e5ea273f0af38f232cb8831370d61"
+}

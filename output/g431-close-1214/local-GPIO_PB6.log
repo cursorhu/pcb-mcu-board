@@ -1,0 +1,2 @@
+{"net": "GPIO_PB6", "sourcePins": ["U1.93"], "targetPins": ["J12.5"], "reachable": {"TopLayer": {"count": 3892, "boundsMm": [-6.6249999999999325, -9.474999999999962, -1.584999999999912, -6.604999999999951], "viaSites": 0}}}
+GPIO_PB6 2 no path after 3892 nodes

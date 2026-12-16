@@ -1,0 +1,4 @@
+UART_RTS 2 ok
+UART_TX 2 no path after 16360 nodes
+UART_RTS_MCU 2 ok
+UART_TX_MCU 2 ok

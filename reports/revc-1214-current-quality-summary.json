@@ -1,0 +1,11 @@
+{
+  "report": "reports/revc-routing-quality.json",
+  "metrics": {
+    "totalLengthMm": 2829.828,
+    "segments": 3120,
+    "vias": 220
+  },
+  "findings": 112,
+  "blockers": 2,
+  "qualityReviewClosed": false
+}

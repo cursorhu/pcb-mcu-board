@@ -1,0 +1,8 @@
+{
+  "unit": "mm",
+  "routes": [
+    {"name": "cp2102-ground-to-existing-via", "net": "GND", "layer": 1, "widthMil": 8,
+      "path": ["U2.1", [-12.049, 11.15036], [-12.049, 11.701]]}
+  ],
+  "vias": []
+}

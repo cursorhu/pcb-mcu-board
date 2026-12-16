@@ -1,0 +1,57 @@
+2026-12-15 19:01:40.295 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-15 19:01:40.295 INFO   Hardware: 24 CPU cores, 32742 MB RAM
+2026-12-15 19:01:40.555 INFO   [42E863\4F6B05] Loading board file 'route.dsn'...
+2026-12-15 19:01:41.133 WARN   Power-plane validation failed:
+- Dedicated power layer 'Inner1' contains 62 signal wire(s)/trace(s).
+- Dedicated power layer 'Inner2' contains 157 signal wire(s)/trace(s).
+
+Proper Definition and Best Practices for Power Planes:
+1. What Belongs on a Power Plane:
+   - Solid Copper Pours: A single, uninterrupted sheet of copper assigned to one voltage (e.g., +3.3V).
+   - Split Planes: Multiple distinct voltage zones divided by thin isolation gaps (puzzle pieces).
+   - Vias and Anti-Pads: Plated holes passing through the board, surrounded by circular voids (anti-pads) to prevent shorting.
+   - Thermal Reliefs: Spoked connections for vias or pins that connect to the plane, facilitating soldering.
+2. Why Signal Wires/Traces are Banned:
+   - Destroyed Return Paths: High-speed signals on adjacent layers couple to the solid plane below/above as return paths. Crossing a trace gap detours return currents, causing severe EMI and signal integrity issues.
+   - Compromised Power Delivery: Power planes should provide the lowest impedance path. Routing traces chops up the copper, creating bottleneck restrictions and voltage drops.
+
+2026-12-15 19:01:41.133 INFO   Auto-detected differential pair: USB (USB_DP, USB_DM)
+2026-12-15 19:01:41.134 INFO   [42E863\4F6B05] Job '42E863\4F6B05' started at 2026-12-15T11:01:41.134143036Z.
+2026-12-15 19:01:41.203 WARN   Design Warning: Board has 36 pre-existing clearance violation(s) in the loaded design (before routing):
+  - 22 unfixable violation(s) (cannot be resolved by Freerouting):
+      * 22 fixed trace/via clearance violations (first 5 shown):
+          - FixedVia#2624 [net VBUS_USB] <-> u1.6ad6c878d1cfc05a55
+          - FixedVia#2624 [net VBUS_USB] <-> u1.6ad6c878d1cfc05a55
+          - FixedVia#2624 [net VBUS_USB] <-> u1.6ad6c878d1cfc05a55
+          - FixedVia#2624 [net VBUS_USB] <-> u1.6ad6c878d1cfc05a55
+          - FixedVia#2494 [net GND] <-> u1.c82d98eb6ced18ee9 [net CAN_H]
+          ... and 17 more
+  - 14 potentially fixable violation(s) (involving unfixed traces/vias, first 5 shown):
+      - Trace#3432 [net CAN_TERM] <-> u1.bbc5424856f0b6bc6 [net LIN_BUS]
+      - Trace#3242 [net GPIO_PA3] <-> u1.bbc5424856f0b6bc6 [net LIN_BUS]
+      - Via#2575 [net SPI_MOSI] <-> FixedTrace#769 [net CAN_L]
+      - Via#2575 [net SPI_MOSI] <-> FixedTrace#768 [net CAN_L]
+      - Via#2575 [net SPI_MOSI] <-> FixedTrace#767 [net CAN_L]
+      ... and 9 more
+Notice: Freerouting does not modify component placement, board outlines, or fixed items.
+Resolving these 22 unfixable violation(s) is the responsibility of the board author in their EDA tool (e.g. KiCad).
+2026-12-15 19:01:41.211 INFO   [42E863\4F6B05] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-15 19:01:41.354 INFO   [42E863\4F6B05] Auto-routing stage started on board '6d64ea9a758721f78f9d338f26c139d3' with baseline score 782.94 for 51 unrouted items.
+2026-12-15 19:01:51.095 INFO   [42E863\4F6B05] Auto-routing pass #1 on board '6d64ea9a758721f78f9d338f26c139d3' was completed in 9.68 seconds with score 817.15 (43 unrouted and 29 violations).
+2026-12-15 19:01:59.353 INFO   [42E863\4F6B05] Auto-routing pass #2 on board '45a577ee27dd5fc08a44a63dc3c6ef3f' was completed in 8.18 seconds with score 813.04 (44 unrouted and 25 violations).
+2026-12-15 19:02:08.936 INFO   [42E863\4F6B05] Auto-routing pass #3 on board '1c142416b44641906c77c35c1ed845e8' was completed in 9.50 seconds with score 783.32 (51 unrouted and 25 violations).
+2026-12-15 19:02:27.257 INFO   [42E863\4F6B05] Auto-routing pass #4 on board '8159c8321c1dfcd39d6f947f387f1d62' was completed in 18.25 seconds with score 796.06 (48 unrouted and 25 violations).
+2026-12-15 19:02:42.159 INFO   [42E863\4F6B05] Auto-routing pass #5 on board '7a56d595bf0cd71562452e274b960125' was completed in 14.84 seconds with score 749.35 (59 unrouted and 25 violations).
+2026-12-15 19:02:53.695 INFO   [42E863\4F6B05] Auto-routing pass #6 on board '9e76a7c81868c1a164cc363885258360' was completed in 11.47 seconds with score 791.81 (49 unrouted and 25 violations).
+2026-12-15 19:03:09.363 INFO   [42E863\4F6B05] Auto-routing pass #7 on board 'a6229b3db212ca1e3164cde6f07b3c49' was completed in 15.61 seconds with score 770.58 (54 unrouted and 25 violations).
+2026-12-15 19:03:24.391 INFO   [42E863\4F6B05] Auto-routing pass #8 on board '45a577ee27dd5fc08a44a63dc3c6ef3f' was completed in 14.94 seconds with score 817.15 (43 unrouted and 29 violations).
+2026-12-15 19:03:35.715 INFO   [42E863\4F6B05] Auto-routing pass #9 on board '45a577ee27dd5fc08a44a63dc3c6ef3f' was completed in 11.31 seconds with score 834.13 (39 unrouted and 29 violations).
+2026-12-15 19:03:50.191 INFO   [42E863\4F6B05] Auto-routing pass #10 on board '793ad31fba2a09ebe35080699b8a1e11' was completed in 14.42 seconds with score 825.68 (41 unrouted and 28 violations).
+2026-12-15 19:04:00.846 INFO   [42E863\4F6B05] Auto-routing pass #11 on board '21316a0eede0523d03ba62e986cc1d91' was completed in 10.59 seconds with score 821.44 (42 unrouted and 28 violations).
+2026-12-15 19:04:26.466 INFO   [42E863\4F6B05] Auto-routing pass #12 on board '793ad31fba2a09ebe35080699b8a1e11' was completed in 25.56 seconds with score 834.13 (39 unrouted and 29 violations).
+2026-12-15 19:04:39.806 INFO   [42E863\4F6B05] Auto-routing pass #13 on board '793ad31fba2a09ebe35080699b8a1e11' was completed in 13.32 seconds with score 813.00 (44 unrouted and 26 violations).
+2026-12-15 19:04:41.680 INFO   [42E863\4F6B05] Auto-routing pass #14 on board '793ad31fba2a09ebe35080699b8a1e11' was completed in 1.82 seconds with score 834.13 (39 unrouted and 29 violations).
+2026-12-15 19:04:41.782 INFO   [42E863\4F6B05] Auto-routing stage completed with timeout: started with 51 unrouted nets, completed in 180.54 seconds, final score: 834.13 (39 unrouted and 29 violations), using 0.00 total CPU seconds, 0.00 GB total allocated, and 441.6 MB peak heap usage.
+2026-12-15 19:04:41.790 INFO   [42E863\4F6B05] Job '42E863\4F6B05' finished with state: TIMED_OUT (elapsed: 3 minutes 0.66 seconds, finished at UTC: 2026-12-15T11:04:41.790876539Z).
+2026-12-15 19:04:41.798 INFO   Saving output file '/home/iauser/Documents/kane/pcb-mcu-board/output/revc-final-closure/native-cli/usb-mcu-priority/routed/route.ses' (SES)...
+2026-12-15 19:04:41.799 INFO   Successfully saved output file '/home/iauser/Documents/kane/pcb-mcu-board/output/revc-final-closure/native-cli/usb-mcu-priority/routed/route.ses' (193221 bytes).

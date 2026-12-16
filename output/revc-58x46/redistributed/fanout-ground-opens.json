@@ -1,0 +1,77 @@
+{
+  "issues": [
+    {
+      "kind": "unrouted",
+      "nets": [
+        "SPI_CS1_MCU"
+      ]
+    },
+    {
+      "kind": "unrouted",
+      "nets": [
+        "I2C_SCL"
+      ]
+    },
+    {
+      "kind": "unrouted",
+      "nets": [
+        "GPIO_PC10"
+      ]
+    },
+    {
+      "kind": "unrouted",
+      "nets": [
+        "GPIO_PD7"
+      ]
+    },
+    {
+      "kind": "unrouted",
+      "nets": [
+        "GPIO_PB9"
+      ]
+    }
+  ],
+  "groups": {
+    "SPI_CS1_MCU": [
+      [
+        "R32.1"
+      ],
+      [
+        "U1.92"
+      ]
+    ],
+    "I2C_SCL": [
+      [
+        "R37.2",
+        "J13.11"
+      ],
+      [
+        "U1.67"
+      ]
+    ],
+    "GPIO_PC10": [
+      [
+        "J11.28"
+      ],
+      [
+        "U1.79"
+      ]
+    ],
+    "GPIO_PD7": [
+      [
+        "J12.3"
+      ],
+      [
+        "U1.89"
+      ]
+    ],
+    "GPIO_PB9": [
+      [
+        "J12.7"
+      ],
+      [
+        "U1.96"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+2026-12-15 19:50:26.080 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-15 19:50:26.081 INFO   Hardware: 24 CPU cores, 32742 MB RAM
+2026-12-15 19:50:26.338 INFO   [F81177\2A345C] Loading board file 'usb-control-pair.dsn'...
+2026-12-15 19:50:26.484 INFO   Auto-detected differential pair: USB (USB_DP, USB_DM)
+2026-12-15 19:50:26.484 INFO   [F81177\2A345C] Job 'F81177\2A345C' started at 2026-12-15T11:50:26.484614783Z.
+2026-12-15 19:50:26.551 INFO   [F81177\2A345C] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-15 19:50:26.643 INFO   [F81177\2A345C] Auto-routing stage started on board '295baabcaf605a3bc5a08b79b81eddee' with baseline score 645.30 for 83 unrouted items.
+2026-12-15 19:50:31.938 INFO   [F81177\2A345C] Auto-routing pass #1 on board '295baabcaf605a3bc5a08b79b81eddee' was completed in 5.25 seconds with score 965.81 (8 unrouted and 0 violations).
+2026-12-15 19:50:33.500 INFO   [F81177\2A345C] Auto-routing pass #2 on board '6053b60e6d7922bdc4a81bdcdb056080' was completed in 1.49 seconds with score 965.81 (8 unrouted and 0 violations).
+2026-12-15 19:50:36.089 INFO   [F81177\2A345C] Auto-routing pass #3 on board '6053b60e6d7922bdc4a81bdcdb056080' was completed in 2.55 seconds with score 961.54 (9 unrouted and 0 violations).
+2026-12-15 19:50:37.860 INFO   [F81177\2A345C] Auto-routing pass #4 on board '065d32b4a738b6b290eaec5261a0e3ce' was completed in 1.69 seconds with score 965.81 (8 unrouted and 0 violations).
+2026-12-15 19:50:39.134 INFO   [F81177\2A345C] Auto-routing pass #5 on board '39a0d90cdf087f090ee644d922bbba96' was completed in 1.20 seconds with score 961.54 (9 unrouted and 0 violations).
+2026-12-15 19:50:40.546 INFO   [F81177\2A345C] Auto-routing pass #6 on board '07ba53c9c892bd3ebcec03d13db95a12' was completed in 1.34 seconds with score 961.54 (9 unrouted and 0 violations).
+2026-12-15 19:50:41.952 INFO   [F81177\2A345C] Auto-routing pass #7 on board '07ba53c9c892bd3ebcec03d13db95a12' was completed in 1.36 seconds with score 961.54 (9 unrouted and 0 violations).
+2026-12-15 19:50:44.782 INFO   [F81177\2A345C] Auto-routing pass #8 on board '07ba53c9c892bd3ebcec03d13db95a12' was completed in 2.80 seconds with score 961.54 (9 unrouted and 0 violations).
+2026-12-15 19:50:47.577 INFO   [F81177\2A345C] Auto-routing pass #9 on board '07ba53c9c892bd3ebcec03d13db95a12' was completed in 2.76 seconds with score 961.54 (9 unrouted and 0 violations).
+2026-12-15 19:50:49.301 INFO   [F81177\2A345C] Auto-routing pass #10 on board '07ba53c9c892bd3ebcec03d13db95a12' was completed in 1.69 seconds with score 961.54 (9 unrouted and 0 violations).
+2026-12-15 19:50:52.194 INFO   [F81177\2A345C] Auto-routing pass #11 on board '07ba53c9c892bd3ebcec03d13db95a12' was completed in 2.86 seconds with score 961.54 (9 unrouted and 0 violations).
+2026-12-15 19:50:54.716 INFO   [F81177\2A345C] Auto-routing pass #12 on board '07ba53c9c892bd3ebcec03d13db95a12' was completed in 2.49 seconds with score 961.54 (9 unrouted and 0 violations).
+2026-12-15 19:50:57.256 INFO   [F81177\2A345C] Auto-routing pass #13 on board '07ba53c9c892bd3ebcec03d13db95a12' was completed in 2.51 seconds with score 961.54 (9 unrouted and 0 violations).
+2026-12-15 19:50:59.787 INFO   [F81177\2A345C] Auto-routing pass #14 on board '07ba53c9c892bd3ebcec03d13db95a12' was completed in 2.50 seconds with score 961.54 (9 unrouted and 0 violations).
+2026-12-15 19:51:01.180 INFO   [F81177\2A345C] Auto-routing pass #15 on board '07ba53c9c892bd3ebcec03d13db95a12' was completed in 1.36 seconds with score 961.54 (9 unrouted and 0 violations).
+2026-12-15 19:51:03.732 INFO   [F81177\2A345C] Auto-routing pass #16 on board '07ba53c9c892bd3ebcec03d13db95a12' was completed in 2.52 seconds with score 961.54 (9 unrouted and 0 violations).
+2026-12-15 19:51:05.451 INFO   [F81177\2A345C] Auto-routing pass #17 on board '07ba53c9c892bd3ebcec03d13db95a12' was completed in 1.68 seconds with score 961.54 (9 unrouted and 0 violations).
+2026-12-15 19:51:07.965 INFO   [F81177\2A345C] Auto-routing pass #18 on board '07ba53c9c892bd3ebcec03d13db95a12' was completed in 2.48 seconds with score 961.54 (9 unrouted and 0 violations).
+2026-12-15 19:51:08.008 INFO   [F81177\2A345C] The router's score (961.54) has not improved by more than 0.5 points in the last 10 passes (9 items still unconnected). Stopping the auto-router.
+The following connections could not be routed -- please review your design (e.g. check pad clearances, trace width rules, and available routing space):
+  Net 'USB_ACTIVE' (2 unrouted connections):
+    - u1-a283daf7d948574152  ->  u1-570a6b59fd58b3ae8
+    - u1-4885a782f20a438b7  ->  u1-a283daf7d948574152
+  Net 'USB_RST_N' (1 unrouted connection):
+    - u1-a283daf7d948574150  ->  u1-764ff4d266250ca17
+  Net 'SPI_CS1_MCU' (1 unrouted connection):
+    - u1-485dc5463a5a78be218  ->  u1-a5f4639a2ac70bce8
+  Net 'UART_TX_MCU' (1 unrouted connection):
+    - u1-485dc5463a5a78be223  ->  u1-a365cb0157ba409e8
+  Net 'MCU_CON_RX' (1 unrouted connection):
+    - u1-485dc5463a5a78be239  ->  u1-cc265049a279104929
+  Net 'GPIO_PC6' (1 unrouted connection):
+    - u1-485dc5463a5a78be245  ->  u1-4a96931c42b78f0e61
+  Net 'GPIO_PC7' (1 unrouted connection):
+    - u1-485dc5463a5a78be244  ->  u1-4a96931c42b78f0e64
+  Net 'GPIO_PD7' (1 unrouted connection):
+    - u1-485dc5463a5a78be221  ->  u1-a67c8fc281298f3b40
+2026-12-15 19:51:08.235 INFO   [F81177\2A345C] Auto-routing stage completed: started with 83 unrouted nets, completed in 41.65 seconds, final score: 965.81 (8 unrouted and 0 violations), using 0.00 total CPU seconds, 0.00 GB total allocated, and 366.9 MB peak heap usage.
+2026-12-15 19:51:08.291 INFO   [F81177\2A345C] Optimization stage started on board '6053b60e6d7922bdc4a81bdcdb056080'. Baseline router score: 965.81, optimizer score: 272.02, incomplete connections: 8, clearance violations: 0.
+2026-12-15 19:51:17.382 INFO   [F81177\2A345C] Stopping optimization pass #1 early after 12 consecutive items could not be improved.
+2026-12-15 19:51:17.720 INFO   [F81177\2A345C] Optimizer pass #1 on board '240b878c425b878960264778b15dfefb' was completed in 9.23 seconds with the score of 272.22 (8 unrouted and 0 violations).
+2026-12-15 19:51:17.771 INFO   [F81177\2A345C] Optimizer pass #1: optimizer score 272.02 -> 272.22 (IMPROVED, 0.0752%), router score: 965.81, incomplete connections: 8, clearance violations: 0.
+2026-12-15 19:51:17.771 INFO   [F81177\2A345C] Stopping optimizer because the improvement in this pass (0.0752%) is below the threshold (2.50%).
+2026-12-15 19:51:17.971 INFO   [F81177\2A345C] Via nudge: 1 of 64 tried moves kept in 2 passes, trace length 3247.13 -> 3246.88 mm, bends 97 -> 96, vias 235 -> 235, incomplete connections 8 -> 8, clearance violations 0 -> 0, in 0.16 seconds using 0.16 CPU seconds.
+2026-12-15 19:51:18.328 INFO   [F81177\2A345C] Step slide: 2 of 20 tried moves kept in 2 passes, trace length 3246.88 -> 3246.87 mm, bends 96 -> 94, vias 235 -> 235, incomplete connections 8 -> 8, clearance violations 0 -> 0, in 0.31 seconds using 0.31 CPU seconds.
+2026-12-15 19:51:18.409 INFO   [F81177\2A345C] Optimization stage completed:. Baseline router score: 965.81, baseline optimizer score: 272.02, final router score: 965.81, final optimizer score: 272.34, completed in 10.09 seconds, using 10.07 total CPU seconds, 11.10 GB total allocated, and 196.6 MB peak heap usage.
+2026-12-15 19:51:18.423 INFO   [F81177\2A345C] Job 'F81177\2A345C' finished with state: COMPLETED (elapsed: 51.94 seconds, finished at UTC: 2026-12-15T11:51:18.423778251Z).
+2026-12-15 19:51:18.459 INFO   Saving output file '/home/iauser/Documents/kane/pcb-mcu-board/output/revc-final-closure/native-cli/usb-control-coupled/routed/route.ses' (SES)...
+2026-12-15 19:51:18.459 INFO   Successfully saved output file '/home/iauser/Documents/kane/pcb-mcu-board/output/revc-final-closure/native-cli/usb-control-coupled/routed/route.ses' (382342 bytes).

@@ -1,0 +1,25 @@
+{
+  "programmaticChecksPassed": false,
+  "fabricationReleased": false,
+  "candidateSha256": "96a0432caf973d39d53c44c5abcd707e6f1262e17e1303a8cd30efafc4d0ae5f",
+  "inputMismatches": [
+    "reports/pcb-pad-audit.json",
+    "output/review/native-netlist.json",
+    "reports/pcb-assembly-inventory.json",
+    "output/easyeda-pro/mcu-peripheral-test-board/MCU Peripheral Test Board.eprj3",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P1.esch2",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P2.esch2",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P3.esch2",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P4.esch2",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P5.esch2",
+    "output/easyeda-pro/mcu-peripheral-test-board/sch/MCU Peripheral Board/P6.esch2",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2",
+    "reports/schematic-erc-raw.json",
+    "reports/pcb-pad-audit.json",
+    "reports/pcb-assembly-inventory.json",
+    "output/review/native-netlist.json",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2",
+    "output/review/native-netlist.json"
+  ]
+}
+Open mandatory gates: human_visual_review, manufacturer_stackup_impedance, complete_footprint_assembly_review, stencil_process, native_source_format_compatibility, factory_cam_dfm, purchasing_assembly_configuration, electrical_design_review

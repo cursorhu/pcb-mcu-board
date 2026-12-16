@@ -1,0 +1,37 @@
+GPIO_PC4 2 ok
+ripup GPIO_PC4 ['GPIO_PA3', 'GPIO_PC5', 'JNTRST', 'LIN_EN', 'SPI_CS0', 'SPI_CS0_MCU', 'SPI_MISO']
+GPIO_PA3 2 ok
+JNTRST 3 ok
+ripup JNTRST ['UART_RTS']
+JNTRST 2 ok
+SPI_CS0 2 ok
+LIN_EN 2 ok
+GPIO_PC5 2 ok
+ripup GPIO_PC5 ['GPIO_PB1']
+SPI_CS0_MCU 2 ok
+ripup SPI_CS0_MCU ['GPIO_PB0', 'LIN_PULLUP', 'SPI_MISO_MCU', 'SPI_SCK', 'SPI_SCK_MCU']
+SPI_MISO 2 ok
+UART_RTS 2 ok
+GPIO_PB1 2 ok
+ripup GPIO_PB1 ['LIN_PULLUP', 'SPI_MISO_MCU', 'SPI_SCK_MCU']
+SPI_SCK_MCU 3 ok
+ripup SPI_SCK_MCU ['GPIO_PB2']
+SPI_SCK_MCU 2 ok
+ripup SPI_SCK_MCU ['LIN_EN', 'SPI_MISO']
+SPI_SCK 2 ok
+SPI_MISO_MCU 2 no path after 903 nodes
+LIN_PULLUP 2 ok
+ripup LIN_PULLUP ['LIN_EN']
+GPIO_PB0 2 ok
+ripup GPIO_PB0 ['DUT_FAULT_N', 'DUT_ILIM', 'GPIO_PA0', 'GPIO_PA1', 'GPIO_PA2']
+GPIO_PB2 2 no path after 926 nodes
+LIN_EN 3 ok
+LIN_EN 2 ok
+SPI_MISO 2 ok
+GPIO_PA1 2 ok
+DUT_ILIM 2 ok
+ripup DUT_ILIM ['DUT_FAULT_N', 'GPIO_PA1', 'GPIO_PC3', 'LIN_EN']
+DUT_FAULT_N 3 no path after 1071606 nodes
+GPIO_PA2 2 no path after 783 nodes
+GPIO_PA0 2 new via drill spacing check failed
+GPIO_PC3 2 ok

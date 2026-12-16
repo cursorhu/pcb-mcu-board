@@ -1,0 +1,627 @@
+{
+  "results": [
+    {
+      "net": "USB_ACTIVE",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USB_RST_N",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_TX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "MCU_CON_RX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC7",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "BOOT0",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB12",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB12",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC10",
+      "components": 5,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC10",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC10",
+      "components": 3,
+      "message": "no legal grid terminal"
+    },
+    {
+      "net": "GPIO_PB14",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB14",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USER_BTN",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "CP_TX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SYS_FAULT_N",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "SYS_FAULT_N",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "CP_RX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB15",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USB_VBUS_SENSE",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "JTDI",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "JTDI",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SYS_ILIM",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "SYS_ILIM",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SYS_EN",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC12",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "I2C_SDA",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "I2C_SDA",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC11",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC11",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC11",
+      "components": 2,
+      "message": "no legal grid terminal"
+    },
+    {
+      "net": "MCU_CON_TX",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "MCU_CON_TX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USB_RST_N",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PA11",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PA11",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC6",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB13",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "MCU_CON_RX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB11",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "BOOT0",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "BOOT0",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_TX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB12",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "STATUS_LED",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB14",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB14",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC10",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC10",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC10",
+      "components": 2,
+      "message": "no legal grid terminal"
+    },
+    {
+      "net": "GPIO_PC7",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "CP_TX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SWCLK_TCK",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SWDIO_TMS",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "SWDIO_TMS",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "NRST",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "NRST",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS0",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PA12",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "DUT_EN",
+      "components": 5,
+      "message": "ok"
+    },
+    {
+      "net": "DUT_EN",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "DUT_EN",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "DUT_EN",
+      "components": 2,
+      "message": "no legal grid terminal"
+    },
+    {
+      "net": "SYS_FAULT_N",
+      "components": 6,
+      "message": "ok"
+    },
+    {
+      "net": "SYS_FAULT_N",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "SYS_FAULT_N",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SYS_ILIM",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "SYS_ILIM",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "I2C_SCL",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "USER_BTN",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_TX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_CS1",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC12",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SYS_EN",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "CAN_TX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 2,
+      "message": "ok"
+    }
+  ],
+  "wires": 2015,
+  "vias": 293,
+  "pendingNets": [
+    "JTDI",
+    "GPIO_PB15",
+    "USB_VBUS_SENSE",
+    "MCU_CON_TX",
+    "CP_RX",
+    "GPIO_PC11",
+    "GPIO_PA11",
+    "I2C_SDA",
+    "GPIO_PE15",
+    "UART_RTS",
+    "GPIO_PB12",
+    "SPI_CS1_MCU",
+    "GPIO_PC6",
+    "MCU_CON_RX",
+    "USB_RST_N",
+    "GPIO_PB6",
+    "BOOT0",
+    "GPIO_PC7",
+    "GPIO_PD2",
+    "UART_CTS_MCU",
+    "SWCLK_TCK",
+    "UART_RX",
+    "GPIO_PC10",
+    "SWDIO_TMS",
+    "USB_ACTIVE",
+    "SYS_FAULT_N",
+    "DUT_FAULT_N",
+    "NRST",
+    "GPIO_PD7",
+    "DUT_EN",
+    "GPIO_PB13",
+    "GPIO_PB14",
+    "UART_TX",
+    "SYS_ILIM",
+    "GPIO_PC12",
+    "I2C_SCL"
+  ],
+  "ripCounts": {
+    "BOOT0": 4,
+    "GPIO_PB12": 5,
+    "GPIO_PC10": 14,
+    "GPIO_PB14": 5,
+    "USER_BTN": 6,
+    "USB_ACTIVE": 12,
+    "CP_TX": 7,
+    "SYS_FAULT_N": 9,
+    "CP_RX": 5,
+    "GPIO_PB15": 5,
+    "USB_VBUS_SENSE": 2,
+    "JTDI": 5,
+    "UART_RTS_MCU": 3,
+    "UART_RX_MCU": 3,
+    "SYS_ILIM": 7,
+    "UART_RTS": 5,
+    "SYS_EN": 3,
+    "JNTRST": 2,
+    "GPIO_PC12": 4,
+    "I2C_SDA": 8,
+    "SPI_CS1_MCU": 10,
+    "GPIO_PC11": 10,
+    "MCU_CON_TX": 7,
+    "USB_RST_N": 4,
+    "GPIO_PA11": 7,
+    "GPIO_PC6": 3,
+    "GPIO_PB13": 2,
+    "MCU_CON_RX": 6,
+    "GPIO_PB11": 1,
+    "UART_TX_MCU": 2,
+    "STATUS_LED": 1,
+    "GPIO_PC7": 3,
+    "SWCLK_TCK": 2,
+    "GPIO_PD7": 4,
+    "SWDIO_TMS": 4,
+    "NRST": 3,
+    "UART_RX": 2,
+    "SPI_CS0": 3,
+    "GPIO_PA12": 1,
+    "DUT_EN": 4,
+    "I2C_SCL": 4,
+    "UART_TX": 2,
+    "SPI_CS1": 1,
+    "CAN_TX": 1,
+    "GPIO_PE15": 1,
+    "GPIO_PB6": 1,
+    "GPIO_PD2": 2,
+    "UART_CTS_MCU": 2,
+    "DUT_FAULT_N": 1
+  },
+  "options": {
+    "session": "output/revc-58x46/pc6.ses",
+    "analysis": "output/revc-58x46/priority-opens.json",
+    "destination": "output/revc-58x46/cluster.ses",
+    "negotiate": true,
+    "pitch": 0.04,
+    "net": [],
+    "drop_normal_net": [],
+    "drop_net": [],
+    "iterations": 65,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": true,
+    "move_net": [],
+    "lock_net": [],
+    "reserve_vias": false,
+    "native_rules_state": "output/revc-58x46/state.json",
+    "power_spec": "design/g431-power-pours.json",
+    "try_all_clusters": true,
+    "diagnostics": false,
+    "model": "output/revc-58x46/model.json",
+    "ground_backbone": false,
+    "ground_pours": null,
+    "prune_orphans": false,
+    "signal_width_mm": 0.1397,
+    "grid_engine": "output/g431-joint-CFO0ma/grid.so",
+    "via_cost_mm": 1.25,
+    "move_window": [
+      -20.0,
+      -13.0,
+      -2.0,
+      19.5
+    ],
+    "connect_nearest": false,
+    "congestion_memory": true,
+    "transactional": false,
+    "repair_depth": 0
+  },
+  "sourceHashes": {
+    "output/revc-58x46/pc6.ses": "3394edda36e828ff28a9100197c9988010c064dd929398b87cfe485840014be3",
+    "output/revc-58x46/priority-opens.json": "c9c0280f2df9ca9ff0e03c203c4b11f4da9c9c5886da926962017064171d16fc",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/revc-final-closure/complete-joint.py": "45936864f75a31c9318a16e02ec37bca2ee507e47920815df774b71750926d57",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/revc-final-closure/pcb_drill_geometry.py": "b20a067ef0869ea49daa29769ad3d405bcfb1a86c8775963da9c1ad3c7735d36",
+    "output/revc-58x46/model.json": "21410b1cfcd9c4776212db21166fca2a43ae91a8118d3d9622794bfde3264ca9",
+    "design/board-geometry.json": "cdf0b3735a35c0729790aaadfd52de2a271b35e0f2924dab1d9222328ac9e7e4",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "output/revc-58x46/state.json": "d7e05f238c95321be7f078f6d3ac8d7151a5b5fadf507f02953ed73b7bc8b4f0",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "fe6c0c9bd23eaca04f1fa2796a27eff876bc9fd9147c0904f7cd04eb7f993790"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "49466c1e4e6a97c54c826d01a8e2ecb0c9a8522a0a1562b9133951ff5935ba12"
+}

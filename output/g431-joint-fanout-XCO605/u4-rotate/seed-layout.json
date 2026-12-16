@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-14",
+  "revision": "RevC",
+  "passed": false,
+  "issues": [
+    {
+      "check": "native_placement_drc",
+      "count": 3
+    }
+  ],
+  "checkedComponents": 100,
+  "checkedPins": 462,
+  "boardSizeMm": [
+    48,
+    39
+  ],
+  "headerArrangement": "two centrally symmetric 2x15 GPIO headers and one left-edge 2x6 peripheral header",
+  "headers": {
+    "J11": {
+      "xMm": 0.0,
+      "yMm": 16.56,
+      "rotation": 180,
+      "pins": 30
+    },
+    "J12": {
+      "xMm": 0.0,
+      "yMm": -16.56,
+      "rotation": 0,
+      "pins": 30
+    },
+    "J13": {
+      "xMm": -21.17,
+      "yMm": -5.9,
+      "rotation": -90.00000000000001,
+      "pins": 12
+    }
+  },
+  "gpioCount": 54,
+  "canLinPorts": [
+    "J5",
+    "J7"
+  ],
+  "buttonRowY": 12.04999876,
+  "minimumPadCopperEdge": {
+    "reference": "J3",
+    "pin": "2",
+    "clearanceMm": 0.3259
+  },
+  "nativeDrcCounts": {
+    "Safe Spacing": 3,
+    "No Connection": 50
+  },
+  "componentEnvelopeOverlaps": [],
+  "routingCompleted": false,
+  "humanVisualReview": "pending_required_before_fabrication",
+  "sourceHashes": {
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-fanout-XCO605/u4-rotate/model.json": "6fcea30adbc28784b6a16c5971fca632d334adc30fe413d9a077e9d5e1c7ef0c",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-fanout-XCO605/u4-rotate/trial/pcb/MCU Peripheral Board RevA.epcb2": "c86ff6c787d0660ae3161b1751df31733a5449aa2e2f08aac7a129bc2a521715",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/g431-joint-fanout-XCO605/u4-rotate/seed-state.json": "785b0d5eaa2740ccc77fe26fbbffb52b1ae106b665cb24db9c6f1c7786250e9b",
+    "design/board-design.json": "4ea02f35ca0d0c0e4907835d6647028fda67064bec88eafbe9a229decbf6f59f"
+  }
+}

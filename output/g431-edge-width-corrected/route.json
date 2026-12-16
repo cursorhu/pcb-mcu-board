@@ -1,0 +1,21 @@
+{
+  "source": "output/g431-edge-width-corrected/vias.dsn",
+  "inputSha256": "d9668b1c96b4765f67f9fca89d0fb7fc5c6b2dda45261a83ff29f08b658069b2",
+  "output": "output/g431-edge-width-corrected/route.dsn",
+  "outputSha256": "89d6dc417218b7f8736d511dfb4750b83a43be1e2a8bc1c378efca5104e4e76a",
+  "copperCounts": {
+    "wire": 170,
+    "via": 39
+  },
+  "exactDuplicateObjects": 0,
+  "alignedClearanceNets": [
+    "CAN_H",
+    "CAN_L",
+    "LIN_BUS"
+  ],
+  "clearanceMm": 0.1524,
+  "edgeCopperClearanceMm": 0.3,
+  "fixedInputDrcRequired": true,
+  "nativeImportPerformed": false,
+  "fabricationReleased": false
+}

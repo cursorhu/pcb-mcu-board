@@ -1,0 +1,126 @@
+{
+  "results": [
+    {
+      "net": "UART_CTS_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RTS_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_TX_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "UART_RX_MCU",
+      "components": 2,
+      "message": "no path after 3069 nodes"
+    },
+    {
+      "net": "SWO_JTDO",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "BOOT0",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "BOOT0",
+      "components": 3,
+      "message": "no path after 3122 nodes"
+    },
+    {
+      "net": "JNTRST",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "JNTRST",
+      "components": 2,
+      "message": "no path after 5451 nodes"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 2,
+      "message": "no path after 4249 nodes"
+    },
+    {
+      "net": "GPIO_PB7",
+      "components": 2,
+      "message": "no path after 2740 nodes"
+    },
+    {
+      "net": "GPIO_PB6",
+      "components": 2,
+      "message": "no path after 10416 nodes"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 2,
+      "message": "no path after 14965 nodes"
+    }
+  ],
+  "wires": 1698,
+  "vias": 223,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/g431-fanout-rebuild-fEIyvL/swmedium-seed.ses",
+    "analysis": "output/g431-close-1214/analysis/report.json",
+    "destination": "output/g431-fanout-rebuild-fEIyvL/swmedium-c.ses",
+    "negotiate": false,
+    "pitch": 0.05,
+    "net": [
+      "UART_CTS_MCU",
+      "UART_RTS_MCU",
+      "UART_TX_MCU",
+      "UART_RX_MCU",
+      "SWO_JTDO",
+      "BOOT0",
+      "JNTRST",
+      "SPI_CS1_MCU",
+      "GPIO_PB7",
+      "GPIO_PB6",
+      "GPIO_PD7"
+    ],
+    "drop_normal_net": [],
+    "drop_net": [],
+    "iterations": 55,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": false,
+    "move_net": [],
+    "native_rules_state": "reports/g431-current-native-state.json",
+    "power_spec": "design/g431-power-pours.json",
+    "try_all_clusters": true,
+    "diagnostics": true,
+    "model": "reports/revc-board-model.json",
+    "ground_backbone": false,
+    "prune_orphans": false,
+    "signal_width_mm": 0.1397,
+    "grid_engine": "output/g431-fanout-rebuild-fEIyvL/grid.so",
+    "via_cost_mm": 2.0,
+    "move_window": null,
+    "connect_nearest": true
+  },
+  "sourceHashes": {
+    "output/g431-fanout-rebuild-fEIyvL/swmedium-seed.ses": "bf3c1003b87161de59d383ef65c20cc0977eb88c305a2e3791c38acf63b8512c",
+    "output/g431-close-1214/analysis/report.json": "0ae46c4b9e1464300ed4d27e735adfe2cc8084d2f359f68ee7b0c59d8f89c1ba",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "17472ec4dc10513e1e6988a28a7cae905d92d029d29b8fc694941c82cc07b698",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/pcb_drill_geometry.py": "b20a067ef0869ea49daa29769ad3d405bcfb1a86c8775963da9c1ad3c7735d36",
+    "reports/revc-board-model.json": "da82c3b59df6ef0e762b69ece4a2af1ea4bc691b0171506b3ef3fb46acb79be6",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "reports/g431-current-native-state.json": "6b79e19a0ae94a4e74e06fcf07cd7043964b5a437cfc7c61e1a1d01681b86228",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "8c8a850bab536a0dd4f9af9f45c2b4f39fcf3a33306a299a93daa488ce9f5cca"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "60b9f3368820399d6c0aea480268ce49ad540ce78e678845c85759f1655a4255"
+}

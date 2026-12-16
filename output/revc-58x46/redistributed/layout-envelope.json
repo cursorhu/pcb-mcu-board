@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-16",
+  "revision": "RevC",
+  "passed": true,
+  "issues": [],
+  "checkedComponents": 100,
+  "checkedPins": 462,
+  "boardSizeMm": [
+    58,
+    46
+  ],
+  "headerArrangement": "two centrally symmetric 2x15 GPIO headers and one left-edge 2x6 peripheral header",
+  "headers": {
+    "J11": {
+      "xMm": 0.0,
+      "yMm": 20.06,
+      "rotation": 180,
+      "pins": 30
+    },
+    "J12": {
+      "xMm": 0.0,
+      "yMm": -20.06,
+      "rotation": 0,
+      "pins": 30
+    },
+    "J13": {
+      "xMm": -26.17,
+      "yMm": -5.9,
+      "rotation": -90,
+      "pins": 12
+    }
+  },
+  "gpioCount": 54,
+  "canLinPorts": [
+    "J5",
+    "J7"
+  ],
+  "buttonRowY": 12.04999876,
+  "minimumPadCopperEdge": {
+    "reference": "J3",
+    "pin": "2",
+    "clearanceMm": 0.3247
+  },
+  "nativeDrcCounts": null,
+  "componentEnvelopeOverlaps": [],
+  "plannedOnly": true,
+  "routingCompleted": false,
+  "humanVisualReview": "pending_required_before_fabrication",
+  "sourceHashes": {
+    "output/revc-58x46/redistributed/model.json": "1de51a1023bdfab77a3a28a821f17cb47c93da61f6b250f78333a1e27d79ea13",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "b05ab336a489a742cd960f3f870f3acd14dcc010a598dcb59cd81a3c7a8fc63a",
+    "output/revc-58x46/redistributed/routed-model-state.json": "345c77055b5156d09f04dc3d8028d1a813fdc927310380e9c47236e3689d20d5",
+    "design/board-design.json": "4ea02f35ca0d0c0e4907835d6647028fda67064bec88eafbe9a229decbf6f59f"
+  }
+}

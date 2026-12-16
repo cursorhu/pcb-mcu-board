@@ -1,0 +1,35 @@
+GPIO_PB6 2 ok
+ripup GPIO_PB6 ['BOOT0', 'DUT_FAULT_N', 'GPIO_PD2']
+GPIO_PD2 2 ok
+BOOT0 2 ok
+DUT_FAULT_N 2 ok
+ripup DUT_FAULT_N ['DUT_ILIM', 'GPIO_PE0', 'GPIO_PE1']
+GPIO_PE0 2 ok
+ripup GPIO_PE0 ['DUT_FAULT_N', 'GPIO_PE1', 'JNTRST']
+DUT_ILIM 2 no path after 566 nodes
+GPIO_PE1 2 ok
+JNTRST 2 ok
+DUT_FAULT_N 2 ok
+ripup DUT_FAULT_N ['BOOT0', 'I2C_SCL']
+I2C_SCL 2 ok
+ripup I2C_SCL ['GPIO_PB7']
+BOOT0 2 ok
+GPIO_PB7 2 ok
+ripup GPIO_PB7 ['DUT_EN', 'JNTRST', 'SWO_JTDO']
+DUT_EN 2 ok
+ripup DUT_EN ['CAN_TX', 'UART_CTS_MCU']
+SWO_JTDO 2 ok
+ripup SWO_JTDO ['UART_CTS_MCU']
+JNTRST 3 ok
+JNTRST 2 ok
+ripup JNTRST ['JTDI', 'UART_RX_MCU']
+CAN_TX 2 ok
+ripup CAN_TX ['NRST']
+UART_CTS_MCU 2 ok
+ripup UART_CTS_MCU ['GPIO_PD2']
+UART_RX_MCU 2 no path after 664 nodes
+JTDI 2 ok
+NRST 2 ok
+GPIO_PD2 2 ok
+ripup GPIO_PD2 ['JTDI']
+JTDI 2 ok

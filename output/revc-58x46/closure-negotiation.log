@@ -1,0 +1,58 @@
+{"net": "USB_ACTIVE", "sourcePins": ["U2.11"], "targetPins": ["JP1.1", "R14.1"], "reachable": {"TopLayer": {"count": 619, "boundsMm": [-9.999999999999737, 5.500000000000398, -7.949999999999708, 7.500000000000426], "viaSites": 0}}}
+USB_ACTIVE 2 ok
+ripup USB_ACTIVE ['BOOT0', 'GPIO_PB12', 'GPIO_PB14', 'USER_BTN']
+{"net": "USB_RST_N", "sourcePins": ["U2.9"], "targetPins": ["R13.2"], "reachable": {"TopLayer": {"count": 91, "boundsMm": [-10.549999999999745, 6.6000000000004135, -10.349999999999742, 7.500000000000426], "viaSites": 0}}}
+USB_RST_N 2 ok
+ripup USB_RST_N ['CP_RX', 'GPIO_PB12', 'GPIO_PB14', 'GPIO_PB15', 'GPIO_PC10', 'USB_ACTIVE', 'USB_VBUS_SENSE']
+{"net": "SPI_CS1_MCU", "sourcePins": ["U1.92"], "targetPins": ["R32.1"], "reachable": {"TopLayer": {"count": 1348, "boundsMm": [-5.9499999999996795, -8.949999999999807, -1.5999999999996177, -6.599999999999774], "viaSites": 0}}}
+SPI_CS1_MCU 2 new via drill spacing check failed
+{"net": "UART_TX_MCU", "sourcePins": ["U1.87"], "targetPins": ["R33.1"], "reachable": {"TopLayer": {"count": 600, "boundsMm": [-6.449999999999687, -6.99999999999978, -4.3999999999996575, -4.999999999999751], "viaSites": 0}}}
+UART_TX_MCU 2 ok
+ripup UART_TX_MCU ['GPIO_PC10', 'I2C_SDA', 'JNTRST', 'JTDI', 'SYS_EN', 'SYS_ILIM', 'UART_RTS', 'UART_RTS_MCU', 'UART_RX_MCU']
+{"net": "MCU_CON_RX", "sourcePins": ["U4.6"], "targetPins": ["U1.71"], "reachable": {"BottomLayer": {"count": 198, "boundsMm": [-11.64999999999976, 9.600000000000456, -10.649999999999746, 10.050000000000459], "viaSites": 0}}}
+MCU_CON_RX 2 ok
+ripup MCU_CON_RX ['CP_TX', 'DUT_EN', 'GPIO_PA11', 'MCU_CON_TX']
+{"net": "GPIO_PC7", "sourcePins": ["U1.66"], "targetPins": ["J11.27"], "reachable": {"TopLayer": {"count": 210, "boundsMm": [-7.799999999999706, 2.8500000000003602, -5.899999999999679, 4.100000000000378], "viaSites": 0}}}
+GPIO_PC7 2 ok
+ripup GPIO_PC7 ['GPIO_PA11', 'GPIO_PB13', 'GPIO_PB14', 'GPIO_PB15', 'GPIO_PC11', 'I2C_SCL', 'I2C_SDA', 'USB_RST_N', 'USER_BTN']
+GPIO_PD7 2 ok
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["R8.2", "SW3.1", "SW3.2"], "reachable": {"TopLayer": {"count": 20657, "boundsMm": [-13.549999999999788, -7.199999999999783, 6.600000000000499, 3.900000000000375], "viaSites": 306}, "Inner2": {"count": 23542, "boundsMm": [-15.399999999999814, -8.3999999999998, 6.050000000000487, 12.400000000000496], "viaSites": 306}, "BottomLayer": {"count": 13628, "boundsMm": [-14.149999999999796, -7.099999999999781, 5.350000000000485, 5.200000000000394], "viaSites": 306}}}
+USER_BTN 2 new via drill spacing check failed
+{"net": "GPIO_PB14", "sourcePins": ["U1.53"], "targetPins": ["J11.23"], "reachable": {"TopLayer": {"count": 2373, "boundsMm": [-4.54999999999966, 5.500000000000398, 0.35000000000041, 11.050000000000473], "viaSites": 0}}}
+GPIO_PB14 2 ok
+ripup GPIO_PB14 ['BOOT0', 'GPIO_PC7', 'MCU_CON_RX']
+GPIO_PB12 2 ok
+{"net": "BOOT0", "sourcePins": ["SW2.3"], "targetPins": ["R5.1", "SW2.4", "U1.95"], "reachable": {"TopLayer": {"count": 6195, "boundsMm": [-10.499999999999744, 2.8500000000003602, -3.949999999999651, 13.700000000000514], "viaSites": 0}}}
+BOOT0 2 ok
+ripup BOOT0 ['CP_RX', 'GPIO_PB14', 'GPIO_PB15']
+USB_ACTIVE 3 ok
+USB_ACTIVE 2 ok
+{"net": "GPIO_PC10", "sourcePins": ["U1.79"], "targetPins": ["J11.28"], "reachable": {"TopLayer": {"count": 134, "boundsMm": [-9.199999999999726, -4.0999999999997385, -8.14999999999971, -2.8499999999997208], "viaSites": 0}}}
+GPIO_PC10 2 ok
+ripup GPIO_PC10 ['BOOT0', 'GPIO_PB12', 'GPIO_PB14', 'MCU_CON_RX', 'UART_TX_MCU', 'USER_BTN']
+GPIO_PB15 2 ok
+{"net": "CP_RX", "sourcePins": ["U2.25"], "targetPins": ["U4.3"], "reachable": {"TopLayer": {"count": 1925, "boundsMm": [-9.54999999999973, 11.200000000000479, -3.949999999999651, 13.700000000000514], "viaSites": 0}}}
+CP_RX 2 ok
+ripup CP_RX ['CP_TX', 'USB_ACTIVE']
+USB_VBUS_SENSE 2 ok
+SYS_EN 2 ok
+{"net": "UART_RTS_MCU", "sourcePins": ["U1.86"], "targetPins": ["R35.1"], "reachable": {"TopLayer": {"count": 671, "boundsMm": [-7.199999999999697, -6.649999999999775, -4.3999999999996575, -4.999999999999751], "viaSites": 0}}}
+UART_RTS_MCU 2 ok
+ripup UART_RTS_MCU ['GPIO_PC12', 'GPIO_PD7', 'UART_RTS', 'UART_TX_MCU']
+{"net": "UART_RTS", "sourcePins": ["R35.2"], "targetPins": ["J13.9"], "reachable": {"TopLayer": {"count": 2112, "boundsMm": [-10.89999999999975, -9.049999999999809, -6.749999999999691, -3.349999999999728], "viaSites": 4}, "Inner2": {"count": 12227, "boundsMm": [-17.049999999999837, -7.299999999999784, -8.349999999999714, 1.500000000000341], "viaSites": 4}, "BottomLayer": {"count": 664, "boundsMm": [-9.949999999999736, -6.049999999999766, -8.999999999999723, -3.3999999999997286], "viaSites": 4}}}
+UART_RTS 2 ok
+ripup UART_RTS ['SWCLK_TCK', 'SYS_ILIM']
+{"net": "I2C_SDA", "sourcePins": ["U1.68"], "targetPins": ["R38.2", "J13.12"], "reachable": {"TopLayer": {"count": 115, "boundsMm": [-7.699999999999704, 2.2500000000003517, -6.749999999999691, 3.1500000000003645], "viaSites": 0}}}
+I2C_SDA 2 ok
+ripup I2C_SDA ['GPIO_PC10', 'GPIO_PC7']
+{"net": "SYS_ILIM", "sourcePins": ["R17.1"], "targetPins": ["U5.5"], "reachable": {"TopLayer": {"count": 831, "boundsMm": [-10.749999999999748, -7.8999999999997925, -8.899999999999721, -6.149999999999768], "viaSites": 0}}}
+SYS_ILIM 2 ok
+ripup SYS_ILIM ['UART_RTS', 'UART_TX_MCU']
+{"net": "JTDI", "sourcePins": ["U1.78"], "targetPins": ["J1.8"], "reachable": {"TopLayer": {"count": 24673, "boundsMm": [-13.549999999999788, -7.199999999999783, 6.600000000000499, 12.850000000000499], "viaSites": 429}, "Inner2": {"count": 39702, "boundsMm": [-15.399999999999814, -7.099999999999781, 6.050000000000487, 17.05000000000056], "viaSites": 429}, "BottomLayer": {"count": 15966, "boundsMm": [-14.149999999999796, -7.099999999999781, 5.350000000000485, 13.850000000000513], "viaSites": 429}}}
+JTDI 2 ok
+ripup JTDI ['GPIO_PC10', 'SWCLK_TCK', 'SYS_ILIM', 'UART_RTS']
+JNTRST 2 ok
+{"net": "UART_RX_MCU", "sourcePins": ["U1.88"], "targetPins": ["R34.1"], "reachable": {"TopLayer": {"count": 596, "boundsMm": [-6.199999999999683, -7.249999999999783, -4.3999999999996575, -4.999999999999751], "viaSites": 0}}}
+UART_RX_MCU 2 new via drill spacing check failed
+DUT_EN 2 ok
+{"net": "MCU_CON_TX", "sourcePins": ["U4.5"], "targetPins": ["R15.1", "U1.70"], "reachable": {"BottomLayer": {"count": 1415, "boundsMm": [-11.64999999999976, 8.200000000000436, -6.449999999999687, 12.750000000000504], "viaSites": 0}}}

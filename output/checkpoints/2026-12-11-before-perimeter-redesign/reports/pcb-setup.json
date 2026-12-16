@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"setCopperLayersOk\": true,\n  \"copperLayers\": 4,\n  \"outline\": {\n    \"widthMm\": 100,\n    \"heightMm\": 80,\n    \"cornerRadiusMm\": 3,\n    \"x0\": -1968.51,\n    \"y0\": -1574.81,\n    \"x1\": 1968.5,\n    \"y1\": 1574.8,\n    \"removedPrev\": 0,\n    \"createdOutline\": {\n      \"kind\": \"chamfered_polyline\",\n      \"id\": \"69fa242cdc12b0f2\"\n    }\n  },\n  \"netClasses\": [\n    {\n      \"name\": \"USB_FS\",\n      \"action\": \"created\",\n      \"nets\": 2\n    },\n    {\n      \"name\": \"POWER\",\n      \"action\": \"created\",\n      \"nets\": 6\n    }\n  ],\n  \"diffPairs\": [\n    {\n      \"name\": \"USB_FS\",\n      \"action\": \"created\",\n      \"res\": true\n    }\n  ],\n  \"allNetClasses\": [],\n  \"allDiffPairs\": [\n    {\n      \"name\": \"USB_FS\",\n      \"positiveNet\": \"USB_DP\",\n      \"negativeNet\": \"USB_DM\"\n    }\n  ],\n  \"saved\": true\n}"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-11T15:47:17.448434+08:00",
+  "cliSkill": {
+    "source": "https://github.com/easyeda/easyeda-cli-skill",
+    "installation": "project-local via official skill installer",
+    "observedRemoteHead": "0bbcd31e0903db6b4ca2db35129d8a68fea27bb0",
+    "revisionBinding": "Installed default-branch download; content bound by local SHA-256, remote HEAD observed separately"
+  },
+  "extension": {
+    "source": "https://github.com/easyeda/eext-freerouting-intergration",
+    "commit": "8a5f45797543de0bf6337063090b2dce73947769",
+    "version": "1.7.21",
+    "editorInstalled": false,
+    "testsPassed": 25
+  },
+  "nativeClient": {
+    "ok": true,
+    "value": {
+      "endpoint": "JLCEDAPro8a4a9ab3",
+      "connected": true,
+      "bridgeVersion": "4.1.126.e878aa07",
+      "versionMatch": true,
+      "resultChannel": true
+    },
+    "logs": [],
+    "durationMs": 2
+  },
+  "runMode": {
+    "ok": true,
+    "value": {
+      "mode": "HALF_OFFLINE"
+    },
+    "logs": [],
+    "durationMs": 1
+  },
+  "routerSource": {
+    "tag": "v2.6.0",
+    "transport": "GitHub contents API",
+    "scope": "RouterSettings, AutorouterSettings, OptimizerSettings, RoutingCostSettings"
+  },
+  "files": {
+    "output/tools/eext-freerouting-intergration/README.md": "f83856428f1ed1545cac2068d738d4ad76855992126f37dfc399a94592684b6d",
+    "output/tools/eext-freerouting-intergration/extension.json": "054e20f15a88f4fe37cd2f754fd66dc5c2ae1ff43035559637be149c5d8364f1",
+    "output/tools/eext-freerouting-intergration/src/importer/SESImporter.ts": "0e064eedf2ae3f2f71ddfa9d592eed2f75c4aeaa62f7a382ffc92a8ffa35fb39",
+    "output/tools/eext-freerouting-intergration/src/router/FreeRoutingRouter.ts": "7afeb7a7b44b0b9a5e91f1fe2b79e809d30a225817b57ca30f7e34bcc3bb8891",
+    "output/tools/eext-freerouting-intergration/src/utils/specctra.ts": "99a7bf72065c08b20b18b770746b041159d92eba63d42935ccb47ba233775999",
+    "reports/tooling/freerouting-AutorouterSettings-v2.6.0.java": "cf8fd104cd1266d95b1a7a6939fbe68d39b920f0d47935457ce5423d1af8958f",
+    "reports/tooling/freerouting-OptimizerSettings-v2.6.0.java": "0d6a6f631d208c7e57b59362f201b603540014cec6aaa40ca1f21f9bfb152981",
+    "reports/tooling/freerouting-RoutingCostSettings-v2.6.0.java": "2db94abf718150ad0baa7bd7e0d7fff14322a39369795b7a23ac371fde352675",
+    "reports/tooling/freerouting-router-settings-v2.6.0.java": "265df56602bc33a60559aa63a12444cfe68ce46955b148d8dfa0a4817e91fba6",
+    "reports/tooling/official-extension-tests.tap": "217394981e16a6f61a02df76491bc10edbb451fe131b7570ab7489cd6914322e",
+    "reports/tooling/routing-quality-selfcheck.json": "280f0cafb4b17e734ad9b9103e4437c3fb368cf630cfec6cc8a05b6452c584e9",
+    "skills/easyeda-cli/.gitignore": "1a9ba1479331c1ee35add00917198fb47e2c75de2e39eae2c6ed9963f4eca2cd",
+    "skills/easyeda-cli/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "skills/easyeda-cli/README.md": "59e055f646305cb9fb11853b437c694499bf858946605bf28d9a6841d4de9e1d",
+    "skills/easyeda-cli/SKILL.md": "74bb67442476ca3e0928eb4f4d6f6c262dd04db2ea1378bae2706ea2428a37fa",
+    "skills/easyeda-cli/scripts/detect-easyeda-cli.cmd": "11afb5e0b89029ae88921040473c21c961fb3bf9767ff2011ce164f6e5360edf",
+    "skills/easyeda-cli/scripts/detect-easyeda-cli.ps1": "07b6adef510c677bc4cb5d8cfce0142e8ec1b93c9134b533821c2a9b99873ec3",
+    "skills/easyeda-cli/scripts/detect-easyeda-cli.sh": "e3b009ef37490858f9610e864ae80c237bef7282cec75f44e977e631f44167cc"
+  }
+}

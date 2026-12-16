@@ -1,0 +1,14 @@
+{
+  "allowNets": [
+    "GPIO_PC6",
+    "GPIO_PC7",
+    "GPIO_PD7",
+    "MCU_CON_RX",
+    "SPI_CS1_MCU",
+    "UART_TX_MCU",
+    "USB_ACTIVE",
+    "USB_RST_N",
+    "USB_VBUS_SENSE",
+    "VBUS_USB"
+  ]
+}

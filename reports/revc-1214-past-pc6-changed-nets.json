@@ -1,0 +1,9 @@
+[
+  "GPIO_PC12",
+  "GPIO_PC6",
+  "GPIO_PC8",
+  "GPIO_PC9",
+  "MCU_CON_RX",
+  "MCU_CON_TX",
+  "USER_BTN"
+]

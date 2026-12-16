@@ -1,0 +1,17 @@
+{
+  "allowNets": [
+    "+3V3",
+    "BOOT0",
+    "CP_RX",
+    "CP_TX",
+    "DUT_FAULT_N",
+    "GND",
+    "GPIO_PB6",
+    "GPIO_PC10",
+    "GPIO_PC11",
+    "GPIO_PD2",
+    "SYS_FAULT_N",
+    "UART_RX_MCU",
+    "USB_ACTIVE"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "options": {
+    "state": "reports/g431-tuned-usb-planned-state.json",
+    "template": "output/g431-edge-routing/candidate-01/route.ses",
+    "destination": "output/g431-usb-tuning/route.ses",
+    "replace_session": null,
+    "replace_net": [],
+    "select_net": [],
+    "copper_type": "protect"
+  },
+  "selectedNets": [
+    "+3V3",
+    "+5V_SYS",
+    "BUCK_PG",
+    "BUCK_SW",
+    "GND",
+    "HSE_CLK",
+    "HSE_SRC",
+    "LIN_VSUP",
+    "USB_3V3",
+    "USB_DM",
+    "USB_DP",
+    "VBUS_USB",
+    "VDDA_3V3",
+    "VREF_3V3"
+  ],
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "reports/g431-tuned-usb-planned-state.json": "562388f85e33abbea180c237622bd9e0d54fce39b4ea344af76ede1563e79982",
+    "output/g431-edge-routing/candidate-01/route.ses": "f088f0e5553ede0b14fb086a0fb5837c0a6f6523dba48ca01981523627e44ffe",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/native-revc-session.py": "9b0212bc3a0bef749aa4c01e0862aa9d6a1ce99c8e8e0910ada7e5ee47bf6832"
+  },
+  "sha256": "d70d16f57a23aaceea304d9c76cb7f97ad4e7194db8d5452e0c6b072eccaadef"
+}

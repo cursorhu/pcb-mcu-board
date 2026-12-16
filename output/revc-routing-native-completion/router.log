@@ -1,0 +1,52 @@
+2026-12-11 16:25:57.357 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-11 16:25:57.358 INFO   Hardware: 24 CPU cores, 32742 MB RAM
+2026-12-11 16:25:57.618 INFO   [DA5444\B3774A] Loading board file 'route.dsn'...
+2026-12-11 16:25:57.738 WARN   Power-plane validation failed:
+- Dedicated power layer 'Inner2' contains 1 signal wire(s)/trace(s).
+
+Proper Definition and Best Practices for Power Planes:
+1. What Belongs on a Power Plane:
+   - Solid Copper Pours: A single, uninterrupted sheet of copper assigned to one voltage (e.g., +3.3V).
+   - Split Planes: Multiple distinct voltage zones divided by thin isolation gaps (puzzle pieces).
+   - Vias and Anti-Pads: Plated holes passing through the board, surrounded by circular voids (anti-pads) to prevent shorting.
+   - Thermal Reliefs: Spoked connections for vias or pins that connect to the plane, facilitating soldering.
+2. Why Signal Wires/Traces are Banned:
+   - Destroyed Return Paths: High-speed signals on adjacent layers couple to the solid plane below/above as return paths. Crossing a trace gap detours return currents, causing severe EMI and signal integrity issues.
+   - Compromised Power Delivery: Power planes should provide the lowest impedance path. Routing traces chops up the copper, creating bottleneck restrictions and voltage drops.
+
+2026-12-11 16:25:57.738 INFO   Auto-detected differential pair: USB (USB_DP, USB_DM)
+2026-12-11 16:25:57.739 INFO   [DA5444\B3774A] Job 'DA5444\B3774A' started at 2026-12-11T08:25:57.738990811Z.
+2026-12-11 16:25:57.776 INFO   [DA5444\B3774A] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-11 16:25:57.838 INFO   [DA5444\B3774A] Auto-routing stage started on board 'bd186cd0b4dab67ab9473ecbc8e7f0d9' with baseline score 182.59 for 228 unrouted items.
+2026-12-11 16:26:16.347 INFO   [DA5444\B3774A] Auto-routing pass #1 on board 'bd186cd0b4dab67ab9473ecbc8e7f0d9' was completed in 18.49 seconds with score 545.65 (107 unrouted and 0 violations).
+2026-12-11 16:26:30.402 INFO   [DA5444\B3774A] Auto-routing pass #2 on board 'd09420acf66894777982af2ef8e85d3d' was completed in 14.01 seconds with score 605.10 (93 unrouted and 0 violations).
+2026-12-11 16:26:49.953 INFO   [DA5444\B3774A] Auto-routing pass #3 on board '148715d078731593b20e8efc3ad3262a' was completed in 19.50 seconds with score 681.53 (75 unrouted and 0 violations).
+2026-12-11 16:27:08.061 INFO   [DA5444\B3774A] Auto-routing pass #4 on board '2203657078b3fcdadd3b7e3a59d7b596' was completed in 18.04 seconds with score 690.02 (73 unrouted and 0 violations).
+2026-12-11 16:27:31.584 INFO   [DA5444\B3774A] Auto-routing pass #5 on board 'b4ed1d04edb58df36203c0e92e7b8bae' was completed in 23.45 seconds with score 660.30 (80 unrouted and 0 violations).
+2026-12-11 16:27:54.139 INFO   [DA5444\B3774A] Auto-routing pass #6 on board '02428b64a667ef354e3fce51c676624c' was completed in 22.50 seconds with score 673.04 (77 unrouted and 0 violations).
+2026-12-11 16:28:17.064 INFO   [DA5444\B3774A] Auto-routing pass #7 on board 'b0e81873849646a741aa6caa13a3c601' was completed in 22.86 seconds with score 694.27 (72 unrouted and 0 violations).
+2026-12-11 16:28:42.624 INFO   [DA5444\B3774A] Auto-routing pass #8 on board 'db017a4b9b5bc87ddd5d547e2ab8019f' was completed in 25.51 seconds with score 740.98 (61 unrouted and 0 violations).
+2026-12-11 16:29:08.034 INFO   [DA5444\B3774A] Auto-routing pass #9 on board '30c9736d592aa387d35bdadd8f8065a3' was completed in 25.36 seconds with score 740.98 (61 unrouted and 0 violations).
+2026-12-11 16:29:38.181 INFO   [DA5444\B3774A] Auto-routing pass #10 on board '921ef7f6e04fdb8f379a184e27cbb274' was completed in 30.10 seconds with score 745.22 (60 unrouted and 0 violations).
+2026-12-11 16:30:00.791 INFO   [DA5444\B3774A] Auto-routing pass #11 on board 'fa5589ab1f6317a19d783ef6e683bf96' was completed in 22.56 seconds with score 745.22 (60 unrouted and 0 violations).
+2026-12-11 16:30:25.386 INFO   [DA5444\B3774A] Auto-routing pass #12 on board 'fa5589ab1f6317a19d783ef6e683bf96' was completed in 24.54 seconds with score 745.22 (60 unrouted and 0 violations).
+2026-12-11 16:30:39.205 INFO   [DA5444\B3774A] Auto-routing pass #13 on board 'fa5589ab1f6317a19d783ef6e683bf96' was completed in 13.81 seconds with score 740.98 (61 unrouted and 0 violations).
+2026-12-11 16:30:58.366 INFO   [DA5444\B3774A] Auto-routing pass #14 on board '2c971ca6046f8ab13096b86841c7a54b' was completed in 19.13 seconds with score 745.22 (60 unrouted and 0 violations).
+2026-12-11 16:31:14.517 INFO   [DA5444\B3774A] Auto-routing pass #15 on board '6c3ddbec09564a3f2c11b8a372cf596f' was completed in 16.10 seconds with score 766.45 (55 unrouted and 0 violations).
+2026-12-11 16:31:37.450 INFO   [DA5444\B3774A] Auto-routing pass #16 on board '29fb864bcc96d7148b99a6da94e8ed22' was completed in 22.89 seconds with score 766.45 (55 unrouted and 0 violations).
+2026-12-11 16:31:55.406 INFO   [DA5444\B3774A] Auto-routing pass #17 on board '29fb864bcc96d7148b99a6da94e8ed22' was completed in 17.95 seconds with score 745.22 (60 unrouted and 0 violations).
+2026-12-11 16:32:19.130 INFO   [DA5444\B3774A] Auto-routing pass #18 on board '05169835ac01e77b14115d2baae95465' was completed in 23.69 seconds with score 757.96 (57 unrouted and 0 violations).
+2026-12-11 16:32:41.727 INFO   [DA5444\B3774A] Auto-routing pass #19 on board '7aac4744026056dbe28ad6cda5ceaeaf' was completed in 22.56 seconds with score 753.72 (58 unrouted and 0 violations).
+2026-12-11 16:33:05.660 INFO   [DA5444\B3774A] Auto-routing pass #20 on board '4525315b2b97d5d3ea92436ad80c368d' was completed in 23.90 seconds with score 791.93 (49 unrouted and 0 violations).
+2026-12-11 16:33:27.161 INFO   [DA5444\B3774A] Auto-routing pass #21 on board 'd6c7806dcc92cfc52b4375e584b66514' was completed in 21.46 seconds with score 766.45 (55 unrouted and 0 violations).
+2026-12-11 16:33:46.799 INFO   [DA5444\B3774A] Auto-routing pass #22 on board '34722d430c5699fa69a98ac25fdec6bf' was completed in 19.61 seconds with score 749.47 (59 unrouted and 0 violations).
+2026-12-11 16:34:17.169 INFO   [DA5444\B3774A] Auto-routing pass #23 on board '8a65c36ec184e026554848b5611f5c6a' was completed in 30.34 seconds with score 783.44 (51 unrouted and 0 violations).
+2026-12-11 16:34:38.724 INFO   [DA5444\B3774A] Auto-routing pass #24 on board 'd6c7806dcc92cfc52b4375e584b66514' was completed in 21.52 seconds with score 791.93 (49 unrouted and 0 violations).
+2026-12-11 16:34:58.104 INFO   [DA5444\B3774A] Auto-routing pass #25 on board 'd6c7806dcc92cfc52b4375e584b66514' was completed in 19.34 seconds with score 774.95 (53 unrouted and 0 violations).
+2026-12-11 16:35:16.776 INFO   [DA5444\B3774A] Auto-routing pass #26 on board '351870b006e9fd3846f6fdee99ffac09' was completed in 18.63 seconds with score 753.72 (58 unrouted and 0 violations).
+2026-12-11 16:35:39.365 INFO   [DA5444\B3774A] Auto-routing pass #27 on board '2de8c16672adf1ef580da9d9bac7dbeb' was completed in 22.55 seconds with score 749.47 (59 unrouted and 0 violations).
+2026-12-11 16:35:58.413 INFO   [DA5444\B3774A] Auto-routing pass #28 on board 'd6c7806dcc92cfc52b4375e584b66514' was completed in 19.02 seconds with score 791.93 (49 unrouted and 0 violations).
+2026-12-11 16:35:58.481 INFO   [DA5444\B3774A] Auto-routing stage completed with timeout: started with 228 unrouted nets, completed in 600.68 seconds, final score: 791.93 (49 unrouted and 0 violations), using 0.00 total CPU seconds, 0.00 GB total allocated, and 1313.6 MB peak heap usage.
+2026-12-11 16:35:58.486 INFO   [DA5444\B3774A] Job 'DA5444\B3774A' finished with state: TIMED_OUT (elapsed: 10 minutes 0.75 seconds, finished at UTC: 2026-12-11T08:35:58.486953199Z).
+2026-12-11 16:35:58.515 INFO   Saving output file '/home/iauser/Documents/kane/pcb-mcu-board/output/revc-routing-native-completion/route.ses' (SES)...
+2026-12-11 16:35:58.515 INFO   Successfully saved output file '/home/iauser/Documents/kane/pcb-mcu-board/output/revc-routing-native-completion/route.ses' (119342 bytes).

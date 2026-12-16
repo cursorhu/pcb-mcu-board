@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "issues": [],
+  "checkedComponents": 100,
+  "checkedPins": 462,
+  "gpioCount": 54,
+  "nativeDrcCounts": {
+    "No Connection": 44
+  }
+}

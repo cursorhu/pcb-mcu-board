@@ -1,0 +1,51 @@
+{
+  "revision": "RevC",
+  "passed": true,
+  "issues": [],
+  "positive": {
+    "totalTrackMm": 14.9024,
+    "endpointPathsMm": {
+      "J3.A6": 8.5584,
+      "J3.B6": 18.1037
+    },
+    "trackPrimitives": 17,
+    "vias": 2
+  },
+  "negative": {
+    "totalTrackMm": 14.8941,
+    "endpointPathsMm": {
+      "J3.A7": 8.5558,
+      "J3.B7": 18.0954
+    },
+    "trackPrimitives": 15,
+    "vias": 2
+  },
+  "paths": [
+    {
+      "orientation": "A",
+      "positiveLengthMm": 8.5584,
+      "negativeLengthMm": 8.5558,
+      "mismatchMm": 0.0026,
+      "passed": true
+    },
+    {
+      "orientation": "B",
+      "positiveLengthMm": 18.1037,
+      "negativeLengthMm": 18.0954,
+      "mismatchMm": 0.0083,
+      "passed": true
+    }
+  ],
+  "plannedOnly": false,
+  "nativeDrcVerified": true,
+  "endpointLengthMismatchMaxMm": 0.254,
+  "viaLengthModelMm": 1.6,
+  "scope": "Centerline shortest-path geometry including intersections, pad copper nodes and through-via transitions; impedance and coupled geometry require separate verification",
+  "couplingVerified": false,
+  "manufacturerImpedanceConfirmed": false,
+  "sourceHashes": {
+    "reports/g431-slot-resolved-native-state.json": "4faa5299c802b3d176a7de22deb69edbf42ec4656862dd3da48fbe80f07f745b",
+    "reports/revc-board-model.json": "69c29878f55fdd6aa253c9a56d43f3b05ac5106b0ba7364a59c93196340aa2e6",
+    "design/g431-matched-critical-final.json": "946fd046f8a078cdec53c22ba9afc69492d0a4e4854fe983e51785e445e59438"
+  }
+}

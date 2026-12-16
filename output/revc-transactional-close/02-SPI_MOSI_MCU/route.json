@@ -1,0 +1,169 @@
+{
+  "results": [
+    {
+      "net": "SPI_MOSI_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB2",
+      "components": 2,
+      "message": "no path after 466 nodes"
+    },
+    {
+      "net": "LIN_RX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PE10",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_MISO_MCU",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "CAN_STB",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB15",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "STATUS_LED",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "DUT_EN",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USER_BTN",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "USER_BTN",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PE14",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "LIN_EN",
+      "components": 2,
+      "message": "no path after 488 nodes"
+    },
+    {
+      "net": "DUT_FAULT_N",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB11",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PE11",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "STATUS_LED",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PB13",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "NRST",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PC12",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "LIN_RX",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PE14",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SYS_FAULT_N",
+      "components": 2,
+      "message": "no path after 1681 nodes"
+    }
+  ],
+  "wires": 864,
+  "vias": 236,
+  "pendingNets": [],
+  "ripCounts": {
+    "GPIO_PB2": 1,
+    "LIN_RX": 2,
+    "GPIO_PE10": 1,
+    "SPI_MOSI": 1,
+    "SPI_MISO_MCU": 1,
+    "CAN_STB": 1,
+    "GPIO_PB15": 1,
+    "STATUS_LED": 2,
+    "DUT_EN": 1,
+    "USER_BTN": 1,
+    "GPIO_PE14": 2,
+    "LIN_EN": 1,
+    "DUT_FAULT_N": 1,
+    "GPIO_PB11": 1,
+    "GPIO_PE11": 1,
+    "GPIO_PB13": 1,
+    "NRST": 1,
+    "GPIO_PC12": 1,
+    "SYS_FAULT_N": 1
+  },
+  "options": {
+    "session": "output/revc-transactional-close/01-GPIO_PC1/route.ses",
+    "analysis": "output/revc-transactional-close/01-GPIO_PC1/analysis/report.json",
+    "destination": "output/revc-transactional-close/02-SPI_MOSI_MCU/route.ses",
+    "negotiate": true,
+    "pitch": 0.05,
+    "net": [
+      "SPI_MOSI_MCU"
+    ],
+    "iterations": 25,
+    "ripup_scope": "object",
+    "protect_repairs": true,
+    "release_seed_signals": false
+  },
+  "sourceHashes": {
+    "output/revc-transactional-close/01-GPIO_PC1/route.ses": "5e774322e16583d15d9eab33a938b70779aa7485ddb46e561787fccb1da075b1",
+    "output/revc-transactional-close/01-GPIO_PC1/analysis/report.json": "27742e7d9769635ea5800b5a886366e7d3e351ea2fbb4e2c676d47564658859b",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "58ad6aa70be22b541a196ca75cb3b192c75de6a965c13fbc73b9d0cbb932f173",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/board-geometry.json": "a6190e130266572054ff25608a985d975ba1705d9b3a52a109ba7ffa8e9d1838",
+    "design/revc-power-pours.json": "f71f9b948408f3273aa8f5405534a34b3f03813326bbdef1bd7912d5fdf557d6",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "7ccfe156ed3ebd65179b99ecb6820022beba029778223e7b8c43bce8b4840469"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "97eb3e4c5268caeeaae809258146bf3345c0cf819e0ce94c68a06ea2269b3d93"
+}

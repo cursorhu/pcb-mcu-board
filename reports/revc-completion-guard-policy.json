@@ -1,0 +1,20 @@
+{
+  "input": "output/revc-completion-guarded/seed.dsn",
+  "inputSha256": "e84749d5dc4fa572b391069ed703f2007baeb2afc57313e5e3553cf52e5de9d3",
+  "output": "output/revc-completion-guarded/route.dsn",
+  "outputSha256": "d2987f0c0bc6de3b5097626b6e222f48a7436f2415dfd8a331d2d8e638aea5b5",
+  "clearanceAlignment": {
+    "nets": [
+      "CAN_H",
+      "CAN_L",
+      "LIN_BUS"
+    ],
+    "priorDsnClearanceMil": 8,
+    "selectedDsnClearanceMil": 6,
+    "fabricationMinimumMm": 0.1524,
+    "nativeNetSafeSpacingRule": "default",
+    "nativeRulesChanged": false
+  },
+  "viaEdgeKeepoutWidthMm": 0.2,
+  "fabricationReleased": false
+}

@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "session": "output/g431-slot-resolved/route.ses",
+  "viaCount": 208,
+  "issues": [],
+  "minimumClearance": {
+    "via": 143,
+    "net": "NRST",
+    "pad": "C12.1",
+    "copperToPadMm": 0.05165,
+    "holeToPadMm": 0.20405
+  },
+  "drillMapping": "via0 requires 24mil copper / 12mil drill; actual native imported dimensions remain mandatory",
+  "sourceHashes": {
+    "output/g431-slot-resolved/route.ses": "9e28619c69d9523e0915ade6c521fb5e1509fe49926d01ea31c27f7d8f519d64",
+    "reports/revc-board-model.json": "69c29878f55fdd6aa253c9a56d43f3b05ac5106b0ba7364a59c93196340aa2e6",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37"
+  }
+}

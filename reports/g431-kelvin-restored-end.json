@@ -1,0 +1,1 @@
+{"ok":true,"value":{"made":[{"name":"restore-kelvin-output-capacitor-end","id":"6fe841dd23066d7e","net":"+3V3","layer":2,"start":[-374,104.3],"end":[-344.4173,133.841],"widthMil":6}],"madeVias":[],"persist":{"ok":true,"value":{"waitedMs":0,"pendingDocs":[]}},"lineCount":1482,"viaCount":192},"logs":[],"durationMs":877}

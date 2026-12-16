@@ -1,0 +1,79 @@
+{"net": "GPIO_PC6", "sourcePins": ["U1.65"], "targetPins": ["J11.24"], "reachable": {"TopLayer": {"count": 682, "boundsMm": [-6.699999999999761, 3.0500000000003133, -5.599999999999746, 6.900000000000368], "viaSites": 0}}}
+GPIO_PC6 2 ok
+ripup GPIO_PC6 ['USER_BTN']
+{"net": "GPIO_PC7", "sourcePins": ["U1.66"], "targetPins": ["J11.27"], "reachable": {"TopLayer": {"count": 133, "boundsMm": [-6.9999999999997655, 2.8500000000003105, -5.89999999999975, 3.9000000000003254], "viaSites": 0}}}
+GPIO_PC7 2 ok
+ripup GPIO_PC7 ['GPIO_PC6', 'USER_BTN']
+{"net": "MCU_CON_RX", "sourcePins": ["U4.6"], "targetPins": ["U1.71"], "reachable": {"BottomLayer": {"count": 198, "boundsMm": [-11.649999999999832, 9.600000000000406, -10.649999999999817, 10.050000000000413], "viaSites": 0}}}
+{"net": "MCU_CON_RX", "sourcePins": ["U4.6"], "targetPins": ["U1.71"], "reachable": {"BottomLayer": {"count": 204, "boundsMm": [-11.649999999999832, 9.600000000000406, -10.649999999999817, 10.050000000000413], "viaSites": 0}}}
+MCU_CON_RX 2 no path after 204 nodes
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["R8.2", "SW3.1", "SW3.2"], "reachable": {"TopLayer": {"count": 719, "boundsMm": [-8.299999999999784, 1.0000000000002842, -6.349999999999756, 4.150000000000329], "viaSites": 0}}}
+USER_BTN 2 ok
+ripup USER_BTN ['I2C_SDA']
+{"net": "GPIO_PC6", "sourcePins": ["U1.65"], "targetPins": ["J11.24"], "reachable": {"TopLayer": {"count": 667, "boundsMm": [-6.6499999999997605, 3.0500000000003133, -5.599999999999746, 7.200000000000372], "viaSites": 0}}}
+GPIO_PC6 2 ok
+ripup GPIO_PC6 ['GPIO_PC7']
+{"net": "I2C_SDA", "sourcePins": ["U1.68"], "targetPins": ["R38.2", "J13.12"], "reachable": {"TopLayer": {"count": 2022, "boundsMm": [-10.79999999999982, 1.550000000000292, -5.999999999999751, 7.550000000000377], "viaSites": 0}}}
+I2C_SDA 2 ok
+ripup I2C_SDA ['USER_BTN']
+{"net": "GPIO_PC7", "sourcePins": ["U1.66"], "targetPins": ["J11.27"], "reachable": {"TopLayer": {"count": 1991, "boundsMm": [-10.79999999999982, 2.8500000000003105, -5.89999999999975, 7.550000000000377], "viaSites": 0}}}
+GPIO_PC7 2 ok
+ripup GPIO_PC7 ['GPIO_PC6']
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["R8.2", "SW3.1", "SW3.2"], "reachable": {"TopLayer": {"count": 641, "boundsMm": [-8.299999999999784, 1.0000000000002842, -6.499999999999758, 4.150000000000329], "viaSites": 0}}}
+USER_BTN 2 ok
+ripup USER_BTN ['I2C_SDA']
+{"net": "GPIO_PC6", "sourcePins": ["U1.65"], "targetPins": ["J11.24"], "reachable": {"TopLayer": {"count": 667, "boundsMm": [-6.6499999999997605, 3.0500000000003133, -5.599999999999746, 7.200000000000372], "viaSites": 0}}}
+GPIO_PC6 2 ok
+ripup GPIO_PC6 ['GPIO_PC7']
+{"net": "I2C_SDA", "sourcePins": ["U1.68"], "targetPins": ["R38.2", "J13.12"], "reachable": {"TopLayer": {"count": 2022, "boundsMm": [-10.79999999999982, 1.550000000000292, -5.999999999999751, 7.550000000000377], "viaSites": 0}}}
+I2C_SDA 2 ok
+ripup I2C_SDA ['USER_BTN']
+{"net": "GPIO_PC7", "sourcePins": ["U1.66"], "targetPins": ["J11.27"], "reachable": {"TopLayer": {"count": 1991, "boundsMm": [-10.79999999999982, 2.8500000000003105, -5.89999999999975, 7.550000000000377], "viaSites": 0}}}
+GPIO_PC7 2 ok
+ripup GPIO_PC7 ['GPIO_PC6']
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["R8.2", "SW3.1", "SW3.2"], "reachable": {"TopLayer": {"count": 641, "boundsMm": [-8.299999999999784, 1.0000000000002842, -6.499999999999758, 4.150000000000329], "viaSites": 0}}}
+USER_BTN 2 ok
+ripup USER_BTN ['I2C_SDA']
+{"net": "GPIO_PC6", "sourcePins": ["U1.65"], "targetPins": ["J11.24"], "reachable": {"TopLayer": {"count": 667, "boundsMm": [-6.6499999999997605, 3.0500000000003133, -5.599999999999746, 7.200000000000372], "viaSites": 0}}}
+GPIO_PC6 2 ok
+ripup GPIO_PC6 ['GPIO_PC7']
+{"net": "I2C_SDA", "sourcePins": ["U1.68"], "targetPins": ["R38.2", "J13.12"], "reachable": {"TopLayer": {"count": 2022, "boundsMm": [-10.79999999999982, 1.550000000000292, -5.999999999999751, 7.550000000000377], "viaSites": 0}}}
+I2C_SDA 2 ok
+ripup I2C_SDA ['USER_BTN']
+{"net": "GPIO_PC7", "sourcePins": ["U1.66"], "targetPins": ["J11.27"], "reachable": {"TopLayer": {"count": 1991, "boundsMm": [-10.79999999999982, 2.8500000000003105, -5.89999999999975, 7.550000000000377], "viaSites": 0}}}
+GPIO_PC7 2 ok
+ripup GPIO_PC7 ['GPIO_PC6']
+{"net": "USER_BTN", "sourcePins": ["U1.69"], "targetPins": ["R8.2", "SW3.1", "SW3.2"], "reachable": {"TopLayer": {"count": 641, "boundsMm": [-8.299999999999784, 1.0000000000002842, -6.499999999999758, 4.150000000000329], "viaSites": 0}}}
+USER_BTN 2 ok
+ripup USER_BTN ['I2C_SDA']
+{"net": "GPIO_PC6", "sourcePins": ["U1.65"], "targetPins": ["J11.24"], "reachable": {"TopLayer": {"count": 667, "boundsMm": [-6.6499999999997605, 3.0500000000003133, -5.599999999999746, 7.200000000000372], "viaSites": 0}}}
+GPIO_PC6 2 ok
+ripup GPIO_PC6 ['GPIO_PC7']
+{"net": "I2C_SDA", "sourcePins": ["U1.68"], "targetPins": ["R38.2", "J13.12"], "reachable": {"TopLayer": {"count": 2022, "boundsMm": [-10.79999999999982, 1.550000000000292, -5.999999999999751, 7.550000000000377], "viaSites": 0}}}
+I2C_SDA 2 ok
+ripup I2C_SDA ['USER_BTN']
+{"net": "GPIO_PC7", "sourcePins": ["U1.66"], "targetPins": ["J11.27"], "reachable": {"TopLayer": {"count": 1991, "boundsMm": [-10.79999999999982, 2.8500000000003105, -5.89999999999975, 7.550000000000377], "viaSites": 0}}}
+GPIO_PC7 2 ok
+ripup GPIO_PC7 ['GPIO_PC6']
+Traceback (most recent call last):
+  File "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py", line 513, in <module>
+    destination.with_suffix('.json').write_text(json.dumps(dict(results=results,wires=len(extra_wires),vias=len(extra_vias),pendingNets=queue_nets,ripCounts=dict(rip_counts),options=vars(arguments),sourceHashes={str(path):hashlib.sha256(path.read_bytes()).hexdigest() for path in source_paths},nativeImportPerformed=False,fabricationReleased=False,sha256=hashlib.sha256(result.encode()).hexdigest()),indent=2)+'\n')
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/usr/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type PosixPath is not JSON serializable

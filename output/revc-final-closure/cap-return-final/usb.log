@@ -1,0 +1,51 @@
+{
+  "revision": "RevC",
+  "passed": true,
+  "issues": [],
+  "positive": {
+    "totalTrackMm": 14.9024,
+    "endpointPathsMm": {
+      "J3.A6": 8.5584,
+      "J3.B6": 18.1037
+    },
+    "trackPrimitives": 17,
+    "vias": 2
+  },
+  "negative": {
+    "totalTrackMm": 14.8942,
+    "endpointPathsMm": {
+      "J3.A7": 8.5558,
+      "J3.B7": 18.0954
+    },
+    "trackPrimitives": 16,
+    "vias": 2
+  },
+  "paths": [
+    {
+      "orientation": "A",
+      "positiveLengthMm": 8.5584,
+      "negativeLengthMm": 8.5558,
+      "mismatchMm": 0.0026,
+      "passed": true
+    },
+    {
+      "orientation": "B",
+      "positiveLengthMm": 18.1037,
+      "negativeLengthMm": 18.0954,
+      "mismatchMm": 0.0083,
+      "passed": true
+    }
+  ],
+  "plannedOnly": false,
+  "nativeDrcVerified": true,
+  "endpointLengthMismatchMaxMm": 0.254,
+  "viaLengthModelMm": 1.6,
+  "scope": "Centerline shortest-path geometry including intersections, pad copper nodes and through-via transitions; impedance and coupled geometry require separate verification",
+  "couplingVerified": false,
+  "manufacturerImpedanceConfirmed": false,
+  "sourceHashes": {
+    "output/revc-final-closure/cap-return-final/state.json": "031036a298eb8370bb7686056a230cef7466d6607d907d40999889be495fb23e",
+    "output/revc-final-closure/cap-return-final/model.json": "fb63566126bae42b26b4c9e36a7489fa26a631e60e8062ab1b4b0b66d709967d",
+    "design/g431-matched-critical-final.json": "5889d3c968bb8181118ce43dfef34cbd655346da920f9c5c7807cdeb8fafefc5"
+  }
+}

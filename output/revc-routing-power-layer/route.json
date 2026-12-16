@@ -1,0 +1,18 @@
+{
+  "source": "output/revc-routing-header-optimized/route.dsn",
+  "sourceSha256": "5afbb40832c5c666b6c43aa96292e66fed44aba6dbf70a2c522bb8a47cc9f4e7",
+  "destination": "output/revc-routing-power-layer/route.dsn",
+  "sha256": "f494bc7304337f2ef50782a0c51447ac4821642a6bb24d3802d820bd07e5af37",
+  "inner1": "continuous GND",
+  "inner2": "power routing with native GND pour clearance after import",
+  "inner2AllowedNets": [
+    "+3V3",
+    "+5V_DUT",
+    "+5V_SYS",
+    "LIN_12V_IN",
+    "LIN_VSUP",
+    "VBUS_USB"
+  ],
+  "restrictedClasses": 128,
+  "status": "routing_candidate_requires_native_and_return_path_verification"
+}

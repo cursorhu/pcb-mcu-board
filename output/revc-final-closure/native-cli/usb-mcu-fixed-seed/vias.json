@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "session": "output/revc-final-closure/native-cli/usb-mcu-fixed-seed/target-overlay.ses",
+  "viaCount": 235,
+  "issues": [],
+  "minimumClearance": {
+    "via": 159,
+    "net": "NRST",
+    "pad": "C12.1",
+    "copperToPadMm": 0.05165,
+    "holeToPadMm": 0.20405
+  },
+  "drillMapping": "via0 requires 24mil copper / 12mil drill; actual native imported dimensions remain mandatory",
+  "sourceHashes": {
+    "output/revc-final-closure/native-cli/usb-mcu-fixed-seed/target-overlay.ses": "b807d68858ad73089fce19963239f0ef7cd8f075588625e008ce2061566f3265",
+    "output/revc-final-closure/native-cli/current/model.json": "7ed9a81564e3bf1cd8402fd99cfd18d0ac7b149e5e99603b59da76cf5eaa8533",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-vias.py": "9f4e03e34c0b7697cc2f7ea069e3d8fe4c8f3ee17394e993bc9776164d746997",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/pcb_drill_geometry.py": "b20a067ef0869ea49daa29769ad3d405bcfb1a86c8775963da9c1ad3c7735d36"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "nativeState": "reports/revc-1214-pc6-native-state.json",
+  "nativeExport": "reports/revc-1214-pc6-native-dsn.json",
+  "segments": 3120,
+  "vias": 220,
+  "sourceHashes": {
+    "reports/revc-1214-pc6-native-state.json": "d03b9b1a3e6579d245a95341fcba85e57dc01926839d647802973ebd3b4cad3e",
+    "reports/revc-1214-pc6-native-dsn.json": "11041d987049911c26c202331f52662eaa353b5c9a0ae49ee20eb34244e6a8ab",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "output/pcb-work/work/board.json": "5a2d5d4fa8c69caae0e05b2ad56f4209ff0fb2f8d0864eab8224485587ace513",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "193a2ff9d824b9c821ca102ca5e6fbbe4f45ccce0ba8df6f5c43ba0f7a26fe36",
+    "output/pcb-work/work/tracks.json": "979614f87b9e1b7c40cf28d854a2a6ea5dc916d9ce84a7489de07b0eb1ebc5bc",
+    "output/pcb-work/work/analyze.dsn": "6c7004e91ac67462635cef7d911fb33025b138e6c47a80cf630db12680309b18"
+  },
+  "scope": "Current native centerline snapshot; analytical planes still require actual fill verification"
+}

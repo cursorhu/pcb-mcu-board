@@ -1,0 +1,250 @@
+{
+  "passed": false,
+  "session": "output/g431-slot-safe-v2/route.ses",
+  "wires": 1703,
+  "vias": 210,
+  "issueCounts": {
+    "foreign_copper_clearance": 16
+  },
+  "issues": [
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 575,
+      "secondKind": "wire",
+      "second": 1588,
+      "net": "GND",
+      "otherNet": "USB_CC1",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 576,
+      "secondKind": "via",
+      "second": 195,
+      "net": "GND",
+      "otherNet": "USB_CC2",
+      "layers": [
+        15
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 578,
+      "secondKind": "wire",
+      "second": 1672,
+      "net": "GND",
+      "otherNet": "VBUS_USB",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 578,
+      "secondKind": "wire",
+      "second": 1671,
+      "net": "GND",
+      "otherNet": "VBUS_USB",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.101964,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 700,
+      "secondKind": "via",
+      "second": 80,
+      "net": "GPIO_PA12",
+      "otherNet": "GND",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 701,
+      "secondKind": "via",
+      "second": 80,
+      "net": "GPIO_PA12",
+      "otherNet": "GND",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.028778,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 702,
+      "secondKind": "via",
+      "second": 80,
+      "net": "GPIO_PA12",
+      "otherNet": "GND",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.028778,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1219,
+      "secondKind": "via",
+      "second": 80,
+      "net": "MCU_CON_TX",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.080754,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1236,
+      "secondKind": "via",
+      "second": 80,
+      "net": "MCU_CON_TX",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1448,
+      "secondKind": "via",
+      "second": 81,
+      "net": "SYS_FAULT_N",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1579,
+      "secondKind": "via",
+      "second": 80,
+      "net": "USB_CC1",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.105275,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1588,
+      "secondKind": "via",
+      "second": 80,
+      "net": "USB_CC1",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1595,
+      "secondKind": "via",
+      "second": 80,
+      "net": "USB_CC2",
+      "otherNet": "GND",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.137125,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1671,
+      "secondKind": "via",
+      "second": 81,
+      "net": "VBUS_USB",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1672,
+      "secondKind": "via",
+      "second": 81,
+      "net": "VBUS_USB",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "via",
+      "first": 80,
+      "secondKind": "via",
+      "second": 195,
+      "net": "GND",
+      "otherNet": "USB_CC2",
+      "layers": [
+        1,
+        2,
+        15,
+        16
+      ],
+      "actualMm": 0.117182,
+      "requiredMm": 0.1524
+    }
+  ],
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/g431-slot-safe-v2/route.ses": "a7d2f816b2bd3b1849d4f30893039dbadaf3b4e95dd590a2971cd2e9c7002c64",
+    "reports/revc-board-model.json": "69c29878f55fdd6aa253c9a56d43f3b05ac5106b0ba7364a59c93196340aa2e6",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "4956c76aa98aa449390b34b7099f5380bad4e3c41a00242aed031efd65d6c6b4",
+    "reports/g431-ground-integrated-native-state.json": "855cc90f145e9fccc6def143663dafbe0f4d9ea631f1443cf4fbb3111e54733c",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "c9c07e1ab0256ac7e2adea8f3c57f3ff21e1b4c7b6d9021ea3fcb04f53334c34"
+  }
+}

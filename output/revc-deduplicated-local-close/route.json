@@ -1,0 +1,81 @@
+{
+  "results": [
+    {
+      "net": "BOOT0",
+      "components": 2,
+      "message": "no path after 795 nodes"
+    },
+    {
+      "net": "USB_RST_N",
+      "components": 2,
+      "message": "no path after 85 nodes"
+    },
+    {
+      "net": "LIN_EN",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "SPI_SCK",
+      "components": 2,
+      "message": "no path after 2063 nodes"
+    },
+    {
+      "net": "SPI_SCK_MCU",
+      "components": 2,
+      "message": "no path after 128 nodes"
+    },
+    {
+      "net": "SPI_MISO_MCU",
+      "components": 2,
+      "message": "no path after 105 nodes"
+    },
+    {
+      "net": "GPIO_PC6",
+      "components": 2,
+      "message": "no path after 191 nodes"
+    },
+    {
+      "net": "GPIO_PE13",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "GPIO_PE11",
+      "components": 2,
+      "message": "no path after 118 nodes"
+    }
+  ],
+  "wires": 862,
+  "vias": 209,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/revc-native-critical-deduplicated-routed/route.ses",
+    "analysis": "output/revc-native-critical-deduplicated-routed/analysis/report.json",
+    "destination": "output/revc-deduplicated-local-close/route.ses",
+    "negotiate": false,
+    "pitch": 0.05,
+    "net": [],
+    "drop_normal_net": [],
+    "drop_net": [],
+    "iterations": 20,
+    "ripup_scope": "object",
+    "protect_repairs": true,
+    "release_seed_signals": false,
+    "native_rules_state": "reports/revc-completion-fanout-state.json"
+  },
+  "sourceHashes": {
+    "output/revc-native-critical-deduplicated-routed/route.ses": "45082dc7a42f535e53045880e202a3540c0c432afd6cc9326ec6318185b56a11",
+    "output/revc-native-critical-deduplicated-routed/analysis/report.json": "48b22bdb37b515e04daf7c8a8154bef988a7cb2e45414ab3d2b3f2d0cab8a4c1",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "781c900175f2a85c95a888e0ffbc0634283634df62677d52d3d42754f95cd1f6",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/board-geometry.json": "a6190e130266572054ff25608a985d975ba1705d9b3a52a109ba7ffa8e9d1838",
+    "design/revc-power-pours.json": "f71f9b948408f3273aa8f5405534a34b3f03813326bbdef1bd7912d5fdf557d6",
+    "reports/revc-completion-fanout-state.json": "606232ebb38545ac81cd1b9f7d8091fc6be52debb9cd09a13714f74fa09a509f",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "9beda31dac69e0e356bc34c8cac6a46579bc360a42e49268a4f758ae96532eed"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "940dac0fad60e8dbd12b7d323aae974ea33a08f0fc3ffcdb163e02ed196bfb1e"
+}

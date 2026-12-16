@@ -1,0 +1,84 @@
+{
+  "passed": false,
+  "session": "output/revc-routing-native-completion/route.ses",
+  "viaCount": 155,
+  "issues": [
+    {
+      "check": "via_to_smd_clearance",
+      "via": 28,
+      "net": "GND",
+      "pad": "U7.2",
+      "copperToPadMm": 0.0288,
+      "holeToPadMm": 0.1812
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 59,
+      "net": "+3V3",
+      "pad": "U1.75",
+      "copperToPadMm": 0.01016,
+      "holeToPadMm": 0.16256
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 61,
+      "net": "+3V3",
+      "pad": "C3.1",
+      "copperToPadMm": 0.02539,
+      "holeToPadMm": 0.17779
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 64,
+      "net": "+3V3",
+      "pad": "J1.1",
+      "copperToPadMm": 0.01876,
+      "holeToPadMm": 0.17116
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 76,
+      "net": "+5V_DUT",
+      "pad": "U7.6",
+      "copperToPadMm": 0.00569,
+      "holeToPadMm": 0.15809
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 86,
+      "net": "SYS_EN",
+      "pad": "R16.1",
+      "copperToPadMm": 0.01459,
+      "holeToPadMm": 0.16699
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 113,
+      "net": "UART_CTS_MCU",
+      "pad": "R36.1",
+      "copperToPadMm": 0.01779,
+      "holeToPadMm": 0.17019
+    },
+    {
+      "check": "via_to_smd_clearance",
+      "via": 154,
+      "net": "PWR_LED_A",
+      "pad": "R40.2",
+      "copperToPadMm": 0.00865,
+      "holeToPadMm": 0.16105
+    }
+  ],
+  "minimumClearance": {
+    "via": 76,
+    "net": "+5V_DUT",
+    "pad": "U7.6",
+    "copperToPadMm": 0.00569,
+    "holeToPadMm": 0.15809
+  },
+  "drillMapping": "via0 requires 24mil copper / 12mil drill; actual native imported dimensions remain mandatory",
+  "sourceHashes": {
+    "output/revc-routing-native-completion/route.ses": "845c5d3bf244f034dcb2efa06cc1fb69f3ee0506958449b2d5ae3f77434cf7e6",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37"
+  }
+}

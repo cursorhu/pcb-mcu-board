@@ -1,0 +1,21 @@
+JNTRST 3 ok
+{"net": "JNTRST", "sourcePins": ["R6.1"], "targetPins": ["J12.29", "U1.91"], "reachable": {"BottomLayer": {"count": 5294, "boundsMm": [-10.449999999999815, -7.899999999999842, -5.849999999999749, -1.199999999999747], "viaSites": 0}}}
+JNTRST 2 no path after 5294 nodes
+UART_RX_MCU 2 ok
+BOOT0 4 ok
+BOOT0 3 ok
+BOOT0 2 ok
+{"net": "SWO_JTDO", "sourcePins": ["U1.90"], "targetPins": ["J1.6"], "reachable": {"TopLayer": {"count": 4336, "boundsMm": [-11.849999999999834, -10.999999999999886, -3.599999999999717, -5.64999999999981], "viaSites": 0}}}
+SWO_JTDO 2 no path after 4336 nodes
+UART_RTS_MCU 2 ok
+{"net": "UART_CTS_MCU", "sourcePins": ["U1.85"], "targetPins": ["R36.1"], "reachable": {"TopLayer": {"count": 399, "boundsMm": [-7.29999999999977, -7.099999999999831, -5.499999999999744, -4.699999999999797], "viaSites": 0}}}
+UART_CTS_MCU 2 no path after 399 nodes
+{"net": "UART_TX_MCU", "sourcePins": ["R33.1"], "targetPins": ["U1.87"], "reachable": {"TopLayer": {"count": 5666, "boundsMm": [-17.599999999999916, -7.599999999999838, -7.849999999999778, -0.8499999999997421], "viaSites": 0}}}
+UART_TX_MCU 2 no path after 5666 nodes
+{"net": "SPI_CS1_MCU", "sourcePins": ["R32.1"], "targetPins": ["U1.92"], "reachable": {"TopLayer": {"count": 5736, "boundsMm": [-17.599999999999916, -7.599999999999838, -7.849999999999778, -0.8499999999997421], "viaSites": 0}}}
+SPI_CS1_MCU 2 no path after 5736 nodes
+{"net": "GPIO_PB7", "sourcePins": ["U1.94"], "targetPins": ["J12.8"], "reachable": {"TopLayer": {"count": 1946, "boundsMm": [-7.049999999999766, -9.499999999999865, -2.8499999999997065, -7.649999999999839], "viaSites": 0}}}
+GPIO_PB7 2 no path after 1946 nodes
+GPIO_PB6 2 ok
+{"net": "GPIO_PD7", "sourcePins": ["U1.89"], "targetPins": ["J12.3"], "reachable": {"TopLayer": {"count": 2516, "boundsMm": [-7.049999999999766, -9.499999999999865, -3.599999999999717, -5.64999999999981], "viaSites": 0}, "Inner2": {"count": 2707, "boundsMm": [-10.999999999999822, -11.849999999999898, -4.899999999999736, -4.24999999999979], "viaSites": 0}, "BottomLayer": {"count": 5487, "boundsMm": [-10.449999999999815, -7.899999999999842, -3.0499999999997094, -1.199999999999747], "viaSites": 0}}}
+GPIO_PD7 2 no path after 10710 nodes

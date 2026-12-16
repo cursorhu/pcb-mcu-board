@@ -1,0 +1,15 @@
+[
+  {
+    "id": "revc-header-2x15",
+    "manufacturer": "Kinghelm",
+    "mpn": "KH-2.54PH180-2X15P-L11.5",
+    "url": "https://item.szlcsc.com/datasheet/KH-2.54PH180-2X15P-L11.5/20923494.html",
+    "catalog_page": true,
+    "retrieved_at": "2026-12-11T03:25:32.493923+00:00",
+    "document_url": "https://atta.szlcsc.com/upload/public/pdf/source/20231207/CD8E45718D2215605C7F6D6EC485BCEC.pdf",
+    "status": "downloaded-and-pdf-validated",
+    "path": "docs/evidence/revc-header-2x15.pdf",
+    "sha256": "a992d9e4b08cef57d87df61f7e4a690ac6a68811e81ca30ed175955e6b71d13a",
+    "bytes": 189524
+  }
+]

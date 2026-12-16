@@ -1,0 +1,180 @@
+{
+  "passed": false,
+  "session": "output/g431-targeted-completion/01-GPIO_PC6/route.ses",
+  "wires": 704,
+  "vias": 210,
+  "issueCounts": {
+    "foreign_copper_clearance": 11
+  },
+  "issues": [
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 601,
+      "secondKind": "wire",
+      "second": 645,
+      "net": "USB_DM",
+      "otherNet": "VBUS_USB",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 601,
+      "secondKind": "via",
+      "second": 135,
+      "net": "USB_DM",
+      "otherNet": "MCU_CON_RX",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.059016,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 602,
+      "secondKind": "wire",
+      "second": 645,
+      "net": "USB_DM",
+      "otherNet": "VBUS_USB",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 602,
+      "secondKind": "via",
+      "second": 135,
+      "net": "USB_DM",
+      "otherNet": "MCU_CON_RX",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 604,
+      "secondKind": "wire",
+      "second": 645,
+      "net": "USB_DM",
+      "otherNet": "VBUS_USB",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 624,
+      "secondKind": "wire",
+      "second": 645,
+      "net": "USB_DP",
+      "otherNet": "VBUS_USB",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.065888,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 625,
+      "secondKind": "wire",
+      "second": 645,
+      "net": "USB_DP",
+      "otherNet": "VBUS_USB",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 631,
+      "secondKind": "wire",
+      "second": 645,
+      "net": "USB_DP",
+      "otherNet": "VBUS_USB",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 645,
+      "secondKind": "via",
+      "second": 189,
+      "net": "VBUS_USB",
+      "otherNet": "USB_DP",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 645,
+      "secondKind": "via",
+      "second": 190,
+      "net": "VBUS_USB",
+      "otherNet": "USB_DP",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "via",
+      "first": 135,
+      "secondKind": "via",
+      "second": 187,
+      "net": "MCU_CON_RX",
+      "otherNet": "USB_DM",
+      "layers": [
+        1,
+        2,
+        15,
+        16
+      ],
+      "actualMm": 0.035762,
+      "requiredMm": 0.1524
+    }
+  ],
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/g431-targeted-completion/01-GPIO_PC6/route.ses": "f5c50a967e901152449193c565d60d6274a9c3a80abb69a454eb1390b6805ea1",
+    "reports/revc-board-model.json": "69c29878f55fdd6aa253c9a56d43f3b05ac5106b0ba7364a59c93196340aa2e6",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "815a0c5ea6220d92ee5b48dd5a16762bbd2a1f7d62a5c1bb418001fa72a52060",
+    "reports/g431-matched-native-state.json": "833945fe555119238af2cbe9a73a75bde0236266cd8943ac74bfb8c7c25b9195",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "6dbce950085865c253b38ed6f90ef9ace628700894dec4ac7a5a1fc9ac36aec2"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "allowNets": [
+    "GND",
+    "VBUS_USB",
+    "+5V_DUT"
+  ]
+}

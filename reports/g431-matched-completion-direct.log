@@ -1,0 +1,14 @@
+VBUS_USB 4 no path after 612 nodes
+USB_CC1 2 no path after 142 nodes
+USB_ACTIVE 3 no path after 1617 nodes
+USB_VBUS_SENSE 3 no path after 1745 nodes
+USB_RST_N 2 no path after 1617 nodes
+MCU_CON_TX 2 no path after 5783 nodes
+SPI_CS1_MCU 2 no path after 1876 nodes
+UART_TX_MCU 2 no path after 594 nodes
+CAN_RX 2 no path after 160 nodes
+GPIO_PB14 2 no path after 3612 nodes
+GPIO_PC6 2 no path after 619 nodes
+GPIO_PC7 2 no path after 110 nodes
+GPIO_PD7 2 no path after 1725 nodes
+GPIO_PB6 2 no path after 1879 nodes

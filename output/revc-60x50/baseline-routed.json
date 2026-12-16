@@ -1,0 +1,95 @@
+{
+  "results": [
+    {
+      "net": "USB_ACTIVE",
+      "components": 2,
+      "message": "no path after 3850 nodes"
+    },
+    {
+      "net": "USB_RST_N",
+      "components": 2,
+      "message": "no path after 190 nodes"
+    },
+    {
+      "net": "SPI_CS1_MCU",
+      "components": 2,
+      "message": "no path after 3455 nodes"
+    },
+    {
+      "net": "UART_TX_MCU",
+      "components": 2,
+      "message": "no path after 1267 nodes"
+    },
+    {
+      "net": "MCU_CON_RX",
+      "components": 2,
+      "message": "no path after 430 nodes"
+    },
+    {
+      "net": "GPIO_PC6",
+      "components": 2,
+      "message": "no path after 1429 nodes"
+    },
+    {
+      "net": "GPIO_PC7",
+      "components": 2,
+      "message": "no path after 243 nodes"
+    },
+    {
+      "net": "GPIO_PD7",
+      "components": 2,
+      "message": "no path after 2960 nodes"
+    }
+  ],
+  "wires": 1932,
+  "vias": 235,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/revc-60x50/baseline.ses",
+    "analysis": "output/revc-60x50/baseline-opens.json",
+    "destination": "output/revc-60x50/baseline-routed.ses",
+    "negotiate": false,
+    "pitch": 0.035,
+    "net": [],
+    "drop_normal_net": [],
+    "drop_net": [],
+    "iterations": 55,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": false,
+    "move_net": [],
+    "lock_net": [],
+    "reserve_vias": false,
+    "native_rules_state": "output/revc-final-closure/native-cli/desktop-2026-12-16/final-state.json",
+    "power_spec": "design/g431-power-pours.json",
+    "try_all_clusters": true,
+    "diagnostics": true,
+    "model": "output/revc-final-closure/native-cli/desktop-2026-12-16/model.json",
+    "ground_backbone": false,
+    "ground_pours": null,
+    "prune_orphans": false,
+    "signal_width_mm": 0.1524,
+    "grid_engine": "output/g431-joint-CFO0ma/grid.so",
+    "via_cost_mm": 1.25,
+    "move_window": null,
+    "connect_nearest": false,
+    "congestion_memory": false,
+    "transactional": false,
+    "repair_depth": 0
+  },
+  "sourceHashes": {
+    "output/revc-60x50/baseline.ses": "00299f09ed1b4208aa22075e1b31fda5b682f5df17d9e49656ba236f3c75f547",
+    "output/revc-60x50/baseline-opens.json": "1058aac2e11d1f2f7d2504b8d8e210468eb8c50914e69b4c57b175110c4ee698",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/revc-final-closure/complete-joint.py": "45936864f75a31c9318a16e02ec37bca2ee507e47920815df774b71750926d57",
+    "/home/iauser/Documents/kane/pcb-mcu-board/output/revc-final-closure/pcb_drill_geometry.py": "b20a067ef0869ea49daa29769ad3d405bcfb1a86c8775963da9c1ad3c7735d36",
+    "output/revc-final-closure/native-cli/desktop-2026-12-16/model.json": "4bfd018312fccfb7eaae4639c03a44bde89a5f17b1a8552490fb7b93d096691a",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "output/revc-final-closure/native-cli/desktop-2026-12-16/final-state.json": "5791c21d15bc0d5972d0a520da83a4f2b944a5962c93340720ab928261ba2af4",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "9856418e91767c0eab9a32bff6e5ed6ede078e01eb0f9fc3b231501a904b9f34"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "461a94097c626b08a2daa4e11a7e3c74c4dbf9fb137215d84fb7e80b55b4821f"
+}

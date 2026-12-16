@@ -1,0 +1,79 @@
+{
+  "passed": false,
+  "session": "output/revc-signal-first-local/route.ses",
+  "wires": 821,
+  "vias": 210,
+  "issueCounts": {
+    "track_width": 8
+  },
+  "issues": [
+    {
+      "check": "track_width",
+      "wire": 269,
+      "net": "VREF_3V3",
+      "actualMm": 0.15239999999999998,
+      "requiredMm": 0.2032
+    },
+    {
+      "check": "track_width",
+      "wire": 422,
+      "net": "LIN_PULLUP",
+      "actualMm": 0.15239999999999998,
+      "requiredMm": 0.254
+    },
+    {
+      "check": "track_width",
+      "wire": 423,
+      "net": "LIN_PULLUP",
+      "actualMm": 0.15239999999999998,
+      "requiredMm": 0.254
+    },
+    {
+      "check": "track_width",
+      "wire": 424,
+      "net": "LIN_PULLUP",
+      "actualMm": 0.15239999999999998,
+      "requiredMm": 0.254
+    },
+    {
+      "check": "track_width",
+      "wire": 425,
+      "net": "LIN_PULLUP",
+      "actualMm": 0.15239999999999998,
+      "requiredMm": 0.254
+    },
+    {
+      "check": "track_width",
+      "wire": 495,
+      "net": "CAN_TERM",
+      "actualMm": 0.15239999999999998,
+      "requiredMm": 0.254
+    },
+    {
+      "check": "track_width",
+      "wire": 496,
+      "net": "CAN_TERM",
+      "actualMm": 0.15239999999999998,
+      "requiredMm": 0.254
+    },
+    {
+      "check": "track_width",
+      "wire": 497,
+      "net": "CAN_TERM",
+      "actualMm": 0.15239999999999998,
+      "requiredMm": 0.254
+    }
+  ],
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/revc-signal-first-local/route.ses": "5ecbd5067de6fb4691b9809b126ea6279729cabb62b017ed6445cf3a22d83259",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "a6190e130266572054ff25608a985d975ba1705d9b3a52a109ba7ffa8e9d1838",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "73695f9354b5bda291578ecd1c5aa2e455f583cc317ab85c7b8aaea6491a3bb5",
+    "reports/revc-native-width-fixed-state.json": "aeaad4ac663d402575c81fb88d292b79110e343e69faa4e8eca9d50f37f644a5",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "835be5cc03f038ca72e8f7706f80acb9edcd360ffae40260d8ea98ccf2477d14"
+  }
+}

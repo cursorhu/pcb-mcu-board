@@ -1,0 +1,156 @@
+{
+  "unconnectedRecordCount": 16,
+  "nets": {
+    "USB_ACTIVE": [
+      {
+        "reference": "U2.11",
+        "type": "SMD Pad",
+        "positionMil": {
+          "x": -372.0472,
+          "y": 277.55901102362196
+        }
+      },
+      {
+        "reference": "R14.1",
+        "type": "SMD Pad",
+        "positionMil": {
+          "x": -226.378,
+          "y": 432.9385
+        }
+      }
+    ],
+    "USB_RST_N": [
+      {
+        "reference": "U2.9",
+        "type": "SMD Pad",
+        "positionMil": {
+          "x": -411.4171999999999,
+          "y": 277.55901102362196
+        }
+      },
+      {
+        "reference": "R13.2",
+        "type": "SMD Pad",
+        "positionMil": {
+          "x": -304.98569999999995,
+          "y": 507.874
+        }
+      }
+    ],
+    "SPI_CS1_MCU": [
+      {
+        "reference": "R32.1",
+        "type": "SMD Pad",
+        "positionMil": {
+          "x": -480.31499999999994,
+          "y": -157.6128
+        }
+      },
+      {
+        "reference": "U1.92",
+        "type": "SMD Pad",
+        "positionMil": {
+          "x": -160.07349686022735,
+          "y": -310.79877276148477
+        }
+      }
+    ],
+    "UART_TX_MCU": [
+      {
+        "reference": "R33.1",
+        "type": "SMD Pad",
+        "positionMil": {
+          "x": -551.1811000000001,
+          "y": -167.45530000000002
+        }
+      },
+      {
+        "reference": "U1.87",
+        "type": "SMD Pad",
+        "positionMil": {
+          "x": -229.67401733241923,
+          "y": -241.19825228929298
+        }
+      }
+    ],
+    "MCU_CON_RX": [
+      {
+        "reference": "U4.6",
+        "type": "SMD Pad",
+        "positionMil": {
+          "x": -438.9302,
+          "y": 386.8162999999999
+        }
+      },
+      {
+        "reference": "U1.71",
+        "type": "SMD Pad",
+        "positionMil": {
+          "x": -327.1062607121135,
+          "y": 65.02580890959861
+        }
+      }
+    ],
+    "GPIO_PC6": [
+      {
+        "reference": "J11.24",
+        "type": "TH Pad",
+        "positionMil": {
+          "x": -400,
+          "y": 601.9685000000001
+        }
+      },
+      {
+        "reference": "U1.65",
+        "type": "SMD Pad",
+        "positionMil": {
+          "x": -243.58987878617043,
+          "y": 148.54219083554173
+        }
+      }
+    ],
+    "GPIO_PC7": [
+      {
+        "reference": "J11.27",
+        "type": "TH Pad",
+        "positionMil": {
+          "x": -600,
+          "y": 701.9685000000002
+        }
+      },
+      {
+        "reference": "U1.66",
+        "type": "SMD Pad",
+        "positionMil": {
+          "x": -257.5128113077335,
+          "y": 134.6192583139786
+        }
+      }
+    ],
+    "GPIO_PD7": [
+      {
+        "reference": "J12.3",
+        "type": "TH Pad",
+        "positionMil": {
+          "x": -600,
+          "y": -701.9685
+        }
+      },
+      {
+        "reference": "U1.89",
+        "type": "SMD Pad",
+        "positionMil": {
+          "x": -201.8352233571048,
+          "y": -269.0370462646073
+        }
+      }
+    ]
+  },
+  "unmapped": [],
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "reports/g431-current-native-state.json": "1a011bed9e47c7ca67f44d10ae3a836b3c1931c91fa7a48974d153f9ebbb480c",
+    "reports/pcb-pad-audit.json": "eb73570c0cc1d87d596e8b3557da11f279bf0cf1f5d7c462d555ed080ed9b296",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/report-g431-open-connections.py": "b8bdc1fbf94ec18dbce11df40a6a082f484af57cb13ef96fd55885164b3500e1"
+  }
+}

@@ -1,0 +1,1 @@
+{"ok":true,"value":{"deletedLines":[{"id":"c06f889b7cd96803","net":"BOOT0"},{"id":"4acb63122e9dadc3","net":"DUT_FAULT_N"},{"id":"ae6aa6a28eb83f1c","net":"DUT_FAULT_N"},{"id":"d6ef56f3154d9517","net":"DUT_FAULT_N"},{"id":"c3e59dc97463aac6","net":"GPIO_PD2"},{"id":"125ec5811fb6a2c1","net":"UART_RX_MCU"}],"deletedVias":[]},"logs":[],"durationMs":869}

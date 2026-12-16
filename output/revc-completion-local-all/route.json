@@ -1,0 +1,196 @@
+{
+  "results": [
+    {
+      "net": "+3V3",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "USB_3V3",
+      "components": 2,
+      "message": "no path after 3293 nodes"
+    },
+    {
+      "net": "JTDI",
+      "components": 2,
+      "message": "no path after 1212 nodes"
+    },
+    {
+      "net": "SWCLK_TCK",
+      "components": 2,
+      "message": "no path after 4110 nodes"
+    },
+    {
+      "net": "SWDIO_TMS",
+      "components": 2,
+      "message": "no path after 3067 nodes"
+    },
+    {
+      "net": "USB_ACTIVE",
+      "components": 2,
+      "message": "no path after 110 nodes"
+    },
+    {
+      "net": "SYS_FAULT_N",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "SYS_FAULT_N",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "DUT_FAULT_N",
+      "components": 2,
+      "message": "no path after 1144 nodes"
+    },
+    {
+      "net": "CAN_STB",
+      "components": 2,
+      "message": "no path after 883168 nodes"
+    },
+    {
+      "net": "SPI_SCK_MCU",
+      "components": 2,
+      "message": "no path after 296 nodes"
+    },
+    {
+      "net": "SPI_MOSI_MCU",
+      "components": 2,
+      "message": "no path after 328 nodes"
+    },
+    {
+      "net": "SPI_MISO",
+      "components": 2,
+      "message": "no path after 125696 nodes"
+    },
+    {
+      "net": "UART_RX",
+      "components": 2,
+      "message": "no path after 1457 nodes"
+    },
+    {
+      "net": "GPIO_PB9",
+      "components": 2,
+      "message": "no path after 1108 nodes"
+    },
+    {
+      "net": "GPIO_PD2",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "CAN_TX",
+      "components": 2,
+      "message": "no path after 1397 nodes"
+    },
+    {
+      "net": "GPIO_PC11",
+      "components": 2,
+      "message": "no path after 169 nodes"
+    },
+    {
+      "net": "GPIO_PC10",
+      "components": 2,
+      "message": "no path after 2066 nodes"
+    },
+    {
+      "net": "GPIO_PA12",
+      "components": 2,
+      "message": "no path after 156 nodes"
+    },
+    {
+      "net": "GPIO_PC7",
+      "components": 2,
+      "message": "no path after 72006 nodes"
+    },
+    {
+      "net": "GPIO_PE13",
+      "components": 2,
+      "message": "no path after 72087 nodes"
+    },
+    {
+      "net": "GPIO_PE12",
+      "components": 2,
+      "message": "no path after 72019 nodes"
+    },
+    {
+      "net": "GPIO_PE11",
+      "components": 2,
+      "message": "no path after 72008 nodes"
+    },
+    {
+      "net": "GPIO_PE9",
+      "components": 2,
+      "message": "no path after 74121 nodes"
+    },
+    {
+      "net": "GPIO_PE8",
+      "components": 2,
+      "message": "no path after 1674 nodes"
+    },
+    {
+      "net": "GPIO_PE7",
+      "components": 2,
+      "message": "no path after 74293 nodes"
+    },
+    {
+      "net": "GPIO_PB0",
+      "components": 2,
+      "message": "no path after 1739 nodes"
+    },
+    {
+      "net": "GPIO_PC5",
+      "components": 2,
+      "message": "no path after 3527 nodes"
+    },
+    {
+      "net": "GPIO_PC4",
+      "components": 2,
+      "message": "no path after 272 nodes"
+    },
+    {
+      "net": "GPIO_PA2",
+      "components": 2,
+      "message": "no path after 220 nodes"
+    },
+    {
+      "net": "GPIO_PC0",
+      "components": 2,
+      "message": "no path after 124 nodes"
+    },
+    {
+      "net": "GPIO_PE4",
+      "components": 2,
+      "message": "no path after 72015 nodes"
+    }
+  ],
+  "wires": 765,
+  "vias": 179,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/revc-completion-local/route.ses",
+    "analysis": "output/revc-completion-local/analysis/report.json",
+    "destination": "output/revc-completion-local-all/route.ses",
+    "negotiate": false,
+    "pitch": 0.05,
+    "net": [],
+    "iterations": 55,
+    "ripup_scope": "object",
+    "protect_repairs": false
+  },
+  "sourceHashes": {
+    "output/revc-completion-local/route.ses": "9e13a3baca3283a3b613daf11abe6e8521f249e20bc213e9713bad78b139d5cf",
+    "output/revc-completion-local/analysis/report.json": "30f0baba9d4287bdf059241806c680342e3e3d23dd484fd18888a74fa27d088a",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "132486331fd7a5fa06131e30fb6ef12c3227db883ac3b902c46f93ea57664169",
+    "reports/revc-board-model.json": "1be2dede5efae67e23429783e158d8e5c0d57194d90d42e52f4396f93131e6ea",
+    "design/board-geometry.json": "a6190e130266572054ff25608a985d975ba1705d9b3a52a109ba7ffa8e9d1838",
+    "design/revc-power-pours.json": "f71f9b948408f3273aa8f5405534a34b3f03813326bbdef1bd7912d5fdf557d6",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "df83f64b112819767197536800a68f814cef4299da8a8829c409da3b14f4a32b"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "06f2519f143305dc148b28bc53dd93f10d2427311b4db95bfbefe99d95e15c63"
+}

@@ -1,0 +1,18 @@
+{
+  "programmaticChecksPassed": false,
+  "counts": {
+    "tracks": 3111,
+    "vias": 218,
+    "pours": 4
+  },
+  "nativeDrcCounts": {
+    "Safe Spacing": 13,
+    "Other Spacing": 1,
+    "Track Error": 14,
+    "No Connection": 29
+  },
+  "issues": [
+    "native_drc_zero",
+    "via_copper_clear_of_smd_pads"
+  ]
+}

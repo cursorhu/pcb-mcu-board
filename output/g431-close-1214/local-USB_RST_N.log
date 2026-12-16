@@ -1,0 +1,2 @@
+{"net": "USB_RST_N", "sourcePins": ["U2.9"], "targetPins": ["R13.2"], "reachable": {"TopLayer": {"count": 3481, "boundsMm": [-10.85999999999995, 3.650000000000091, -6.764999999999933, 7.570000000000107], "viaSites": 0}}}
+USB_RST_N 2 no path after 3481 nodes

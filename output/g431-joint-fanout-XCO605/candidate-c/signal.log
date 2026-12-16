@@ -1,0 +1,23 @@
+USB_RST_N 2 ok
+USB_VBUS_SENSE 3 ok
+USB_VBUS_SENSE 2 ok
+{"net": "USB_ACTIVE", "sourcePins": ["U2.11"], "targetPins": ["JP1.1", "R14.1"], "reachable": {"TopLayer": {"count": 314, "boundsMm": [-10.049999999999809, 5.350000000000346, -8.849999999999792, 7.500000000000377], "viaSites": 0}}}
+USB_ACTIVE 2 no path after 314 nodes
+VBUS_USB 4 ok
+{"net": "VBUS_USB", "sourcePins": ["R11.1"], "targetPins": ["C13.1", "C14.1", "C18.1", "J3.B4A9", "J3.A4B9", "U2.7", "U3.5"], "reachable": {"TopLayer": {"count": 1262, "boundsMm": [-9.099999999999795, 2.900000000000311, -6.849999999999763, 7.500000000000377], "viaSites": 0}}}
+VBUS_USB 3 ok
+{"net": "VBUS_USB", "sourcePins": ["R11.1"], "targetPins": ["C13.1", "C14.1", "C18.1", "J3.B4A9", "J3.A4B9", "U2.7", "U3.5", "U5.1"], "reachable": {"TopLayer": {"count": 1262, "boundsMm": [-9.099999999999795, 2.900000000000311, -6.849999999999763, 7.500000000000377], "viaSites": 0}}}
+VBUS_USB 2 no path after 1262 nodes
+{"net": "USB_3V3", "sourcePins": ["U2.6"], "targetPins": [], "reachable": {"TopLayer": {"count": 558, "boundsMm": [-14.499999999999872, 7.500000000000377, -11.399999999999828, 8.600000000000392], "viaSites": 0}}}
+{"net": "USB_3V3", "sourcePins": ["R13.1"], "targetPins": [], "reachable": {"TopLayer": {"count": 1189, "boundsMm": [-11.449999999999829, 2.3000000000003027, -7.99999999999978, 4.700000000000337], "viaSites": 0}}}
+USB_3V3 5 ok
+{"net": "USB_3V3", "sourcePins": ["U2.6"], "targetPins": ["C15.1"], "reachable": {"TopLayer": {"count": 558, "boundsMm": [-14.499999999999872, 7.500000000000377, -11.399999999999828, 8.600000000000392], "viaSites": 0}}}
+{"net": "USB_3V3", "sourcePins": ["R13.1"], "targetPins": ["C15.1"], "reachable": {"TopLayer": {"count": 1189, "boundsMm": [-11.449999999999829, 2.3000000000003027, -7.99999999999978, 4.700000000000337], "viaSites": 0}}}
+USB_3V3 4 ok
+{"net": "USB_3V3", "sourcePins": ["U2.6"], "targetPins": ["C15.1", "C16.1"], "reachable": {"TopLayer": {"count": 558, "boundsMm": [-14.499999999999872, 7.500000000000377, -11.399999999999828, 8.600000000000392], "viaSites": 0}}}
+{"net": "USB_3V3", "sourcePins": ["R13.1"], "targetPins": ["C15.1", "C16.1"], "reachable": {"TopLayer": {"count": 1189, "boundsMm": [-11.449999999999829, 2.3000000000003027, -7.99999999999978, 4.700000000000337], "viaSites": 0}}}
+USB_3V3 3 no path after 1189 nodes
+{"net": "MCU_CON_TX", "sourcePins": ["U1.70"], "targetPins": ["U4.5"], "reachable": {"TopLayer": {"count": 740, "boundsMm": [-9.149999999999796, 1.0000000000002842, -6.349999999999756, 4.700000000000337], "viaSites": 0}}}
+MCU_CON_TX 3 ok
+{"net": "MCU_CON_TX", "sourcePins": ["U1.70"], "targetPins": ["R15.1", "U4.5"], "reachable": {"TopLayer": {"count": 740, "boundsMm": [-9.149999999999796, 1.0000000000002842, -6.349999999999756, 4.700000000000337], "viaSites": 0}}}
+MCU_CON_TX 2 no path after 740 nodes

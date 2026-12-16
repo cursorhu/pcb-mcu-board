@@ -1,0 +1,9 @@
+BOOT0 3 ok
+SPI_CS1_MCU 2 ok
+GPIO_PD7 2 ok
+{"net": "GPIO_PB9", "sourcePins": ["U1.96"], "targetPins": ["J12.7"], "reachable": {"TopLayer": {"count": 35177, "boundsMm": [-9.049999999999724, -14.999999999999893, 6.25000000000049, 7.550000000000427], "viaSites": 2351}, "Inner2": {"count": 20761, "boundsMm": [-7.949999999999708, -8.199999999999797, 2.600000000000442, 5.950000000000404], "viaSites": 2351}, "BottomLayer": {"count": 30728, "boundsMm": [-8.599999999999717, -10.099999999999824, 4.60000000000047, 8.300000000000438], "viaSites": 2351}}}
+GPIO_PB9 2 no path after 86666 nodes
+{"net": "GPIO_PE1", "sourcePins": ["U1.98"], "targetPins": ["J12.9"], "reachable": {"TopLayer": {"count": 270, "boundsMm": [-2.399999999999629, -10.699999999999832, -0.9499999999996085, -8.599999999999802], "viaSites": 0}}}
+GPIO_PE1 2 no path after 270 nodes
+{"net": "GPIO_PE0", "sourcePins": ["U1.97"], "targetPins": ["J12.10"], "reachable": {"TopLayer": {"count": 272, "boundsMm": [-2.8499999999996355, -10.149999999999824, -0.9499999999996085, -8.599999999999802], "viaSites": 0}}}
+GPIO_PE0 2 no path after 272 nodes

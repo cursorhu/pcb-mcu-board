@@ -1,0 +1,27 @@
+{
+  "unit": "mil",
+  "origin": "board_center",
+  "status": "applied_to_native_pcb",
+  "clearanceScreenMil": 30,
+  "moves": [
+    {
+      "ref": "J11",
+      "x": -988,
+      "y": 155,
+      "rot": 0
+    },
+    {
+      "ref": "J12",
+      "x": -838,
+      "y": -695,
+      "rot": 180
+    },
+    {
+      "ref": "J13",
+      "x": 662,
+      "y": -745,
+      "rot": 0
+    }
+  ],
+  "nativeReceipt": "reports/pcb-gpio-placement-applied.json"
+}

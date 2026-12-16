@@ -1,0 +1,29 @@
+2026-12-11 15:43:59.569 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-11 15:43:59.570 INFO   Hardware: 24 CPU cores, 32742 MB RAM
+2026-12-11 15:43:59.827 INFO   [17995A\749545] Loading board file 'route.dsn'...
+2026-12-11 15:43:59.983 INFO   Auto-detected differential pair: USB (USB_DP, USB_DM)
+2026-12-11 15:43:59.984 INFO   [17995A\749545] Job '17995A\749545' started at 2026-12-11T07:43:59.984181274Z.
+2026-12-11 15:44:00.035 WARN   Design Warning: Board has 432 pre-existing clearance violation(s) in the loaded design (before routing):
+  - 144 unfixable violation(s) (cannot be resolved by Freerouting):
+      * 144 fixed trace/via clearance violations (first 5 shown):
+          - FixedVia#1839 [net CAN_RX] <-> ObstacleArea#1041
+          - FixedVia#1839 [net CAN_RX] <-> ObstacleArea#1042
+          - FixedVia#1839 [net CAN_RX] <-> ObstacleArea#1043
+          - FixedVia#1836 [net GPIO_PB1] <-> ObstacleArea#1026
+          - FixedVia#1836 [net GPIO_PB1] <-> ObstacleArea#1027
+          ... and 139 more
+  - 288 potentially fixable violation(s) (involving unfixed traces/vias, first 5 shown):
+      - Via#2488 [net PWR_LED_A] <-> ObstacleArea#1098
+      - Via#2488 [net PWR_LED_A] <-> ObstacleArea#1099
+      - Via#2488 [net PWR_LED_A] <-> ObstacleArea#1100
+      - Via#2487 [net CP_TX] <-> ObstacleArea#918
+      - Via#2487 [net CP_TX] <-> ObstacleArea#919
+      ... and 283 more
+Notice: Freerouting does not modify component placement, board outlines, or fixed items.
+Resolving these 144 unfixable violation(s) is the responsibility of the board author in their EDA tool (e.g. KiCad).
+2026-12-11 15:44:00.045 INFO   [17995A\749545] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-11 15:44:00.125 INFO   [17995A\749545] Auto-routing stage started on board '42110266b24cda558c82a014e40b138e' with baseline score 768.44 for 52 unrouted items.
+2026-12-11 15:44:05.882 INFO   [17995A\749545] Auto-routing pass #1 on board '42110266b24cda558c82a014e40b138e' was completed in 5.71 seconds with score 770.45 (52 unrouted and 366 violations).
+2026-12-11 15:44:14.092 INFO   [17995A\749545] Auto-routing pass #2 on board '66cc80a84e307b5f6d44e4f7d7eea0d7' was completed in 8.16 seconds with score 771.06 (52 unrouted and 345 violations).
+2026-12-11 15:44:26.704 INFO   [17995A\749545] Auto-routing pass #3 on board '986ed1b2c3ebfde678af53b484136694' was completed in 12.56 seconds with score 771.31 (52 unrouted and 339 violations).
+2026-12-11 15:44:47.375 INFO   [17995A\749545] Auto-routing pass #4 on board 'e3cb611b5ea9a74e68175ee5d263e97f' was completed in 20.62 seconds with score 784.24 (49 unrouted and 336 violations).

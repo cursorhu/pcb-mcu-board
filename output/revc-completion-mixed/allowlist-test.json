@@ -1,0 +1,22 @@
+{
+  "source": "output/revc-completion-mixed/base.dsn",
+  "sourceSha256": "f54d36a2507a99a2792b22d81430e2b461fd2e181e42e2fd33ab443007319e6f",
+  "destination": "output/revc-completion-mixed/allowlist-test.dsn",
+  "sha256": "24cb4ee71b733ae41a85af606c193fda5ed76d7b8e2a4bca9229c4d3fc9273ee",
+  "inner1": "continuous GND",
+  "inner2": "power routing with native GND pour clearance after import",
+  "inner2AllowedNets": [
+    "+3V3",
+    "+5V_DUT",
+    "+5V_SYS",
+    "CAN_RX",
+    "LIN_12V_IN",
+    "LIN_VSUP",
+    "VBUS_USB"
+  ],
+  "allowlistPath": "design/revc-inner2-routing-allowlist.json",
+  "allowlistSha256": "08c703918fbc1a8cd72a0d06fe6fc94ff588a6a3cce335e84b6a8e6a1c88ff07",
+  "restrictedClasses": 128,
+  "status": "routing_candidate_requires_native_and_return_path_verification",
+  "validatedLayerRestrictions": 128
+}

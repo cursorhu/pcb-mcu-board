@@ -1,0 +1,12 @@
+{
+  "allowNets": [
+    "+3V3",
+    "CP_RX",
+    "CP_TX",
+    "GND",
+    "GPIO_PC10",
+    "GPIO_PC11",
+    "SYS_FAULT_N",
+    "USB_ACTIVE"
+  ]
+}

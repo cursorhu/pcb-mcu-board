@@ -1,0 +1,73 @@
+{
+  "results": [
+    {
+      "net": "+3V3",
+      "components": 5,
+      "message": "ok"
+    },
+    {
+      "net": "+3V3",
+      "components": 4,
+      "message": "ok"
+    },
+    {
+      "net": "+3V3",
+      "components": 3,
+      "message": "ok"
+    },
+    {
+      "net": "+3V3",
+      "components": 2,
+      "message": "ok"
+    },
+    {
+      "net": "I2C_SCL",
+      "components": 3,
+      "message": "no path after 140 nodes"
+    }
+  ],
+  "wires": 1694,
+  "vias": 214,
+  "pendingNets": [],
+  "ripCounts": {},
+  "options": {
+    "session": "output/g431-joint-CFO0ma/joint-e/seed.ses",
+    "analysis": "output/g431-close-1214/analysis/report.json",
+    "destination": "output/g431-joint-CFO0ma/repair-protection-test.ses",
+    "negotiate": true,
+    "pitch": 0.07,
+    "net": [
+      "+3V3",
+      "I2C_SCL"
+    ],
+    "drop_normal_net": [],
+    "drop_net": [],
+    "iterations": 2,
+    "ripup_scope": "object",
+    "protect_repairs": false,
+    "release_seed_signals": false,
+    "move_net": [],
+    "native_rules_state": "output/g431-fanout-rebuild-fEIyvL/usb17/native-ground-state.json",
+    "power_spec": "design/g431-power-pours.json",
+    "try_all_clusters": true,
+    "diagnostics": false,
+    "model": "output/g431-joint-CFO0ma/joint-e/model.json",
+    "ground_backbone": false,
+    "prune_orphans": false,
+    "signal_width_mm": 0.1397
+  },
+  "sourceHashes": {
+    "output/g431-joint-CFO0ma/joint-e/seed.ses": "0761efe6767aaccfc9c3cc42b1f724a2540c796bda432d087f6be77834ce97b0",
+    "output/g431-close-1214/analysis/report.json": "0ae46c4b9e1464300ed4d27e735adfe2cc8084d2f359f68ee7b0c59d8f89c1ba",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/complete-revc-session.py": "e17a6cabcc4be0eb4b8353fe32b456af5d1cdddf222e3afb1f4aa3f796805eb8",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/pcb_drill_geometry.py": "b20a067ef0869ea49daa29769ad3d405bcfb1a86c8775963da9c1ad3c7735d36",
+    "output/g431-joint-CFO0ma/joint-e/model.json": "8d3047809248ac54ee4812933072788ace259d67ccdd65c9673a45fda7a6da93",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "design/g431-power-pours.json": "805eec065dcff1414da87c2fcbb74219ffa4bdc8ab326865f04bb55c71f2e9f7",
+    "output/g431-fanout-rebuild-fEIyvL/usb17/native-ground-state.json": "46023447de2337612b0ccecdc4bb24f7c1afddcbc36ae6bbb0a306378da21fbb",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "8c8a850bab536a0dd4f9af9f45c2b4f39fcf3a33306a299a93daa488ce9f5cca"
+  },
+  "nativeImportPerformed": false,
+  "fabricationReleased": false,
+  "sha256": "2de5857131d24822a6db63efe78c9a44cca4011ad8a6c37c587eb91f84ec14bb"
+}

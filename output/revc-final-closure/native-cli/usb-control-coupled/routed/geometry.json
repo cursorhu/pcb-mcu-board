@@ -1,0 +1,275 @@
+{
+  "passed": false,
+  "session": "output/revc-final-closure/native-cli/usb-control-coupled/routed/route.ses",
+  "wires": 2493,
+  "vias": 235,
+  "issueCounts": {
+    "foreign_copper_clearance": 18
+  },
+  "issues": [
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 0,
+      "secondKind": "via",
+      "second": 192,
+      "net": "GND",
+      "otherNet": "SWDIO_TMS",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.102514,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1,
+      "secondKind": "via",
+      "second": 118,
+      "net": "GND",
+      "otherNet": "GPIO_PE1",
+      "layers": [
+        15
+      ],
+      "actualMm": 0.10254,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1,
+      "secondKind": "via",
+      "second": 61,
+      "net": "GND",
+      "otherNet": "BOOT0",
+      "layers": [
+        15
+      ],
+      "actualMm": 0.102605,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 17,
+      "secondKind": "via",
+      "second": 53,
+      "net": "GND",
+      "otherNet": "+3V3",
+      "layers": [
+        15
+      ],
+      "actualMm": 0.104383,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 2256,
+      "secondKind": "pad",
+      "second": "J13.12",
+      "net": "USB_ACTIVE",
+      "otherNet": "I2C_SDA",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.107889,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 2256,
+      "secondKind": "pad",
+      "second": "J13.9",
+      "net": "USB_ACTIVE",
+      "otherNet": "UART_RTS",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.105715,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 2256,
+      "secondKind": "pad",
+      "second": "J13.7",
+      "net": "USB_ACTIVE",
+      "otherNet": "UART_TX",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.107007,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 2256,
+      "secondKind": "pad",
+      "second": "J13.5",
+      "net": "USB_ACTIVE",
+      "otherNet": "SPI_CS1",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.107007,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 2256,
+      "secondKind": "pad",
+      "second": "J13.3",
+      "net": "USB_ACTIVE",
+      "otherNet": "SPI_MISO",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.107007,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 2256,
+      "secondKind": "pad",
+      "second": "J13.1",
+      "net": "USB_ACTIVE",
+      "otherNet": "SPI_SCK",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.107007,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 2257,
+      "secondKind": "pad",
+      "second": "J11.26",
+      "net": "USB_ACTIVE",
+      "otherNet": "GPIO_PC11",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.101783,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 2257,
+      "secondKind": "pad",
+      "second": "J3.4",
+      "net": "USB_ACTIVE",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.104889,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 2257,
+      "secondKind": "pad",
+      "second": "J11.30",
+      "net": "USB_ACTIVE",
+      "otherNet": "GPIO_PA12",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.10385,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 2257,
+      "secondKind": "pad",
+      "second": "J11.28",
+      "net": "USB_ACTIVE",
+      "otherNet": "GPIO_PC10",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.104094,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 2261,
+      "secondKind": "pad",
+      "second": "R14.2",
+      "net": "USB_ACTIVE",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.102802,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 2261,
+      "secondKind": "pad",
+      "second": "R13.2",
+      "net": "USB_ACTIVE",
+      "otherNet": "USB_RST_N",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.104278,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 2368,
+      "secondKind": "pad",
+      "second": "J3.B1A12",
+      "net": "VBUS_USB",
+      "otherNet": "GND",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.102742,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 2368,
+      "secondKind": "via",
+      "second": 214,
+      "net": "VBUS_USB",
+      "otherNet": "USB_CC2",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.106299,
+      "requiredMm": 0.1524
+    }
+  ],
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/revc-final-closure/native-cli/usb-control-coupled/routed/route.ses": "b3746e7b80954521bf39bbdb560bbd91713e2a6061055525477b3db387c982a1",
+    "output/revc-final-closure/native-cli/current/model.json": "7ed9a81564e3bf1cd8402fd99cfd18d0ac7b149e5e99603b59da76cf5eaa8533",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "abdef7855528610b1a518c9eb4be06424485092c1af6996c6a90aa329c026b10",
+    "output/revc-final-closure/native-cli/current/state.json": "163e4d96643b91ebc516b1905bf01d50bf97f5c6d12079da8f7d2d20f5c9e92d",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "62dbdf9698b25010deca3cdc26a9b0b2caa188005a2d5fe1db5944e4a58de08d"
+  }
+}

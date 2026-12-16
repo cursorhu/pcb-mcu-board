@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"segments\": 1190,\n  \"totalMm\": 2016.9,\n  \"perLayerMm\": {\n    \"1\": 1219.1,\n    \"2\": 797.8\n  },\n  \"widthsMil\": {\n    \"6\": 762,\n    \"8\": 49,\n    \"10\": 69,\n    \"16\": 278,\n    \"20\": 2,\n    \"24\": 3,\n    \"5.5\": 27\n  },\n  \"vias\": 191,\n  \"viasByNet\": {\n    \"USB_DM\": 3,\n    \"USB_DP\": 2,\n    \"GND\": 72,\n    \"+3V3\": 14,\n    \"+5V_DUT\": 1,\n    \"BOOT0\": 3,\n    \"CAN_H\": 2,\n    \"CAN_L\": 2,\n    \"CAN_RX\": 4,\n    \"CAN_STB\": 2,\n    \"CAN_TX\": 2,\n    \"CP_RX\": 2,\n    \"CP_TX\": 2,\n    \"DUT_EN\": 3,\n    \"DUT_FAULT_N\": 4,\n    \"GPIO_PC6\": 1,\n    \"GPIO_PC7\": 1,\n    \"GPIO_PC8\": 1,\n    \"GPIO_PC9\": 1,\n    \"I2C_SCL\": 1,\n    \"I2C_SDA\": 4,\n    \"JNTRST\": 2,\n    \"JTDI\": 2,\n    \"LIN_BUS\": 2,\n    \"LIN_EN\": 2,\n    \"LIN_TX\": 3,\n    \"LIN_VSUP\": 4,\n    \"MCU_CON_RX\": 2,\n    \"MCU_CON_TX\": 2,\n    \"NRST\": 4,\n    \"SPI_CS0\": 1,\n    \"SPI_CS0_MCU\": 2,\n    \"SPI_CS1\": 6,\n    \"SPI_MISO\": 1,\n    \"SPI_MOSI\": 1,\n    \"SPI_MOSI_MCU\": 2,\n    \"SYS_EN\": 2,\n    \"SYS_FAULT_N\": 2,\n    \"UART_CTS_MCU\": 2,\n    \"UART_RTS\": 1,\n    \"UART_RTS_MCU\": 2,\n    \"UART_RX\": 1,\n    \"UART_RX_MCU\": 2,\n    \"UART_TX\": 2,\n    \"USB_ACTIVE\": 3,\n    \"USB_CC1\": 2,\n    \"USER_BTN\": 4,\n    \"VBUS_USB\": 5\n  }\n}"
+    }
+  ]
+}

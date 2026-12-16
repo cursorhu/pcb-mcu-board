@@ -1,0 +1,33 @@
+{
+  "revision": "RevC",
+  "scope": "Indoor bench board with existing basic reverse-polarity and ESD protection. User confirmed cost-controlled scope on 2026-12-16.",
+  "requirements": {"additionalActiveInputProtectionRequired": false, "basicLinReversePolarityRequired": true},
+  "ports": {
+    "USB-C": {
+      "workingInputV": [4.75, 5.25],
+      "postEnumerationTotalCurrentMaxMa": 500,
+      "preEnumerationTotalCurrentMaxMa": 100,
+      "bridgeVreginAbsoluteMaxV": 5.8,
+      "seriesOvp": {"status":"outside_requested_scope", "protectedLoads":["U2.7", "U5.1"], "exposedInputs":["J3.A4B9", "J3.B4A9"]},
+      "ccProtection": {"status":"standard_rd_only", "inputs":["J3.A5", "J3.B5"], "resistors":["R9", "R10"]},
+      "dataEsd": {"status":"present_unqualified", "ref":"U3", "groundPin":"U3.2"},
+      "branchOcp": {"status":"present_unqualified", "ref":"U5", "limitResistor":"R17"}
+    },
+    "DUT": {
+      "continuousOutputMa": 100,
+      "branchOcp": {"status":"present_unqualified", "ref":"U7", "limitResistor":"R20"},
+      "reverseFeed": {"status":"unqualified"}
+    },
+    "LIN": {
+      "workingInputV": [9, 16],
+      "inputPin":"J7.4",
+      "protectedOutputPin":"J7.3",
+      "seriesOcp": {"status":"outside_requested_scope"},
+      "reverseBlocking": {"status":"present_unqualified", "ref":"D3"},
+      "supplyTransientClamp": {"status":"present_unqualified", "ref":"D4", "capacitor":"C29"},
+      "busEsd": {"status":"present_unqualified", "ref":"D5"}
+    },
+    "CAN": {"busEsd": {"status":"present_unqualified", "ref":"D2"}}
+  },
+  "qualification": {"basicProtectionSchematicVerified": false, "basicProtectionPcbVerified": false, "systemFaultTestsPassed": false, "systemEsdTestsPassed": false}
+}

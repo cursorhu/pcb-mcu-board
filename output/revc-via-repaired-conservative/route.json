@@ -1,0 +1,149 @@
+{
+  "source": "output/revc-targeted-negotiation-spi-full/route.ses",
+  "sourceSha256": "c30aa91181c10bd10cdb9681afc606658b94675fbce117eb2c8259d4273388cf",
+  "repairs": [
+    {
+      "via": 17,
+      "net": "GND",
+      "status": "shifted",
+      "oldMm": [
+        -10.396524,
+        -6.160987800000001
+      ],
+      "newMm": [
+        -10.4242,
+        -6.1725
+      ],
+      "stubLayers": [
+        "TopLayer"
+      ]
+    },
+    {
+      "via": 19,
+      "net": "GND",
+      "status": "shifted",
+      "oldMm": [
+        -18.6004954,
+        2.1294959999999996
+      ],
+      "newMm": [
+        -18.6005,
+        2.1095
+      ],
+      "stubLayers": [
+        "BottomLayer"
+      ]
+    },
+    {
+      "via": 20,
+      "net": "GND",
+      "status": "shifted",
+      "oldMm": [
+        -15.6145222,
+        1.4611458000000006
+      ],
+      "newMm": [
+        -15.5862,
+        1.4894
+      ],
+      "stubLayers": [
+        "TopLayer"
+      ]
+    },
+    {
+      "via": 21,
+      "net": "GND",
+      "status": "no_legal_shift"
+    },
+    {
+      "via": 27,
+      "net": "GND",
+      "status": "shifted",
+      "oldMm": [
+        3.299156,
+        -6.026317000000001
+      ],
+      "newMm": [
+        3.3192,
+        -6.0263
+      ],
+      "stubLayers": [
+        "BottomLayer"
+      ]
+    },
+    {
+      "via": 28,
+      "net": "GND",
+      "status": "shifted",
+      "oldMm": [
+        1.649502199999997,
+        -11.0424106
+      ],
+      "newMm": [
+        1.6695,
+        -11.0424
+      ],
+      "stubLayers": [
+        "BottomLayer"
+      ]
+    },
+    {
+      "via": 32,
+      "net": "GND",
+      "status": "shifted",
+      "oldMm": [
+        11.3459522,
+        8.481096200000003
+      ],
+      "newMm": [
+        11.3106,
+        8.4457
+      ],
+      "stubLayers": [
+        "TopLayer"
+      ]
+    },
+    {
+      "via": 117,
+      "net": "SYS_ILIM",
+      "status": "no_legal_shift"
+    },
+    {
+      "via": 125,
+      "net": "DUT_FAULT_N",
+      "status": "shifted",
+      "oldMm": [
+        6.925463200000003,
+        -10.1945078
+      ],
+      "newMm": [
+        6.9055,
+        -10.1945
+      ],
+      "stubLayers": [
+        "TopLayer",
+        "BottomLayer"
+      ]
+    },
+    {
+      "via": 187,
+      "net": "PWR_LED_A",
+      "status": "shifted",
+      "oldMm": [
+        18.0833022,
+        12.608291399999999
+      ],
+      "newMm": [
+        18.0833,
+        12.6783
+      ],
+      "stubLayers": [
+        "TopLayer",
+        "BottomLayer"
+      ]
+    }
+  ],
+  "sessionSha256": "d7b43b02f1861d6863ab80f965b868930b64a56e882c49fe22c52c96a4179faa",
+  "nativeImportPerformed": false,
+  "fabricationReleased": false
+}

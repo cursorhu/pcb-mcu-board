@@ -1,0 +1,12 @@
+USB_ACTIVE 3 ok
+USB_ACTIVE 2 ok
+{"net": "USB_VBUS_SENSE", "sourcePins": ["U2.8"], "targetPins": ["R11.2"], "reachable": {"TopLayer": {"count": 270, "boundsMm": [-12.89999999999985, 7.850000000000382, -10.84999999999982, 9.000000000000398], "viaSites": 0}}}
+USB_VBUS_SENSE 3 no path after 270 nodes
+{"net": "USB_RST_N", "sourcePins": ["U2.9"], "targetPins": ["R13.2"], "reachable": {"TopLayer": {"count": 90, "boundsMm": [-10.549999999999816, 7.850000000000382, -10.349999999999813, 8.700000000000394], "viaSites": 0}}}
+USB_RST_N 2 no path after 90 nodes
+{"net": "USB_3V3", "sourcePins": ["U2.6"], "targetPins": ["C15.1"], "reachable": {"TopLayer": {"count": 27, "boundsMm": [-12.049999999999837, 9.550000000000406, -11.399999999999828, 9.600000000000406], "viaSites": 0}}}
+USB_3V3 4 no path after 27 nodes
+{"net": "CP_RX", "sourcePins": ["U2.25"], "targetPins": ["U4.3"], "reachable": {"TopLayer": {"count": 77, "boundsMm": [-9.549999999999802, 12.600000000000449, -9.349999999999799, 13.350000000000456], "viaSites": 0}}}
+CP_RX 2 no path after 77 nodes
+{"net": "CP_TX", "sourcePins": ["U2.26"], "targetPins": ["U4.2"], "reachable": {"TopLayer": {"count": 75, "boundsMm": [-10.049999999999809, 12.600000000000449, -9.849999999999806, 13.300000000000459], "viaSites": 0}}}
+CP_TX 2 no path after 75 nodes

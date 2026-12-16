@@ -1,0 +1,22 @@
+2026-12-14 10:54:34.218 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-14 10:54:34.219 INFO   Hardware: 24 CPU cores, 32742 MB RAM
+2026-12-14 10:54:34.475 INFO   [EAB37C\D87DD9] Loading board file 'route.dsn'...
+2026-12-14 10:54:34.581 INFO   Auto-detected differential pair: USB (USB_DP, USB_DM)
+2026-12-14 10:54:34.581 INFO   [EAB37C\D87DD9] Job 'EAB37C\D87DD9' started at 2026-12-14T02:54:34.581415229Z.
+2026-12-14 10:54:34.605 WARN   Design Warning: Board has 3 pre-existing clearance violation(s) in the loaded design (before routing):
+  - 3 unfixable violation(s) (cannot be resolved by Freerouting):
+      * 3 fixed trace/via clearance violations:
+          - FixedVia#1816 [net HSE_CLK] <-> ObstacleArea#318
+          - FixedVia#1816 [net HSE_CLK] <-> ObstacleArea#319
+          - FixedVia#1816 [net HSE_CLK] <-> ObstacleArea#320
+  - 0 potentially fixable violations
+Notice: Freerouting does not modify component placement, board outlines, or fixed items.
+Resolving these 3 unfixable violation(s) is the responsibility of the board author in their EDA tool (e.g. KiCad).
+2026-12-14 10:54:34.611 INFO   [EAB37C\D87DD9] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=1.
+2026-12-14 10:54:34.655 INFO   [EAB37C\D87DD9] Auto-routing stage started on board 'fa57fb5b16e6f04aa6d79aef12ef1deb' with baseline score 170.39 for 233 unrouted items.
+2026-12-14 10:55:00.388 INFO   [EAB37C\D87DD9] Auto-routing pass #1 on board 'fa57fb5b16e6f04aa6d79aef12ef1deb' was completed in 25.70 seconds with score 514.38 (114 unrouted and 3 violations).
+2026-12-14 10:55:12.630 INFO   [EAB37C\D87DD9] Auto-routing pass #2 on board '8a4fd1ed0f1489a435f82766ccc6a487' was completed in 12.20 seconds with score 552.72 (105 unrouted and 3 violations).
+2026-12-14 10:55:27.921 INFO   [EAB37C\D87DD9] Auto-routing pass #3 on board '3409cc596caabc753adc69e3b64ebc50' was completed in 15.24 seconds with score 603.83 (93 unrouted and 3 violations).
+2026-12-14 10:55:40.458 INFO   [EAB37C\D87DD9] Auto-routing pass #4 on board '13cd248f3928b9bc79269a82d0206bc2' was completed in 12.49 seconds with score 620.87 (89 unrouted and 3 violations).
+2026-12-14 10:55:52.206 INFO   [EAB37C\D87DD9] Auto-routing pass #5 on board '9745b6083b371fc9fe3d1172239072c1' was completed in 11.70 seconds with score 646.43 (83 unrouted and 3 violations).
+2026-12-14 10:56:06.057 INFO   [EAB37C\D87DD9] Auto-routing pass #6 on board '423bd13cdea79fb4d300eb88c528130b' was completed in 13.80 seconds with score 659.21 (80 unrouted and 3 violations).

@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"lcsc\": \"C318884\",\n  \"name\": \"TS-1187A-B-A-B\",\n  \"manufacturer\": \"XKB Connection(中国星坤)\",\n  \"footprint\": \"SMD-4P,5.1x5.1mm\",\n  \"datasheet\": \"https://item.szlcsc.com/datasheet/TS-1187A-B-A-B/299976.html\",\n  \"description\": \"电路结构:单刀单掷;按钮形状:圆形按钮;作用力:1.6N;安装方式:立贴;开关长度:5.1mm;开关宽度:5.1mm;开关高度:1.5mm;带支架:不带支架;触点电流:50mA;额定电压:12V;带灯:无;工作寿命:10万次;\",\n  \"pinCount\": 4,\n  \"bbox\": {\n    \"minX\": -20,\n    \"maxX\": 20,\n    \"minY\": -10,\n    \"maxY\": 20\n  },\n  \"diodeHint\": null,\n  \"pins\": [\n    {\n      \"num\": \"2\",\n      \"name\": \"B\",\n      \"type\": \"Undefined\",\n      \"x\": 20,\n      \"y\": -10,\n      \"symRot\": 180\n    },\n    {\n      \"num\": \"1\",\n      \"name\": \"A\",\n      \"type\": \"Undefined\",\n      \"x\": -20,\n      \"y\": -10,\n      \"symRot\": 0\n    },\n    {\n      \"num\": \"4\",\n      \"name\": \"D\",\n      \"type\": \"Undefined\",\n      \"x\": 20,\n      \"y\": 20,\n      \"symRot\": 180\n    },\n    {\n      \"num\": \"3\",\n      \"name\": \"C\",\n      \"type\": \"Undefined\",\n      \"x\": -20,\n      \"y\": 20,\n      \"symRot\": 0\n    }\n  ]\n}"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "archive": "output/fabrication-review/MCU_RevB_REVIEW_ONLY_Review.zip",
+  "bytes": 24779394,
+  "sha256": "0f5574f0f04f603af44ed4e37c9fdcb5a52634bb17628603816a0992a7287d22",
+  "candidateSha256": "837dafcbdb6db02ec1df4a212235d80b3de6e0c983165f464b3cb0f2ab00bede",
+  "status": "REVIEW_ONLY",
+  "fabricationReleased": false,
+  "files": 30
+}

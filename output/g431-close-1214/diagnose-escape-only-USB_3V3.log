@@ -1,0 +1,2 @@
+{"net": "USB_ACTIVE", "sourcePins": ["U2.11"], "targetPins": ["JP1.1", "R14.1"], "reachable": {"TopLayer": {"count": 2090, "boundsMm": [-10.819999999999517, 3.6700000000008615, -6.769999999999364, 7.540000000001008], "viaSites": 0}}}
+USB_ACTIVE 2 no path after 2090 nodes

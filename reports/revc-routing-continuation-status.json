@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-14",
+  "revision": "RevC",
+  "nativeSnapshot": "reports/revc-1214-pc6-native-state.json",
+  "nativeCounts": {
+    "copperSegments": 3120,
+    "ordinaryThroughVias": 220,
+    "pours": 4,
+    "noConnection": 27,
+    "connectionErrorGroups": 13,
+    "otherNativeDrcViolations": 0
+  },
+  "completedPhysicalChecks": {
+    "criticalCopperCoverage": true,
+    "layerPolicy": true,
+    "fourLayerStackup": true,
+    "twoFilledGroundPlanes": true,
+    "ordinaryViaDimensions": true,
+    "viaToSmdCopperClearance": true,
+    "drillToSmdClearance": true,
+    "kelvinSense": true,
+    "kelvinLoadBranchIsolation": true,
+    "powerPourSeparation": true
+  },
+  "latestOfflineCandidate": {
+    "session": "output/revc-completion-current-native-clean-routed/route.ses",
+    "signalUnrouted": 14,
+    "gndUnrouted": 0,
+    "preexistingClearanceViolations": 6,
+    "geometryPassed": true,
+    "viaAuditPassed": true,
+    "nativeImportPerformed": false,
+    "routerJobState": "COMPLETED",
+    "notes": [
+      "Six fixed-wire/via violations occur in the router-loaded DSN, despite independent current-native geometry and via audits passing.",
+      "The 14 signal airwires remain open."
+    ],
+    "historical": true
+  },
+  "latestLocalCandidate": {
+    "session": "output/revc-current-native-local-close/route.ses",
+    "signalUnrouted": 14,
+    "gndUnrouted": 0,
+    "geometryPassed": true,
+    "viaAuditPassed": true,
+    "closedSignalConnections": 0,
+    "nativeImportPerformed": false,
+    "notes": [
+      "Constrained local router found no legal paths at the selected .05 mm grid for these airwires."
+    ],
+    "historical": true
+  },
+  "fabricationReleased": false,
+  "humanVisualReviewRequired": true,
+  "manufacturerStackupImpedanceConfirmationRequired": true,
+  "camDfmReviewRequired": true,
+  "evidenceHashes": {
+    "reports/revc-native-short-detour-state.json": "5fa5399a1ff366c3086541795ec550f0251093d879753b4c83cba063b409717d",
+    "reports/revc-native-short-detour-audit.json": "d33c7ab1bce0e5838bc196e4fc17507457e5db3cacc3b9e89e52b3d99a889f4e",
+    "reports/revc-current-native-router-run.json": "3774e235ecc170155d24ddc48d691314bd9c09ba925f408044e1cf9801458962",
+    "reports/revc-current-native-router-analysis.json": "b879bd2e650391a20bd631500067db383e3deccee9919d6ce967b2b8da7bf356",
+    "reports/revc-current-native-router-geometry.json": "8f819156f7fa27acc193a18e541b80a1cef9970118cca1e2117a0e72e0b83956",
+    "reports/revc-current-native-router-vias.json": "23a0a7e168f89cd953eda74f4dbbbf2deef642d30c5c493ecd2efc68cc9ef918",
+    "reports/revc-current-native-local-analysis.json": "03a851cadb7b06b1db06b8a2914d71320660e3f5d57203e47a4a28a4070671f3",
+    "reports/revc-current-native-local-geometry.json": "4e949625b9119f2a83e9975c793c53eb2eb989e4a0ade1ee872829b6d62468d7",
+    "reports/revc-current-native-local-vias.json": "fc74349e33af649859c6e2bdcacaaf94014753c1ecf23a668adf7688248cdf3d",
+    "reports/revc-1214-pc6-native-state.json": "d03b9b1a3e6579d245a95341fcba85e57dc01926839d647802973ebd3b4cad3e",
+    "reports/revc-1214-pc6-requalified-audit.json": "a9bc5137a3f3e8cc59cf22212453e531524fe8e34d620176f9b662d8846602c2",
+    "reports/revc-completion-fanout-requalified-1214.json": "57a50a43905ad297dfcd806a616af122b164945a0e7cb37633b3f05e15672445",
+    "reports/revc-1214-schematic-erc.json": "c8dbcc018faace78620b96c91dbf3e254c0cb74f45be36119ee627c358b7bd88",
+    "reports/revc-1214-netlist-summary.json": "07791009d2ee84b0eb1864a6001aaf4eecd073a88917a5c0adbdcd062a7d26a0"
+  },
+  "nativeAudit": "reports/revc-1214-pc6-requalified-audit.json",
+  "supplementalFanoutReceipt": "reports/revc-completion-fanout-requalified-1214.json",
+  "acceptedTransaction": {
+    "nets": [
+      "GPIO_PC12",
+      "GPIO_PC6",
+      "GPIO_PC8",
+      "GPIO_PC9",
+      "MCU_CON_RX",
+      "MCU_CON_TX",
+      "USER_BTN"
+    ],
+    "receipt": "reports/revc-1214-pc6-imported.json",
+    "noConnectionBefore": 29,
+    "noConnectionAfter": 27,
+    "newVias": 3,
+    "digitalFanoutViaRequalification": "reports/revc-completion-fanout-requalified-1214.json"
+  },
+  "activeOfflineExperiment": {
+    "directory": "output/revc-1214-rebuild-routed",
+    "nativeImportPerformed": false,
+    "input": "output/revc-1214-rebuild/route.dsn",
+    "timeoutSeconds": 600,
+    "purpose": "Route ordinary signals from a unique protected critical-and-ground seed"
+  },
+  "mcuCostAssessment": {
+    "document": "docs/design/revc-mcu-cost-selection.md",
+    "costPriorityCandidate": "STM32G431VBT6",
+    "memoryHeadroomCandidate": "STM32G473VCT6",
+    "nativeMcuUnchanged": "STM32G474VET6",
+    "quotesVerified": false
+  }
+}

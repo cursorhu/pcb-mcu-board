@@ -1,0 +1,2 @@
+Assembly overlaps: [('R15', 'C3', 1.2144), ('R33', 'C24', 1.0286), ('U4', 'R15', 0.3985)]
+Copper conflicts: [('UART_CTS_MCU', '88d17e10caa17270', ['R32.2']), ('UART_CTS_MCU', 'c60883fb345c2a24', ['R32.2']), ('UART_CTS_MCU', 'd3257050677a0825', ['R32.2'])]

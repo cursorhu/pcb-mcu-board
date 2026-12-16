@@ -1,0 +1,27 @@
+{
+  "source": "output/revc-native-critical-deduplicated-routed/route.ses",
+  "sourceSha256": "45082dc7a42f535e53045880e202a3540c0c432afd6cc9326ec6318185b56a11",
+  "repairs": [
+    {
+      "via": 121,
+      "net": "UART_RTS",
+      "status": "shifted",
+      "oldMm": [
+        -10.159872199999999,
+        -7.8721858000000005
+      ],
+      "newMm": [
+        -10.1599,
+        -7.9422
+      ],
+      "layers": [
+        "Inner2",
+        "TopLayer"
+      ],
+      "method": "endpoint_reroute"
+    }
+  ],
+  "sessionSha256": "af75c4819314b38794d6f37f78ef633074d87291cfb07788c6d48c75a8c18262",
+  "nativeImportPerformed": false,
+  "fabricationReleased": false
+}

@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-10",
+  "request": "Resolve the 39 clearance violations while preserving critical copper",
+  "originalFreeRoutingViolationCount": 39,
+  "nativeInitialSpacingRecords": 63,
+  "nativeInitialUniquePrimitivePairs": 38,
+  "finalNativeDrc": {
+    "state": "passed",
+    "totalCount": 0,
+    "failedItems": 0
+  },
+  "counts": {
+    "components": 104,
+    "componentPads": 470,
+    "nets": 127,
+    "tracks": 1800,
+    "vias": 304,
+    "pours": 4
+  },
+  "programmaticChecksPassed": true,
+  "fabricationReleased": false,
+  "candidateSha256": "837dafcbdb6db02ec1df4a212235d80b3de6e0c983165f464b3cb0f2ab00bede",
+  "package": {
+    "archive": "output/fabrication-review/MCU_RevB_REVIEW_ONLY_Review.zip",
+    "bytes": 24779394,
+    "sha256": "0f5574f0f04f603af44ed4e37c9fdcb5a52634bb17628603816a0992a7287d22",
+    "candidateSha256": "837dafcbdb6db02ec1df4a212235d80b3de6e0c983165f464b3cb0f2ab00bede",
+    "status": "REVIEW_ONLY",
+    "fabricationReleased": false,
+    "files": 30
+  },
+  "openMandatoryGates": [
+    "human_visual_review",
+    "manufacturer_stackup_impedance",
+    "complete_footprint_assembly_review",
+    "stencil_process",
+    "native_source_format_compatibility",
+    "factory_cam_dfm",
+    "purchasing_assembly_configuration",
+    "electrical_design_review"
+  ],
+  "evidence": {
+    "reports/pcb-state-gpio-conflicts.json": "971e23b64ebf3b16f2448df8496275085cc55349cc94fa2d77129ebd19933754",
+    "reports/pcb-state-routed.json": "eea32756bd145f1c9893b1183f8321b22be69b86363e0f544056dc1f1f97a1fd",
+    "reports/pcb-programmatic-audit.json": "a9bbabc78527344a88a82bdd92da4796e0fc1e1ff9c82a0fbdc96e9ab2489172",
+    "reports/manufacturing-programmatic-audit.json": "f1177cd6ad23cbcaa5d9e3455f726637c3dda007d3a94e15c8dae3867c41b03f",
+    "reports/release-status.json": "c351e3e76030ce0942f0870b64835571ffd06924f05240c3e98f9693f9ed5d75"
+  }
+}

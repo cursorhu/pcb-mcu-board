@@ -1,0 +1,611 @@
+{
+  "passed": false,
+  "session": "output/g431-close-1214/transactions/fresh-USB_ACTIVE/01/route.ses",
+  "wires": 1693,
+  "vias": 210,
+  "issueCounts": {
+    "foreign_copper_clearance": 42
+  },
+  "issues": [
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 374,
+      "secondKind": "wire",
+      "second": 1564,
+      "net": "CP_RX",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 376,
+      "secondKind": "wire",
+      "second": 1566,
+      "net": "CP_RX",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.136474,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 376,
+      "secondKind": "wire",
+      "second": 1564,
+      "net": "CP_RX",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 426,
+      "secondKind": "via",
+      "second": 193,
+      "net": "DUT_EN",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.034984,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 426,
+      "secondKind": "wire",
+      "second": 1561,
+      "net": "DUT_EN",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.04224,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 427,
+      "secondKind": "wire",
+      "second": 1561,
+      "net": "DUT_EN",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.04224,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 438,
+      "secondKind": "via",
+      "second": 193,
+      "net": "DUT_EN",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.057815,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 438,
+      "secondKind": "wire",
+      "second": 1561,
+      "net": "DUT_EN",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.04224,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1077,
+      "secondKind": "wire",
+      "second": 1567,
+      "net": "I2C_SDA",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1078,
+      "secondKind": "wire",
+      "second": 1567,
+      "net": "I2C_SDA",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1217,
+      "secondKind": "wire",
+      "second": 1564,
+      "net": "MCU_CON_TX",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.067513,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1218,
+      "secondKind": "wire",
+      "second": 1564,
+      "net": "MCU_CON_TX",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1219,
+      "secondKind": "wire",
+      "second": 1564,
+      "net": "MCU_CON_TX",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.080889,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1220,
+      "secondKind": "wire",
+      "second": 1564,
+      "net": "MCU_CON_TX",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.080889,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1221,
+      "secondKind": "wire",
+      "second": 1564,
+      "net": "MCU_CON_TX",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.080889,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1223,
+      "secondKind": "wire",
+      "second": 1564,
+      "net": "MCU_CON_TX",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1224,
+      "secondKind": "wire",
+      "second": 1564,
+      "net": "MCU_CON_TX",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1241,
+      "secondKind": "wire",
+      "second": 1564,
+      "net": "MCU_CON_TX",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.122123,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1242,
+      "secondKind": "wire",
+      "second": 1564,
+      "net": "MCU_CON_TX",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1341,
+      "secondKind": "wire",
+      "second": 1561,
+      "net": "SPI_MISO",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1342,
+      "secondKind": "wire",
+      "second": 1561,
+      "net": "SPI_MISO",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1356,
+      "secondKind": "via",
+      "second": 193,
+      "net": "SPI_MOSI",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1457,
+      "secondKind": "wire",
+      "second": 1564,
+      "net": "SYS_FAULT_N",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1516,
+      "secondKind": "wire",
+      "second": 1567,
+      "net": "UART_RTS",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1516,
+      "secondKind": "via",
+      "second": 193,
+      "net": "UART_RTS",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1517,
+      "secondKind": "via",
+      "second": 193,
+      "net": "UART_RTS",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1561,
+      "secondKind": "via",
+      "second": 40,
+      "net": "USB_ACTIVE",
+      "otherNet": "DUT_EN",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1561,
+      "secondKind": "via",
+      "second": 156,
+      "net": "USB_ACTIVE",
+      "otherNet": "SPI_MOSI",
+      "layers": [
+        16
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1563,
+      "secondKind": "via",
+      "second": 206,
+      "net": "USB_ACTIVE",
+      "otherNet": "VBUS_USB",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1563,
+      "secondKind": "wire",
+      "second": 1649,
+      "net": "USB_ACTIVE",
+      "otherNet": "VBUS_USB",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1563,
+      "secondKind": "wire",
+      "second": 1669,
+      "net": "USB_ACTIVE",
+      "otherNet": "VBUS_USB",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.055778,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1563,
+      "secondKind": "via",
+      "second": 141,
+      "net": "USB_ACTIVE",
+      "otherNet": "MCU_CON_TX",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.025298,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1563,
+      "secondKind": "wire",
+      "second": 1670,
+      "net": "USB_ACTIVE",
+      "otherNet": "VBUS_USB",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1563,
+      "secondKind": "wire",
+      "second": 1655,
+      "net": "USB_ACTIVE",
+      "otherNet": "VBUS_USB",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1563,
+      "secondKind": "wire",
+      "second": 1656,
+      "net": "USB_ACTIVE",
+      "otherNet": "VBUS_USB",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1563,
+      "secondKind": "wire",
+      "second": 1662,
+      "net": "USB_ACTIVE",
+      "otherNet": "VBUS_USB",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1563,
+      "secondKind": "wire",
+      "second": 1648,
+      "net": "USB_ACTIVE",
+      "otherNet": "VBUS_USB",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1564,
+      "secondKind": "via",
+      "second": 178,
+      "net": "USB_ACTIVE",
+      "otherNet": "SYS_FAULT_N",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1564,
+      "secondKind": "via",
+      "second": 33,
+      "net": "USB_ACTIVE",
+      "otherNet": "CP_RX",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1564,
+      "secondKind": "via",
+      "second": 71,
+      "net": "USB_ACTIVE",
+      "otherNet": "GND",
+      "layers": [
+        2
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1577,
+      "secondKind": "via",
+      "second": 192,
+      "net": "USB_CC1",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    },
+    {
+      "check": "foreign_copper_clearance",
+      "firstKind": "wire",
+      "first": 1578,
+      "secondKind": "via",
+      "second": 192,
+      "net": "USB_CC1",
+      "otherNet": "USB_ACTIVE",
+      "layers": [
+        1
+      ],
+      "actualMm": 0.0,
+      "requiredMm": 0.1524
+    }
+  ],
+  "modelQuantizationToleranceMm": 0.004,
+  "nativeDrcRequired": true,
+  "fabricationReleased": false,
+  "sourceHashes": {
+    "output/g431-close-1214/transactions/fresh-USB_ACTIVE/01/route.ses": "b16fd46606fe8720562cac9c6d548e17f053461e3cb831bf588bcdf1d0f2baa5",
+    "reports/revc-board-model.json": "e1a150843a66bc36a6a1d1cbb73e95efd9fedaa63558e192dd1773cc7894ee44",
+    "design/fabrication-rules.json": "b4e379ba214becb9df62839c978a6a751c8fd1255c739811308f5260e88acf37",
+    "design/board-geometry.json": "ee7fb315495e37eed58054395fca09f2f404ecf8a226f9585270cc2624b9935b",
+    "output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2": "71e94798e1ed01f462b4c70d0e95db4948257dda140545f006e9bfe6c4b78275",
+    "reports/g431-current-native-state.json": "7037977aef6a95258e17bad8da1e8b4f99b2f22f038a91d8cda29112a4c1d4bc",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/audit-revc-session-geometry.py": "c9c07e1ab0256ac7e2adea8f3c57f3ff21e1b4c7b6d9021ea3fcb04f53334c34"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "options": {
+    "dsn": "output/revc-completion-movable/route.dsn",
+    "session": "output/revc-connectivity-integration/route.ses",
+    "destination": "output/revc-native-rules-resume/route.dsn",
+    "drop_normal_net": [],
+    "release_signals": true,
+    "native_rules_state": "reports/revc-completion-fanout-state.json"
+  },
+  "counts": {
+    "protect": {
+      "wires": 271,
+      "vias": 39
+    },
+    "normal": {
+      "wires": 570,
+      "vias": 179
+    }
+  },
+  "dropped": [],
+  "sourceHashes": {
+    "output/revc-completion-movable/route.dsn": "c8506a158bc830d8a0aaeea733cd7aba19e6d0788d0a0418ce204ed29c5e1821",
+    "output/revc-connectivity-integration/route.ses": "5e774322e16583d15d9eab33a938b70779aa7485ddb46e561787fccb1da075b1",
+    "/home/iauser/Documents/kane/pcb-mcu-board/scripts/seed-revc-session-dsn.py": "a5d973b2960df09b921365fdddf9fa690b87b9c2e73d4610a1918403d75168ce",
+    "reports/revc-completion-fanout-state.json": "606232ebb38545ac81cd1b9f7d8091fc6be52debb9cd09a13714f74fa09a509f"
+  },
+  "enforcedNativeMinimumWidthsMil": {
+    "+3V3": 5.999999999999999,
+    "VDDA_3V3": 8.0,
+    "VREF_3V3": 8.0,
+    "VBUS_USB": 8.0,
+    "+5V_SYS": 8.0,
+    "+5V_DUT": 8.0,
+    "LIN_VSUP": 8.0,
+    "CAN_H": 10.0,
+    "CAN_L": 10.0,
+    "LIN_12V_IN": 8.0,
+    "LIN_BUS": 10.0,
+    "LIN_PULLUP": 10.0,
+    "CAN_TERM": 10.0,
+    "BUCK_SW": 8.0
+  },
+  "sha256": "c9eb714fb405538b113a74a65a1e485c599e11406af4a6eaa3cae1edd156747f",
+  "nativeImportPerformed": false,
+  "fabricationReleased": false
+}
