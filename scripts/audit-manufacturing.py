@@ -18,6 +18,7 @@ parser.add_argument('--directory', type=Path, default=Path('output/manufacturing
 parser.add_argument('--state', type=Path, default=Path('reports/pcb-state-routed.json'))
 parser.add_argument('--model', type=Path)
 parser.add_argument('--netlist', type=Path, default=Path('output/review/native-netlist.json'))
+parser.add_argument('--board', type=Path, default=Path('output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2'))
 parser.add_argument('--report', type=Path, default=Path('reports/manufacturing-programmatic-audit.json'))
 args = parser.parse_args()
 root = args.directory
@@ -237,7 +238,7 @@ report = {
     'visualReview': 'not_performed_human_required', 'issues': issues, 'checks': checks,
     'files': {path.name: {'bytes': path.stat().st_size, 'sha256': sha(path)} for path in files},
     'archiveMembers': member_hashes,
-    'nativeBoardSha256': sha('output/easyeda-pro/mcu-peripheral-test-board/pcb/MCU Peripheral Board RevA.epcb2'),
+    'nativeBoardSha256': sha(args.board),
     'netlistSha256': sha(args.netlist), 'nativeStateSha256': sha(args.state),
     'nativeModelSha256': sha(args.model) if args.model else None
 }

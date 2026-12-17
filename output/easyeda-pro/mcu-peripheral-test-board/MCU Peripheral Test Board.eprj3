@@ -31,8 +31,8 @@
         "name": "MCU Peripheral Board",
         "board": "973e915e3dc03620",
         "source": "",
-        "version": "1797480940810",
-        "updateTime": 1797480940810
+        "version": "1797502423846",
+        "updateTime": 1797502423846
       }
     },
     "sheets": {
@@ -78,8 +78,8 @@
         "schematic_uuid": "9b1ef864e3e9bf8c",
         "zIndex": 3,
         "source": "",
-        "version": "1797403294625",
-        "updateTime": 1797403294625
+        "version": "1797502423846",
+        "updateTime": 1797502423846
       },
       "0c4b45e51b94865e": {
         "uuid": "0c4b45e51b94865e",

@@ -1,26 +1,20 @@
 # 投板状态与下一步
 
-| 版本 | 验证与制造状态 |
-| --- | --- |
-| RevA | 原生 ERC、DRC、逐脚网表检查通过，零飞线；保留历史制造审查文件，未放行。 |
-| RevB | 原生 ERC、DRC、逐脚网表检查通过，零飞线；`output/manufacturing-review/MCU_RevB_REVIEW_ONLY_*` 为历史制造审查文件，未放行。 |
-| RevC | **三针 SWD、QFN20 USB 控制台版已通过原生 ERC／DRC，尚未生产放行。** 58 × 46 mm、99 个器件、451 个焊盘、54 路 GPIO。飞线、连接错误、DRC 和 ERC 均为零。 |
+**2026-12-17：RevC USB 自动上电版通过工程检查，可送板厂做 CAM／DFM 预审；不满足直接下单条件。** 当前板为 58 × 46 mm、四层、98 个器件、449 个焊盘、359 个机械过孔。历史 RevA、RevB 和无此改版的 RevC 审查包均不得用于本版下单。
 
-## 当前原生工程
+## 已完成
 
-- BOOT／RESET 同向分居左侧 USB-C 上下；J1 是左下正面 `SWDIO / GND / SWCLK` 三针。J5/J7 的 2.50 mm XH 插座同朝向，针序不变；R24、C29、R27 在底面，较大的钳位件 D4 及操作跳线仍在顶面。D3 反接保护及 MCU 45° 摆位不变。
-- J13 SPI/UART/I²C 合并到上下 J11/J12。原片选、GPIO、USB 差分和 Buck 关键铜不变；RESET 原 MCU 支路保留，J1 不再引出复位。增量布线及焊盘审计见 [验证记录](../../reports/revc-service-validation.json)。
-- 保留 42 路 GPIO 重布的成果及原针物理位置。`GPIO_PC10` 缩短到 28.06 mm；全板 GPIO 最差绕行倍数降到 1.83。Inner1 仍是单一连通 GND 区域，Inner2 的 GPIO 铜线减少 52.7%，尚未成为纯电源层。详见 [PCB 实现](../design/pcb-layout.md#gpio-布线)。
-- USB 正反插分别相差 0.0026／0.0083 mm，四处跨层转换距接通双参考层的地孔不超过 1.35 mm。主耦合段约 1.70 mm，线宽 0.170 mm、间隙 0.328 mm；主段参考地连续，但焊盘和换层投影存在局部缺口。主段近似阻抗不能代替板厂验证。
-- U2 已改为 3 × 3 mm `CP2102N-A02-GQFN20`。重开后导出的 Gerber 通过 21 个 NSMD 开口和 24 个锡膏开口检查，裸焊盘仅四窗，无整片锡膏。见 [QFN20 本版验证](../../reports/revc-usb-qfn20-validation.json)。
+- J14/CAN DBG、J15/LIN DBG 同为 2.54 mm 三针，置于各自插座左侧、与插座平行，方焊盘起为 `TX / GND / RX`，仅 3.3 V 高阻监听。JP3 位于 J7 下方，标 `LIN MASTER`；JP2 标 `CAN TERM`。
+- 删除 JP1，`USB_ACTIVE` 直连 U5.3，BOOT 移到原 JP1 区域并与 RESET 同向对齐。电脑完成 USB 配置后自动启主电源，UART 保留。只供电的 USB 适配器不能保证启动。
+- 重开原生工程、重建铺铜后，ERC、DRC 和飞线均为 0，原理图与 PCB 逐脚网表一致。USB 差分、Buck 关键铜和 GPIO 铜保持不变；CAN_H、CAN_L、LIN_BUS 只走外层，Inner1 保留单一连通地平面。
+- 独立铜几何、359 孔的孔距、板边、USB 回流和 Gerber／BOM／CPL 审计通过。U2 裸焊盘保持四窗，U6 保持双窗。已查看导出的 PCB 双面丝印和改动的三页原理图；不等同于独立人工签署。
 
-## 制造文件与下一步
+## 放行前必做
 
-- `output/manufacturing-review/revc-final/MCU_RevC_58x46_Review.zip` 与其他已归档 RevC 制造包均绑定旧版工程，**不得用于本版下单**。须从当前原生工程重新导出 CAM／BOM／CPL，并核对前后面装配朝向、SWD 标记和板边插拔空间。
-- 按 [ST 评估板对标](revc-layout-benchmark.md) 完成器件对齐、对称和丝印复审；单网最大新增铜长约 1.27 mm，未新增换层孔。C5 保留底面，不能以 ST 的布局图片替代本板供电波形或贴装验证。
-- 布局冻结后仅替换 U8 为 `TCAN1042HGVDRQ1/C132550`，U9 LIN 保留。替料不更改八脚网络或制板数据；见 [比价与替料依据](revc-bom-cost.md) 及包内 `MCU_RevC_BOM_Substitution.json`。
-- J14/J15 使用右侧余量，不占主线走廊；为 MCU 侧 `TX / GND / RX`，不能接 12 V。首板核对逻辑分析仪接入后的 CAN FD 边沿、LIN RX 上升时间和 J14 底面焊接空间。
-- C3 去耦改为顶层直连，电源与地引线合计约 3.57 mm。C5 仍在底面；进一步缩短回路需连同 MCU 右侧扇出一起评估。USB 若需严格居中，应整体重排左侧 USB 与电源模块，并重验差分及回流。
-- 若要求 Inner2 完全不走信号，先按扇出侧重排 MCU 到排针的外层通道，并将 SPI 快边沿信号优先安排到 Top；保留已验证的接口脚序，除非明确批准更改。
-- 提交 CAM 预审，确认实际叠层和 USB 90 Ω、邻近过孔／焊盘可制造性、钢网、贴装和采购设置。本轮未执行独立目视复核；按 [放行清单](release-checklist.md) 留存证据。首板上电、纹波、USB 枚举及接口功能尚未实测。
-- U2 沿用嘉立创库铜图形（常规边缘焊盘约 0.25 × 0.70 mm、裸焊盘 1.70 × 1.70 mm），与 Silicon Labs §8.2 的推荐图尺寸有差异。制造审计核对的是当前铜图形对应的阻焊／钢网；投板前须与装配厂确认铜图形和 0.125 mm 钢网，并在首板检查焊点与 USB 挂起／唤醒。
+- **板厂／装配厂：**确认四层实际叠层、USB 90 Ω、钻孔和阻焊、U2/U6 钢网及连接器插拔空间。USB-C 壳体丝印有板边外延，CAM 确认裁切。三针排针在 BOM 中仍是内部库料号 `C9900019266`，采购须指定实物 MPN 或明确自备手焊；JP2/JP3 默认不装短路帽。
+- **USB 上电：**落实 CP2102N 的 `MaxPower = 500 mA` 编程、回读和初始上电隔离工序。首板实测电脑正反插、限流、上电时序、串口双向收发，以及 USB 复位、挂起和恢复时主电源的行为。
+- **人工终审及首板：**按 [放行清单](release-checklist.md) 签署同一候选版本；按 [首板测试](bringup-test-plan.md) 复核 CAN FD/LIN 波形、保护回流和 BOOT／RESET。兼容格式验证无错误，PCB 的 20 条警告与前版相同；严格格式未达零警告。
+
+## 交付文件
+
+- [本版制造审查包](../../output/manufacturing-review/revc-direct-usb/MCU_RevC_58x46_Review.zip) · [双面丝印预览](../../output/manufacturing-review/revc-direct-usb/MCU_RevC_Silkscreen.png) · [验证摘要](../../reports/revc-direct-usb-validation.json)。审查包内 `REVIEW_ONLY_CAM` 仅供预审，**不是生产放行包**。

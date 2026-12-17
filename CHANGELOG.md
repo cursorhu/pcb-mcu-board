@@ -1,5 +1,10 @@
 # 工程变更记录
 
+## RevC USB 自动上电首板基线
+
+- 日期：2026-12-17。移除 JP1，电脑 USB 枚举后自动启用主电源；BOOT 与 RESET 对齐。CAN/LIN 各加宽为 2.54 mm 三针逻辑排针，移到相应插座左侧，JP3 移到 LIN 插座下方。重排正面丝印并导入背面 cursorhu 图片字标。
+- 工程重开后 ERC、DRC 和飞线均为零，逐脚网表和同版制造审计通过。冻结为预期首板基线，非生产放行；首板电气与工厂签署仍待完成。见 [投板状态](docs/reviews/release-status.md)。
+
 ## RevC USB 控制台小封装降本
 
 - 日期：2026-12-17。基线：`0c22102`。关联：[电路实现](docs/design/architecture.md) · [重开及制造审计](reports/revc-usb-qfn20-validation.json)。

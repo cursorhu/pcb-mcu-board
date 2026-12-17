@@ -1,0 +1,191 @@
+{
+  "revision": "RevC",
+  "variant": "direct-usb",
+  "date": "2026-12-17",
+  "state": "REVIEW_ONLY",
+  "nativeProjectPath": "output/easyeda-pro/mcu-peripheral-test-board",
+  "nativeProject": {
+    "MCU Peripheral Test Board.eprj3": {
+      "bytes": 3894,
+      "sha256": "ef1d5054e1d1143745ff85d67b0ff8775e0dce85466f4644bb828f0c3b1d05dc"
+    },
+    "panel/Panel1.epan2": {
+      "bytes": 269,
+      "sha256": "e0035aa1c6a11fb88d484b7e1f77fc89603655fe2076cc987227ceed6e674cbd"
+    },
+    "pcb/MCU Peripheral Board RevA.epcb2": {
+      "bytes": 6276580,
+      "sha256": "803b518c5f0827b1da8013424cb1e8b6bc33e8824e47f5fad325b66170cd5006"
+    },
+    "sch/MCU Peripheral Board/CAN and LIN.esch2": {
+      "bytes": 1276537,
+      "sha256": "e8d32512818bb1300178a7f4059226d309ab9a401afaffec9c513fca21943148"
+    },
+    "sch/MCU Peripheral Board/Expansion Headers.esch2": {
+      "bytes": 772053,
+      "sha256": "4a5b5aff5584212dc7c6a5a4827cbe49b5e4ea2d014d1cf9488e9fca4eb7a83b"
+    },
+    "sch/MCU Peripheral Board/MCU Clock Debug.esch2": {
+      "bytes": 2241530,
+      "sha256": "0dc8bdde1f9b5fbdd4894e5452d155e0ed6bca5b5e7830c14150f7bc8d45a42f"
+    },
+    "sch/MCU Peripheral Board/MCU Peripheral Board.ecfg": {
+      "bytes": 318,
+      "sha256": "3d4248eef6c96dd970fdb3a7698af5783d421245de4ba7f8c952b1f81b9217ed"
+    },
+    "sch/MCU Peripheral Board/Peripheral Signals.esch2": {
+      "bytes": 403525,
+      "sha256": "de78e7d232df87f08c0fad436d896a14a674e2de37a78f35bb91e15098e6cddd"
+    },
+    "sch/MCU Peripheral Board/Power Tree.esch2": {
+      "bytes": 746565,
+      "sha256": "bc1a3f877f495d8745271fd4159e723ae0184865e4bb4367bbdeaeffbd059c87"
+    },
+    "sch/MCU Peripheral Board/USB Console.esch2": {
+      "bytes": 929204,
+      "sha256": "82a1095b133126391ee2381cb0c9bc7106450d70882d9dfc9c14fd0c3b222fbd"
+    }
+  },
+  "manufacturingAndEvidence": {
+    "Evidence/CAN and LIN.esch2.format.json": {
+      "bytes": 11201,
+      "sha256": "831ced46b790d4f7848227235a97dc61ee5fb9c46d999524ba04316f97204468"
+    },
+    "Evidence/Expansion Headers.esch2.format.json": {
+      "bytes": 3439,
+      "sha256": "bf6d0cc085dc1c9331c9b08104da650212ca06b9bf5d3673a4c9e331690c5f60"
+    },
+    "Evidence/MCU Clock Debug.esch2.format.json": {
+      "bytes": 8980,
+      "sha256": "4d1c4285ae679cbaf1ab3372c6a9d9c5c68d777666ee6e89621aac6c876d9cbf"
+    },
+    "Evidence/MCU Peripheral Board RevA.epcb2.format.json": {
+      "bytes": 19521,
+      "sha256": "7a65eff1041e7b5f496220f9ec774565add2dfb35ec02853e7a8efba8818b320"
+    },
+    "Evidence/Panel1.epan2.format.json": {
+      "bytes": 675,
+      "sha256": "43deee38d22c22e1c35bf012d05e26fa6bd18cf536df3e6d18fe05eb7e7ecaf8"
+    },
+    "Evidence/Peripheral Signals.esch2.format.json": {
+      "bytes": 2926,
+      "sha256": "e5dfe1b996f60db9700ec70a375a03acf8c0fd4a60284764c7d42d60cebd3bed"
+    },
+    "Evidence/Power Tree.esch2.format.json": {
+      "bytes": 5538,
+      "sha256": "44915ae7b92dfcd99550021757266ae650214166b0c4294681172d2e19190f3e"
+    },
+    "Evidence/USB Console.esch2.format.json": {
+      "bytes": 8655,
+      "sha256": "5f9ef5d4ed69899544b7cb94244cfea45995b35ec07374bb3b44e8f7eaa18b4e"
+    },
+    "Evidence/connectivity.json": {
+      "bytes": 121550,
+      "sha256": "a124da305f8d8a5cff1c9e6eb7d401856dcd030a27c2cf9200a6f225d8d6bdc2"
+    },
+    "Evidence/edge.json": {
+      "bytes": 2522,
+      "sha256": "4f22de3ffd11bdc5ed72ed36d05a400ebee6249e90abf0e07f26220993dde01d"
+    },
+    "Evidence/erc.json": {
+      "bytes": 80,
+      "sha256": "878997092546082e122c8e86960bb12a837a55be0931bb900f2d438447153261"
+    },
+    "Evidence/geometry.json": {
+      "bytes": 1185,
+      "sha256": "fc912b1504029161830d236babd20a5c3e135fee8a4a44e5b0d2b29acff30367"
+    },
+    "Evidence/layout.json": {
+      "bytes": 12097,
+      "sha256": "253c6ff07c4abb87cdc30e1d7c435572e546891ba2d854f76608f0584ea68d97"
+    },
+    "Evidence/model.json": {
+      "bytes": 199660,
+      "sha256": "50e9cec446f0ca173b0d32a31659fbe9b1660dcb5f9ff7f32947307e2983eb7b"
+    },
+    "Evidence/netlist.json": {
+      "bytes": 358225,
+      "sha256": "3a05f2aba961cf206bc7e74760f74e0339fdc85a030811f7eb64347ac0a1ab3b"
+    },
+    "Evidence/pads.json": {
+      "bytes": 189820,
+      "sha256": "96728f357bb4a4b7e8a0913a44f1e7e5df5fbf467acc0b60f60f6becb1f93a7a"
+    },
+    "Evidence/parity.json": {
+      "bytes": 911,
+      "sha256": "688df1c1a5362bc217a7caaa0af42f6abb59ab157a9421c2d5519cc5aa6282fd"
+    },
+    "Evidence/pours.json": {
+      "bytes": 304614,
+      "sha256": "605f418fb730b1bee093d8704169f3a08bc07892c68098b3837bd2e8151177bd"
+    },
+    "Evidence/protection.json": {
+      "bytes": 1059,
+      "sha256": "7618ac4787d7157468dd11e4f448f453b49d49f371ba4ed9b4d02b2efe6fc02e"
+    },
+    "Evidence/state.json": {
+      "bytes": 405020,
+      "sha256": "58e96eaf4a3bf016f16aa3aa12f0894ae311c7fbfbe535e13744ad3401db70c3"
+    },
+    "Evidence/usb-return.json": {
+      "bytes": 3634,
+      "sha256": "62afd4c4a756f3e88b9b86818bd78449922652dfd6ec45fa45e62663976416be"
+    },
+    "Evidence/validation.json": {
+      "bytes": 2073,
+      "sha256": "ace2e794d2603b28759a044f1b89d437a7d1d4aa8daec18685f7cd05d531cb50"
+    },
+    "Evidence/vias.json": {
+      "bytes": 1221,
+      "sha256": "f4bab8747291ead4ce2103e285da701a7f051b059c5b73312affb296915984d5"
+    },
+    "MCU_RevC_REVIEW_ONLY_Audit.json": {
+      "bytes": 12800,
+      "sha256": "89520b48e4671959a39ad07657afb7673a9cca5dc9dd3fef108c1c169cc93f51"
+    },
+    "MCU_RevC_REVIEW_ONLY_BOM.csv": {
+      "bytes": 7642,
+      "sha256": "35b52d98302057db56450c3e84353879c9919a036a5dfe9e9a35005e5cca16b5"
+    },
+    "MCU_RevC_REVIEW_ONLY_BOM_UTF8.csv": {
+      "bytes": 4188,
+      "sha256": "48aad2acefe138806fb92a43dccf59011a927f6030a9948932354d8f65dddd58"
+    },
+    "MCU_RevC_REVIEW_ONLY_CAM.zip": {
+      "bytes": 366240,
+      "sha256": "bf80409a6f0a4600610e6822e458e688512efe389e186d11c7ddf158b482b78d"
+    },
+    "MCU_RevC_REVIEW_ONLY_CPL.csv": {
+      "bytes": 40362,
+      "sha256": "747e43c87fe44f1f14c7a0251e286dc827d66d8c515b64a7b8667b0797aa95c9"
+    },
+    "MCU_RevC_REVIEW_ONLY_CPL_UTF8.csv": {
+      "bytes": 17121,
+      "sha256": "e45298a3465b7b65416ad77a00c945a7bdddf4e3fd737b48ce3387f62a860dc3"
+    },
+    "MCU_RevC_REVIEW_ONLY_Gerber.zip": {
+      "bytes": 433981,
+      "sha256": "247605b1832cac5ac4f8e6d18902fba9d8337baa6750770dcdd5d49a3f18b1dd"
+    },
+    "MCU_RevC_Schematics.zip": {
+      "bytes": 1039352,
+      "sha256": "50efda85fcb2fe50b8cc70b3e0021654682e4a6661ca081d8eb73a3ce5148341"
+    },
+    "MCU_RevC_Silkscreen.png": {
+      "bytes": 1542204,
+      "sha256": "038186f8dc409c6ccb7e2354b05117e59fa66b1c226865f96f2e36f55ae9e583"
+    },
+    "MCU_RevC_Silkscreen.svg": {
+      "bytes": 1137105,
+      "sha256": "a7f02b1c0857a6e6682bd5c67a3c277e159239b6f5303eb27c3c15cf8e572704"
+    },
+    "REVIEW_ONLY.md": {
+      "bytes": 2486,
+      "sha256": "129ae95ea0dbe47d1e03b77dc1e2b4d487d9f669c602f903844f9e4cbf706bac"
+    }
+  },
+  "canonicalSyncMetadataOnlyDifferences": [
+    "MCU Peripheral Test Board.eprj3",
+    "sch/MCU Peripheral Board/Power Tree.esch2"
+  ]
+}

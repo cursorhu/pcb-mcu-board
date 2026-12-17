@@ -21,6 +21,6 @@
 | `stencil_process` | 装配厂确认 U2/U6 开窗、钢网厚度、锡膏释放及回流工艺。 |
 | `native_source_format_compatibility` | 原生重开、回读和源格式兼容性；记录未消除的格式差异。 |
 | `factory_cam_dfm` | 工厂核对铜到板边、孔环、阻焊桥、钻孔、板框和孔槽。 |
-| `purchasing_assembly_configuration` | 完整 MPN、库存或替代料、贴装策略和 JP1/JP2/JP3 默认开路。 |
+| `purchasing_assembly_configuration` | 实际采购的三针排针 MPN、库存或替代料、贴装策略、JP2/JP3 默认开路、CP2102N 描述符编程与回读流程。 |
 | `electrical_design_review` | 电源/特殊引脚、保护、启动、电流、有效电容、瞬态和热设计。 |
 | `routing_quality_review` | 绕行、过孔、尖角、阶梯碎段、关键换层回流、USB 耦合与电源热环路。 |

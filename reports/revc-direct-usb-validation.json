@@ -1,0 +1,87 @@
+{
+  "checks": {
+    "onlyJp1Removed": true,
+    "expectedSchematicNetAndPartChangesOnly": true,
+    "directUsbEnable": true,
+    "pcbMatchesSchematic": true,
+    "nativeClosure": true,
+    "J14PitchParallelLeftAndPinout": true,
+    "J15PitchParallelLeftAndPinout": true,
+    "linMasterBelowSocket": true,
+    "bootAtOldJp1AlignedWithReset": true,
+    "protectedCopperUnchanged": true,
+    "physicalBusesOuterOnlyAndInner1GroundOnly": true,
+    "interfaceLegendsAndVectorLogo": true
+  },
+  "passed": true,
+  "components": 98,
+  "pads": 449,
+  "vias": 359,
+  "drc": 0,
+  "erc": 0,
+  "ratlines": 0,
+  "pinout": {
+    "J14": {
+      "1": "CAN_TX",
+      "2": "GND",
+      "3": "CAN_RX"
+    },
+    "J15": {
+      "1": "LIN_TX",
+      "2": "GND",
+      "3": "LIN_RX"
+    }
+  },
+  "netMismatches": {},
+  "pcbSha256": "803b518c5f0827b1da8013424cb1e8b6bc33e8824e47f5fad325b66170cd5006",
+  "fabricationReleased": false,
+  "date": "2026-12-17",
+  "baseline": "a994dc4",
+  "tool": "JLCEDA Pro 4.1.128.eafc08c8",
+  "reopenedProject": true,
+  "repoured": true,
+  "geometryPassed": true,
+  "viaPassed": true,
+  "viaMinimumClearance": {
+    "via": 83,
+    "net": "GND",
+    "pad": "U6.9",
+    "copperToPadMm": 0.05173,
+    "holeToPadMm": 0.20413
+  },
+  "padEdgePassed": true,
+  "usbReturnPassed": true,
+  "usbImpedanceConfirmed": false,
+  "protectionTopologyPassed": true,
+  "manufacturingChecksPassed": true,
+  "manufacturingChecks": 16,
+  "compatibilityFormat": {
+    "error": 0,
+    "warning": 20,
+    "info": 1,
+    "byCode": {
+      "SCHEMA_REQUIRED": 4,
+      "REF_DANGLING": 16,
+      "REF_UNVERIFIABLE": 1
+    }
+  },
+  "baselineCompatibilityFormat": {
+    "error": 0,
+    "warning": 20,
+    "info": 1,
+    "byCode": {
+      "SCHEMA_REQUIRED": 4,
+      "REF_DANGLING": 16,
+      "REF_UNVERIFIABLE": 1
+    }
+  },
+  "visualPreview": {
+    "blindProbe": "PASS",
+    "camFrontAndBackSilkscreenReviewed": true,
+    "modifiedSchematicsReviewed": true,
+    "independentHumanSignoff": false
+  },
+  "hardwareVerified": false,
+  "factoryCamApproved": false,
+  "releaseState": "REVIEW_ONLY"
+}

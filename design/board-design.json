@@ -445,7 +445,7 @@
       "title": "USB TYPE-C / CONSOLE",
       "notes": [
         "5 V USB 2.0 device | CC1 and CC2 have independent Rd | no USB-PD",
-        "Program and verify CP2102N MaxPower = 500 mA before fitting JP1"
+        "Program and verify CP2102N MaxPower = 500 mA before normal USB-powered operation"
       ],
       "components": [
         {
@@ -690,21 +690,9 @@
       "title": "USB POWER / DUT POWER",
       "notes": [
         "VBUS to 5V_SYS to 3V3; 5V_DUT is an independently enabled branch",
-        "JP1 open during USB configuration | 5V_DUT default OFF, 100 mA design load"
+        "USB_ACTIVE enables main power after USB configuration | 5V_DUT default OFF, 100 mA design load"
       ],
       "components": [
-        {
-          "ref": "JP1",
-          "lcsc": "C124375",
-          "x": 220,
-          "y": 885,
-          "rotation": 180,
-          "nets": {
-            "1": "USB_ACTIVE",
-            "2": "SYS_EN"
-          },
-          "role": "USB RUN jumper"
-        },
         {
           "ref": "R16",
           "lcsc": "C25804",
@@ -712,7 +700,7 @@
           "y": 815,
           "rotation": 270,
           "nets": {
-            "1": "SYS_EN",
+            "1": "USB_ACTIVE",
             "2": "GND"
           },
           "role": "Main enable pulldown"
@@ -726,7 +714,7 @@
           "nets": {
             "1": "VBUS_USB",
             "2": "GND",
-            "3": "SYS_EN",
+            "3": "USB_ACTIVE",
             "4": "SYS_FAULT_N",
             "5": "SYS_ILIM",
             "6": "+5V_SYS"
@@ -956,7 +944,7 @@
       "notes": [
         "2.50 mm keyed XH headers: CAN 3-pin, LIN 4-pin; common signal ground",
         "CAN: JP2 at the end of the bus only | LIN: JP3 for commander only; use isolated bench supply",
-        "J14/J15 MCU logic probes only: pin 1 TX, pin 2 GND, pin 3 RX; 3.3 V / 1.27 mm"
+        "J14/J15 MCU logic probes only: pin 1 TX, pin 2 GND, pin 3 RX; 3.3 V / 2.54 mm"
       ],
       "components": [
         {
@@ -1229,7 +1217,7 @@
         },
         {
           "ref": "J14",
-          "lcsc": "C5372826",
+          "lcsc": "C9900019266",
           "x": 285,
           "y": 490,
           "rotation": 0,
@@ -1242,7 +1230,7 @@
         },
         {
           "ref": "J15",
-          "lcsc": "C5372826",
+          "lcsc": "C9900019266",
           "x": 1020,
           "y": 365,
           "rotation": 0,
