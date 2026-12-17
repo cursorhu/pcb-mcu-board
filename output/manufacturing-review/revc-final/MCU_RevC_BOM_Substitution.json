@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "substitution": {
+    "reference": "U8",
+    "uniqueId": "gge66",
+    "frozenPackageSha256": "a1d99b6c14c5603128942a5c34f652550b7343ab3f56ffd3eb6f0b3648c51c15",
+    "before": {
+      "mpn": "TCAN1042HGVDR",
+      "lcsc": "C124014"
+    },
+    "after": {
+      "mpn": "TCAN1042HGVDRQ1",
+      "lcsc": "C132550"
+    },
+    "libraryFootprint": "2e6932429ae745aea190762fe65ff34b",
+    "projectFootprint": "c60d63f6aa3952e4",
+    "pcbDesignator": {
+      "x": 681.1066,
+      "y": 473.2762,
+      "layer": 4,
+      "rotation": 0,
+      "alignMode": 5,
+      "fontSize": 31.4961,
+      "lineWidth": 5.9055
+    },
+    "pins": {
+      "1": "CAN_TX",
+      "2": "GND",
+      "3": "+5V_SYS",
+      "4": "CAN_RX",
+      "5": "+3V3",
+      "6": "CAN_L",
+      "7": "CAN_H",
+      "8": "CAN_STB"
+    }
+  },
+  "sourceBoardSha256": "5dd03745ff3af52d23ca8ceffe8fc644e4a6f4172d011bf145b8140a209b5c30",
+  "frozenPackageSha256": "a1d99b6c14c5603128942a5c34f652550b7343ab3f56ffd3eb6f0b3648c51c15",
+  "unchangedCamMembers": [
+    "Gerber_TopLayer.GTL",
+    "Gerber_InnerLayer1.G1",
+    "Gerber_InnerLayer2.G2",
+    "Gerber_BottomLayer.GBL",
+    "Gerber_TopSolderMaskLayer.GTS",
+    "Gerber_BottomSolderMaskLayer.GBS",
+    "Gerber_TopSilkscreenLayer.GTO",
+    "Gerber_BottomSilkscreenLayer.GBO",
+    "Gerber_TopPasteMaskLayer.GTP",
+    "Gerber_BottomPasteMaskLayer.GBP",
+    "Gerber_BoardOutlineLayer.GKO",
+    "Drill_PTH_Through.DRL",
+    "Drill_NPTH_Through.DRL"
+  ],
+  "placementRows": 99,
+  "artifacts": {
+    "MCU_RevC_REVIEW_ONLY_CAM.zip": "c6f996f582225b37e35236f911a495355cb451e4cf7d8705c2a86cc41a40e9f4",
+    "MCU_RevC_REVIEW_ONLY_BOM_UTF8.csv": "93af5eee29f3a0cd43c2e926eb1a1a294ff85ce1cdc0dd970a2303fbb1ef0210",
+    "MCU_RevC_REVIEW_ONLY_CPL_UTF8.csv": "38b0c78c9e73b100061f1895c6f54d491f9fb1672dc287061c20eff116cdd643"
+  }
+}

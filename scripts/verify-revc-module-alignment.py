@@ -34,10 +34,15 @@ def main():
     parser = argparse.ArgumentParser()
     for name in ('baseline', 'current', 'intent', 'paths', 'report'):
         parser.add_argument(name, type=Path)
+    parser.add_argument('--substitution', type=Path)
     args = parser.parse_args()
     before, after = (native(directory, 'state') for directory in (args.baseline, args.current))
     old, current = ({part['des']: part for part in native(directory, 'model')['comps']}
                     for directory in (args.baseline, args.current))
+    if args.substitution:
+        reference = read(args.substitution)['reference']
+        for inventory in (old, current):
+            inventory[reference].pop('id')
     intent = read(args.intent)
     targets = {step['ref']: step for step in intent['placements']}
     positions = {ref: dict(before=pose(old[ref]), after=pose(current[ref]), layer=current[ref]['layer']) for ref in targets}

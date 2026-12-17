@@ -80,14 +80,14 @@
     }
   },
   "measuredNetCopperDeltaMm": {
-    "SPI_MOSI_MCU": 1.264,
-    "VBUS_USB": -0.858,
-    "LIN_TX": 0.961,
-    "LIN_RX": 0.978,
     "GND": 1.203,
+    "SPI_MOSI_MCU": 1.264,
+    "LIN_TX": 0.961,
     "VDDA_3V3": -0.401,
-    "SPI_MOSI": 0.366,
-    "VREF_3V3": 0.403
+    "VBUS_USB": -0.858,
+    "LIN_RX": 0.978,
+    "VREF_3V3": 0.403,
+    "SPI_MOSI": 0.366
   },
   "criticalPaths": {
     "SPI_SCK": {
@@ -156,6 +156,6 @@
       "vias": 4
     }
   },
-  "sourceBoardSha256": "bf71147c8a899545fe6c7b55022d5a05e83b8a67392b1bf94d0b1bc8cc832a11",
+  "sourceBoardSha256": "5dd03745ff3af52d23ca8ceffe8fc644e4a6f4172d011bf145b8140a209b5c30",
   "fabricationReleased": false
 }

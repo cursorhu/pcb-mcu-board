@@ -1,0 +1,134 @@
+{
+  "revision": "RevC",
+  "status": "REVIEW_ONLY",
+  "fabricationReleased": false,
+  "boardMm": [
+    58,
+    46
+  ],
+  "components": 99,
+  "pcbPads": 466,
+  "schematicPinNetChanges": "J11/J12 mapping and J13 merge as listed, all other pins unchanged from the dual-button baseline",
+  "erc": 0,
+  "drc": 0,
+  "ratlines": 0,
+  "viaCount": 344,
+  "canHeader": {
+    "Unique ID": "gge111",
+    "Manufacturer Part": "XH-3A",
+    "Supplier Part": "C2908601",
+    "Footprint": "33e8cc7ded32af82"
+  },
+  "linHeader": {
+    "Unique ID": "gge112",
+    "Manufacturer Part": "XH-4A",
+    "Supplier Part": "C2904944",
+    "Footprint": "73610d6e15af35b8"
+  },
+  "nativeSha256": {
+    "MCU Peripheral Test Board.eprj3": "e11bf6370eebfe78890b66aac58ff85c094ae9c418f607b355a5a29ec84af6a8",
+    "sch/MCU Peripheral Board/CAN and LIN.esch2": "b9c066cade7709884729a0cadbff14633757aa651db421acdcb8462ba7bb8455",
+    "sch/MCU Peripheral Board/Expansion Headers.esch2": "4a5b5aff5584212dc7c6a5a4827cbe49b5e4ea2d014d1cf9488e9fca4eb7a83b",
+    "sch/MCU Peripheral Board/MCU Clock Debug.esch2": "29f1dfbb6fae5a2e6dc9a61353064774d251c7fc2be163d9917424af00765814",
+    "sch/MCU Peripheral Board/Peripheral Signals.esch2": "de78e7d232df87f08c0fad436d896a14a674e2de37a78f35bb91e15098e6cddd",
+    "sch/MCU Peripheral Board/Power Tree.esch2": "6dc8e608fbfa8b385b96823a481d724f63855f4a561388f078017f6c8b4f9f66",
+    "sch/MCU Peripheral Board/USB Console.esch2": "5b6284aedb18868eccb758f8b32101ee8a579802526d4c44b2f1496282dddf3f",
+    "pcb/MCU Peripheral Board RevA.epcb2": "ea687788c7c599ff9a4c798ac0f3186867da2521f4a355c0a65116eeeba40c05"
+  },
+  "artifacts": {
+    "MCU_RevC_REVIEW_ONLY_CAM.zip": "44ba14641ca06a157d2f6ce930cdeeabc81cd2c3c0a2945fce15bef37625cef6",
+    "MCU_RevC_REVIEW_ONLY_BOM_UTF8.csv": "44c61374b727718cea471fc33325465b73ffa996211df02f4628cd6f835576d1",
+    "MCU_RevC_REVIEW_ONLY_CPL_UTF8.csv": "9d9d22dcc71999d3fe91143470c992f589085e5d2393f30d935387886924f2ed",
+    "MCU_RevC_Schematics.zip": "2ed6fda73be8e6eb3ffcc207eae0d3213a970e804afb2f97d886cebb0c1ef71f",
+    "MCU_RevC_Silkscreen.svg": "ce3648192cec6ecd2406e8be78fed99d84d10d40aa4355486ff8aee40fb99f18",
+    "MCU_RevC_REVIEW_ONLY_Audit.json": "de61501b628ce566433ae6c984f4755431a61589de755c131de6383601da060f",
+    "MCU_RevC_Header_Routing.json": "b1b0320a6c4d1f83887eca521ad735046e74c6c6d29a3d64a0842457e2d178a2",
+    "MCU_RevC_J11_J12_Pinout.csv": "e4628fe19f6d07453be3ab3900ca125e03adf7741804d87093ab352d4a414497",
+    "MCU_RevC_CAN_LIN_Debug_Audit.json": "5b8aab86d531953724072bc3f54b9e573fdd4d5855e93883961332b0bdfe753e",
+    "MCU_RevC_CAN_LIN_Debug_Pinout.csv": "e587b8206ee48d46d508d71c020eefc94799740a5a3c21de97aefa42a29a1587"
+  },
+  "removedComponents": [
+    "J13"
+  ],
+  "expansionHeaders": {
+    "part": "C19630947",
+    "mpn": "KH-2.54PH180-2X19P-L11.5",
+    "footprint": "d250b2b9babd40f5b37e495d0fa72ec7",
+    "retainedPinOffset": 4,
+    "addedPins": {
+      "J11": {
+        "1": "SPI_SCK",
+        "2": "SPI_MOSI",
+        "3": "SPI_MISO",
+        "4": "SPI_CS0",
+        "35": "I2C_SCL",
+        "36": "GND",
+        "37": "I2C_SDA",
+        "38": "GND"
+      },
+      "J12": {
+        "1": "UART_RTS",
+        "2": "UART_TX",
+        "3": "UART_CTS",
+        "4": "UART_RX",
+        "35": "SPI_CS1",
+        "36": "GND",
+        "37": "GND",
+        "38": "GND"
+      }
+    }
+  },
+  "busDebugHeaders": {
+    "lcsc": "C5372826",
+    "mpn": "PZ127-1-03-Z",
+    "footprint": "cf28e592a1874ec99ff9e5e6fc20988b",
+    "pitchMm": 1.27,
+    "logicVoltageV": 3.3,
+    "headers": {
+      "J14": {
+        "bus": "CAN",
+        "schematicPosition": [
+          285,
+          490
+        ],
+        "pins": {
+          "1": "CAN_TX",
+          "2": "GND",
+          "3": "CAN_RX"
+        },
+        "logicEndpoints": {
+          "CAN_TX": [
+            "U1.83",
+            "U8.1"
+          ],
+          "CAN_RX": [
+            "U8.4",
+            "U1.82"
+          ]
+        }
+      },
+      "J15": {
+        "bus": "LIN",
+        "schematicPosition": [
+          1020,
+          365
+        ],
+        "pins": {
+          "1": "LIN_TX",
+          "2": "GND",
+          "3": "LIN_RX"
+        },
+        "logicEndpoints": {
+          "LIN_TX": [
+            "U1.55",
+            "U9.4"
+          ],
+          "LIN_RX": [
+            "U9.1",
+            "U1.56"
+          ]
+        }
+      }
+    }
+  }
+}

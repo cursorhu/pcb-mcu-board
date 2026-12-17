@@ -1,0 +1,54 @@
+{
+  "revision": "RevC",
+  "status": "REVIEW_ONLY",
+  "fabricationReleased": false,
+  "boardMm": [
+    58,
+    46
+  ],
+  "components": 98,
+  "pcbPads": 456,
+  "schematicPinNetChanges": 1,
+  "erc": 0,
+  "drc": 0,
+  "ratlines": 0,
+  "viaCount": 337,
+  "canHeader": {
+    "Unique ID": "gge111",
+    "Manufacturer Part": "XH-3A",
+    "Supplier Part": "C2908601",
+    "Footprint": "33e8cc7ded32af82"
+  },
+  "linHeader": {
+    "Unique ID": "gge112",
+    "Manufacturer Part": "XH-4A",
+    "Supplier Part": "C2904944",
+    "Footprint": "73610d6e15af35b8"
+  },
+  "nativeSha256": {
+    "MCU Peripheral Test Board.eprj3": "a324911afc59fb59294ad6c821b088f00c709858076faf3a2004341e53e7f5cc",
+    "sch/MCU Peripheral Board/CAN and LIN.esch2": "2174717f8abcc8da9c1c2179bb65231ff829b478f640962e2e75fdc80b50d625",
+    "sch/MCU Peripheral Board/Expansion Headers.esch2": "3175101c5a745ced54b5a48760adf3196bc9fb8abdd996d8663fed2121ab8f9c",
+    "sch/MCU Peripheral Board/MCU Clock Debug.esch2": "29f1dfbb6fae5a2e6dc9a61353064774d251c7fc2be163d9917424af00765814",
+    "sch/MCU Peripheral Board/Peripheral Signals.esch2": "de78e7d232df87f08c0fad436d896a14a674e2de37a78f35bb91e15098e6cddd",
+    "sch/MCU Peripheral Board/Power Tree.esch2": "6dc8e608fbfa8b385b96823a481d724f63855f4a561388f078017f6c8b4f9f66",
+    "sch/MCU Peripheral Board/USB Console.esch2": "5b6284aedb18868eccb758f8b32101ee8a579802526d4c44b2f1496282dddf3f",
+    "pcb/MCU Peripheral Board RevA.epcb2": "4c9984c8eafc3a778d9236bee6d5a5dfff7ce8aa87abcb9f3e18f6974d74163a"
+  },
+  "artifacts": {
+    "MCU_RevC_REVIEW_ONLY_CAM.zip": "441aac200a4758e970ffb159897e1f67d8e3447b312272c5dbb2fdd5a9ca4bea",
+    "MCU_RevC_REVIEW_ONLY_BOM_UTF8.csv": "fc05b2d2c3ab5726096020e402300e5a0e7df51e4e88a5d2c8af3b701cb84e8a",
+    "MCU_RevC_REVIEW_ONLY_CPL_UTF8.csv": "92ceae6c0cf73f6bc7f0edcc5b88001fa06d62b50a6a2dd59fdf51d9cef9f1da",
+    "MCU_RevC_Schematics.zip": "ac6d88441ca197bd38a72e71021c6cf89ae4c534440f3d4688865fdba58f7d97",
+    "MCU_RevC_Silkscreen.svg": "df45f7f250ebd660ea91dbeac747f73a088801e4fd55449e73d69dc3fb7c61aa",
+    "MCU_RevC_REVIEW_ONLY_Audit.json": "b31d3e23358b58c08286d970d3f24889f7b2499fb664ff037745db474f3ce5ca",
+    "MCU_RevC_Control_Routing.json": "286e0f45903e7f423523fc952766295a3ea6a46138c78aa7dab6a0c6659488e3"
+  },
+  "removedComponents": [
+    "R8",
+    "SW3"
+  ],
+  "newNoConnectPins": [
+    "U1.69"
+  ]
+}

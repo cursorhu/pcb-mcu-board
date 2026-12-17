@@ -44,6 +44,7 @@ for name in ('baseline', 'planned', 'current', 'directory'):
 parser.add_argument('--balanced-state', type=Path)
 parser.add_argument('--front-service', action='store_true')
 parser.add_argument('--module-alignment-model', type=Path)
+parser.add_argument('--substitution', type=Path)
 args = parser.parse_args()
 if args.front_service and not args.balanced_state:
     parser.error('--front-service requires the verified routed state')
@@ -67,6 +68,10 @@ for key in ('pours', 'stackup', 'regions', 'rules', 'netRules'):
     require(baseline[key] == current[key], f'Unrelated PCB {key} changed')
 old_parts, parts = ({part['des']: part for part in native(path / 'final-native-model.json')['comps']}
                     for path in (args.baseline, args.current))
+if args.substitution:
+    reference = read(args.substitution)['reference']
+    for inventory in (old_parts, parts):
+        inventory[reference].pop('id')
 modified = {'JP1','SW2','R32','R36'} if args.balanced_state else set()
 if args.front_service:
     modified.update({'J1','SW1'})

@@ -13,6 +13,7 @@ parser.add_argument('--controls', action='store_true', help='Permit only the Rev
 parser.add_argument('--headers', type=Path, help='Verify the enumerated RevC replacement and connector pin migration')
 parser.add_argument('--bus-debug', type=Path, help='Verify the final CAN and LIN logic probes')
 parser.add_argument('--module-alignment', action='store_true', help='Include the native placement and routing delta audit')
+parser.add_argument('--substitution', type=Path, help='Permit one audited part and supplier code replacement without pin or footprint changes')
 args = parser.parse_args()
 baseline_path, schematic_path, erc_path, state_path, connectivity_path, model_path, directory = (
     args.baseline_path, args.schematic_path, args.erc_path, args.state_path, args.connectivity_path, args.model_path, args.directory)
@@ -74,6 +75,15 @@ if args.bus_debug:
         require(props['Manufacturer Part'] == debug_spec['mpn'] and props['Supplier Part'] == debug_spec['lcsc'] and
                 pins == header['pins'], f'{ref} uses the wrong part or pinout')
         baseline[ref] = current[ref]
+if args.substitution:
+    replacement = read(args.substitution)
+    ref = replacement['reference']
+    props, by_pin = baseline[ref]
+    require(props['Unique ID'] == replacement['uniqueId'] and props['Manufacturer Part'] == replacement['before']['mpn'] and
+            props['Supplier Part'] == replacement['before']['lcsc'] and
+            props['Footprint'] == replacement['projectFootprint'] and by_pin == replacement['pins'],
+            f'Unexpected starting part, footprint, or pinout for {ref}')
+    props.update({'Manufacturer Part': replacement['after']['mpn'], 'Supplier Part': replacement['after']['lcsc']})
 require(baseline == current, 'Schematic inventory, linkage, or pin net differs')
 erc, state, connectivity, model = map(native, [erc_path, state_path, connectivity_path, model_path])
 require(erc['passed'] and not erc['violations'], 'Native ERC is not clean')
@@ -96,6 +106,14 @@ manifest_path = directory / 'MCU_RevC_Manifest.json'
 archive_path = directory / 'MCU_RevC_58x46_Review.zip'
 artifacts = [directory / f'MCU_RevC_REVIEW_ONLY_{suffix}' for suffix in ('CAM.zip', 'BOM_UTF8.csv', 'CPL_UTF8.csv')]
 artifacts += [directory / 'MCU_RevC_Schematics.zip', directory / 'MCU_RevC_Silkscreen.svg', audit_path]
+if args.substitution:
+    substitution_audit = directory / 'MCU_RevC_BOM_Substitution.json'
+    qualification = read(substitution_audit)
+    require(qualification['passed'] and qualification['substitution'] == replacement and
+            qualification['sourceBoardSha256'] == sha(project / 'pcb/MCU Peripheral Board RevA.epcb2') and
+            all(sha(directory / file) == digest for file, digest in qualification['artifacts'].items()),
+            'BOM substitution audit failed or is stale')
+    artifacts.append(substitution_audit)
 gpio_audit = directory / 'MCU_RevC_GPIO_Routing.json'
 if gpio_audit.exists():
     gpio = read(gpio_audit)
@@ -145,6 +163,8 @@ if args.headers:
     manifest['schematicPinNetChanges'] = 'J11/J12 mapping and J13 merge as listed, all other pins unchanged from the dual-button baseline'
 if args.bus_debug:
     manifest['busDebugHeaders'] = debug_spec
+if args.substitution:
+    manifest['bomSubstitution'] = replacement
 manifest_path.write_text(json.dumps(manifest, indent=2) + '\n')
 with zipfile.ZipFile(archive_path, 'w', zipfile.ZIP_DEFLATED) as archive:
     for file in [manifest_path, *artifacts]:

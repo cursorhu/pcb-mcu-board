@@ -1,0 +1,83 @@
+{
+  "projectId": "ad395ee9ae9d921754318377aadfd6fb2fd4b11ac6f386887febb6194c9d6bbe",
+  "schematicUuid": "9b1ef864e3e9bf8c",
+  "pcbUuid": "d8438260eac7ffc6",
+  "pages": [
+    {
+      "uuid": "88852289654435b6",
+      "name": "MCU Clock Debug",
+      "substitutions": [
+        {
+          "reference": "J1",
+          "uniqueId": "gge22",
+          "expectedBefore": [{"mpn":"FTSH-105-01-L-DV-K","lcsc":"C5155080"}],
+          "after": {"mpn":"黄色排针A_HEADER3","lcsc":"C9900019266","footprintUuid":"28ec716cb96a485887b9d342b47ecf21"},
+          "connections": [
+            {"old":"2","next":"1","route":[1260,450,1240,450,1240,440,1215,440]},
+            {"old":"5","next":"2"},
+            {"old":"4","next":"3","route":[1260,440,1260,420,1215,420]}
+          ],
+          "removePins": ["1","6","8","10"],
+          "trimWires": [{"removePins":["3","9"],"keepPin":"5","removeBranches":[{"x":1160,"y":440}]}]
+        }
+      ]
+    },
+    {
+      "uuid": "0c4b45e51b94865e",
+      "name": "USB Console",
+      "substitutions": [
+        {
+          "reference": "U2",
+          "uniqueId": "gge32",
+          "placement": {"x":950,"y":895},
+          "expectedBefore": [{"mpn":"CP2102N-A02-GQFN28","lcsc":"C1550553"}],
+          "after": {"mpn":"CP2102N-A02-GQFN20","lcsc":"C1550542","footprintUuid":"9185ea0ec32c41b39bb7379698aaac36"},
+          "connections": [
+            {"old":"3","next":"3"},
+            {"old":"4","next":"4"},
+            {"old":"5","next":"5"},
+            {"old":"6","next":"6"},
+            {"old":"7","next":"7"},
+            {"old":"8","next":"8"},
+            {"old":"9","next":"9"},
+            {"old":"11","next":"11","route":[870,835,850,835,850,825,1040,825,1040,845,1030,845]},
+            {"old":"25","next":"17"},
+            {"old":"26","next":"18"},
+            {"old":"29","next":"21"}
+          ],
+          "removePins": ["1"],
+          "extraGround": ["12","21"],
+          "extraGroundRoute": [1030,855,1020,855,1020,945,1030,945],
+          "noConnect": ["1","2","10","13","14","15","16","19","20"]
+        }
+      ]
+    },
+    {
+      "uuid": "69a845838e77b41d",
+      "name": "CAN and LIN",
+      "substitutions": [
+        {
+          "reference": "U8",
+          "uniqueId": "gge66",
+          "expectedBefore": [{"mpn":"TCAN1042HGVDRQ1","lcsc":"C132550"}],
+          "after": {"mpn":"TJA1044GT/3Z","lcsc":"C961486","footprintUuid":"63979dcf43cb48ee94357b401cbe91e5"},
+          "connections": [
+            {"old":"1","next":"1"},{"old":"2","next":"2"},{"old":"3","next":"3"},{"old":"4","next":"4"},
+            {"old":"5","next":"5"},{"old":"6","next":"6"},{"old":"7","next":"7"},{"old":"8","next":"8"}
+          ]
+        },
+        {
+          "reference": "U9",
+          "uniqueId": "gge77",
+          "expectedBefore": [{"mpn":"TLIN1029ADRQ1","lcsc":"C3235076"}],
+          "after": {"mpn":"TJA1029T/20/1J","lcsc":"C194435","footprintUuid":"f7d15c2fdb6442c7924d73bb1cadcb47"},
+          "connections": [
+            {"old":"1","next":"1"},{"old":"2","next":"2"},{"old":"4","next":"4"},
+            {"old":"5","next":"5"},{"old":"6","next":"6"},{"old":"7","next":"7"}
+          ],
+          "noConnect":["3","8"]
+        }
+      ]
+    }
+  ]
+}

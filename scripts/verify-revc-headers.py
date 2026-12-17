@@ -77,6 +77,7 @@ def main():
     parser.add_argument('--balanced', action='store_true')
     parser.add_argument('--front-service', action='store_true')
     parser.add_argument('--module-alignment', action='store_true')
+    parser.add_argument('--substitution', type=Path)
     args = parser.parse_args()
     if args.front_service and not args.balanced:
         parser.error('--front-service requires --balanced')
@@ -86,6 +87,10 @@ def main():
     old_state, current_state = (native(directory, 'state') for directory in (args.before, args.after))
     old_parts, current_parts = ({part['des']: part for part in native(directory, 'model')['comps']}
                                 for directory in (args.before, args.after))
+    if args.substitution:
+        reference = read(args.substitution)['reference']
+        for inventory in (old_parts, current_parts):
+            inventory[reference].pop('id')
     before, after = paths(old_state, old_parts), paths(current_state, current_parts)
     gpio_before, gpio_after = (read(directory / 'final-native-paths.json') for directory in (args.before, args.after))
     erc, connectivity = (native(args.after, kind) for kind in ('erc', 'connectivity'))

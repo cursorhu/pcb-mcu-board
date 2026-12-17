@@ -26,27 +26,28 @@
     "Footprint": "73610d6e15af35b8"
   },
   "nativeSha256": {
-    "MCU Peripheral Test Board.eprj3": "cfb1143ed06eae1cfd9cea9aceda11fcda1e537d828e1a7dd115b9493f165dbf",
-    "sch/MCU Peripheral Board/CAN and LIN.esch2": "b9c066cade7709884729a0cadbff14633757aa651db421acdcb8462ba7bb8455",
+    "MCU Peripheral Test Board.eprj3": "dce2d44a29d9ae0e34d22bf70f4bb593f43a4bebb795ca001f08d153dc7dba40",
+    "sch/MCU Peripheral Board/CAN and LIN.esch2": "b7c6afe8bd2cd7f82bb0be92ffcf4cee217b0908541780c796fd509f684bbd0b",
     "sch/MCU Peripheral Board/Expansion Headers.esch2": "4a5b5aff5584212dc7c6a5a4827cbe49b5e4ea2d014d1cf9488e9fca4eb7a83b",
     "sch/MCU Peripheral Board/MCU Clock Debug.esch2": "29f1dfbb6fae5a2e6dc9a61353064774d251c7fc2be163d9917424af00765814",
     "sch/MCU Peripheral Board/Peripheral Signals.esch2": "de78e7d232df87f08c0fad436d896a14a674e2de37a78f35bb91e15098e6cddd",
     "sch/MCU Peripheral Board/Power Tree.esch2": "6dc8e608fbfa8b385b96823a481d724f63855f4a561388f078017f6c8b4f9f66",
     "sch/MCU Peripheral Board/USB Console.esch2": "5b6284aedb18868eccb758f8b32101ee8a579802526d4c44b2f1496282dddf3f",
-    "pcb/MCU Peripheral Board RevA.epcb2": "bf71147c8a899545fe6c7b55022d5a05e83b8a67392b1bf94d0b1bc8cc832a11"
+    "pcb/MCU Peripheral Board RevA.epcb2": "5dd03745ff3af52d23ca8ceffe8fc644e4a6f4172d011bf145b8140a209b5c30"
   },
   "artifacts": {
-    "MCU_RevC_REVIEW_ONLY_CAM.zip": "0e259394f0f6e5476fc09bc595cefb685d5790d300217c19edabade8614a06ef",
-    "MCU_RevC_REVIEW_ONLY_BOM_UTF8.csv": "44c61374b727718cea471fc33325465b73ffa996211df02f4628cd6f835576d1",
-    "MCU_RevC_REVIEW_ONLY_CPL_UTF8.csv": "26cea81e035c812a3bd0646f7f28ee4c49a7a7f35c92545ba808555df39309b3",
-    "MCU_RevC_Schematics.zip": "0278ce722e650474baa27c91e3e1863d5c0dc5649d56d5dc9d0e99e071ee71f3",
-    "MCU_RevC_Silkscreen.svg": "4d192cc4e3f1932fc3cb2ef88bc67959e0e58d80c2f9f9af63bfdf53b9352562",
-    "MCU_RevC_REVIEW_ONLY_Audit.json": "64c111ac5f65c9e0ef76ea93fe17d10b01605340bbecd35f50ec565584ae4672",
-    "MCU_RevC_Header_Routing.json": "0437617f8efceef95adb98025b0a7d18d00c1d07670584a99eccb4894320530a",
+    "MCU_RevC_REVIEW_ONLY_CAM.zip": "c6f996f582225b37e35236f911a495355cb451e4cf7d8705c2a86cc41a40e9f4",
+    "MCU_RevC_REVIEW_ONLY_BOM_UTF8.csv": "93af5eee29f3a0cd43c2e926eb1a1a294ff85ce1cdc0dd970a2303fbb1ef0210",
+    "MCU_RevC_REVIEW_ONLY_CPL_UTF8.csv": "38b0c78c9e73b100061f1895c6f54d491f9fb1672dc287061c20eff116cdd643",
+    "MCU_RevC_Schematics.zip": "8818536c19730c20a30f46f86ba8d306f33816055055d243ce24959888a04d07",
+    "MCU_RevC_Silkscreen.svg": "6840647a46d72fe07b00dfcbfec8997414bcc623ae4b93d2d2cb14619a67f293",
+    "MCU_RevC_REVIEW_ONLY_Audit.json": "774bca7f7c9659178afd1d73471fb6dda49738899b90cbc2ac2c9fef17d268bc",
+    "MCU_RevC_BOM_Substitution.json": "0c480cc3df972a76cdc2bdfa0046055fbd22e97f167b40117307bf0eb2759ad0",
+    "MCU_RevC_Header_Routing.json": "9445058e9a797adf315d93107f08a25db02ed8b6a0218659121fe7c5217f6fb0",
     "MCU_RevC_J11_J12_Pinout.csv": "e4628fe19f6d07453be3ab3900ca125e03adf7741804d87093ab352d4a414497",
-    "MCU_RevC_CAN_LIN_Debug_Audit.json": "0a2c0dbb64c3b3752aad2c5339ead59e7771927dbaeb10c978b1b40a3f206230",
+    "MCU_RevC_CAN_LIN_Debug_Audit.json": "636962e5fe1d8e16e4691cfd1abc6890156caf0c3dec3f11b26afb2cd85e6646",
     "MCU_RevC_CAN_LIN_Debug_Pinout.csv": "f5b9156126514a0d649a77e2daa39934539917387091e18cc3a71740570b104e",
-    "MCU_RevC_Module_Alignment.json": "15955e1ecebe0f379ad79a5f15c2a4db0115d08241ea13f5488a54705d9127e5"
+    "MCU_RevC_Module_Alignment.json": "58169f6984a45824e9473b1175ef1c653896e6c0441f7c0cc7c15dd604986979"
   },
   "removedComponents": [
     "J13"
@@ -130,6 +131,40 @@
           ]
         }
       }
+    }
+  },
+  "bomSubstitution": {
+    "reference": "U8",
+    "uniqueId": "gge66",
+    "frozenPackageSha256": "a1d99b6c14c5603128942a5c34f652550b7343ab3f56ffd3eb6f0b3648c51c15",
+    "before": {
+      "mpn": "TCAN1042HGVDR",
+      "lcsc": "C124014"
+    },
+    "after": {
+      "mpn": "TCAN1042HGVDRQ1",
+      "lcsc": "C132550"
+    },
+    "libraryFootprint": "2e6932429ae745aea190762fe65ff34b",
+    "projectFootprint": "c60d63f6aa3952e4",
+    "pcbDesignator": {
+      "x": 681.1066,
+      "y": 473.2762,
+      "layer": 4,
+      "rotation": 0,
+      "alignMode": 5,
+      "fontSize": 31.4961,
+      "lineWidth": 5.9055
+    },
+    "pins": {
+      "1": "CAN_TX",
+      "2": "GND",
+      "3": "+5V_SYS",
+      "4": "CAN_RX",
+      "5": "+3V3",
+      "6": "CAN_L",
+      "7": "CAN_H",
+      "8": "CAN_STB"
     }
   }
 }

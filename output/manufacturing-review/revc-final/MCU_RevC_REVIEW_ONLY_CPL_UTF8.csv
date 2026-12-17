@@ -84,7 +84,6 @@ U4,SN74LVC2G125DCTR,SM8_L3.2-W2.9-P0.65-LS4.3-BR,-13.35mm,10.15mm,-13.35mm,10.15
 U5,TPS2553DBVR,SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR,-20.8mm,-2.95mm,-20.8mm,-2.95mm,-19.45mm,-2mm,6,B,0,Yes,TPS2553DBVR,,高侧开关,LCSC,https://www.ti.com/cn/lit/ds/symlink/tps2553.pdf
 U6,TPS62162DSGR,WSON-8_L2.0-W2.0-P0.50-TL-EP,-13mm,1.95mm,-13mm,1.95mm,-12.05mm,2.7mm,9,B,180,Yes,TPS62162DSGR,,,LCSC,https://www.ti.com/cn/lit/ds/symlink/tps62162.pdf
 U7,TPS2553DBVR,SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR,-3.3mm,-13.3mm,-3.3mm,-13.3mm,-4.25mm,-11.95mm,6,B,90,Yes,TPS2553DBVR,,高侧开关,LCSC,https://www.ti.com/cn/lit/ds/symlink/tps2553.pdf
-U8,TCAN1042HGVDR,SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL,17.2mm,8.75mm,17.2mm,8.75mm,19.8mm,10.655mm,8,B,270,Yes,TCAN1042HGVDR,,CAN-FD收发器,LCSC,https://www.ti.com/cn/lit/ds/symlink/tcan1042hgv.pdf
 U9,TLIN1029ADRQ1,SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL,16.8mm,-6.9mm,16.8mm,-6.9mm,14.895mm,-4.195mm,8,B,0,Yes,TLIN1029ADRQ1,,收发器,LCSC,https://www.ti.com/cn/lit/ds/symlink/tlin1029a-q1.pdf
 Y1,ASE-8.000MHZ-LC-T,OSC-SMD_4P-L3.2-W2.5-CJ13-320001210A20,1.75mm,-4mm,1.75mm,-4mm,1.573mm,-2.621mm,4,B,315,Yes,8MHz,8MHz,,LCSC,https://item.szlcsc.com/datasheet/ASE-8.000MHZ-LC-T/7224133.html
 R40,0603WAF2201T5E,R0603,18.75mm,15mm,18.75mm,15mm,18.75mm,14.247mm,2,B,90,Yes,2.2kΩ,2.2kΩ,厚膜电阻,LCSC,https://item.szlcsc.com/datasheet/0603WAF2201T5E/4597.html
@@ -98,3 +97,4 @@ J11,KH-2.54PH180-2X19P-L11.5,HDR-TH_KH-2.54PH180-2X19P-L11.5,0mm,20.06mm,0mm,20.
 J12,KH-2.54PH180-2X19P-L11.5,HDR-TH_KH-2.54PH180-2X19P-L11.5,0mm,-20.06mm,0mm,-20.06mm,-22.86mm,-21.33mm,38,T,0,No,KH-2.54PH180-2X19P-L11.5,,,LCSC,https://item.szlcsc.com/datasheet/KH-2.54PH180-2X19P-L11.5/20923498.html
 J14,PZ127-1-03-Z,HDR-TH_3P-P1.27-V-M-2,24.5mm,15.5mm,24.5mm,15.5mm,23.23mm,15.5mm,3,T,0,No,PZ127-1-03-Z,,,LCSC,https://item.szlcsc.com/datasheet/PZ127-1-03-Z/6225190.html
 J15,PZ127-1-03-Z,HDR-TH_3P-P1.27-V-M-2,24.5mm,-15.5mm,24.5mm,-15.5mm,23.23mm,-15.5mm,3,T,0,No,PZ127-1-03-Z,,,LCSC,https://item.szlcsc.com/datasheet/PZ127-1-03-Z/6225190.html
+U8,TCAN1042HGVDRQ1,SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL,17.2mm,8.75mm,17.2mm,8.75mm,19.8mm,10.655mm,8,B,270,Yes,TCAN1042HGVDRQ1,,CAN-FD收发器,LCSC,https://www.ti.com/cn/lit/ds/symlink/tcan1042hgv-q1.pdf

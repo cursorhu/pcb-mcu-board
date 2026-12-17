@@ -1,0 +1,131 @@
+{
+  "revision": "RevC",
+  "nativeChecksPassed": true,
+  "checks": {
+    "nativeDrc": true,
+    "nativeErc": true,
+    "nativeRatlines": true,
+    "unrelatedParts": true,
+    "placements": true,
+    "routedCopperMatchesPlan": true,
+    "unrelatedCopper": true,
+    "stackupAndPours": true,
+    "gpioPaths": true,
+    "groundPlane": true,
+    "usbReturn": true,
+    "fabricationGeometry": true,
+    "dutEnShortened": true
+  },
+  "sourceBoardSha256": "4c9984c8eafc3a778d9236bee6d5a5dfff7ce8aa87abcb9f3e18f6974d74163a",
+  "controls": {
+    "DUT_EN": {
+      "before": {
+        "lengthMm": 99.219,
+        "vias": 9,
+        "pathsMm": {
+          "R21.1": 99.041,
+          "U7.3": 91.841
+        }
+      },
+      "after": {
+        "lengthMm": 27.842,
+        "vias": 6,
+        "pathsMm": {
+          "R21.1": 26.5,
+          "U7.3": 21.494
+        }
+      }
+    },
+    "BOOT0": {
+      "before": {
+        "lengthMm": 41.647,
+        "vias": 3,
+        "pathsMm": {
+          "R5.1": 11.605,
+          "SW2.3": 35.17,
+          "SW2.4": 37.514
+        }
+      },
+      "after": {
+        "lengthMm": 62.72,
+        "vias": 6,
+        "pathsMm": {
+          "R5.1": 11.605,
+          "SW2.3": 56.101,
+          "SW2.4": 60.102
+        }
+      }
+    },
+    "NRST": {
+      "before": {
+        "lengthMm": 84.929,
+        "vias": 10,
+        "pathsMm": {
+          "J1.10": 39.89,
+          "SW1.1": 30.794,
+          "SW1.2": 31.289,
+          "R4.2": 51.678,
+          "C12.1": 46.468
+        }
+      },
+      "after": {
+        "lengthMm": 62.132,
+        "vias": 9,
+        "pathsMm": {
+          "J1.10": 23.879,
+          "SW1.1": 30.947,
+          "SW1.2": 31.035,
+          "R4.2": 13.863,
+          "C12.1": 19.66
+        }
+      }
+    },
+    "USB_ACTIVE": {
+      "before": {
+        "lengthMm": 44.698,
+        "vias": 2,
+        "pathsMm": {
+          "JP1.1": 41.831,
+          "R14.1": 8.761
+        }
+      },
+      "after": {
+        "lengthMm": 29.588,
+        "vias": 3,
+        "pathsMm": {
+          "JP1.1": 29.128,
+          "R14.1": 8.761
+        }
+      }
+    },
+    "SYS_EN": {
+      "before": {
+        "lengthMm": 15.894,
+        "vias": 1,
+        "pathsMm": {
+          "JP1.2": 14.873,
+          "R16.1": 5.285
+        }
+      },
+      "after": {
+        "lengthMm": 35.275,
+        "vias": 2,
+        "pathsMm": {
+          "JP1.2": 35.397,
+          "R16.1": 5.285
+        }
+      }
+    }
+  },
+  "gpioCount": 54,
+  "gpioMaxDetour": 1.8284,
+  "inner1GroundPlane": {
+    "onlyGroundPours": true,
+    "nonGroundTrackCount": 0,
+    "mainRegionMm2": 1731.6175,
+    "totalGroundMm2": 1731.6175,
+    "mainRegionShare": 1.0
+  },
+  "vias": 337,
+  "scope": "Native PCB reopening, electrical rules and CAD geometry; not hardware validation."
+}

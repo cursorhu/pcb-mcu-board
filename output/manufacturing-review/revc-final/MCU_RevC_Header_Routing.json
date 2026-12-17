@@ -18,7 +18,7 @@
     "frontService": true,
     "keyedSocketPitch": true
   },
-  "sourceBoardSha256": "bf71147c8a899545fe6c7b55022d5a05e83b8a67392b1bf94d0b1bc8cc832a11",
+  "sourceBoardSha256": "5dd03745ff3af52d23ca8ceffe8fc644e4a6f4172d011bf145b8140a209b5c30",
   "routesBefore": {
     "SPI_SCK": {
       "source": {
