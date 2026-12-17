@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-17",
+  "editor": "JLCEDA Pro 4.1.128",
+  "pcbReopened": true,
+  "pcbSha256": "405b59df1ad3c541c406982cc5cb29151610c9fbb93047a55f04ac856b380588",
+  "debugSchematicSha256": "0dc8bdde1f9b5fbdd4894e5452d155e0ed6bca5b5e7830c14150f7bc8d45a42f",
+  "erc": {
+    "passed": true,
+    "violations": 0
+  },
+  "drc": {
+    "state": "passed",
+    "totalCount": 0,
+    "failedItems": 0
+  },
+  "ratlines": 0,
+  "geometry": {
+    "passed": true,
+    "issues": 0
+  },
+  "vias": {
+    "passed": true,
+    "viaCount": 352,
+    "minimumClearance": {
+      "via": 78,
+      "net": "GND",
+      "pad": "U6.9",
+      "copperToPadMm": 0.05173,
+      "holeToPadMm": 0.20413
+    }
+  },
+  "outline": {
+    "passed": true,
+    "checkedPads": 459,
+    "minimumPadCenterEdgeMarginMil": 37.0323
+  },
+  "fabricationReleased": false
+}

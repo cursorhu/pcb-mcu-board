@@ -4,7 +4,7 @@
 | --- | --- |
 | RevA | 制作四层外设测试板；从 STM32 或 NXP S32K 选用 MCU；支持 UART、SPI、I²C、LIN、CAN 外设测试，板载 USB Type-C 供电、USB 转串口与 SWD/JTAG；交付 EasyEDA Pro 原生工程和同版制造数据。 |
 | RevB | 保留 RevA 功能，扩展至 54 路 GPIO，2.54 mm 排针全部置于板内；完成电源铺铜和 `Designed by cursorhu` 丝印。 |
-| RevC | 保留 RevB 接口功能与 54 路 GPIO，板框 58 × 46 mm。上下两排 2×19 排针整合 GPIO、SPI、UART 和 I²C；BOOT／RESET 与左侧 USB-C 近共轴，JP1 靠近 USB 电源区，J1 从左下正面连接 SWD/JTAG。低速优先利用 Bottom，不为对齐丝印增加绕线；CAN/LIN 使用同系列带键插座并保留逻辑探针。 |
+| RevC | 保留五类外设接口和 54 路 GPIO，板框 58 × 46 mm。上下两排 2×19 排针整合 GPIO、SPI、UART 和 I²C；BOOT／RESET 同向分居左侧 USB-C 上下，J1 为左下正面的 2.54 mm 三针 SWD。CAN/LIN 带键插座同向，保留原针序、顶面跳线和逻辑探针；通信贴片小件优先放在 Bottom。 |
 
 ## RevC 制造约束
 

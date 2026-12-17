@@ -1,0 +1,14 @@
+{
+  "reference": "U8",
+  "uniqueId": "gge66",
+  "frozenPackageSha256": "a1d99b6c14c5603128942a5c34f652550b7343ab3f56ffd3eb6f0b3648c51c15",
+  "before": {"mpn": "TCAN1042HGVDR", "lcsc": "C124014"},
+  "after": {"mpn": "TCAN1042HGVDRQ1", "lcsc": "C132550"},
+  "libraryFootprint": "2e6932429ae745aea190762fe65ff34b",
+  "projectFootprint": "c60d63f6aa3952e4",
+  "pcbDesignator": {"x": 681.1066, "y": 473.2762, "layer": 4, "rotation": 0, "alignMode": 5, "fontSize": 31.4961, "lineWidth": 5.9055},
+  "pins": {
+    "1": "CAN_TX", "2": "GND", "3": "+5V_SYS", "4": "CAN_RX",
+    "5": "+3V3", "6": "CAN_L", "7": "CAN_H", "8": "CAN_STB"
+  }
+}

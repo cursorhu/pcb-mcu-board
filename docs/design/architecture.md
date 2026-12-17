@@ -10,10 +10,10 @@
 
 | 功能 | 实现 |
 | --- | --- |
-| MCU 与调试 | 3.3 V，8 MHz 外部有源时钟；J1 为左下正面 1.27 mm Cortex-10，提供 SWD、四线 JTAG 和 NRST，RevC 从 J12.33 引出 PB4/nTRST。BOOT0 默认下拉、NRST 上拉；仅保留 BOOT 和 RESET，原 USER 输入 U1.69 标为 NC。 |
+| MCU 与调试 | 3.3 V，8 MHz 外部有源时钟；J1 为左下正面 2.54 mm 直插三针，方焊盘起为 SWDIO（双向）、GND、SWCLK（探头至 MCU）。J1 不输出供电或 VTref，不引出 NRST、SWO 或完整 JTAG。板独立上电后才接入 3.3 V 探头，先共地，不允许 5 V 或向掉电板驱动。BOOT0 默认下拉、NRST 上拉；保留 BOOT 和 RESET。 |
 | 控制台／UART | CP2102N 经带 Ioff 的缓冲器连接 USART1（PA9/PA10）；外设 USART2 使用 PD5/PD6，PD4 为 RTS、PD3 为 CTS。 |
 | SPI／I²C | SPI1 使用 PA4–PA7，GPIO 提供附加片选；I²C 使用 3.3 V、2.2 kΩ 上拉，引脚依版本区分。 |
-| CAN | FDCAN1（PD0/PD1，AF9）、TCAN1042HGVDR，5 V 总线侧／3.3 V VIO；TVS、JP2 `CAN TERM` 在总线末端才闭合以接入 120 Ω 终端，STB 默认上拉。RevC 的 J5 为带键 2.50 mm XH-3A（C2908601），1/2/3 脚分别是 CAN_H、CAN_L、GND。 |
+| CAN | FDCAN1（PD0/PD1，AF9）、TCAN1042HGVDRQ1（C132550），5 V 总线侧／3.3 V VIO；TVS、JP2 `CAN TERM` 在总线末端才闭合以接入 120 Ω 终端，STB 默认上拉。RevC 的 J5 为带键 2.50 mm XH-3A（C2908601），1/2/3 脚分别是 CAN_H、CAN_L、GND。 |
 | LIN | USART3（PD8/PD9，AF7）、TLIN1029ADRQ1；独立 9–16 V 输入，与逻辑共地；TVS、JP3 `LIN MASTER` 仅在主节点闭合以接入二极管和 1 kΩ 串联上拉。EN 默认下拉、TXD 上拉。RevC 的 J7 为同系列 2.50 mm XH-4A（C2904944），1/2/3/4 脚分别是 LIN_BUS、GND、LIN_VSUP、LIN_12V_IN。 |
 | 总线逻辑观测 | 顶面 J14（CAN）、J15（LIN）是同型 1.27 mm 三针排针。从方焊盘起：1 = MCU TX，2 = GND，3 = MCU RX。只在上电后高阻监听 3.3 V 逻辑，不给板供电或注入信号；不接 CANH/CANL 与 LIN 12 V。 |
 | USB 与电源 | Type-C CC1/CC2 各 5.1 kΩ Rd；CP2102N 由 VBUS 直接供电。JP1 将桥接器 `SUSPENDb / USB_ACTIVE` 接到带下拉的主限流开关 `SYS_EN`，支持复位或挂起时关闭 MCU 降压及 CAN 5 V；JP1 不切换 USB 数据。DUT 5 V 支路独立限流、默认关闭，设计负载 100 mA。 |

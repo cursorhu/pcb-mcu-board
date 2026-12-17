@@ -7,7 +7,7 @@
       "title": "MCU / CLOCK / DEBUG",
       "notes": [
         "STM32G431VBT6 | 3.3 V logic | 8 MHz HSE bypass",
-        "Cortex-10 SWD/JTAG | PB4 is nTRST | PWR indicates 3.3 V; RUN is firmware-controlled"
+        "2.54 mm SWD: 1 SWDIO / 2 GND / 3 SWCLK | No probe power or nRESET | RUN is firmware-controlled"
       ],
       "components": [
         {
@@ -51,14 +51,14 @@
             "75": "+3V3",
             "76": "SWDIO_TMS",
             "77": "SWCLK_TCK",
-            "78": "JTDI",
+            "78": null,
             "82": "CAN_RX",
             "83": "CAN_TX",
             "85": "UART_CTS_MCU",
             "86": "UART_RTS_MCU",
             "87": "UART_TX_MCU",
             "88": "UART_RX_MCU",
-            "90": "SWO_JTDO",
+            "90": null,
             "91": "JNTRST",
             "92": "SPI_CS1_MCU",
             "93": "GPIO_PB6",
@@ -367,23 +367,16 @@
         },
         {
           "ref": "J1",
-          "lcsc": "C5155080",
+          "lcsc": "C9900019266",
           "x": 1235,
           "y": 430,
           "rotation": 0,
           "nets": {
-            "1": "+3V3",
-            "2": "SWDIO_TMS",
-            "3": "GND",
-            "4": "SWCLK_TCK",
-            "5": "GND",
-            "6": "SWO_JTDO",
-            "7": null,
-            "8": "JTDI",
-            "9": "GND",
-            "10": "NRST"
+            "1": "SWDIO_TMS",
+            "2": "GND",
+            "3": "SWCLK_TCK"
           },
-          "role": "Cortex debug SWD/JTAG"
+          "role": "2.54 mm SWD service header, no target power or reset"
         },
         {
           "ref": "R6",
@@ -976,7 +969,7 @@
       "components": [
         {
           "ref": "U8",
-          "lcsc": "C124014",
+          "lcsc": "C132550",
           "x": 285,
           "y": 890,
           "rotation": 0,

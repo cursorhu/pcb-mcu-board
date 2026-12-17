@@ -1,0 +1,11 @@
+{
+  "poses": {
+    "J1": {"x": -1014, "y": -485, "rotation": 270, "layer": 1},
+    "SW1": {"x": -1022, "y": 20, "rotation": 0},
+    "J7": {"x": 1002, "y": -287, "rotation": 270},
+    "R24": {"x": 925, "y": 185, "rotation": 270, "layer": 2},
+    "C29": {"x": 895, "y": -170, "rotation": 270, "layer": 2},
+    "R27": {"x": 920, "y": -531, "rotation": 0, "layer": 2}
+  },
+  "retiredNets": ["JTDI", "SWO_JTDO"]
+}
