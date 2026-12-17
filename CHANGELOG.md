@@ -1,5 +1,11 @@
 # 工程变更记录
 
+## RevC USB 控制台小封装降本
+
+- 日期：2026-12-17。基线：`0c22102`。关联：[电路实现](docs/design/architecture.md) · [重开及制造审计](reports/revc-usb-qfn20-validation.json)。
+- U2 从 5 × 5 mm QFN28 换为 3 × 3 mm `CP2102N-A02-GQFN20/C1550542`，保留挂起电源门控、VBUS 检测、复位及 UART 功能。局部重布七网，USB 差分、Buck 与 GPIO 走线不变。
+- 阻焊扩展及钢网四窗持久化到原理图与 PCB 嵌入封装。重开、铺铜后 ERC／DRC／飞线均为零，独立几何、孔距、USB 和 Gerber／BOM／CPL 检查通过；未放行。
+
 ## RevC 三针 SWD 与通信区布局
 
 - 日期：2026-12-17。关联：[投板状态](docs/reviews/release-status.md) 和 [本轮验证](reports/revc-service-validation.json)。

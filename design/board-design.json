@@ -500,12 +500,12 @@
         },
         {
           "ref": "U2",
-          "lcsc": "C1550553",
-          "x": 960,
-          "y": 875,
+          "lcsc": "C1550542",
+          "x": 950,
+          "y": 895,
           "rotation": 0,
           "nets": {
-            "1": "GND",
+            "1": null,
             "2": null,
             "3": "GND",
             "4": "USB_DP",
@@ -516,26 +516,18 @@
             "9": "USB_RST_N",
             "10": null,
             "11": "USB_ACTIVE",
-            "12": null,
+            "12": "GND",
             "13": null,
             "14": null,
             "15": null,
             "16": null,
-            "17": null,
-            "18": null,
+            "17": "CP_RX",
+            "18": "CP_TX",
             "19": null,
             "20": null,
-            "21": null,
-            "22": null,
-            "23": null,
-            "24": null,
-            "25": "CP_RX",
-            "26": "CP_TX",
-            "27": null,
-            "28": null,
-            "29": "GND"
+            "21": "GND"
           },
-          "role": "USB UART bridge"
+          "role": "USB UART bridge, CP2102N 3 × 3 mm QFN20"
         },
         {
           "ref": "U3",

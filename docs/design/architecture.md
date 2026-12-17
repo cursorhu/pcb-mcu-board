@@ -11,7 +11,7 @@
 | 功能 | 实现 |
 | --- | --- |
 | MCU 与调试 | 3.3 V，8 MHz 外部有源时钟；J1 为左下正面 2.54 mm 直插三针，方焊盘起为 SWDIO（双向）、GND、SWCLK（探头至 MCU）。J1 不输出供电或 VTref，不引出 NRST、SWO 或完整 JTAG。板独立上电后才接入 3.3 V 探头，先共地，不允许 5 V 或向掉电板驱动。BOOT0 默认下拉、NRST 上拉；保留 BOOT 和 RESET。 |
-| 控制台／UART | CP2102N 经带 Ioff 的缓冲器连接 USART1（PA9/PA10）；外设 USART2 使用 PD5/PD6，PD4 为 RTS、PD3 为 CTS。 |
+| 控制台／UART | RevC 采用 3 × 3 mm `CP2102N-A02-GQFN20`（C1550542），经带 Ioff 的缓冲器连接 USART1（PA9/PA10）；外设 USART2 使用 PD5/PD6，PD4 为 RTS、PD3 为 CTS。 |
 | SPI／I²C | SPI1 使用 PA4–PA7，GPIO 提供附加片选；I²C 使用 3.3 V、2.2 kΩ 上拉，引脚依版本区分。 |
 | CAN | FDCAN1（PD0/PD1，AF9）、TCAN1042HGVDRQ1（C132550），5 V 总线侧／3.3 V VIO；TVS、JP2 `CAN TERM` 在总线末端才闭合以接入 120 Ω 终端，STB 默认上拉。RevC 的 J5 为带键 2.50 mm XH-3A（C2908601），1/2/3 脚分别是 CAN_H、CAN_L、GND。 |
 | LIN | USART3（PD8/PD9，AF7）、TLIN1029ADRQ1；独立 9–16 V 输入，与逻辑共地；TVS、JP3 `LIN MASTER` 仅在主节点闭合以接入二极管和 1 kΩ 串联上拉。EN 默认下拉、TXD 上拉。RevC 的 J7 为同系列 2.50 mm XH-4A（C2904944），1/2/3/4 脚分别是 LIN_BUS、GND、LIN_VSUP、LIN_12V_IN。 |
@@ -19,3 +19,5 @@
 | USB 与电源 | Type-C CC1/CC2 各 5.1 kΩ Rd；CP2102N 由 VBUS 直接供电。JP1 将桥接器 `SUSPENDb / USB_ACTIVE` 接到带下拉的主限流开关 `SYS_EN`，支持复位或挂起时关闭 MCU 降压及 CAN 5 V；JP1 不切换 USB 数据。DUT 5 V 支路独立限流、默认关闭，设计负载 100 mA。 |
 
 CP2102N 出厂 MaxPower 为 100 mA，装配后编程并回读为 500 mA；按 [首板测试](../reviews/bringup-test-plan.md) 再接通主电源。电气计算见 [电气范围](electrical-limits.md)，数据手册见 [证据索引](../evidence/README.md)。
+
+RevC 的 QFN20 版 U2.11 保留 `SUSPENDb / USB_ACTIVE`，U2.17/18 分别接 `CP_RX / CP_TX`，U2.3/12/21 接地。2026-12-17 嘉立创 [QFN20](https://jlcpcb.com/partdetail/C1550542) 与 [原 QFN28](https://jlcpcb.com/partdetail/C1550553) 同档物料价，按 1／10 件分别每板节约 $0.2406／$0.2358（约为 U2 料价的 15%，未计装配费）。

@@ -10,7 +10,7 @@ import zipfile
 from datetime import date
 from pathlib import Path
 
-from gerber_u2_guard import qualify_u2_layers, qualify_u6_paste
+from gerber_u2_guard import qualify_u2_layers, qualify_u2_qfn20_layers, qualify_u6_paste
 
 
 parser = argparse.ArgumentParser()
@@ -124,9 +124,17 @@ with zipfile.ZipFile(archive) as source:
     u6=placement['U6']
     u2_bottom=u2.get('layer')==2
     u6_bottom=u6.get('layer')==2
-    u2_layers = qualify_u2_layers(source.read('Gerber_BottomPasteMaskLayer.GBP' if u2_bottom else 'Gerber_TopPasteMaskLayer.GTP').decode(),
-                                 source.read('Gerber_BottomSolderMaskLayer.GBS' if u2_bottom else 'Gerber_TopSolderMaskLayer.GTS').decode(),
-                                 (u2['x']*.0254,u2['y']*.0254),u2['rot'])
+    u2_paste = source.read('Gerber_BottomPasteMaskLayer.GBP' if u2_bottom else 'Gerber_TopPasteMaskLayer.GTP').decode()
+    u2_mask = source.read('Gerber_BottomSolderMaskLayer.GBS' if u2_bottom else 'Gerber_TopSolderMaskLayer.GTS').decode()
+    u2_mpn = expected['U2']['props']['Manufacturer Part']
+    if u2_mpn == 'CP2102N-A02-GQFN20':
+        if not args.model:
+            parser.error('QFN20 Gerber geometry requires the current native --model')
+        u2_layers = qualify_u2_qfn20_layers(u2_paste, u2_mask, u2)
+    elif u2_mpn == 'CP2102N-A02-GQFN28':
+        u2_layers = qualify_u2_layers(u2_paste, u2_mask, (u2['x']*.0254,u2['y']*.0254),u2['rot'])
+    else:
+        raise ValueError(f'Unsupported U2 footprint audit: {u2_mpn}')
     for name, details in u2_layers.items():
         check(name, details['passed'], details)
     u6_paste = qualify_u6_paste(source.read('Gerber_BottomPasteMaskLayer.GBP' if u6_bottom else 'Gerber_TopPasteMaskLayer.GTP').decode(),

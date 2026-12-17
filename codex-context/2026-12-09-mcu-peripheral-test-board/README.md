@@ -29,3 +29,9 @@
 - `scripts/eda-revc-swd3.js` 执行 J1 替换、逐脚网表比对和原生 ERC，`design/revc-service-placement.json` 记录最后摆位；SW1 与 SW2 均为顶层 0°，J5/J7 封装局部针序相反，互差 180° 才使插座物理朝向相同。
 - 同步曾把同坐标 UART_RX 过孔误挂到 GND，按冻结快照恢复网络。原生增量布线另生成落入 U2 裸焊盘及 D4 焊盘的同网地孔；独立孔距检查检出后删除不必要的 U2 地孔，并把 D4 地孔移到焊盘外。旧版 U2、USB 走线、Buck 和 GPIO 铜均保留。
 - 重开、铺铜后的 0 ERC、0 DRC、0 飞线和孔距、几何、板边审计见 [验证记录](../../reports/revc-service-validation.json)。未宣称目视、装配或首板通过；当前历史制造文件不得下单。
+
+## QFN20 USB 控制台替料
+
+- `scripts/eda-revc-cp2102n-qfn20.js` 从三针 SWD 基线替换 U2 并核对引脚。先删除旧短接线和旧器件，等待文档一致后再创建新器件，可保留 `gge32`；反序操作曾留下错误连接。`design/revc-usb-qfn20-local-routes.json` 记录七网局部修补，USB 差分落点及整段铜保持不变。
+- 画布焊盘覆盖一度使即时导出正确，但重开后回到库默认阻焊且叠加整片裸焊盘锡膏。`scripts/qualify-revc-qfn20-footprint.py` 将规则和四窗写进原理图及 PCB 的同一嵌入封装，移除画布独立四窗，不改焊盘铜。`scripts/audit-manufacturing.py` 按确切 MPN 检查 Gerber，拒绝多余开口。
+- 关闭工程并重开、铺铜后，逐件网表比对仅 U2 改变，原生 ERC／DRC／飞线均为零，独立检查通过。见 [本版验证](../../reports/revc-usb-qfn20-validation.json)。检查不覆盖贴装良率、实物 USB 枚举／挂起或首板焊点；制造包仍只供审查。

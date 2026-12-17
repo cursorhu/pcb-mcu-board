@@ -121,6 +121,35 @@ def qualify_u6_paste(paste_text,center=(-19,27),rotation=0):
     return result
 
 
+def qualify_u2_qfn20_layers(paste_text, mask_text, part):
+    mil = .0254
+    center = (part['x'] * mil, part['y'] * mil)
+    pads = part['geometry']['pads']
+    if (len(pads) != 21 or {pad['padNumber'] for pad in pads} != {str(pin) for pin in range(1, 22)} or
+            any(pad['shape'] != 'RECT' or pad['rotation'] for pad in pads)):
+        raise ValueError('Unexpected CP2102N QFN20 land pattern')
+
+    def transform(pad, expansion=0):
+        return shifted_box(box(pad['x'] * mil, pad['y'] * mil,
+                               pad['width'] * mil + expansion, pad['height'] * mil + expansion),
+                           (0, 0), center, part['rot'])
+
+    def local(text):
+        return [item for item in objects(text)
+                if all(abs((item['box'][axis] + item['box'][axis + 2]) / 2 - center[axis]) < 1.7 for axis in range(2))]
+
+    exposed = next(pad for pad in pads if pad['padNumber'] == '21')
+    ep_x, ep_y = exposed['x'] * mil, exposed['y'] * mil
+    windows = [shifted_box(box(ep_x + horizontal, ep_y + vertical, .75, .75), (0, 0), center, part['rot'])
+               for horizontal in (-.475, .475) for vertical in (-.475, .475)]
+    paste = match_boxes(local(paste_text), [transform(pad) for pad in pads if pad is not exposed] + windows, {'rectangle'})
+    paste.update(epWindowsMm=windows, requiredStencilThicknessMm=.125,
+                 source='CP2102N Rev1.5 Table 8.2 notes, QFN20')
+    mask = match_boxes(local(mask_text), [transform(pad, .12) for pad in pads], {'rectangle', 'round_rectangle'})
+    mask['nominalExpansionPerSideMm'] = .06
+    return {'u2_qfn20_paste_geometry': paste, 'u2_qfn20_nsmd_geometry': mask}
+
+
 def self_test():
     with zipfile.ZipFile('output/manufacturing-review/MCU_RevB_REVIEW_ONLY_Gerber.zip') as archive:
         paste = archive.read('Gerber_TopPasteMaskLayer.GTP').decode()
